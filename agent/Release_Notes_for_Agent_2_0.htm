@@ -1,0 +1,144 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Release Notes for Agent 2.0 (Archive)</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Release Notes for Agent 2.0</H1>
+ <H1 style="margin-top:12.00pt;margin-bottom:6.00pt;">Version 2.0 Build 652 Interim Release</H1>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;">Build 652 provides additional important bug fixes for Agent 2.0:</P>
+ <UL>
+  <P style="margin-top:0.00pt;margin-bottom:6.00pt;">
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash seemingly at random if the program was configured to login to an SMTP server with either &quot;Username and Password&quot; or &quot;Secure Password Authentication.&quot;<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash when retrieving the body of a message containing a binary attachment with an encoded line longer than 8000 characters, if Agent was configured to automatically save binary attachments while saving bodies.  (Messages are not supposed to contain lines that long, and are usually ill-formed.)<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash seemingly at random after deleting messages, especially when multiple browser windows were open.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash if you attempted to save a duplicate URL to your Favorites folder.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash under certain cases when the Spell Check dialog was closing.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash if you replied to a Usenet message that had no Newsgroups header field and was stored in a folder.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash when importing messages that contained lines that began with the word &quot;From&quot; and were similar in format to the &quot;From..&quot; line that normally begins each message in a file.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash if you closed the Print dialog box when a radio button had the focus.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash when opening the Spell Checking panel of the Options dialog box, if no default spell check language was defined.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that sometimes caused Agent to crash when launching a news URL passed to Agent from another program, if Agent failed to find the specified newsgroup.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused other programs such as Internet Explorer to report an error after successfully sending an email or news URL to Agent.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">Agent now reads and uses the settings for the default printer the first time you open the Print dialog box.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a formatting problem in the MIME character set query dialog box that caused the first sentence in the dialog to be clipped.<BR></LI>
+  <LI style="margin-top:0.00pt;margin-bottom:6.00pt;">In the filter dialog boxes, it is now possible to insert a line break in the filter expression, by pressing the keys &lt;ctrl&gt;+&lt;return&gt;.<BR></LI></P>
+ </UL>
+ <H1 style="margin-top:12.00pt;margin-bottom:6.00pt;">Version 2.0 Build 646 Interim Release</H1>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;">Build 646 provides several important bug fixes for Agent 2.0:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We added a warning to the Agent Crash Dump dialog box stating that a crash dump may contain personal information.  We also added more information to the dialog's help topic about what a crash dump file contains and how Forte uses crash dumps.  (This dialog is displayed when you restart Agent after a crash.)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to display an error message if the DLL MAPI32.DLL (for MAPI support) was not installed on the computer.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to display an error message and then crash if Dial-Up Networking support was not installed on the computer (file RASAPI32.DLL), whenever you tried to go online or view the DUN panel on the options dialog.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash at seemingly random times, after you opened any of the various File Open or File Save dialogs.  These crashes were more likely to occur under Windows 98 than under Windows NT or Windows XP.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash after encountering certain kinds of online errors.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that sometimes caused Agent to crash if you ran multiple copies of the program.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash in certain cases when you were navigating in the <A href="javascript:BSSCPopup('glsBodyPane.htm');">Message Body pane</A> or Composition window.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash if no item in the Message Index dialog was selected or had the focus.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused Agent to crash if you deleted all items from the Message Views list and then switched between simple and advanced views.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused crash dumps generated under Windows 98 to be unreadable.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused sent messages to remember the wrong filing selection, if you had overridden the default selection by choosing &quot;Leave in Outbox&quot;.  If you subsequently edited the message to resend it, the filing selection would revert to the default choice.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused the various File Open dialog boxes to fail to test for the existence of the selected file.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that prevented the <A href="javascript:BSSCPopup('glsArticlePane.htm');">Message List pane</A> text from being redrawn if the currently selected message was off-screen and you resized the window, causing the columns to adjust their widths.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;">We fixed a bug that caused the sort menus to show no selection checkmark if you selected a &quot;thread with newest message first sort&quot; and then either clicked the column heading to toggle the sort direction or clicked the threading button to turn off threaded sorts.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-top:0.00pt;margin-bottom:6.00pt;"> We increased the height of the Fields list on the composition window from 4 to 5 lines.</P></LI>
+ </UL>
+ <H1 style="margin-top:12.00pt;margin-bottom:6.00pt;">Version 2.0</H1>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>With this initial release of version 2, Forte lives up to its longstanding commitment to make the best even better.  This release provides important new features while laying the groundwork for a series of follow-on releases with the features users have been asking for.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>What's New In Agent 2.0</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Agent 2.0 includes </font><span style="text-decoration:underline;"><font  color='black'>all</font></span><font  color='black'> 1.93 functionality.  Everything you could do before you can do</font><font  color='black'> with Agent 2.0</font><font  color='black'>, and in many cases the Agent 1.93 functions ha</font><font  color='black'>ve</font><font  color='black'> been improved.  In addition, Agent 2.0 includes the following enhancements.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Structural Changes</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>In preparation for the changes to come in the Agent 2.x product stream, Agent 2.0 replaces the aging Agent 1.x development platform with </font><font  color='black'>wxWidgets</font><font  color='black'>.</font></P>
+ <UL>
+  <P style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;">
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>T</font><font  color='black'>oolbars, dialogs</font><font  color='black'>, windows and other display elements have been updated to current design standards.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Performance, stability and use of system resources have been improved.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Complete data compatibility with Agent 1.93</font><font  color='black'> has been maintained:</font><font  color='black'> </font><font  color='black'>just</font><font  color='black'> install Agent 2.0 </font><font  color='black'>as an upgrade </font><font  color='black'>and continue using Agent.  </font><font  color='black'>Should </font><font  color='black'>you want to revert to Agent 1.93</font><font  color='black'> for any reason</font><font  color='black'>, </font><font  color='black'>you can </font><font  color='black'>i</font><font  color='black'>nstall Agent 1.93</font><font  color='black'> again</font><font  color='black'>.</font><BR></LI></P>
+ </UL>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Improved Header Retrieval Capacity and Performance</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>We increased the maximum number of headers that can be retrieved at on</font><font  color='black'>e time</font><font  color='black'> from 1 million (Agent 1.93) to 8 million (Agent 2.0).  </font></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>We found that </font><font  color='black'>newsgroup</font><font  color='black'>s with large numbers of articles and numerous gaps in the article numbers assigned by the news server could, with</font><font  color='black'> </font><font  color='black'>certain Agent settings, drastically reduce the speed of header retrieval.  So, we improved the way Agent records article number ranges</font><font  color='black'> </font><font  color='black'>to improve performance.</font></P>
+ <P style="margin-top:0.00pt;"><font  color='black'>We also found that </font><font  color='black'>newsgroup</font><font  color='black'>s with large gaps in the article numbers assigned by the news server might fill in these gaps with new messages, or might not.  Agent was not always correctly reporting how many new headers were being retrieved, leading to genuine confusion on the part of many users.  So, we added a new status message.  First, Agent reports &quot;Retrieving list of available headers&quot;.  Then, when it knows how many headers it's actually going to retrieve, it displays the familiar &quot;Retrieving up to &lt;n&gt;&quot; message.  Note that even though there is a new status message, the total header retrieval time has not increased.  Indeed, with our performance improvements, it should be faster!</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Global Search</font></span></P>
+ <P style="margin-top:0.00pt;"><font  color='black'>We increased the maximum number of global search results from 8,000 to 1 million.  This has been a long-standing request from Agent users, now possible bec</font><font  color='black'>ause of our port to </font><font  color='black'>wxWidgets</font><font  color='black'>.</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Message Sorting</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Agent 2.0 provides long-requested improvements for sorting of message headers in the Message List pane.</font></P>
+ <UL>
+  <P style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;">
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>The message list can be sorted by status, size (lines), subject, author or date, with a single click of the Message List pane header or through a single-action menu choice.  </font><font  color='black'>For easy reference, t</font><font  color='black'>he sort column and order are marked by a </font><font  color='black'>triangular pointer</font><font  color='black'>.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>The Status Sort (mentioned above) is new.  You can sort so that items of interest (e.g. read or watched</font><font  color='red'> </font><font  color='black'>messages) can appear at the top of the message list.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>All sorts can be viewed either threaded or unthreaded.  We added a simple icon you can click to turn threading on or off.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Sort order can be ascending or descending, again with a single click of the mouse.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>With the increased flexibility, Agent now offers reverse date threading, a feature high on our list of requested enhancements.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>In the Status and Date threaded sorts, the threads can be ordered by either the newest </font><font  color='black'>thread or the newest </font><font  color='black'>item in the thread.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Default sort settings for new </font><font  color='black'>folder</font><font  color='black'>s and folders can be defined.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Behavior for each type of sort can be defined so you get exactly what you want with a single click.</font><BR></LI></P>
+ </UL>
+ <P style="margin-top:0.00pt;"><font  color='black'>See </font><A href="About_Message_Sorting.htm">About Message Sorting</A><font  color='black'>  and </font><A href="DLG_CONFIG_SORT.htm">Options dialog, Navigation and Menus, Message Sorting</A><font  color='black'> for full details.</font></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Enhanced Display Control</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'> Agent 2.0 gives you much greater control over Agent's presentation:</font></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>We added automatic column resizing for the Message List pane and the Outbox.  If enabled (it's a user-selectable option) Agent will attempt to optimize the width of each column in the Message List pane or the Outbox.  Agent will adjust widths dynamically as the pane is resized.  You can adjust column widths manually and Agent will take this into account during resizing.  Agent maintains two sets of width settings, one for zoomed mode and one for non-zoomed mode.  </font></P>
+ <P style="margin-top:0.00pt;"><font  color='black'>For manual resizing of column widths, Agent lets you resize all of the columns (including the Status column) to a very small value (but not to zero!).  See </font><A href="DLG_CONFIG_MSGLIST.htm">Options dialog, Display, Message List Pane</A><font  color='black'> for full details on column resizing.</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>You can define the text display (font type, style and size) for all </font><font  color='black'>pane </font><font  color='black'>header</font><font  color='black'>s</font><font  color='black'> and</font><font  color='black'> the</font><font  color='black'> status bar, in addition to full control of text in browsers, message list and message panes.  See </font><A href="DLG_CONFIG_FONTS.htm">Options dialog, Display, Fonts</A><font  color='black'>.</font></P>
+ <P style="margin-top:0.00pt;"><font  color='black'>You can use the full Windows palette of colors for messages, message lists, </font><font  color='black'>folder</font><font  color='black'> lists and message pane headers.  See </font><A href="DLG_CONFIG_COLORS.htm">Options dialog, Display, Colors</A><font  color='black'>.</font></P>
+ <P style="margin-left:18.00pt;margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;"><font  color='black'>We've added an &quot;Apply&quot; button to the Window Layout dialog, so you can get just the layout you want without having to select the dialog each time you try a layout configuration.  See </font><A href="DLG_BROWSERLAYOUT.htm">Window Layout Dialog</A><font  color='black'>.</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Spell Checker</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Agent 2.0 </font><font  color='black'>uses</font><font  color='black'> a new </font><font  color='black'>version of the spell checker, with many new features</font><font  color='black'>.</font></P>
+ <P style="margin-top:0.00pt;"><font  color='black'>S</font><font  color='black'>upport for international languages</font><font  color='black'> has broadened</font><font  color='black'>:</font></P>
+ <UL>
+  <P style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;">
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Improved German spell checker</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>New languages:</font><font  color='black'> </font><font  color='black'>Portuguese (Iberian and Brazilian), Danish, Dutch, Finnish, Norwegian, Swedish</font><BR></LI></P>
+ </UL>
+ <P style="margin-top:0.00pt;"><span style="font-weight:bold; "><font  color='black'>Note</font></span><font  color='black'>:</font><font  color='red'> </font><font  color='black'>For all languages other than American English, you must download new versions of Agent's language dictionaries, as the dictionaries used for Agent 1.93 are incompatible with Agent 2.0.  Follow the links from our download page (http://www.forteinc.com/agent/download-</font><font  color='black'>dictionary</font><font  color='black'>.php) to get the proper dictionary for each language.</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;"><font  color='black'>We have added many new options so that you can control more closely how you want the spell checker to work.</font></P>
+ <UL>
+  <P style="margin-left:6.00pt;margin-top:0.00pt;">
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Ignore capitalized words (such as proper names)</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Ignore MixedCase words</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Do case-sensitive word matching</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Ignore words containing punctuation and hyphens.</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Report incorrectly capitalized words (i.e. report words that are not capitalized, but should be)</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Ignore URL</font><font  color='black'>s</font><font  color='black'> and email addresses</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Ignore combined words</font><BR></LI>
+  <LI style="margin-left:6.00pt;margin-top:0.00pt;"><font  color='black'>Suggest splitting combined words</font><BR></LI></P>
+ </UL>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;"><font  color='black'>See </font><A href="DLG_SPELLPANEL.htm">Options dialog, Posting Messages, Spell Checking</A><font  color='black'> for full details.</font></P>
+ <P style="margin-top:0.00pt;">&nbsp;</P>
+ <P style="margin-top:0.00pt;"><span style="font-weight:bold; "><font  color='black'>Reorganized </font></span><span style="font-weight:bold; "><font  color='black'>Options dialog</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='black'>Reorganized </font></span><span style="font-weight:bold; "><font  color='black'>Folder</font></span><span style="font-weight:bold; "><font  color='black'> and Default </font></span><span style="font-weight:bold; "><font  color='black'>Folder</font></span><span style="font-weight:bold; "><font  color='black'> Properties</font></span></P>
+ <P style="margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>We have combined all </font><font  color='black'>Options dialog</font><font  color='black'> tabs into a single dialog to make it easier to find the settings you need.  We also combined all </font><font  color='black'>Folder</font><font  color='black'> and Default </font><font  color='black'>Folder</font><font  color='black'> Property tabs into individual dialogs.  Here are some of the advantages of this change:</font></P>
+ <P style="margin-left:18.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Agent now utilizes a new single-dialog, multi-panel </font><font  color='black'>format</font><font  color='black'>.  Everything is in one place.</font></P>
+ <P style="margin-left:18.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Options are available through a &quot;tree&quot; presentation, so you can easily find what you need.  We think you'll find this much easier to use than the older multiple-tab presentation.</font></P>
+ <P style="margin-left:18.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>Individual settings have been more logically organized, again making it easier for you to find what you need.</font></P>
+ <P style="margin-left:18.00pt;margin-top:0.00pt;margin-bottom:6.00pt;"><font  color='black'>An apply button has been added so you can immediately see the effect of any changes you make.</font></P>
+ <P><font  color='black'>See </font><A href="General_Preferences_Dialog.htm">Options dialog</A>, <A href="L75H_P.htm">Folder Properties Dialog</A> and <A href="AXAA6PV.htm">Default Folder Properties Dialog</A><font  color='black'> for more details.</font></P>
+ <P style="margin-top:0;margin-bottom:0">&nbsp;</P>
+ <P><font  color='black'>For those of you who are interested, we have included our </font><A href="Release_Notes_for_Agent_1.htm">Agent 1.x Release Notes</A><font  color='black'> for reference.</font></P>
+</BODY>
+</HTML>

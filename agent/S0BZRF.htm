@@ -1,0 +1,29 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>When You Select the MAPI Option</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>When You Select the MAPI Option:</H1>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Agent uses the &quot;MAPI send message&quot; window rather than the message Composition window.  The addresses and message body are initialized as appropriate, but once the MAPI window has been opened, Agent no longer has control over the message.  The sent message is saved in your MAPI email system, not in your Outbox folder or specified folder.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >The &quot;Forward as Attachment&quot; option is disabled.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Your signature is not appended to email messages.  Instead, you must use whatever signature mechanism is provided by your MAPI email system.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >On the Folder Properties Usenet Options panel (<A href="DLG_DEFGROUPPROP_POSTUSENET.htm">Default</A> or for <A href="DLG_GROUPPROP_POSTUSENET.htm">Selected Folders</A>), the &quot;Copy follow-up messages to author via email&quot; option is disabled.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >On the Add/Edit Personas dialogs and the Message Propeties dialog, the <span style="font-weight:bold; ">Send Email via </span>option will say &quot;Windows MAPI&quot;.  You cannot specify an SMTP server.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >On the Usenet composition window Agent will hide the Email To, Cc and Bcc fields and not include these fields in the Other Fields list.  The View menu options for these fields will be disabled.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >In spite of the above, using custom fields you can create a To field for a Usenet message even when MAPI is enabled.  In this case, when posting a Usenet message Agent determines whether to post it also as an email message by examining the To field.  If MAPI is enabled Agent displays <A href="MSG_MAPIPREVENTSSENDINGEMAIL.htm">a dialog</A> asking you if you want to send the message via SMTP.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Any pending email messages that may have been stored in your Outbox folder prior to enabling MAPI will be sent using SMTP, not MAPI.</P></LI>
+ </UL>
+</BODY>
+</HTML>

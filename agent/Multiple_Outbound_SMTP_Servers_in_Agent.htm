@@ -1,0 +1,36 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Multiple Outbound (SMTP) Servers in Agent</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Multiple Outbound (SMTP) Servers in Agent</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >There are several reasons you might use more than one SMTP server in Agent.  For example:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">You have basic SMTP capability provided by your Internet service provider (ISP).</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Your company requires that you post all work-related email using their server.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">You’re traveling and do not have access to the outbound email server offered by your ISP.</P></LI>
+ </UL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Using personas and folder properties you can configure Agent so that you use the correct SMTP server for each message.  For example, here’s one way you can arrange to have all your work email route through the proper SMTP server:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Configure your work’s SMTP server in Agent.  Click the <span style="font-weight:bold; ">New&gt;&gt;</span> button on the Servers and Accounts dialog (Tools menu) and use the Create Email Accounts and Servers wizard.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Define a persona for work which includes the correct SMTP server.  For the <span style="font-weight:bold; ">Send Email via:</span><span style="font-weight:bold; "> </span>option on the persona panel specify the server you configured above.  (As a shortcut, you can create the persona as part of the Create Email Servers wizard!)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">When you compose a message, set your persona to the one you’ve just defined.  If you click the <span style="font-weight:bold; ">Properties</span> button on the composition window you’ll see that you’ll send the message using your work’s SMTP server.</P></LI>
+ </UL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >So, what can you do if you’re traveling?  Here are a couple of scenarios.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >You have a single default server that you normally use at home.  But your ISP doesn't let you access that server from outside their network.  When you're using a hotel's Internet service, the hotel usually provides an SMTP server.  In this case, configure the hotel’s server as a new outbound email server in Agent.  Then temporarily make it your default server.  When you get back home, make your regular server the default again.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Your company requires that you post all work-related email via their server.  As in the example above, you've set up a work persona configured to always send email via the company server.  But, when you're traveling, you can't access the company's server.  In this case, you can temporarily disable the server.  This will prevent Agent from attempting to post messages through it.  Instead, you can queue up your company email in the Outbox folder.  When you get back home, re-enable the server and send your queued email, using the <span style="font-weight:bold; ">Send Message in Outbox </span>command on the Action menu.</P></LI>
+ </UL>
+</BODY>
+</HTML>

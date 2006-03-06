@@ -1,0 +1,29 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Access Plan Example 2</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Access Plan Example 2</H1>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >I have a premium news server in addition to my ISP, and in general use only my premium news server for newsgroups.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:5.75pt;">Since you want to use your premium news server for newsgroup access, you need to make sure it is listed as your top priority server for retrieving headers and bodies and for posting messages.  There are two ways to do this:</P>
+ <OL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >After you define your first news server, the <A href="DLG_NEWSSERVERWIZARD.htm">News Server wizard</A> will, for all subsequent servers you define, ask you to select the server’s priority for message retrieval and message posting.  If you define your premium news server after your ISP’s news server, make sure you select the premium server as the highest priority server.  Is you define your ISP’s news server second, make sure you select your ISP as your lowest priority server.  Agent will use default settings to make assure that you access news from your premium news server, except for those newsgroups carried only by your ISP.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >Using the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">Default Properties News Access Plan panel</A>,  make sure you have the following settings:</P></LI>
+ </OL>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >At the bottom of the panel, Use only servers known to carry the newsgroup is selected.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Headers tab, both servers are checked, your premium news server is at the top, and <span style="font-weight:bold; ">Retrieve headers from the first enabled server only</span> is selected.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Bodies tab, both servers are checked, your premium news server is at the top, and <span style="font-weight:bold; ">Check only servers know</span><span style="font-weight:bold; ">n</span><span style="font-weight:bold; "> to carry the message</span> is selected.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Posting Messages tab, the box <span style="font-weight:bold; ">Override the Retrieving Headers servers list</span> is <span style="text-decoration:underline;">not</span> checked.  This means you’ll use the same server order as when retrieving headers.</P></LI>
+ </UL>
+</BODY>
+</HTML>

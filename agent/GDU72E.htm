@@ -1,0 +1,20 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Swedish Character Set</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Swedish Character Set</H1>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>MIMEcharset: SEN_850200_B</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Windows codepage: 1252</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The Swedish language uses three accented characters that are not in standard ASCII (for a total of six characters -- three lower case and three capital).  So, the MIME charset replaces six of the less common ASCII punctuation characters with the six accented characters.  In addition, the MIME charset replaces two additional characters:</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>- The ASCII tilde ~ is replaced with the macron character </font><span style="font-size:12pt; "><font  color='#010100'><font  face='EAN'>€.</font></font></span></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>- The ASCII dollar sign $ is replaced with the currency sign </font><span style="font-size:12pt; "><font  color='#010100'><font  face='EAN'>¤</font></font></span><font  color='#010100'>.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>This scheme has the nice characteristic that all codes are still in the 7-bit (0-127) code range.  Thus, messages transmitted with this map are guaranteed to use the 7-bit transfer encoding.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>This table maps the eight character codes between their positions in the Windows codepage and their positions in the MIME charset.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>In addition, where possible, the table maps all other non-ASCII characters in the codepage to the closest ASCII match.  For example, accented é (which is not used in Swedish) is mapped to plain ASCII e.  For any characters that have no ASCII equivalents, the table maps to the question mark character.</font></P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Note that this map uses the special scheme for detecting non-ASCII characters in the ASCII code range.  If a message contains any of the eight Swedish characters, the charset is declared to be SEN_850200_B.  Otherwise, the message is declared to be us-ascii.  In either case the transfer encoding is always 7-bit.</font></P>
+</BODY>
+</HTML>

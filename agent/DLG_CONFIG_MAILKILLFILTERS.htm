@@ -1,0 +1,39 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Inbound Email dialog box, Kill tab</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Inbound Email dialog (Tools menu)</H1>
+ <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><span style="font-weight:bold; "><font  color='blue'>Kill Tab</font></span></P>
+ <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>Use this </font><font  color='#010100'>panel</font><font  color='#010100'> to define the default kill actions you will see whenever you open an Add Kill Filter </font><font  color='#010100'>dialog</font><font  color='#010100'>.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Match</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>Select from the list the field from the original message that you want to use as the initial value for the filter (e.g., From).  If you want to match a field that is not listed, you can enter the name of any field you like.</font></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>The fields </font><font  color='blue'>Any-Sender</font><font  color='#010100'> and </font><font  color='blue'>Any-Recipient</font><font  color='#010100'> have special meaning.  </font><font  color='blue'>Any-Sender</font><font  color='#010100'> matches the first non-empty field from the set of </font><font  color='blue'>fields (From, Apparently-From, Sender, Reply-To, X-Sender)</font><font  color='#010100'>.  For example, the filter </font><font  color='blue'>any-sender: tom.gold</font><font  color='#010100'> appears in any of the listed fields.  Similarly, </font><font  color='blue'>any recipient</font><font  color='#010100'> matches the set </font><font  color='blue'>(To, Apparently-To, Cc, Bcc)</font><font  color='#010100'>.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Use</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Select which portion of the field you want Agent to paste into the filter expression: the entire field, the address only, the </font><A href="javascript:BSSCPopup('CHV4VUP.htm');">domain</A><font  color='#010100'>, or the name only.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Kill Action</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Kill filter, select the </font><A href="javascript:BSSCPopup('Kill_actions_2.htm');">Kill action</A><font  color='#010100'> that you want Agent to perform.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Watch Action</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Watch filter, select the </font><A href="javascript:BSSCPopup('Watch_actions_2.htm');">Watch action</A><font  color='#010100'> that you want Agent to perform.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>File in folder</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Select the folder into which you want a message that matches this filter to be filed.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>New Folder</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Press this button to add a new folder in which matches for this filter will be filed.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Do not leave on server</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>This option has an effect only if you also have checked the global &quot;Leave on server&quot; option.   It tells Agent to override the global setting for this particular message and to remove it from the server.  If you generally want to leave messages on the server, first check the global &quot;Leave messages on server&quot; option (Inbound Email Checking Mail </font><font  color='#010100'>panel</font><font  color='#010100'>), as in previous versions of Agent.  Check this box for particular messages that you always want to remove from the server and define a filter that has the &quot;Do not leave on server&quot; option checked.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Priority</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Enter the values for the selected kill or watch actions above.  This can be any value between 0 and 1000.  Filters with higher priorities are applied first.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Expire this filter in</font></span></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:8.00pt;"><font  color='#010100'>Check this box if you want to limit the number of days that this filter will be used, and enter the number of days that the filter will be valid.</font></P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
+ <P style="margin-top:6.00pt;"><A href="How_to_Create_Message_Filters.htm">How to Create Message Filters</A></P>
+ <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
+ <P style="margin-top:6.00pt;"><A href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</A></P>
+ <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
+ <P style="margin-top:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
+ <P style="margin-top:6.00pt;"><A href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</A></P>
+</BODY>
+</HTML>

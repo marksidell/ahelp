@@ -1,0 +1,15 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Usenet Filters and Multipart Messages</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <P class="Popup-heading-Char-Char-Char" >Usenet Filters and Multipart Messages</P>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Agent applies Usenet filter actions as follows when multipart messages are received:</font></P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>When the first section of a multipart message is received (no matter which section it is), Agent compares the specified filter actions to the message section.  If &quot;Delete&quot;, &quot;Mark read&quot;, &quot;Ignore&quot;, or &quot;Watch thread&quot; are defined and they apply, Agent performs these actions.  (The actions &quot;Mark for later retrieval&quot; and &quot;Retrieve body immediately&quot; are not performed.)</P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>When the final section of a multipart message is received, Agent compares the specified filter actions to the completed message.  This time, if the specified actions are &quot;Mark for later retrieval&quot; or &quot;Retrieve&quot;, Agent performs them.  None of the other actions are performed, because they were already performed when the first section was retrieved.  If the specified action is &quot;Watch thread&quot;, however, Agent marks it for later retrieval.</P>
+ <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>When the user applies a filter manually, Agent does not apply &quot;Mark for later retrieval&quot; or &quot;Retrieve body immediately&quot; actions for incomplete multipart messages.</P>
+</BODY>
+</HTML>

@@ -1,0 +1,89 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Message Fields</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Message Fields</H1>
+ <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The following table describes the various fields available to you when composing messages.</font></P>
+ <TABLE width="583" cellspacing='0' cellpadding="1">
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Field</font></span></P></TD>
+  <TD width="491">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Description</font></span></P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Bcc</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >A list of email addresses (separated by commas) of people to receive a copy of the message without the primary recipients (the ones listed in the To and Cc fields) knowledge.  If you enter a value for this field when posting a message, it will cause Agent to also post an email message to the specified recipients</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Cc</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >A list of email addresses (separated by commas) of people to receive a copy of the message.  If you enter a value for this field when posting a message, it will cause Agent to also post an email message to the specified recipients.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Distribution</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >(Usenet messages only) This field is used to alter the distribution scope of the message.  It is a comma-separated list similar to the &quot;Newsgroups&quot; field.  User subscriptions are still controlled by &quot;Newsgroups&quot;, but the message is sent to all systems subscribing to the newsgroups on the &quot;Distribution&quot; line in addition to the &quot;Newsgroups&quot; field.  For the message to be transmitted, the receiving site must normally receive one of the specified newsgroups AND must receive one of the specified distributions.  Thus, a message concerning a car for sale in New Jersey might have headers including:</P>
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Newsgroups: rec.auto,misc.forsale</P>
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Distribution: nj,ny</P>
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >so that it would only go to persons subscribing to rec.auto or misc. for sale within New Jersey or New York.  The intent of this header is to restrict the distribution of a newsgroup further, not to increase it.  A local newsgroup, such as nj.crazy-eddie, will probably not be propagated by hosts outside New Jersey that do not show such a newsgroup as valid.  A follow-up message should default to the same &quot;Distribution&quot; line as the original message, but the user can change it to a more limited one, or escalate the distribution if it was originally restricted and a more widely distributed reply is appropriate.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Expires</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >(Usenet messages only) The date you want the message to expire.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Followup-To</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Usenet messages only) The newsgroups where you want follow-up messages posted.   Note: You can set this field to &quot;poster&quot; to force users to post email replies to you.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>From</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The email address and optional full name of the person who posted the message or sent the email.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Keywords</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Optional keywords to help categorize the message or email message.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Organization</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >(Usenet messages only) Your organization, company, school, etc.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Reply-To</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The email address where you want replies sent.  If you normally want replies sent to your From email address, you can leave this field blank.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Sender</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The name of the entity responsible for submitting the message or email message to the network.  Normally, this field is blank, to indicate that the From field also names the submitting entity.  For example, if Lois Cloud is visiting Mark Prince and wishes to use his computer to post an email message, Mark would temporarily set his Sender field to his own email address and set the From field to Lois’s email address.  This indicates that Mark is submitting the messages on Lois’s behalf.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Summary</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >(Usenet messages only) An optional summary description of the message.</P></TD></TR>
+  <TR valign=top>
+  <TD width="91">
+  <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>To</font></P></TD>
+  <TD width="491">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The email address and optional full name of the person to whom the Usenet message or email message was sent</P></TD></TR>
+ </TABLE>
+ <P style="margin-top:6.00pt;">&nbsp;</P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
+ <P style="margin-top:6.00pt;"><A href="DLG_MSGWINARTICLE.htm">Compose Usenet Message window</A></P>
+ <P style="margin-top:6.00pt;"><A href="DLG_MSGWINMAIL.htm">Compose Email Message window</A></P>
+ <P style="margin-top:6.00pt;"><A href="How_to_Post_Usenet_Messages.htm">How to Post Usenet Messages</A></P>
+ <P style="margin-top:6.00pt;"><A href="How_to_Send_Email.htm">How to Send Email</A></P>
+ <P style="margin-top:6.00pt;"><A href="How_are_properties_personas_and_fields_determined_for_outbound_messages_.htm">How are properties personas and fields determined for outbound messages?</A></P>
+</BODY>
+</HTML>

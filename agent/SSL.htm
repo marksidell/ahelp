@@ -1,0 +1,28 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>SSL</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>SSL</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent supports the use of <A href="javascript:BSSCPopup('gls_SSL.htm');">SSL</A> for secure communications with news (NNTP), inbound email (POP) and outbound email (SMTP) servers.  In addition, Agent supports the StartTLS protocol for outbound email (SMTP) servers.  Here are some pointers for using SSL in Agent:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Consult with your service or account provider to determine if SSL is required to communicate with their server.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >If SSL is required you can enable it when you create your server (using the setup wizard for <A href="DLG_NEWSSERVERWIZARD.htm">NNTP</A>, <A href="DLG_POPSERVERWIZARD.htm">POP</A>, or SMTP) or directly by checking the <span style="font-weight:bold; ">The server requires a secure connection (SSL)</span> box on the <A href="DLG_SERVEROPT_NEWSSERVER.htm">News Server</A>, <A href="DLG_CONFIG_POPSERVER.htm">Inbound Email Account</A> or <A href="DLG_CONFIG_SMTPSERVER.htm">Outbound Email Server</A> panel in the Servers and Accounts dialog.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Agent will automatically set the correct port number to communicate with the server.  However if you have any difficulties you can manually set this port number using the <A href="DLG_NEWSSERVERADVANCED.htm">Advanced Settings dialog</A> available from the server panel.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >For outbound email (SMTP) servers you can tell Agent to use the StartTLS protocol to initiate secure communications.  Options available are detailed on the <A href="DLG_CONFIG_SMTPSERVER.htm">Outbound Email Server</A> panel in the Servers and Accounts dialog.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >If you are running Windows 98 or Windows 95 you <span style="font-style:italic; ">must</span> have Internet Explorer 5.0 or later installed.  This version of IE adds support for SSL to earlier versions of Agent.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >Agent does not check that the SSL certificate presented by the server is valid.  The means your communication is secure but there is no absolute guarantee you’re connected to the server you think you’re connected to.  In other words, a man-in-middle attack, a highly unlikely event, is not necessarily prevented.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >The SSL protocol allows the server to force a re-negotiation during the session, but Agent does not support re-negotiation.  In this case the connection will be lost and the task will fail.  Agent will then retry the connection.  As above, this is also a very unlikely situation.</P></LI>
+ </UL>
+</BODY>
+</HTML>

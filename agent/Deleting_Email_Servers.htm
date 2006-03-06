@@ -1,0 +1,20 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Deleting Email Servers</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Deleting Email Servers</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Email servers, both inbound and outbound, are often connected to each other and also to personas.  So deleting an email server can have implications you might not be aware of.  Agent will warn you if deleting a server might have unintended consequences and ask you what you want to do.  Each of these warnings allows you to cancel the deletion and retain the server or account.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Inbound_Email_Server_vs_Inbound_Email_Account.htm');">What’s the difference between an inbound email server and an inbound email account?</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Deleting an Inbound Email Account</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If an outbound email server has exactly the same name, Agent assumes the servers are related and asks it you want to delete the outbound server also.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If an outbound server is using the login information from the inbound account, Agent asks if you want to copy the login information to the outbound email server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Deleting an Outbound Email Server</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If an inbound email account has exactly the same name, Agent assumes the servers are related and asks it you want to delete the inbound server also.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If the server is the default outbound email server, Agent will make the first server listed in the Servers and Accounts dialog the default server.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If a persona is configured to send email using the server you’re about to delete, Agent warns you that you’ll need to modify the persona to use a different server.  When you delete the server Agent will replace it in your persona with the default outbound server.</P>
+</BODY>
+</HTML>

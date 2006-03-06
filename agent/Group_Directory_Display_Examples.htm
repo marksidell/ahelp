@@ -1,0 +1,21 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Newsgroup Directory Display Examples</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Newsgroup Directory Display Examples</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Here are several examples to help you understand the flexibility and power of Agent’s Newsgroup Directory search expressions.  Note that the search expression will search both the newsgroup name and the newsgroup description (if one exists) to find a match.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >To find various newsgroups about Forte and Agent</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Search expression <font  color='blue'>forte</font> will find any newsgroup whose name or description contains the word <font  color='blue'>forte</font>.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Search expression <font  color='blue'>forte and agent</font> will find newsgroups whose name or description finds both <font  color='blue'>forte</font> and <font  color='blue'>agent</font>, while search expression <font  color='blue'>forte or agent</font> will find newsgroups that contain either the word <font  color='blue'>forte</font> or the word <font  color='blue'>agent</font>.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Search expression <font  color='blue'>&quot;forte-agent&quot;</font> finds newsgroups whose name or description finds the exact text <font  color='blue'>forte-agent</font>.  The quotes are required in the search expression so that the search will include the hyphen.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >To find newsgroups with various multimedia postings</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use the search expression <font  color='blue'>multi</font> and you’ll get a number of newsgroups that contain <font  color='blue'>multi-</font> or <font  color='blue'>multi_</font>, but not <font  color='blue'>multimedia</font>.  You can type in the entire word <font  color='blue'>multimedia</font>, or you can use <font  color='blue'>multi*</font>.  The latter will find all newsgroups that contain words starting with <font  color='blue'>multi</font>.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Still not refined enough, still too many newsgroups to comb through?  You might want to use <font  color='blue'>not</font> to eliminate newsgroups.  For example, to eliminate adult material from your search, use something like <font  color='blue'>multi* and not (erotic* or sex*)</font>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Looking for work?</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Many people use Usenet to assist them in a job search.  At the highest level, use <font  color='blue'>job*</font>.  Want to work in California?  Try <font  color='blue'>job* and ca*</font>.  Still too many newsgroups?  Simplify this expression to <font  color='blue'>job* and ca</font>.</P>
+</BODY>
+</HTML>

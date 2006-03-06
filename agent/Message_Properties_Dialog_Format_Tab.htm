@@ -1,0 +1,32 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Message Properties Dialog, Format Tab</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Message Properties Dialog, Format Tab</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this tab to tell Agent how to handle attachments for the message you are composing, and what to do if the message is large.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Attachments</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Format</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">This option controls the overall format of messages that contain <A href="javascript:BSSCPopup('B238P0Y.htm');">attachments</A>.  The possible formats are <A href="javascript:BSSCPopup('glsMIMEformat.htm');">MIME</A>, <A href="javascript:BSSCPopup('C_ZHO0S.htm');">uuencoded</A>, and <A href="javascript:BSSCPopup('yEnc_format.htm');">yEnc</A>.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">NOTE: The yEnc format is available only for Usenet messages, not for email messages.  See <A href="About_yEnc.htm">About yEnc</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Include attachment filename in subject</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">This option applies only to messages that contain a single attachment with a non-blank filename.  When you check this box, Agent appends the filename to the message's subject.  (Generally, one would only use this option when uuencoding messages, to maintain backward-compatibility with the traditional method of posting binaries to newsgroups.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Send Text as preface (0/N) section</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When you check this box, Agent always splits any message with attachments into at least two messages.  The first message contains just the body of the message (including any files that have been inserted into the text body).  Additional messages contain the attachments.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Send attached messages as a Digest</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to have Agent place the digest (containing all attached messages) after any attached files.  Note: This option is only valid for MIME messages.  For uuencoded messages, Agent ignores this option.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Large Messages</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Send large message as multiple messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When you check this box, Agent splits large messages into multiple messages, so that the size of each message is no larger than the specified number of characters.  For uuencoded messages, the body of the message is simply split into multiple messages.  For MIME messages, the message is split and then transmitted using the <A href="javascript:BSSCPopup('glsMIMEmultipartpartial.htm');">MIME multipart/partial format</A>.  For yEnc messages, the messages is split into multiple yEnc sections.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Note:  When transmitting a MIME email message, Agent does not append the section number (N/M) to each message subject since the message itself contains the information required to reassemble the message.  When sending Usenet messages and uuencoded email messages, however, Agent will append the (N/M) information.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Maximum chars per message</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Specify the maximum size of a message, in characters, before it is split into multiple messages.  (See the previous field, Send large messages as multiple messages.)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">The approximate number of lines displayed is an estimate of the number of lines the final message body will contain.  The estimate is based on the assumption the message will consist mainly of a binary attachment encoded in the selected format (MIME, uuencode, or yEnc).  For the yEnc format, the actual number of lines in a message section will vary, depending on the data in the attachment.  The <span style="font-style:italic; ">average</span> number of lines is typical for most data, but a message could contain up to the <span style="font-style:italic; ">maximum</span> number.</P>
+ <P class="SeeAlso-Char-Char-Char" >See Also:</P>
+ <P style="margin-top:6.00pt;"><A href="Using_MIME_Character_Sets.htm">Using MIME Character Sets</A></P>
+ <P style="margin-top:6.00pt;"><A href="DLG_MIMECHARSETQUERY.htm">Choosing an Alternative Charset</A></P>
+</BODY>
+</HTML>

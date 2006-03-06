@@ -1,0 +1,27 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Access Plan Example 3</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Access Plan Example 3</H1>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >I have a premium news server, I use a free news server and also get Usenet news from my ISP.  My free server and ISP provide sufficient headers and I want to minimize the amount of downloads I get from my premium news server, but want to make sure this server provides &quot;fills&quot; for messages missing from my free servers.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="DLG_NEWSSERVERWIZARD.htm">Define</A> your news servers in any order you like.  You can specify highest and lowest priorities, as in example 2, but you will be refining these settings as follows:</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Using the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">Default Properties News Access Plan panel</A>,  make sure you have the following settings:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >At the bottom of the panel, Use only servers known to carry the newsgroup is selected.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Headers tab, all servers are checked, your free server and your ISP are at the top of the server list (either can be first), your premium news server is at the bottom, and <span style="font-weight:bold; ">Retrieve headers from the first enabled server </span>only is selected.  This will get headers from your free server or your ISP, using your premium server only for newsgroups not carried by your free server or ISP.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:41.75pt;"><span style="font-weight:normal; ">Note: If you think your free server and ISP have insufficient headers and that you need headers from all your servers, select </span>Retrieve headers from all enabled servers in order<span style="font-weight:normal; ">.</span></P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Bodies tab, all servers are checked, your free server and your ISP are at the top of the server list (either can be first), your premium news server is at the bottom, and <span style="font-weight:bold; ">Check servers known to carry the message first, then all other servers</span> is selected.  This will assure that you get whatever message bodies are available from your free server or ISP, then use your premium server to get missing messge bodies.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Posting Messages tab, the box <span style="font-weight:bold; ">Override the Retrieving Headers servers list</span> is <span style="text-decoration:underline;">not</span> checked.  This means you’ll use the same server order as when retrieving headers.</P></LI>
+ </UL>
+</BODY>
+</HTML>

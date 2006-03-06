@@ -1,0 +1,27 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Task Retry Interval Advanced Settings Dialog</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Task Retry Interval Advanced Settings Dialog</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this dialog to set the time Agent will wait before attempting to retry a task which has failed.  You can have Agent retry the task using a fixed interval, or tell Agent to wait a longer period of time before each retry.  This latter option is based on the theory that the failure is related to a problem with the news or email server and continual, frequent retries may not be useful.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Gradually increase the retry interval with each failure</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select this option to tell Agent to wait a longer period of time between each retry.  Agent uses an exponential function to determine the waiting time, as explained below.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Scaling Factor</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">A number between 1 and 100, inclusive.  Fractional values are allowed (e.g. 1.5).</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Rate of Increase Exponent</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">A number between 1 and 5, inclusive.  Fractional values are allowed.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Using this method, the sequence of intervals is determined by taking the &quot;scaling factor&quot; raised to the power &quot;rate of increase exponent&quot; for the first term; two-times the &quot;scaling factor&quot; raised to the power &quot;rate of increase exponent&quot; for the second term; three-times the &quot;scaling factor&quot; raised to the power &quot;rate of increase exponent&quot; for the third term, and so on.  All terms are truncated to the nearest lower integer value.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Pause for a fixed interval after each failure</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select this option to tell Agent to always retry a task after waiting for the time period you specify.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Interval</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Enter the number of and type of units (seconds, minutes or hours) for Agent to wait before retrying a task.  </P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Trial retry sequence (in seconds)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The first several time intervals for which Agent will wait before attempting to retry a failed task are displayed.  This lets you know right away the type of retry behavior you can expect.    For example, if the sequence is &quot;11 31 58 89 …&quot;, Agent will wait 11 seconds before the first retry, then 31 seconds after the first retry before the second retry, 58 seconds after the second retry before the third retry, etc.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Reset to Defaults</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Clicking this button selects the <span style="font-weight:bold; ">Gradually </span><span style="font-weight:bold; ">i</span><span style="font-weight:bold; ">ncrease the retry interval with each failure</span> option, resets <span style="font-weight:bold; ">Scaling Factor</span> to 5 and <span style="font-weight:bold; ">Rate of Increase Exponent</span> to 1.5, and resets fixed time interval to 1 minute.</P>
+</BODY>
+</HTML>
