@@ -1,0 +1,24 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Tuning Agent's Performance</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Tuning Agent's Performance</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent 3.3 allows you to execute many different kinds of tasks simultaneously.  Depending on how you have Agent configured you might find Agent running or responding more slowly than you would like. If this is the case, you may want to try one or more of the following.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >1. Uncheck &quot;Always get complete list of server's available messages&quot;</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This option is on the <A href="DLG_DEFGROUPPROP_PURGE.htm">What to Purge panel of the Default Properties for All Folders dialog</A>.  If you have set your purging preferences for <A href="javascript:BSSCPopup('gls_Mirror_Purging.htm');">mirror purging</A>, then checking this option may cause a significant slowdown in the time it takes to download headers and update your newsgroup folders.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >We recommend that you leave this option unchecked. </P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >2. Turn off mirror purging</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This can make significant difference in the speed at which you download message headers.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Tell_Me_More_About_Mirror_Purging.htm');">Tell me more about mirror purging</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >3. Uncheck &quot;The server creates messages out of order&quot;</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This option is found on the <A href="DLG_NEWSSERVERADVANCED.htm">Advanced Options dialog</A> for each of your news servers.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >4. Adjust the &quot;Limit body retrieval rate&quot; value</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You'll find this on the <A href="DLG_CONFIG_ONLINE.htm">Options dialog, Online Operation Task Settings panel</A>.  Refer to the online help for this panel for guidelines in setting this value.  Consider this if Agent’s user interface response becomes sluggish while downloading a large number of text messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >5. Use Get Bodies for Marked messages rather than Get Bodies for Selected Messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >What you really want to do is help Agent determine the priority of the operations you've requested.  See <A href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</A> for an explanation of how you can prioritize your tasks.</P>
+</BODY>
+</HTML>

@@ -1,0 +1,54 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Options Dialog, Dial-Up Networking Panel</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Options Dialog, Online Operation</H1>
+ <P class="Panel-Name" >Dial-Up Networking Panel</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this dialog to define the settings for automatically dialing a specified Dial-Up Networking (DUN) connection.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Open dial-up connection before starting online tasks</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent automatically dial the specified connection each time Agent goes online.  Note: If for some reason Agent cannot open the connection, it will retry, using your task retry settings in the <A href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Close dial-up connection after finishing online tasks</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this option to have Agent behave as follows, depending on how you have set up Dial-Up Networking.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" ><span style="font-weight:bold; ">Case 1 </span>- If <font  color='#010100'>Agent</font> is configured to open a DUN connection before starting online tasks (above), then Agent will close the connection automatically.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" ><span style="font-weight:bold; ">Case 2 </span>- If no DUN connection is open before you run <font  color='#010100'>Agent</font>, but the DUN system automatically opens a connection in response to <font  color='#010100'>Agent</font>'s request to go online, then <font  color='#010100'>Agent</font> will close the connection automatically.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" ><span style="font-weight:bold; ">Case 3 </span>- If you open a DUN connection before you run <font  color='#010100'>Agent</font>, then <font  color='#010100'>Agent</font> will not close the connection, even if you have configured to automatically close connections.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: This option works even if you have not selected the option to have Agent automatically open a dial-up connection.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Only close connections opened by Agent</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Check this box to have Agent close only those connections that Agent opened itself.  Other dial-up connections will remain open.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Seconds to pause before disconnecting</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Specify the number of seconds Agent should wait after going offline before closing the connection.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Connection</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the list, highlight the name of the connection to be used.  The list contains all the connections currently defined by the DUN.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Properties</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Press this button to open the standard DUN connection properties dialog, where you can edit the properties of the selected connection.  (Not available in WinNT)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">New connection...</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Press this button to open the standard DUN wizard dialog, where you can create a new DUN connection entry.  (Not available in WinNT)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >User Name/Password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the username and password to be used for the connection.  If you want Agent to prompt for a password each time you connect, leave the password blank and check the Prompt before connecting box above.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" ><span style="font-weight:bold; ">Windows 9</span><span style="font-weight:bold; ">x</span> - A separate username and password are stored for each connection in the DUN database.  Changing the entries here changes the DUN entries.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" ><span style="font-weight:bold; ">Windows NT</span><span style="font-weight:bold; ">/XP</span> - There is no facility for accessing the DUN username and password.  For this reason, <font  color='#010100'>Agent</font> stores a single name and password for use by all connections.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >If another connection is already open, use it instead</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent use an open connection to your server, if you already have one, whenever attempting a connection.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Prompt before connecting</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent display the <A href="DLG_OPENCONNECTION.htm">Connect To</A> dialog before trying to connect with the specified connection.  A possible reason for using this option is to require a password to be entered manually before connecting (for greater security), rather than having Agent supply it automatically.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Prompt before disconnecting</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this option to have Agent prompt you before closing the connection.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Title of Connection Status Window</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  color='red'>This option is only visible if you are running Windows 9</font><font  color='red'>x</font><font  color='red'> or Windows NT 3.5.</font>  Use this option if you are running a non-English version of Windows 9x or NT 3.5.  When the Windows 9x DUN dialer (or NT 3.5 RAS dialer) completes a connection, it displays a window in the middle of the screen showing the connection status.  When Agent is configured to open a DUN connection automatically, after the connection has been established, Agent searches for the DUN window and minimizes it.  By default, Agent searches for a window title beginning with &quot;Connected to.&quot;  If you are running a non-English version of Windows 9x or NT 3.5, you can enter the window's correct title here.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Start Dial-Up monitor on first connection attempt</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  color='red'>This option is </font><font  color='red'>not</font><font  color='red'> visible if you are running Windows </font><font  color='red'>ME, Windows 98 or Windows 95</font><font  color='red'>. </font> In Windows NT 4.0, Agent launches the Dial-Up Networking Monitor on the first connection attempt.  You will see the monitor icon on the task menu system tray.  Agent doesn't attempt to close the monitor when it hangs up, nor does it re-launch the monitor on subsequent connection attempts, should you close the monitor manually.  Uncheck this box if you don't want Agent to launch the monitor.</P>
+</BODY>
+</HTML>

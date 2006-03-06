@@ -1,0 +1,83 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Find Global dialog (Edit menu)</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Find Global dialog (Edit menu)</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When the Find Global dialog is opened, it is tied to whatever Browser window is open at the time.  This means that you can have one Find Global dialog per Browser window and can perform multiple searches simultaneously, if you wish.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Search For</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the search expression in this entry box.  Global expressions are the same as Usenet and email filter expressions: that is, either word-based expressions or regular expressions.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:21.10pt;">If you don't specify any fields in the expression, Agent searches all fields and the message body.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:21.10pt;">If you enter the field &quot;body:&quot;, Agent searches the formatted message body (i.e., the text you see on the screen when &quot;Display as Plain Text&quot; on the View menu is selected).</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:21.10pt;">If you enter the field &quot;raw-body:&quot;, Agent searches the complete raw body of the message (excluding headers).</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:6.00pt;"><font  color='#010100'>An example:  </font>subject:testing and body: {some regular expression}</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: Any field name you enter is legal, as well as the special names &quot;any-sender&quot;, &quot;any-recipient&quot;, &quot;body&quot;, and &quot;raw-body&quot;.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For body searching, regular expressions are line-based.  That is, a regular expression search matches a line at a time and cannot search for text that spans multiple lines.  Word based searching spans multiple lines.  Note:  Lines refer to lines of text bounded by hard breaks, not word-wrapped lines as displayed on the screen.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Paste Field</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to open a <A href="DLG_PASTEFIELD.htm">Paste Field dialog</A>, to paste text from the message that is currently open in the associated Browser window.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >History</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to open a dialog that lists up to twenty of the most-recently used search expressions, for pasting.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Lower Case</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to make the text in the Search For entry box all lower case.  This allows you to match all instances of your entry during a search.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Search In</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This section contains three mutually exclusive choices for the scope of your search, plus options to restrict your search to Usenet or email messages only.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: You can move back and forth between the Browser window and this dialog.  Thus, you can open a Find Global dialog and then return to the Browser window to select different folders or desks to search.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">All Folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to have Agent search all folders, in the order they appear in the All Desks view of the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Selected Desks</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to have Agent search all folders in the selected desk(s).  If you have selected folders in one or more desks, but not the desks themselves, then choosing this option will search all folders in each of the desks containing the folders you selected.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Selected folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to have Agent search only the folders that are currently selected (highlighted) in the associated Browser window.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">If you select a folder more than once (since a folder can appear in multiple desks), that folder is only searched once.  If you highlight one of the search results in the Find Global dialog, Agent will position on the instance of that folder in the first selected desk in which it was found.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Usenet messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Check this box to have Agent search Usenet messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Email messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Check this box to have Agent search email messages.  Note that both boxes can be checked, in which case Agent will search both Usenet and email messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Visible messages only</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to have Agent search only those messages currently being displayed in whatever <A href="javascript:BSSCPopup('gls_Message_Views.htm');">message views</A> you have selected for the Browser window.  Note, however, that it is possible for various events, such as receiving new mail, to cause messages to be temporarily added to a view.  Agent will include these messages in the search, since they are visible.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Find First</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to find the first matching message and position the associated Browser window on it.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Find Next</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to find the next matching message, starting with the message after the message that currently has the focus in the associated Browser window.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Find Next Folder</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to find the first matching folder, starting with the folder after the folder containing the message that currently has the focus.  Use this button to quickly search for a particular folder.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Find All</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to find all matching messages in all selected folders.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Find All in Current Folder</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to find all matching messages in the currently open folder.  This option ignores the &quot;Search in folder&quot; options and only searches the currently open folder.  On completion, Agent causes the associated Browser window to display only the matching messages.  When it does this, it changes the message view title on the Message List pane to &quot;Search Results&quot;.  The search results are retained until you change the message view or you move to a different folder.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Stop</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to stop the search in progress.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Cancel/Close</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to have Agent close this dialog.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Results</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This listbox displays the folder names and the subject for each matching message.  It is updated incrementally while the search progresses.  The window can display up to 1 million messages.  If the search exceeds that number, Agent stops and displays an error message.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you highlight a search result Agent will position on the message, but leave the Find Global dialog up and with focus.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Jump</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to jump to the message selected in the Results list.   If a search is still active, the search window is minimized.  If no search is active, this dialog closes.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Tips:  </span>Here are instances when you might want to use Jump.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:21.10pt;">When you want to read the message but come back to the Results list when you're done reading.  To position on the message and switch focus to the Browser window, use Shift+Jump.  This will minimize the Find Global dialog.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:21.10pt;">When you find what you're looking for and are probably done with the search.  In this case, Agent positions itself on the found message in the Browser window and closes the Find Global dialog.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >View All</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Pressing this button causes the Browser window to display a view of all matching messages for the folder containing the message selected in the Results list.  If a search is still active, the Find Global dialog is minimized.  If a search is not active, Agent closes this window.  To keep the Find Global dialog open, hold down the SHIFT key while pressing this button.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Clear View</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Press this button to clear the search results view in the Browser window and revert to the original message view.  Another way to clear the search results is to simply re-select the current message view in the Browser window.  This refreshes the view.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Close when successful</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent close this dialog when it is currently in focus and Agent has finished a successful search.  When unchecked, Agent leaves the window open so that it can easily perform additional searches.  This option remains active while a search is in progress, in case you change your mind.</P>
+ <P class="SeeAlso-Char-Char-Char" >See Also:</P>
+ <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
+ <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
+ <P style="margin-top:6.00pt;"><A href="Fun_Ways_to_Do_Searching.htm">Fun Ways to Do Searching</A></P>
+</BODY>
+</HTML>

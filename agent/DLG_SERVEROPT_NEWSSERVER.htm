@@ -1,0 +1,60 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Servers and Accounts Dialog, News Server Panel</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Servers and Accounts Dialog</H1>
+ <P class="Panel-Name" >News Server Panel</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel defines information that is required to configure Agent to receive Usenet messages.  There is a different panel for each server you have defined.  In the list box on the left of the dialog select the news server whose properties you want to change.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Below the list box are three buttons:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >New&gt;&gt;</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click this button to invoke the <A href="DLG_NEWSSERVERWIZARD.htm">Create News Server Wizard</A>.  This is how you define a new news server in Agent.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Rename…</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click this button and you will notice that the <A href="javascript:BSSCPopup('gls_hostname.htm');">display name</A> of the selected news server in the List box (above the buttons) can now be edited.  Enter your changes for the name directly into the server name box that is highlighted and hit &quot;Enter&quot; to complete the change.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Delete</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click this button to remove a news server from your list of servers.  If at some time in the future you want to restore this server, Agent may be able to retrieve information about messages available on that server.  See <A href="Deleting_and_Restoring_a_News_Server.htm">Deleting and Restoring a News Server</A> for details.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >On the right side of the dialog you have several options:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >News Server:</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The <A href="javascript:BSSCPopup('gls_hostname.htm');">display name</A> for the selected news server is shown.  All changes made on this panel will be made to this server only.  To make changes to other servers you must first select that server in the List box on the left side of the dialog.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Host Name</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the name of your news (NNTP) server or its IP address.  If you don't know the name, ask your service provider or system administrator.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">The server requires a secure connection (SSL)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Check this box if your server requires that you use <A href="javascript:BSSCPopup('gls_SSL.htm');">SSL</A> when connecting .</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Login Method</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Some ISPs or news service providers require users to authenticate themselves before allowing access to the NNTP server.  Here are your login options:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">No login is required</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select this option if your server does not require you to enter a user name and/or password to login.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Login with a username and password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box if your news server requires a special user name and/or password to login.  When checked, Agent will automatically fill in your user name when requested by the news server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">User Name</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Enter the user name required by your news server for logging in.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Remember password between sessions</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Check this box if your news server requires a special password to login and you want Agent to automatically enter that password for you.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Enter the password required by your news server for logging in.  For security, your password appears as asterisks (*) and is stored in an encrypted format in AGENT.INI.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Note: You must take Agent offline and then back online for changes to the user name or password to take effect.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Login with Secure Password Authentication</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select this option if the Secure Password Authentication protocol (or SPA) is required to log in to the server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Online Operation</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Enable server for online operations</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to allow this server to be used for all NNTP retrieval and posting operations (i.e. operations that use the <A href="javascript:BSSCPopup('gls_Access_Plan.htm');">access plan</A>).  If this box is unchecked, the server will not be used, making this an effective way to take this server &quot;offline.&quot;  (Note: Even if this box is unchecked, you can still perform the <A href="DLG_UPDATEGROUPSDIR.htm">Update Newsgroups</A> operation for this server.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Maximum allowed connections</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the number of connections allowed by your news server.  Agent will not attempt to open more connections than specified.  If you use a number greater than that allowed by your service provider Agent may display an error from your news service provider.  (Using <span style="font-weight:bold; ">A</span><span style="font-weight:bold; ">utomatically</span><span style="font-weight:bold; "> adjust maximum connections</span>, described below, will prevent Agent from displaying this error.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Connections reserved for priority tasks</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the number of connections to hold for priority <A href="javascript:BSSCPopup('AN8ZCH4.htm');">tasks</A>. Agent will use any available connection to the news server when you attempt to retrieve the <A href="javascript:BSSCPopup('AGUWSIJ.htm');">body</A> of a message while Agent is already busy performing other online operations.  By default, Agent will reserve one connection (out of the <span style="font-weight:bold; ">Maximum allowed connections</span>, above) for priority tasks.  You can set this value to reserve more connections for priority tasks, or to reserve no connections.  (You cannot, however, reserve all connections for priority tasks.  At least one connection must be available for non-priority, or &quot;normal&quot; tasks.)  See <A href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</A> for more details.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Automatically adjust maximum connections</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent determine dynamically the number of connections actually allowed by the selected server.  This number may be different than the number specified in <span style="font-weight:bold; ">Maximum allowed connections</span>, above.  Agent will use up to but not more than either the number of connections allowed by the server or the number of connections specified in <span style="font-weight:bold; ">Maximum allowed connections</span>, whichever is less.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note that if you are using another copy of Agent (or another newsreader) at the same time then it may not be possible for Agent to know how many connections are actually available from the server.  In this case you may need to uncheck this option and then be very precise as to the number of connections you will be using for each newsreader instance.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Disconnect from the server after …</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the number of seconds of inactivity that Agent waits before automatically disconnecting from your news server.  If you uncheck this box, Agent will not disconnect from your news server until you close the program.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you intend to read Usenet messages online, you might want Agent to go offline after a few minutes of inactivity.  This gives you time to read messages, but doesn't leave Agent online too long.  If you intend to read messages offline, you probably want Agent to go offline immediately (0 seconds of inactivity).</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Send keep-alive messages every...</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When this box is checked, Agent sends a command to your news server periodically in order to maintain the connection to the server.  This option is useful if your computer is connected to the server via a dial-up channel that automatically disconnects after a period of inactivity. </P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the frequency of keep-alive messages sent from Agent to your news server.  Uncheck this box and Agent won't send any keep-alive messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Advanced Settings</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click this button to open the <A href="DLG_NEWSSERVERADVANCED.htm">Advanced News Server Settings dialog</A>, where you can specify additional server information.</P>
+</BODY>
+</HTML>

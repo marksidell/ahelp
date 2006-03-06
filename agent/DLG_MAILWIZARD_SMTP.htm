@@ -1,0 +1,62 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Create Email Accounts and Servers Wizard, Configure Outbound Email Server Panel</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Create Email Accounts and Servers Wizard</H1>
+ <P class="Panel-Name" >Configure Outbound Email Server Panel</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this panel to tell Agent how to communicate with your outbound email (SMTP) service provider.  This may be your Internet service provider (ISP), or you may be using another service.  If you’re not sure where to get this information, please contact your ISP.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You’re going to need the following information:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">The <A href="javascript:BSSCPopup('GLSURL.htm');">URL</A> or IP address of your email (SMTP) server</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Your login username (if required)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Your login password (if required)</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Mail Server</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the URL of your email server.  This will typically be something like smtp.west.provider.net (a URL), but could also be something like 188.22.25.3 (an IP address).</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If you configured an inbound email (POP) account in a previous panel, Agent will make an <A href="javascript:BSSCPopup('How_does_Agent_guess_the_SMTP_server_name_.htm');">educated guess</A> as to the name of the outbound (SMTP) server in this panel.  If Agent’s guess is not correct, you can change it to the correct name.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Connection</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select the type of connection required by your service provider.  In general you’ll want to select either <span style="font-weight:bold; ">Do not use a secure connection</span> (for standard, non-secure communications) or <span style="font-weight:bold; ">Connect securely </span><span style="font-weight:bold; ">on</span><span style="font-weight:bold; "> the standard SSL port </span>(for secure communications).  Here are your choices:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Do not use a secure connection</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Connect to the SMTP server using a normal unencrypted channel on the standard SMTP port 25, or on a custom port if you’ve configured one on the Advanced Settings dialog described below.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If information from your service provider says nothing about using <A href="javascript:BSSCPopup('gls_SSL.htm');">SSL</A>, then use this setting.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Connect securely on the standard SSL port</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Connect to the server via a secure channel on the standard SMTP SSL port 465, or on a custom port if you’ve configured one on the Advanced Settings dialog described below.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If information from your service provider says that SSL is required, you should use this setting.  If for some reason this does not work then try either of the following settings.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Connect securely with TLS, if available</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Connect to the server on the standard SMTP port 25, and then request that the server establish a secure SSL connection.  If the server does not support the StartTLS protocol, Agent will revert to using a standard non-secure connection.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: Use this option if you want to use a secure channel if one is available, but don’t want the outbound email task to fail if one is not available.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Connect securely with TLS, fail if unavailable</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Connect to the server on the standard SMTP port 25, and then request that the server establish a secure SSL connection.  If the server does not support the StartTLS protocol, the outbound email task will fail.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Login Method</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Some ISPs require users to authenticate themselves prior to sending email through the ISP's SMTP mail server.  This requirement is often enforced to prevent spammers from using the ISP's mail server as a relay.  You have four options:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">No login is required.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this setting if your ISP does not require authentication for sending email.  This is the most common setting for most users.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Login with a simple username and password.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">With this setting, Agent will supply a username and password each time it connects to the ISP's mail server to send email.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Login with Secure Password Authentication.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option if the Secure Password Authentication protocol (SPA) is required to log in to the server.  Certain ISPs, such as MSN, require SPA to prevent unauthorized users from sending email.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Use the POP before SMTP protocol.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Some ISPs use &quot;POP before SMTP&quot; authentication.  With this method, the mail server allows you to send outbound email if you have recently logged into your POP mailbox to check for inbound email.  With this setting, Agent keeps track of when you last checked for email and automatically logs you into your POP mailbox prior to sending email, if you have not logged into your POP mailbox within 10 minutes.  (Note that these automatic POP logins do not actually retrieve any email.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Use the information for the inbound email account</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box if you want to use the same information that you entered in the previous <A href="DLG_MAILWIZARD_POP.htm">Configure Inbound Email Account panel</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Username</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If required, enter the username specified by your outbound email service provider.  If you’re using your ISP as your email service provider you many not need to enter a username.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If required, enter the password specified by your outbound email service provider.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note:</font></span> You do not have to enter your password at this time.  If you do enter it, then Agent will remember it and use it automatically whenever you log in to your email server.  If you choose not to enter it at this time, then whenever you log in to your email server, Agent will prompt you for your password</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When you have selected your login method, click on one of the following buttons to continue with the wizard:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Previous</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click &quot;Previous&quot; to return to the previous panel.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Next</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click &quot;Next&quot; to proceed to the next panel.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Cancel</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Exit the wizard and do not create an inbound email account or outbound email server.</P>
+</BODY>
+</HTML>

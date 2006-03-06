@@ -1,0 +1,25 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>How Message Body Retrieval Works for Virtual Servers</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>How Message Body Retrieval Works for Virtual Servers</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This topic provides more detail for those users who want to know what Agent is doing &quot;under the hood&quot; when retrieving message bodies.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Server List</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Before retrieving the message body, Agent builds a list of candidate servers:</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The initial list consists of all servers that are enabled for body retrieval on the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel</A> and are also enabled on the <A href="DLG_SERVEROPT_NEWSSERVER.htm">News Server panel</A> (<span style="font-weight:bold; ">Enable server for online operations</span> is checked.)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The list is then sorted into the order shown on the message body retrieval panel.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If <span style="font-weight:bold; ">Use only servers known to carry the newsgroup</span> (at the bottom of the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel</A>) is checked, the list is filtered to include only those servers listed in the Newsgroup Directory for the newsgroup.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If the folder’s newsgroup is not listed in the directory, or if <span style="font-weight:bold; ">Use all servers enabled in the plan</span> is selected, the list is not filtered. </P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 1: Check only servers known to carry the message</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent cycles through the list of servers as detailed above.  For each server, if the message header indicates that the header was found on that server, Agent attempts to retrieve the message body from the server, by <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">article number</A>.  If the header was not found on the server, Agent skips that server.  Agent goes through each server in the list until it finds the message body.  If it doesn’t find the body, it marks the message unavailable.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When retrieving a body by article number, Agent compares the message-ID of the message with the message-ID stored in the message header.  If the ID’s do not match, Agent assumes that the server has renumbered the group and immediately attempts to retrieve the body using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 2: Check servers known to carry the message first, then all other servers</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent first attempts to retrieve the body from those servers which carried the message header, as described above.  If Agent is unable to find the message body, it cycles through the server list again, trying those servers on which the header was not found, attempting to retrieve the body using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.  If the body was not found, Agent marks the message unavailable.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 3: Check all enabled servers in order</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent cycles through all servers.  For each server, if the header was found on that server, Agent attempts to retrieve it using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">article number retrieval</A>.  If the header was not found on that server, Agent attempts to retrieve the message using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.</P>
+</BODY>
+</HTML>

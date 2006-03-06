@@ -1,0 +1,18 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Update Alert Privacy Details</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Update Alert Privacy Details</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When Agent checks for software updates, either automatically or when you perform a manual check using the <span style="font-weight:bold; ">Help</span> menu option <span style="font-weight:bold; ">Check for Update…</span>, here’s how the process works:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When Agent contacts Forte to check for an update, it sends a standard HTTP request on port 80 to the web server alerts.forteinc.com.  The request includes the current program version number, but does not include your serial number or any other personal information.  The Forte server returns a web page that describes the update, if any, available for the requested program version.  The page contains no Javascript or other executable elements.  Agent simply displays the page in a window.  Agent does not update itself or download any software automatically.  The update web page will tell you how to obtain the update yourself.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you’re interested in the technical details, the request that Agent sends is a URL of the form shown below, where the &quot;0330&quot; is the current program version for Agent 3.3:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><font  face='Courier'>http://</font><font  face='Courier'>alerts</font><font  face='Courier'>.</font><font  face='Courier'>forteinc.com/agent.03</font><font  face='Courier'>3</font><font  face='Courier'>0/</font></P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Even more specifically, this is what is sent:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><font  face='Courier'>GET /agent.033</font><font  face='Courier'>0/ HTTP/1.1</font></P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><font  face='Courier'>Host: </font><font  face='Courier'>alerts</font><font  face='Courier'>.forteinc.com</font></P>
+</BODY>
+</HTML>

@@ -1,0 +1,20 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>News Server Panel, Advanced Settings Dialog</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Advanced News Server Settings</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This dialog allows you to specify advanced settings for the selected news server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Use a non-standard NNTP Port</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This setting controls the port to use for connecting to the NNTP news server.  When this box is <span style="font-style:italic; ">not</span> checked, Agent uses the value of the standard news server port number (119).  When this box <span style="font-style:italic; ">is</span> checked, Agent uses this value instead of the standard value.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >The server creates messages out of order</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When this box is checked, Agent always records any gaps in the list of messages that it has retrieved, so that it can check for new messages in the gaps the next time it retrieves new headers</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Use the XHDR command instead of LISTGROUP.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When this box is checked, Agent will use XHDR instead of LISTGROUP when retrieving  new headers.  When this box is not checked, Agent will use LISTGROUP when  retrieving new headers.  Note that his option is available only when &quot;The server creates messges out of order&quot; option is enabled.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Use the XHDR command instead of XOVER</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When this box is checked, Agent will use <A href="javascript:BSSCPopup('gls_XHDR_XOVER.htm');">XHDR</A> commands to request message header information from the news server, rather than <A href="javascript:BSSCPopup('gls_XHDR_XOVER.htm');">XOVER</A>.  Some servers do not support the newer XOVER command, which is faster than XHDR.  Agent will automatically detect whether the server recognizes XOVER and falls back to XHDR if it doesn't.  But, you can use this option to force it to always use XHDR.</P>
+</BODY>
+</HTML>

@@ -1,0 +1,26 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Tips &amp; Tricks for Using Personas and Message Fields</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Tips &amp; Tricks for Using Personas and Message Fields</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Beyond the standard ways to use personas in Agent (see these <A href="Using_Personas_Examples.htm">examples</A>), you can use personas and custom message fields in some clever ways.  Here are some ideas:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Mailing Lists</span></P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >It's easy to set up &quot;mailing list&quot; folders that handle mailing lists similar to the way newsgroup folders work.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >To route messages from a mailing list to a designated folder, create an <A href="How_to_Create_Message_Filters.htm">email watch filter</A>.  Usually, you'll want the filter expression to match the <span style="font-weight:bold; ">To</span> address, since the <span style="font-weight:bold; ">To</span> address usually contains the mailing list name.  For some mailing lists, you may need to use the <span style="font-weight:bold; ">Reply-To</span> field.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Text-Bulleted-Char-Char" >To automatically initialize the <span style="font-weight:bold; ">To</span> address field when you compose a new message for the mailing list, edit the folder's <A href="DLG_GROUPPROP_MSGFIELDS.htm">custom fields properties</A> and add a custom setting for the <span style="font-weight:bold; ">To</span> field, setting it’s value to the address used to post messages to the list.</P></LI>
+ </UL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you prefer to route messages you receive from multiple lists into a common folder, you can still create watch filters to route the inbound messages.  Since each mailing list will have a different <span style="font-weight:bold; ">To</span> address for posting messages, you can create a persona for each mailing list.  In each persona, add a custom message field that defines the mailing list's <span style="font-weight:bold; ">To</span> field.  Then, to compose a message to a particular mailing list, open a <A href="javascript:BSSCPopup('gls_Composition_Window.htm');">composition window</A> and select the persona for that list.  Agent will initialize the <span style="font-weight:bold; ">To</span> field with the custom setting from the persona.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Stationery</span></P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you regularly post a message (e.g. a newsletter or an announcement) that always uses the same <span style="font-weight:bold; ">Subject</span>, <span style="font-weight:bold; ">To</span> or other fields, you can create a persona with custom settings for those fields.  This will make posting quicker and assure that these fields match from post to post.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">A </span><span style="font-weight:bold; ">&quot;</span><span style="font-weight:bold; ">Custom</span><span style="font-weight:bold; ">&quot;</span><span style="font-weight:bold; "> Custom Field</span><span style="font-weight:bold; ">s</span><span style="font-weight:bold; "> Pick List</span></P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >On the composition window's <A href="DLG_MESSAGEPROPS.htm">Message Properties dialog</A>, you can add and edit custom message fields.  When you first create a new message, the custom fields list will include only those fields you have defined in the applicable folder and/or persona.  To add a field, press the <span style="font-weight:bold; ">Add</span> button and then select or type the field name and value.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Following the example above, what if your regular announcement subject changes slightly each time, but most of it stays the same.  (Eg. The date changes or a version number is updated).  This means you’ll need to edit the custom field each time.  You can simplify this operation by adding the field as a folder or persona property, but leaving the value blank, or filling in only the part that is constant from posting to posting.  The field will always appear on the Message Properties dialog, and you can edit it simply by pressing the <span style="font-weight:bold; ">E</span><span style="font-weight:bold; ">dit</span> button.</P>
+</BODY>
+</HTML>

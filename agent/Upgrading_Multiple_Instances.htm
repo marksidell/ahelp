@@ -1,0 +1,37 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Upgrading Multiple Instances</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Upgrading Multiple Instances</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you have been using more than one instance of Agent 2.0, you have two choices when upgrading:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >1. Upgrade each instance but continue to run multiple instances</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you want to maintain your current configuration, <A href="Backup_Your_Data.htm">back up your data</A>, then <A href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run the Agent 3.3 installation program</A> on each instance.  The first time you run each copy of Agent your data will be upgraded and you’re ready to start using this copy.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >2. Merge two or more instances into a single instance</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The process of data conversion is automatic; the process of merging instances after conversion is manual.  Please follow these steps:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Convert a primary instance</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Decide which will be your primary instance, that is, the copy of Agent into which you will merge other copies. <A href="Backup_Your_Data.htm">Back up your data</A>, then <A href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run the installation program</A> on your primary instance, then run Agent 3.3 to upgrade your data.  You may run Agent and begin to use this 3.3 instance.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: We recommend that you use this primary instance of Agent to familiarize yourself with Agent 3.3 before merging other instances.  Also, if you will be adding another news server, you should first run a Get New Headers operation on all the groups in your primary instance using the current news server.  This will assure you are synchronized with your original news server before adding a new server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Convert a secondary instance</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><A href="Backup_Your_Data.htm">Back up your data</A>, then</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If your secondary instance is a separate installation (i.e. it uses its own copy of agent.exe), <A href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run the installation program</A> on this secondary instance of Agent.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If your secondary instance uses the same agent.exe file as your primary instance, but uses a different data directory (or a different agent.ini file), you do not need to re-run the installation program.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-style:italic; ">Now r</span><span style="font-style:italic; ">un Agent </span><span style="font-style:italic; ">3.3</span><span style="font-style:italic; "> to upgrade your data, then close Agent without performing other operations</span> (this is an important step!).</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Copy data files</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Agent stores its database files in the data directory (e.g. c:\program files\agent\data) with the file names 0xxxxxxx.idx and 0xxxxxxx.dat, e.g. 000011A7.dat.  Be sure that you primary copy of Agent is closed, then move these files into its data directory.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: It is possible that a file of the same name already exists in your primary instance.  In this case, Windows will tell you about the conflict.  Do <span style="font-weight:bold; ">not</span> overwrite the existing file.  Rather rename the file in your secondary instance to something unique.  It must be of the form 0xxxxxxx, where x can be any digit or the letters A – F.  In general there will be corresponding files 0xxxxxxx.idx and 0xxxxxxx.dat.  Rename both so that their names match.  These files together contain data for one of your folders in Agent.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Run Agent and organize your new folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Run your primary instance of Agent.  You’ll see a new <A href="javascript:BSSCPopup('gls_desk.htm');">desk</A> called &quot;Imported Folders&quot; which will display all the folders you’ve just moved from your secondary instance.  Move these folders into other desks as you like, or simply <A href="Desks_Remove_Folder.htm">remove</A> them from the Imported Folders desk, since they are also part of the <A href="javascript:BSSCPopup('gls_All_Folders_Desk.htm');">All Folders desk</A>..  Add Usenet or email filters as necessary for each folder.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; "><font  color='blue'>Note</font></span>:  In the Imported Folders desk you may see special folders (Inbox, Outbox, Sent, Drafts, and Trash) with [1] appended to their names.  This is because your primary instance already has these same special folders.  Move the messages from your Imported Folders copy to the primary instance copy of these special folders, then delete these folders with [1] after their name.  When you’re done you only want one copy of each special folder.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Add a news server, if required</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">If your secondary instance used a different news server than your primary instance, use the <A href="DLG_NEWSSERVERWIZARD.htm">News Server wizard</A> to add the new server.  Use the Tools menu, Servers and Accounts dialog, and click the <span style="font-weight:bold; ">New</span> button to start the wizard.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Repeat the above steps for each secondary copy of Agent that you wish to merge with your primary copy.</P>
+</BODY>
+</HTML>

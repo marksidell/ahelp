@@ -1,0 +1,56 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Servers and Accounts Dialog, Inbound Email Account Panel</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Servers and Accounts Dialog</H1>
+ <P class="Panel-Name" >Inbound Email Account Panel</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel contains settings Agent uses when receiving email.  Use this panel to specify the name of each of your inbound email accounts and other information required to receive mail.  If you don't have all the information required to complete this panel, check with your service provider or system administrator.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent supports POP3 email retrieval only.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Inbound_Email_Server_vs_Inbound_Email_Account.htm');">What’s the difference between an inbound email server and an inbound email account?</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Host Name</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the <A href="javascript:BSSCPopup('gls_hostname.htm');">host name</A> of your POP3 mail server or its IP address.  E.g., <font  face='Courier New'>mail.mycompany.com</font>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">The server requires a secure connection (SSL)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Check this box if your server requires that you use <A href="javascript:BSSCPopup('gls_SSL.htm');">SSL</A> when connecting .</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Login Method: </P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select the login method required for you to access your email account.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">APOP Username and password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this method to require Agent to use <A href="javascript:BSSCPopup('AGUVTTA.htm');">APOP</A> when logging in to the server.  APOP encrypts your password so that it can't be seen as it travels from Agent to the server.  Your ISP will tell you whether you should use APOP.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">If you select APOP and your POP server does <span style="font-style:italic; ">not </span>support it, Agent will report an error when you try to connect to the server to retrieve your email.  In that case, return to this panel and select <span style="font-weight:bold; ">Simple Username and password</span>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Simple Username and password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this method if you require both a username and password to log in to your server, and you have no other requirements (APOP or SPA) for authentication.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Secure Password Authentication</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option if the Secure Password Authentication protocol (or SPA) is required to log in to the server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Login Credentials</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Username</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:31.50pt;">Enter the name used to log in to the mail server in order to receive new messages.  E.g., gbrown.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:31.50pt;">Note:  In some other email packages, you enter the POP Server and POP Account together, separated by the &quot;@&quot; character.  E.g., gbrown@mycompany.com.  In Agent, you enter these settings separately.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Remember password between sessions</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:31.50pt;">Check this box and type your password into the box below to have Agent automatically enter your password when checking for new mail.  When this box is unchecked, Agent will prompt you for your password the first time it checks for new mail in each <A href="javascript:BSSCPopup('AGPYZF7.htm');">session.</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Password</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:31.50pt;">Enter your email account's password if you want Agent to automatically log onto your mail server when checking for new mail.  For security, your password appears as asterisks (*) and is stored in an encrypted format in AGENT.INI.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Default Folder</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Specify the folder into which Agent places email messages that are not routed by email filters.  Each inbound email account may have its own default folder for filing.  If you do not specify a folder, Agent will use the default <A href="javascript:BSSCPopup('Inbox_Folder.htm');">Inbox folder</A> specified in the <A href="DLG_CONFIG_MAILFOLDER.htm">Default Email Folder panel of the Inbound Email section of the Options dialog</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Enable account for regular email retrieval</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to include this account in the list of accounts checked each time you select Get New Email from the Action menu or when Agent automatically checks for email.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: You can also enable/disable email accounts and specify the order in which they are checked on the Checking for Email panel of the <A href="DLG_CONFIG_MAILCHECK.htm">Inbound Email section of the Options dialog</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Leave messages on server</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to prevent <font  color='#010100'>Agent</font> from removing messages from your mail server after retrieving them.  Normally, <font  color='#010100'>Agent</font> deletes messages from the server as they are retrieved.  This option is useful when you retrieve messages from the same email account with more than one computer.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: Once a message has been retrieved and left on the server, <font  color='#010100'>Agent</font> will not retrieve the message again.  If you subsequently uncheck this box, <font  color='#010100'>Agent</font> will delete all the old messages from the server the next time you check for new email.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Until retrieved at both of my sites</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">This option is grayed unless you select &quot;Leave messages on server&quot; above.  Check this box if you are retrieving messages at two sites and want Agent to leave your messages on your server until they have been retrieved at both sites.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;"><A href="javascript:BSSCPopup('How_do_I_know_if_my_server_supports_2_site_mode.htm');"><span style="font-weight:normal; ">How do I know if my server supports 2-site mode?</span></A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Skip messages longer than...</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to keep <font  color='#010100'>Agent</font> from downloading long email messages.  In the associated entry field, enter the maximum size of messages <font  color='#010100'>Agent</font> is allowed to retrieve.  When <font  color='#010100'>Agent</font> encounters a message larger than the maximum size, it retrieves the first few lines of the message (see &quot;Maximum lines to sample&quot; below) and leaves the entire message on the server.  Thereafter, as long as this setting is in effect, <font  color='#010100'>Agent</font> will leave the message on the server and not retrieve it again.  To force <font  color='#010100'>Agent</font> to retrieve the message in full, uncheck this box and it will be retrieved the next time you check for new mail.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Maximum lines to sample</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Enter the number of lines to retrieve from messages larger than the maximum message size specified above.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Advanced Settings</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Click this button to open the <A href="DLG_POPSERVERADVANCED.htm">Advanced Inbound Email Server Settings dialog</A>, where you can define a non-standard port for receiving POP3 email.</P>
+ <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
+ <P style="margin-top:6.00pt;"><A href="How_to_Receive_Email.htm">How to Receive Email</A></P>
+ <P style="margin-top:6.00pt;"><A href="Deleting_Email_Servers.htm">Deleting Email Servers</A></P>
+</BODY>
+</HTML>

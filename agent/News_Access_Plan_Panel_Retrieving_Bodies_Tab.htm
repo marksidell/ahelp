@@ -1,0 +1,35 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>News Access Plan Panel, Retrieving Bodies Tab</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>News Access Plan Panel, Retrieving Bodies Tab</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this tab to enable, and place in priority order, those news servers you want to use when retrieving news message bodies.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Override the Retrieving Headers servers list</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box if you want the list of servers for retrieving bodies to be different from the list of servers for retrieving headers.  You may want to enable or disable specific news servers, or change the priority order of servers.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If this box is not checked, when retrieving message bodies Agent will use the servers setting defined on the <A href="News_Access_Plan_Panel_Retrieving_Headers_Tab.htm">Retrieving Headers tab</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Servers</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The list of servers you have defined for Agent.  (You define news servers using the <A href="DLG_SERVEROPT_NEWSSERVER.htm">News Server panel, accessed from the Servers and Accounts Dialog (Tools menu)</A>.  All defined servers will be listed, with the highest priority server for retrieving bodies at the top, followed by all other servers in descending priority order.  If you have selected a single newsgroup folder (and are viewing Properties for Selected Folders, not Default Properties) then an asterisk will appear after each server that carries that newsgroup.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check the box next to the server name to instruct Agent to use this server for retrieving message bodies.  You may check as many servers as you like.  If you check a single server, then Agent will use only that server for retrieving message headers.  If you check more than one server, then Agent will use either a single server, or all the servers in the order listed, depending on the option you select below.  You may change the order of servers by highlighting a server name, then using the <span style="font-weight:bold; ">Move Up</span> and <span style="font-weight:bold; ">Move Down</span> buttons.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Select All</span></P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Use this button to select all servers.  All boxes will be checked.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Clear All</span></P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Use this button to de-select all servers.  All boxes will be unchecked.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Toggle</span></P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">Use this button to change the selection status of the highlighted server.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Check only servers known to carry the message</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This is the default setting, and when selected instructs Agent to retrieve message bodies only from those servers from which a header for the message was retrieved and which are enabled in the plan.  Agent checks each server in order until it finds the message body.  If the message body is not found, Agent marks the message unavailable: <IMG src="..\image\lost.gif" border=0 height=14 width=14 alt="image\lost.gif">.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Retrieving_Bodies_Option_1.htm');">When would I want to choose this option?</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Check servers known to carry the message first, then all other servers</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When you select this option, Agent tries, as a first attempt, all the servers from which a header was retrieved, as described above.  However, if the message body is not found on any of these servers, Agent tries all other enabled servers that carry the newsgroup, using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-id retrieval</A>.  (Note that message-ID retrieval is slower and is not supported by some news servers.)  If the message body is not found, Agent marks the message unavailable: <IMG src="..\image\lost.gif" border=0 height=14 width=14 alt="image\lost.gif"> </P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Retrieving_Bodies_Option_2.htm');">When would I want to choose this option?</A></P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Check all enabled servers in order</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When you select this option, Agent tries all enabled servers that carry the newsgroup, in the priority order defined in the Servers list above, using message-id retrieval when necessary.  If the message body is not found, Agent marks the message unavailable: <IMG src="..\image\lost.gif" border=0 height=14 width=14 alt="image\lost.gif"> </P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Retrieving_Bodies_Option_3.htm');">When would I want to choose this option?</A></P>
+ <P class="SeeAlso-Char-Char-Char" >See Also:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="How_Message_Body_Retrieval_Works_for_Virtual_Servers.htm">How Message Body Retrieval Works for Virtual Servers</A></P>
+</BODY>
+</HTML>

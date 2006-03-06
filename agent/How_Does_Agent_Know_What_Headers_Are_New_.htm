@@ -1,0 +1,16 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>How Does Agent Know What Headers Are New?</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>How Does Agent Know What Headers Are New?</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Whenever Agent retrieves headers it records the posted date and time for the newest message retrieved for each folder.  The next time you do a <A href="SHWXXH.htm">Get New Headers</A> operation for that folder Agent will retrieve only headers posted after this stored date and time.  (And it then stores the new date and time.)</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When you add a news server from which headers have never been received for the folder, when you do a <A href="SHWXXH.htm">Get New Headers</A> operation for this folder, Agent will get only headers posted after the stored date and time.  This is the equivalent of doing a <A href="DLG_SAMPLEGROUP.htm">Sample Headers</A> operation on the folder, using the recorded date as the sample date.  To get more headers than this from the new server, you can sample the folder from an earlier date, or do a <A href="CKACHZO.htm">Get All Headers</A> operation.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If you have just upgraded from Agent 1.x or 2.0, then Agent has not yet recorded the date and time for the newest message received.  As a result, the first time you do a Get New Headers for a new server, Agent will do, in essence, a Get All Headers.  To avoid this, in Agent  3.3 do a Get New Headers for your original 2.0 server before getting headers for any new servers that you add.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you do a <A href="Catch_Up_With_Select_Folders_command__Online_menu_.htm">Catch Up with Selected Folders</A> operation, Agent doesn’t retrieve any headers.  It simply records the current time.  The next time you do a Get New Headers operation, Agent will get only those headers posted after this recorded time.</P>
+ <P style="margin-top:6.00pt;margin-bottom:3.00pt;">A folder in Agent can store up to 8 million headers.  Some newsgroups have many more headers than this.  When retrieving headers in such a group, Agent calculates the total number of headers it will end up with after doing all purging, filtering and joining of multi-part messages.  If the total is more than 8 million headers, Agent will discard the oldest of the newly retrieved headers, as if it had done a sample operation.  No existing messages will be discarded.</P>
+</BODY>
+</HTML>

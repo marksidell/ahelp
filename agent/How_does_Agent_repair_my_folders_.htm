@@ -1,0 +1,82 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>How does Agent repair my folders?</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>How does Agent repair my folders?</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Here are the technical details involved in how Agent repairs database folder and restores deleted messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Overview</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent's folder databases are like miniature file systems, where each message is like an individual file.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For each folder, there are two database files.  One, the DAT file, stores the messages themselves, with each message stored in one or more fixed-length blocks.  A message will typically consist of a master block that identifies a series of other blocks that contain the message data, and the data blocks listed in the master block.  The other file, the IDX file, is the master index for the folder.  The index contains an entry for each message which tells Agent where to find the message in the DAT file.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When something goes wrong, it is possible for the IDX and DAT files to become out of synch.  When this happens these kinds of things can happen:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The IDX entries can end up referring to non-existent messages in the DAT file.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Messages in the DAT can end up having no IDX entries, thereby becoming lost</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >It is possible for the blocks in the DAT file to become cross-referenced so that multiple messages end up sharing the same blocks.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The folder repair wizard can fix all of these problems.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >In addition, the wizard can often (but not always) recover deleted messages.   It is possible to do this because Agent doesn't always immediately erase a message's data in the DAT file when you delete it.  Rather, Agent marks the message's blocks available, and reuses them only when it creates new messages.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >What the wizard options mean</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Repair damaged folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When you choose this option, Agent will:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">Scan all IDX file entries and identify those entries that reference valid messages.  Agent will keep the valid entries and delete all others.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">Scan the DAT file to locate any other messages that were not identified in the first step and that have not been marked deleted.  If Agent finds any such lost, orphaned, messages, it will create new IDX entries for them.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Recover deleted messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When you choose this option, Agent will scan the DAT file to locate messages that have been marked deleted and are still intact.  If Agent finds any such messages, it will mark them undeleted and create new IDX entries for them.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">When you delete a Usenet message body, Agent creates a new copy of the message in the DAT file that contains just the message header.  Then, Agent marks the old message (with the body) deleted.  Therefore, if you use the repair wizard to undelete messages, Agent will undelete the old copy of the message, if it still exists, and you'll be left with two copies of the message -- the old one with the body and the new one without.  If you also happened to delete the bodyless copy of the message, the repair wizard will restore both copies of the message.  There's nothing wrong with any of this; it's just a little surprising.  But the following options allow you to control Agent’s behavior in this case.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Only recover messages with bodies (no Usenet headers)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">A Usenet folder may contain a large number of deleted message headers.  For example, as described above, whenever you retrieve a message body, Agent makes a copy of the message and deletes the original header.  If you do a restore, Agent will recover the header even when it still has the body.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">When you select this option, if the repair wizard finds any &quot;lost&quot; Usenet headers, it will mark them deleted.  (&quot;Lost&quot; headers are messages not in the IDX index, but not already marked deleted.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Only recover complete messages (no fragments)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">When you recover deleted messages, it is possible for a message to be truncated because some of the blocks it occupies have already been reused for other messages.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">When you select this option, if the repair wizard finds any &quot;lost&quot; Usenet headers, it will mark them deleted.  (&quot;Lost&quot; headers are messages not in the IDX index, but not already marked deleted.)</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >What the wizard results mean</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Folder: </span>The name of the folder, together with it’s actual database name in Windows.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Old Total</span>: The total number of messages originally in the folder.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Good</span>: The number of IDX entries found to reference valid messages</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Repai</span><span style="font-weight:bold; ">red</span>: The number of lost messages repaired.  This is the number of messages that were not marked deleted for which no entries in the IDX file existed.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">Recovered</span>: The number of deleted messages recovered.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">New Total</span>: The new total number of messages in the folder.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Details and Caveats</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Because of the way information is stored in the IDX and DAT files, it is not possible for the repair wizard to restore all of the information about a message, as explained below.  Also, the wizard must sometimes make an educated guess as to the message's type.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Determining the message type</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent must determine the message type (inbound or outbound, email or Usenet) by examining the message header fields, as follows:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Agent assumes that a message is an outbound message if it contains certain internal fields that only appear in outbound messages.  For messages created with version 3.0 or higher, Agent is able to determine unambiguously whether an outbound message is a Usenet or an email message.  For earlier versions, Agent assumes that the message is a Usenet message if it contains a Newsgroups field.  For Usenet messages, Agent assumes that an email should also be sent if the message contains a To field.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If a message contains none of the special outbound fields, Agent assumes that it is an inbound message.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If an inbound message contains no body, Agent assumes that it is a Usenet message, since only Usenet messages are allowed to be bodyless.  Otherwise, if the message contains a To, Cc, Bcc, or Apparently-To field, Agent assumes that it is an email message.  Otherwise, Agent assumes that it is a Usenet message.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Restoring a lost or damaged message</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When the wizard determines that it should try to restore a message, it scans the entire message in the DAT file to validate that all of the message's data blocks are not used by any other messages.  Also, when recovering lost messages (as opposed to deleted messages), Agent requires that none of the message's blocks be marked free.  If any block in the sequence of blocks that contain a message is determined to be invalid, Agent recovers the message but truncates it to include only those blocks preceding the invalid block.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Recovering a deleted message</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You are more likely to be able to recover a deleted message if you do so as soon after you delete it as possible, so that Agent hasn't had a chance to reuse the message's blocks for new messages.  Also, when you close a folder by selecting a different folder in the browser, Agent always shrinks the closed folder's DAT file, to eliminate unused blocks at the end of the DAT file.  Once this happens, you will not be able to recover any deleted messages that happened to reside at the very end of the file.  So, if you realize that you mistakenly deleted a message, you should run the repair wizard immediately, before you select a different folder.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >What Agent cannot restore</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent cannot restore the unread, watch/ignore, or keep flags for any message type.  So, all of these flags are cleared in restored messages, except that the wizard will mark restored messages unread if you have checked that option.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For bodyless Usenet headers, Agent cannot restore:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The message's date. Therefore, Agent sets the date to the current date/time when the message is restored.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The number of lines in the message.  Instead, Agent always sets the number of lines to 100.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The identity of the first message referenced by a reply or follow-up.  If the message contains more than one reference, the wizard pretends that the second reference is really the first reference; otherwise, the wizard stores no references in the message.  This means that Agent may not correctly thread the message in the message list pane.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For inbound messages with bodies, Agent could in theory recalculate the number of lines in the message.  But instead, for performance reasons, Agent estimates the number of lines by using the total message size and assuming that a typical line contains 60 characters.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For outbound messages, Agent cannot determine the message's current state, i.e. whether it's a draft, queued, or sent message.  So, Agent always assumes that the message has been successfully sent.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If a recovered message header fragment contains neither an <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">article number nor a message-id</A>, Agent will mark the message as unavailable when you try to retrieve the body.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Pre 3.0 headers stored the article number in the IDX record, not in the header stored in the DAT file.  This makes it impossible to restore the article number.  To deal with this, Agent stores a special number in the recovered header.  When the body task sees this number, it will do a <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">retrieval</A> by message-id instead of the usual retrieval by article number.</P>
+</BODY>
+</HTML>

@@ -1,0 +1,55 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>How to Manually Add a Newsgroup</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>How to Manually Add a Newsgroup</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Occasionally a news server will carry a newsgroup but will not list it, meaning the newsgroup will not be listed for that server in the <A href="DLG_GROUPDIR.htm">Newsgroup Directory</A>.  In such a case you will need to manually add the newsgroup.  Here’s how you should do this:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Create a new folder</P>
+ <OL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >From the Folder menu, select <span style="font-weight:bold; ">New</span><span style="font-weight:bold; "> …</span><span style="font-weight:bold; "> Folder</span>, opening the <A href="DLG_NEWFOLDER.htm">New Folder dialog</A>.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >In the dialog, enter a name for the folder (this can be the newsgroup name, but doesn’t have to be) and select the desks which will display this folder.</P></LI>
+ </OL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Set the properties for this new folder</P>
+ <OL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >Click <span style="font-weight:bold; ">Folder </span><span style="font-weight:bold; ">P</span><span style="font-weight:bold; ">roperties</span>, opening the <A href="L75H_P.htm">New Folder Properties dialog</A>.  The properties you set here will be for this folder only.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >In the <A href="DLG_GROUPPROP_NAMEICON.htm">New Folder Properties dialog, Name and Type panel</A>, change the type to Newsgroup.</P></LI>
+ </OL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Define the access plan for this folder</P>
+ <OL start=3>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >Still in the New Folder Properties dialog, move to the <A href="DLG_GROUPPROP_NEWSPLAN.htm">News Access Plan panel</A>:</P></LI>
+ </OL>
+ <OL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:18.25pt;">Check <span style="font-weight:bold; ">Enable newsgroup retrieval and posting</span></P></LI>
+ </OL>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Enter the newsgroup name, exactly as it appears on the server</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >At the bottom of the panel, select <span style="font-weight:bold; ">Use all servers enabled in the plan</span></P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Headers tab, disable all servers except the server carrying the newsgroup and select <span style="font-weight:bold; ">Retrieve headers from the first enabled server only</span></P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Retrieving Bodies tab, disable all servers except the server carrying the newsgroup and select <span style="font-weight:bold; ">Check all enabled servers in order</span></P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >On the Posting Messages tab, make sure that <span style="font-weight:bold; ">Override the Retrieving Headers servers list</span> is <span style="text-decoration:underline;">not checked</span> (so that you’ll post to the same server used to get headers)</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Complete folder creation</P>
+ <OL start=4>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >Click <span style="font-weight:bold; ">OK</span> and you may get a warning that the newsgroup is not in the <A href="DLG_GROUPDIR.htm">Newsgroup Directory</A>.  If you do, click <span style="font-weight:bold; ">Yes</span>.  (You will not get this warning if any other servers carry the newsgroup and you updated the Newsgroup Directory with newsgroups from that server.  Even if another server carries the group, though, the steps above will assure you that Agent will use the desired server only to get headers and bodies, placing them in the folder you’re creating.)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Numbered" >Click <span style="font-weight:bold; ">OK</span> to close the New Folder dialog and create the folder.</P></LI>
+ </OL>
+ <P class="Dialog-Option-Text-Numbered" >You can now get headers and bodies for this folder, and Agent will access the newsgroup from the server you have specified.</P>
+</BODY>
+</HTML>

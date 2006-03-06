@@ -1,0 +1,39 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Agent Personas Upgrade Wizard (Details)</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Agent Personas Upgrade Wizard (Details)</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Here is a detailed description of how Agent upgrades your folder and options data and creates personas automatically the first time you run Agent 3.3 as an upgrade from Agent 3.1 or earlier versions.  (If you’re running Agent 3.2 then your data has already been upgraded to use personas.)</P>
+ <OL>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you have defined a global &quot;From&quot; address on the old Options | Identity panel, Agent creates a persona for that address.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent creates additional personas, based on folder property overrides.  Agent scans all newsgroup folders and compares the persona settings for each folder with the settings for the personas that have already been created.  If the settings for a folder match a persona that has already been discovered, the program bumps a count of the number of folders that use the persona.  If the folder defines a new persona, the program creates that persona.  Note that it is not necessary to scan non-newsgroup folders, because prior to Agent 3.2 the old folder overrides only affected Usenet posts; email messages always used the single global identity.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent names the personas.</P></LI>
+ </OL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">The global email persona is always named with the left-hand side of the &quot;From&quot; email address.  For example, if the &quot;From&quot; address is &quot;john@doe.com&quot;, the persona is named &quot;john&quot;.  Agent assumes this is the name most likely to be recognizable to you.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">The names of the other (Usenet) personas are based on the number of folders that use each persona.  If a persona is used by more than one folder, the left-hand side of the persona's &quot;From&quot; address is used.  If a single folder uses a persona, the persona is assigned the folder name.  The rationale here is to make it easier for you to figure why each persona was created and where it is used.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">As Agent loops through the personas, if a given name is already taken, Agent appends an ordinal [n] to the name to make it unique.  For example, if the name &quot;john&quot; is taken, the persona will be named &quot;john[1]&quot;.</P>
+ <OL start=4>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent decides which personas to assign as the global defaults for email messages, Usenet messages and email replies to Usenet messages.</P></LI>
+ </OL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">If Agent created a global email persona, it is made the default persona for all email.  Otherwise, the default is set to [None].</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">To select a global default Usenet persona, Agent finds the persona that is used by the largest number of folders and which is also used by at least two folders.  If such a persona exists, Agent makes it the default for Usenet messages and email replies to Usenet messages.  If no Usenet persona is used by more than one folder, the program sets the global Usenet default personas (Usenet messages and email replies to Usenet messages) to [None].  This logic handles the common situation where you had set all newsgroups to use a single Usenet identity.  It also handles the situation when most folders use the same Usenet identity, but a few folders have their own unique identities.</P>
+ <OL start=5>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent also determines what types of messages should be enabled for each persona.</P></LI>
+ </OL>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">The global default email persona is always enabled for email messages.  Also, if any newsgroup folder is configured to use the persona for Usenet messages, it is enabled for Usenet messages and Usenet email replies.  (Usually, this happens if one or more folders do not override the default settings.)</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">The other personas are enabled for Usenet messages and Usenet email replies only, since they could not have been used for email in previous versions of Agent.</P>
+ <OL start=6>
+  <LI style="font-size:10pt; ">
+  <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Finally, the program updates the folders to use the new personas.  All folders are configured to use the global email persona.  For the Usenet defaults, if a folder uses the persona previously selected to be the Usenet default persona, the folder is configured to use the default settings.  Otherwise, it is configured to override the defaults and use its particular persona.  While scanning the folders, the program also deletes all persona-defined custom message fields from the folder properties.  These fields are <span style="font-weight:bold; ">From</span>, <span style="font-weight:bold; ">Reply-To</span>, and <span style="font-weight:bold; ">Organization</span>.</P></LI>
+ </OL>
+</BODY>
+</HTML>

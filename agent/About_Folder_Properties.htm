@@ -1,0 +1,36 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>About Folder Properties</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>About Folder Properties</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >One of the most powerful features in Agent is the ability to assign specific behaviors either globally or on a per-folder basis.  This allows you to fine-tune Agent’s behavior on a folder-by-folder basis.  <A href="javascript:BSSCPopup('Folder_Properties_Example.htm');">Here’s an example</A>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Setting Default Properties for All Folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >On the Folder menu select Default Properties to open the <A href="AXAA6PV.htm">Default Properties for All Folder dialog</A>.  (You can also right-click anywhere in the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A> and select Default Properties from the context menu.)  Options displayed here control many aspects of Agent’s behavior.  When you set any of these options you are setting this behavior for <span style="font-style:italic; ">all</span> folders.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Setting Properties for Selected Folders</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >On the Folder menu select Properties to open the <A href="L75H_P.htm">Properties for Selected Folders dialog</A>.  (You can also right-click anywhere in the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A> and select Properties from the context menu.)  Options displayed here control many aspects of Agent’s behavior.  However with this dialog you set properties for selected folders, overriding the default settings.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Most of the panels in this dialog require that you check the &quot;Override default settings&quot; box to enable you to make specific changes.  In some cases the panel displays a drop-down list where the choice list includes an item preceded by &quot;[Default}&quot; so you know which is the default setting.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When you select a single folder it is clear what changing the values will do for the folder.  However, when you select more than one folder it’s possible that the various folders have different settings for some options.  Because of this Agent must determine the most effective way of showing you this data and allowing you to make changes.  To do this, Agent scans all of the selected folders and compares all of the property settings.  There are two possible outcomes of this check:</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >A given override checkbox and all of the settings controlled by that override have <span style="font-style:italic; ">exactly the same</span> values in all of the selected folders.  In this case:</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Agent displays the current override setting (checked or unchecked), and displays the current settings for all of the other controls on the panel.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Any changes to the panel are saved for all of the folders.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >A given override checkbox or any of the settings controlled by that override are different in any of the folders, In this case:</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Agent displays the override checked in the &quot;no change&quot; state. ( <IMG src="..\image\No_Choice.gif" border=0 height=13 width=13 alt="image\No_Choice.gif"> ).  For all of the other properties on the panel, Agent displays the values for the <span style="font-style:italic; ">folder that has the focus</span> (i.e. the currently selected folder).  If a desk (instead of a folder) has the focus, Agent displays the values for the first folder in the desk.  </P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If the override checkbox is left in the &quot;no change&quot; state, when you click <span style="font-weight:bold; ">OK</span> or <span style="font-weight:bold; ">Apply</span> none of the settings on that panel are updated.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If the override checkbox is unchecked, when you click <span style="font-weight:bold; ">OK</span> or <span style="font-weight:bold; ">Apply</span> the settings are set to the current global default settings.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >If the override checkbox is checked, when you click <span style="font-weight:bold; ">OK</span> or <span style="font-weight:bold; ">Apply</span> the settings are set to the values shown on the panel.</P></LI>
+ </UL>
+</BODY>
+</HTML>

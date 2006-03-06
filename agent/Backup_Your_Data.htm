@@ -1,0 +1,60 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Backup Your Data</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <P class="Popup-heading-Char-Char-Char" >Back Up Your Data</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >What data do I want to back up?</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You want to periodically back up any files which contain data unique to your use of Agent.  In general you will find these files in the Data directory.  Types of files include: </P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Agent database files (0xxxxxxx.IDX and 0xxxxxxx.DAT)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Master list of newsgroups</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Usenet and Email filters</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Address book</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Various configuration files (e.g. agent.ini)</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If you are upgrading from Agent 1.x or Agent 2.0, back up your data before installing and running Agent 3.3.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Backing up all data</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Optional: To reduce the size of the data files, before you back up your data you may want to <A href="About_Usenet_Message_Purging.htm">purge</A>, then <A href="Compacting_Agent_s_Database_Files.htm">compact</A> your folders.  Commands to do this are on the <span style="font-weight:bold; ">File </span>menu, <span style="font-weight:bold; ">Pur</span><span style="font-weight:bold; ">ge and Compact</span> flyout.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Locate the data directory. (e.g. C:\Program Files\Agent\Data)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Optional: Zip up the directory to reduce the size.  Use a Windows utility program to do this.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Copy the Data directory (or the zipped copy of the Data directory) to the backup location (another directory on your computer, a networked computer, external media such as a CD).</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Backing up specific data files</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >See <A href="Agent_s_Directories_and_Files.htm">Agent's Directories and Files</A> for a description of the various files you may want to back up.  </P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To back up specific folders you will need to identify which files in Windows correspond to which folders in Agent.  Here's how:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">The Easy Way</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select a folder and open the <A href="DLG_GROUPPROP_NAMEICON.htm">Properties for Selected Folders, Name and Type panel</A>.  Here you’ll find the file names (with full path names so you know their location) and file sizes for the two Windows files that contain the data for this folder.  To save the data for this specific folder, locate and back up both files.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">The Hard Way (but you can see all file names at once)</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:23.75pt;">This method will allow you to display the file name for all folders in the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A>.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Close Agent.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Edit AGENT.INI (in the Data directory) using a text editor such as Notepad.</P></LI>
+  <UL type=circle>
+   <LI style="font-size:10pt; ">
+   <P class="Dialog-Option-Text-Bulleted" style="margin-left:65.75pt;">Find the [Debugging] section.</P></LI>
+   <LI style="font-size:10pt; ">
+   <P class="Dialog-Option-Text-Bulleted" style="margin-left:65.75pt;">In this section find the entry ShowUID and set its value to 1 (ShowUID=1).</P></LI>
+   <LI style="font-size:10pt; ">
+   <P class="Dialog-Option-Text-Bulleted" style="margin-left:65.75pt;">Save and close AGENT.INI.  (Before you save make sure you have word wrap turned OFF).</P></LI>
+  </UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >Run Agent.  In the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A> you'll see a string of the form 0xxxxxxx next to each of your folders.  This is the file name of your folder in Agent's data directory.  To save the data for this specific folder locate and back up the corresponding IDX and DAT files in the Data directory.  For example, next to a folder name in Agent you might see the characters 0000001d.  This means that the files 0000001d.IDX and 0000001d.DAT are the files you need to save to back up this folder.  You will need to back up both files, as together they hold the data for the folder.</P></LI>
+ </UL>
+</BODY>
+</HTML>

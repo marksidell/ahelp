@@ -1,0 +1,17 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Tell Me More About Mirror Purging</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <P class="Popup-heading-Char-Char-Char" >Tell Me More About Mirror Purging</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Mirror purging provides a great way to stay synchronized with your news servers.  Here’s how it works:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent tests whether a header is available each time headers are downloaded.  However it only tests servers currently enabled in the access plan for the folder.  If the message is available on any of these enabled servers it is not purged.  If it is unavailable on all of the servers then it is purged.  Be aware that this means you may not get the result you are expecting if you get headers from one server, then change your access plan and get headers from another server.  The second task will purge messages not available on the second server, even if they were available on the first server.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent only checks which messages are available on servers from which it retrieves headers.  This means that you may not want to use mirror purging if you retrieve headers from one server and bodies from another server.  Agent will purge messages not available on the message header server even if they happen to be available on the message body server.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Turning on mirror purging can make the Get Headers task slower, since Agent has to check each pre-existing message to see if it's still available.  How long this takes is proportional to the number of old messages in the folder when the task starts.  (The number of servers checked does not have a significant effect on performance.)  Agent attempts to be efficient in doing this by testing message headers in date order, oldest first.  It stops testing when it finds the first available header.  With this efficiency, however, Agent may miss a few headers each time if the server has removed messages not strictly in date order.  But each time purging is done Agent should &quot;catch up&quot; and be a very close mirror to your news server.  </P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: If you have the option &quot;Always get complete list of available messages&quot; checked, Agent does not do this efficient check.  It assumes you really want to have a completely accurate mirror of your server.  But beware, as this check can take much more time to complete.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you find that mirror purging makes the Get Headers task too slow you might want to consider purging by date.  You can approximate mirror purging by determining how long your news servers keep messages in the newsgroup and setting the date purge to this number of days.</P>
+</BODY>
+</HTML>

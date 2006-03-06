@@ -1,0 +1,101 @@
+<HTML>
+<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
+ <LINK rel="StyleSheet" href="..\agent.css">
+ <TITLE>Task Manager Window</TITLE>
+ <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
+ <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
+</HEAD>
+<BODY>
+ <H1>Task Manager Window (Tools Menu)</H1>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The Task Manager window allows you to view and alter the status of all online <A href="javascript:BSSCPopup('AN8ZCH4.htm');">tasks</A>.  Task status is displayed using a three-pane interface and task functions are available through menu commands, toolbar button commands and right-click context menu commands.  (See <A href="Tasks_in_Agent.htm">Tasks in Agent</A> for a description of these commands.)</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Navigate through the Task Manager window (move from pane to pane, zoom panes, etc.) as you would with any Agent window.  See <A href="Navigating_in_Agent.htm">Navigating in Agent</A> for details.</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The number of entries retained in the Completed Task pane and the Error pane is determined by the Logging settings on the <A href="DLG_CONFIG_ONLINE.htm">Online Operation, Task Settings panel</A>. </P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:0;margin-bottom:0">&nbsp;</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Active Task Pane</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >All active tasks are listed here, in the order in which they will be executed.  (See <A href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</A> for more information on task execution order.)   Each line in this pane displays the following information about a task:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Task Description</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the type of task to be executed (e.g. Get Selected Bodies, Get Marked Bodies) and the name of the server or newsgroup to which the task will be applied.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Task State</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the current state of the task, and, if the task is active, a progress bar representing how much of the task has been completed.  Possible task states are:</P>
+ <TABLE width="579" cellspacing="0" cellpadding="1" style="margin-left:36.00pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; " border="1">
+  <TR valign=top>
+  <TD width="149" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><IMG src="..\image\waiting.gif" border=0 height=14 width=14 alt="image\waiting.gif"></P></TD>
+  <TD width="429" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Queued for execution.  No connections to the server are being used.</P></TD></TR>
+  <TR valign=top>
+  <TD width="149" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><IMG src="..\image\running.gif" border=0 height=14 width=14 alt="image\running.gif"></P></TD>
+  <TD width="429" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Active.  One or more connections to the server are being used to complete the task.</P></TD></TR>
+  <TR valign=top>
+  <TD width="149" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><IMG src="..\image\paused.gif" border=0 height=14 width=14 alt="image\paused.gif"></P>
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:0;margin-bottom:0">&nbsp;</P></TD>
+  <TD width="429" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
+  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The task is partially completed but no longer active.  When you pause a task, Agent completes that part of the task that is currently active (during which time the icon is green, like this <IMG src="..\image\pauser.gif" border=0 height=14 width=14 alt="image\pauser.gif">), then stops.  For example, if Agent is downloading multiple bodies or multiple sections of a multi-part message, it will finish those bodies or sections before pausing.</P></TD></TR>
+ </TABLE>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">&nbsp;</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">For any <span style="font-weight:bold; ">Get Bodies</span> task, if a single body is being retrieved, the progress bar shows the percent completion of retrieving that body.  If multiple bodies are being retrieved in a single task, Agent divides the progress indicator into equal lengths, one for each body being retrieved.  As a body is retrieved, its portion of the bar is filled in, and the bar represents the number of bodies that have been retrieved out of the total number to be retrieved for the task.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; "><font  color='blue'>Tip</font></span>: You can widen this column for easier viewing of the progress bar.  Simply grab and drag the right border of the <span style="font-weight:bold; ">State</span> column header.  The progress bar will proportionally fill the available space.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Task Status</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the status of the task.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">If the state of the task is <span style="font-weight:bold; ">Queued</span>, the status column displays what the task will do when executing.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">If the state (see above) of the task is <span style="font-weight:bold; ">Active</span>, the status column will display the progress of the task.</P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">If you are updating the Newsgroup Directory, the number of newsgroups retrieved will be displayed.  </P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">If you are getting headers, the maximum number of message headers that might be retrieved is displayed (the final number might be much less due to message section joining, crosspost message removal and message filtering), followed by the server currently being used and the newsgroup name.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">If the task is retrieving several message bodies at once, the status will display how many messages are pending (i.e. retrieval has not yet started), how many are currently being retrieved, how many are complete, and how many were not available.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">A multipart messages with multiple sections counts as 1 active message.  Agent will use multiple <A href="javascript:BSSCPopup('gls_Connection.htm');">connections</A> to retrieve the sections if possible.  (For this reason you can't infer the number of open connections from the number of active messages.)</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" style="margin-left:42.00pt;">If a task encountered a non-fatal error, then the retry status is displayed, showing how many times the task has been attempted and the length of time before the task will be attempted again.</P></LI>
+ </UL>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Start Time</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the date and time that the task was invoked.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Duration</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the elapsed time from the start of the task.&nbsp;</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Completed Task Pane</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >All completed tasks are listed here, in the order in which they were completed.  Each line in this pane displays the following information about a task:</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Completed Task</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the type of task that was executed (e.g. Get Selected Bodies, Get Marked Bodies) and the name of the server or newsgroup to which the task was applied.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Result</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the final status of the task.  Possible outcomes are:</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; ">Success</span>: The task completed successfully.  </P>
+ <UL>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >For a Get Headers task, you will see</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The number of message headers downloaded.  This number will generally be much less than the maximum number of headers reported while Agent is downloading the message headers.  The final number reflects total messages after joining and filtering.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The total number of message sections downloaded.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The number of duplicate messages.  This is the number of headers, including multi-part sections, which were already retrieved by another server.  For example, if you retrieve two 10-part multipart messages from 3 servers, the number of duplicates will be 40 (2 messages x 10 sections x 2 servers).  In the example, remember that the first server provides the initial sections and the next two servers provide the duplicates.  Hence 2, not 3, is used in the calculation.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >The number of filtered messages.  This is the number of messages discarded due to Usenet filters or crosspost filtering.</P></LI>
+  <LI style="font-size:10pt; ">
+  <P class="Dialog-Option-Text-Bulleted" >For multi-message body retrieval tasks, Agent displays how many messages were retrieved, how many were unavailable, and how many were cancelled.  (Remember that you can cancel individual message body tasks.)</P></LI>
+ </UL>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; ">Stopp</span><span style="font-weight:bold; ">ed</span>: The task was cancelled by the user.</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;"><span style="font-weight:bold; ">Failed</span>: The task could not be completed.  Failed tasks are displayed in <font  color='red'>red</font>.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Start Time</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the date and time that the task was invoked.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Duration</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the elapsed time from the start of the task.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Error Pane</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >A record of all task failures, both fatal and non-fatal, is displayed.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Error</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the type of error that occurred.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Task</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the task that was attempted.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Server</P>
+ <P class="Dialog-Option-Text-Indent-Char-Char" >This column displays the name of the server that reported the error.</P>
+ <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Time</P>
+ <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:36.00pt;">This column displays the date and time that the error was reported.</P>
+ <P class="SeeAlso-Char-Char-Char" >See Also:</P>
+ <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="Tasks_in_Agent.htm">Tasks in Agent</A></P>
+</BODY>
+</HTML>
