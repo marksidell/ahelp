@@ -1,0 +1,707 @@
+<html>
+<!-- Sitemap 1.0 -->
+<object type="text/site properties">
+  <param name="SiteType" value="toc">
+  <param name="Window Styles" value="0x800027">
+  <param name="ExWindow Styles" value="0x100">
+</object>
+<ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Introduction">
+    <param name="Local" value="agent\Contents.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Getting Started - New Users">
+    <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Getting Started - Upgrade Users">
+    <param name="Local" value="agent\Getting_Started_with_Agent_3_0_Current_User.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="What's New">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Release Notes">
+      <param name="Local" value="agent\CM_HELPRELEASENOTES.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Changes in Agent 3.2">
+      <param name="Local" value="agent\Changes_In_Agent_3_0.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Upgrading to Agent 3.2 From Previous Versions of Agent">
+      <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Upgrading Multiple Instances of Agent">
+      <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="How to Use Agent">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Upgrading to Agent 3.2">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Upgrading to Agent 3.2 From Previous Versions of Agent">
+        <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Upgrading Multiple Instances of Agent">
+        <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Configuring and Using News Servers">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="News Server Wizard">
+        <param name="Local" value="agent\DLG_NEWSSERVERWIZARD.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple News Servers in Agent">
+        <param name="Local" value="agent\Multiple_News_Servers_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Access Plan Setup">
+        <param name="Local" value="agent\Access_Plan_Setup.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Access Plan Examples">
+        <param name="Local" value="agent\Access_Plan_Examples.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Configuring and Using Email Accounts and Servers">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Create Email Accounts and Servers Wizard">
+        <param name="Local" value="agent\DLG_POPSERVERWIZARD.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple Inbound (POP) Email Accounts in Agent">
+        <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple Outbound (SMTP) Servers in Agent">
+        <param name="Local" value="agent\Multiple_Outbound_SMTP_Servers_in_Agent.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Offline/Online Use">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Use Agent as an Offline Newsreader">
+        <param name="Local" value="agent\How_to_Use_Agent_as_an_Offline_Newsreader.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Use Agent as an Online Newsreader">
+        <param name="Local" value="agent\How_to_Use_Agent_as_an_Online_Newsreader.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Managing &amp; Optimizing Tasks">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Tasks in Agent">
+        <param name="Local" value="agent\Tasks_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Task Priorities in Agent">
+        <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Tuning Agent's Performance">
+        <param name="Local" value="agent\Tuning_Agent_s_Performance.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Organizing Data">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Working with Desks">
+        <param name="Local" value="agent\Working_With_Desks.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Selecting Desks and Folders">
+        <param name="Local" value="agent\DLG_FOLDERSELECTIONTIP.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Filing Messages in Folders">
+        <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Printing Messages">
+        <param name="Local" value="agent\Printing_Messages.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Use the Trash Folder">
+        <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Usenet and Email Messages">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Get All the Message Bodies in a Newsgroup">
+        <param name="Local" value="agent\How_to_Get_All_the_Message_Bodies_in_a_Newsgroup.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Post Usenet Messages">
+        <param name="Local" value="agent\How_to_Post_Usenet_Messages.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Receive Email">
+        <param name="Local" value="agent\How_to_Receive_Email.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Send Email">
+        <param name="Local" value="agent\How_to_Send_Email.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="About Agent's Dictionaries">
+        <param name="Local" value="agent\About_Agent_s_Dictionaries.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Making Sure Messages Were Sent Properly">
+        <param name="Local" value="agent\Making_Sure_Messages_Were_Sent_Properly.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Re-send a Message You Created">
+        <param name="Local" value="agent\How_to_Re_send_a_Message_You_Created.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Color Coded Message Icons Explained">
+        <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Receiving Email at Two Sites">
+        <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Navigation and Display">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Navigating in Agent">
+        <param name="Local" value="agent\Navigating_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Watching and Ignoring Threads">
+        <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Marking Messages Read">
+        <param name="Local" value="agent\Marking_Messages_Read.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Message Text Display Options">
+        <param name="Local" value="agent\Message_Text_Display_Options.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="About Message Sorting">
+        <param name="Local" value="agent\About_Message_Sorting.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Message Filters">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Create Message Filters">
+        <param name="Local" value="agent\How_to_Create_Message_Filters.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Filter Out Spam">
+        <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Agent's Expression Language">
+        <param name="Local" value="agent\Agent_s_Expression_Language.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Expression Examples">
+        <param name="Local" value="agent\Expression_Examples.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Message Views">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Create View Filters">
+        <param name="Local" value="agent\How_to_Create_View_Filters.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Address Book">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Use the Address Book">
+        <param name="Local" value="agent\How_to_Use_the_Address_Book.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Adding People to the Address Book">
+        <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Create a Group Mailing List">
+        <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Finding Addresses">
+        <param name="Local" value="agent\Finding_Addresses.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Finding Data">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Finding Desks and Folders">
+        <param name="Local" value="agent\Finding_Desks_and_Folders.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Finding Messages">
+        <param name="Local" value="agent\Finding_Messages.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Fun Ways To Do Searching">
+        <param name="Local" value="agent\Fun_Ways_to_Do_Searching.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Languages">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Configuring International Fonts">
+        <param name="Local" value="agent\Configuring_International_Fonts.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Crosspost Management">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How Crosspost Management Works">
+        <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Copying URLs">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Launching and Copying URLs">
+        <param name="Local" value="agent\Launching_and_Copying_URLs.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Attachments">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="All About Attachments">
+        <param name="Local" value="agent\All_About_Attachments.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Retrieve an Attachment">
+        <param name="Local" value="agent\How_to_Retrieve_an_Attachment.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Save and Launch Attachments">
+        <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Send an Attachment">
+        <param name="Local" value="agent\How_to_Send_an_Attachment.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Configure a GIF or JPG Viewer to Work with Agent">
+        <param name="Local" value="agent\How_to_Configure_a_GIF_or_JPG_Viewer_to_Work_with_Agent.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="MIME">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="MIME Configuration Options">
+        <param name="Local" value="agent\MIME_Configuration_Options.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using MIME Types">
+        <param name="Local" value="agent\Using_MIME_Types.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using MIME Character Sets">
+        <param name="Local" value="agent\Using_MIME_Character_Sets.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using MIME Quoted-Printable">
+        <param name="Local" value="agent\Using_MIME_Quoted_Printable.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Digests">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Sending a Digest">
+        <param name="Local" value="agent\Sending_a_Digest.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Bursting a Digest">
+        <param name="Local" value="agent\Bursting_a_Digest.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="ROT13">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="ROT13 Encoding and Decoding">
+        <param name="Local" value="agent\ROT13_Encoding_and_Decoding.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Purging and Compacting">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="About Usenet Message Purging">
+        <param name="Local" value="agent\About_Usenet_Message_Purging.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Compacting Agent's Folders">
+        <param name="Local" value="agent\Compacting_Agent_s_Database_Files.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Agent Configuration">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Configure Agent for Multiple Users">
+        <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Configuring Agent as the default Web Browser Service">
+        <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Uninstalling">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How to Uninstall Agent">
+        <param name="Local" value="agent\How_to_Uninstall_Agent.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Tips &amp; Tricks">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Tips for Performing Familiar Operations">
+        <param name="Local" value="agent\Tips_for_Performing_Familiar_Operations.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using Personas, Examples">
+        <param name="Local" value="agent\Using_Personas_Examples.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Tips &amp; Tricks for Using Personas and Message Fields">
+        <param name="Local" value="agent\Tips_Tricks_for_Using_Personas_and_Message_Fields.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple News Servers in Agent">
+        <param name="Local" value="agent\Multiple_News_Servers_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple Outbound (SMTP) Servers in Agent">
+        <param name="Local" value="agent\Multiple_Outbound_SMTP_Servers_in_Agent.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Multiple Inbound Email Accounts in Agent">
+        <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Repairing Database Files">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Repairing Database Folders">
+        <param name="Local" value="agent\Repairing_Database_Folders.htm">
+      </object>
+      </ul>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Frequently Asked Questions">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Configuration Questions">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Can I upgrade more than one instance of Agent 2.0 to Agent 3.2?">
+        <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Can I run multiple copies of Agent?">
+        <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Can I configure Agent for multiple users?">
+        <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Can I configure Agent as the default web browser service">
+        <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How do I configure URL launching so that a second Agent window is not opened?">
+        <param name="Local" value="agent\How_to_Configure_URL_Launching_so_that_a_Second_Agent_Window_Isn_t_Opened.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Questions About Messages">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How do I re-send a failed message?">
+        <param name="Local" value="agent\How_to_re_send_a_failed_message.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Why are quoted lines treated as one long line?">
+        <param name="Local" value="agent\Quoted_Lines_Created_as_One_Long_Line.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Why can't I View the End of Some Messages?">
+        <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Questions About Attachments">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Is there an easy way to change from MIME to uuencoded format?">
+        <param name="Local" value="agent\Easy_Way_to_Change_from_MIME_to_Uuencoded_Format.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="What if Agent failed to decode a multipart attachment?">
+        <param name="Local" value="agent\Agent_failed_to_decode_a_binary_file.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="What if Agent miscategorizes message as incomplete multipart?">
+        <param name="Local" value="agent\Agent_mistakes_simple_message_for_incomplete_multipart_message.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Question About URLs in Messages">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="How Do I Launch a URL That Agent Doesn't Recognize as a URL?">
+        <param name="Local" value="agent\How_Do_I_Launch_a_URL_That_Agent_Doesn_t_Recognize_as_a_URL_.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Miscellaneous Questions">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="What is the Log window?">
+        <param name="Local" value="agent\Log_Window_1.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Why doesn't Agent Burst Some Digests?">
+        <param name="Local" value="agent\Why_Agent_Doesn_t_Burst_Some_Digests.htm">
+      </object>
+      </ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Errors">
+    </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Agent forgets settings or loses all its data">
+        <param name="Local" value="agent\Agent_forgets_settings_or_loses_all_its_data.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Common POP generated error">
+        <param name="Local" value="agent\Common_POP_generated_error.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Errors reported by the news server">
+        <param name="Local" value="agent\Errors_reported_by_the_news_server.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Errors reported by Winsock">
+        <param name="Local" value="agent\Errors_reported_by_Winsock.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Headers/Messages are marked as read after performing an online task">
+        <param name="Local" value="agent\Headers_Messages_are_marked_as_read_after_performing_an_online_task.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Pressing any buttons while offline causes Agent to hang">
+        <param name="Local" value="agent\Pressing_any_buttons_while_offline_causes_Agent_to_hang.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Pressing (M)ark or (I)gnore causes Agent to jump around">
+        <param name="Local" value="agent\Pressing__M_ark_or__I_gnore_causes_Agent_to_jump_around.htm">
+      </object>
+      </ul>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Menu Commands">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Agent's Menu Bars">
+      <param name="Local" value="agent\Agents_Menu_Bars.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Menu Main Browser Window">
+      <param name="Local" value="agent\Menu_Main_Browser_Window.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Composition Window Menu Bar">
+      <param name="Local" value="agent\Menu_Composition_Window.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Task Manager Menu Bar">
+      <param name="Local" value="agent\Menu_Task_Manager.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Address Book Menu Bar">
+      <param name="Local" value="agent\Menu_Address_Book.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Filter Windows Menu Bar">
+      <param name="Local" value="agent\Menu_Filter_Windows.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Log Window Menu Bar">
+      <param name="Local" value="agent\Menu_Log_Window.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Folders Pane Context Menu">
+      <param name="Local" value="agent\Menu_Folder_Pane_Context.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Message List Pane Context Menu">
+      <param name="Local" value="agent\Menu_List_Pane_Context.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Message Pane Context Menu">
+      <param name="Local" value="agent\Menu_List_Pane_Context.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Glossary and Acronyms">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Glossary of Common Terms">
+      <param name="Local" value="agent\Glossary_of_Common_Terms.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Common Internet Acronyms">
+      <param name="Local" value="agent\Common_Internet_Acronyms.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Navigation">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Keyboard Shortcuts">
+      <param name="Local" value="agent\Keyboard_Shortcuts.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Navigating in Agent">
+      <param name="Local" value="agent\Navigating_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Using Agent's Multi-Panel Dialogs">
+      <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Intellimouse Navigation">
+      <param name="Local" value="agent\Intellimouse_Navigation.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Reference">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Agent's Directories and Files">
+      <param name="Local" value="agent\Agent_s_Directories_and_Files.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="AGENT.INI">
+      <param name="Local" value="agent\AGENT_INI.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Import Message File Format">
+      <param name="Local" value="agent\Import_Message_File_Format.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Import/Export Address File Format">
+      <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="About Newsrc Files">
+      <param name="Local" value="agent\About_Newsrc_Files.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="About Agent's Dictionaries">
+      <param name="Local" value="agent\About_Agent_s_Dictionaries.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="COD Files">
+      <param name="Local" value="agent\Code__COD__Files.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Using a Command Line Parameter">
+      <param name="Local" value="agent\Using_a_Command_Line_Parameter.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Drag-and-Drop and Clipboard Operations">
+      <param name="Local" value="agent\Drag_and_Drop_and_Clipboard_Operations.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="About MAPI">
+      <param name="Local" value="agent\About_MAPI.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Message Fields">
+      <param name="Local" value="agent\Message_Fields.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Composing an Introduction String">
+      <param name="Local" value="agent\Composing_an_Introduction_String.htm">
+    </object>
+    </ul>
+</ul>
+</html>
