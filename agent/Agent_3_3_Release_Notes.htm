@@ -1,0 +1,419 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 3.3 Release Notes</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=2619>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+<!--(Misc)==========================================================-->
+
+<bgsound src="..\" loop="0">
+
+
+<!--(Scripts)=======================================================-->
+
+<script LANGUAGE=JavaScript
+		TITLE="BSSC Special Effects"
+		src="..\ehlpdhtm.js"></script>
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>Agent 3.3 Release Notes</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 3.3 provides a database recovery tool, improves the new secure communications 
+ (SSL) feature and addresses a number of issues raised by Agent users.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Database Recovery 
+ Tool</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ now provides a tool for repairing damaged folders and recovering deleted 
+ messages to folders. See <a href="Repairing_Database_Folders.htm">Repairing 
+ Database Folders</a>, which details the process. The command <span style="font-weight: bold;">Repair 
+ Selected Folders…</span> is available on the <span style="font-weight: bold;">File</span> 
+ menu and invokes the <a href="DLG_REPAIR.htm">Repair Selected Folders 
+ wizard</a>. </p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ may not be able to restore all folder information or recover all deleted 
+ files. See <a href="How_does_Agent_repair_my_folders_.htm">How does Agent 
+ repair my folders?</a> for full details.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>Note</font></span>: As 
+ a precautionary step you should <a href="Backup_Your_Data.htm">back up 
+ your database files</a>. Agent stores its database files in the data directory 
+ (e.g. c:\program files\agent\data) with the file names 0xxxxxxx.idx and 
+ 0xxxxxxx.dat, e.g. 000011A7.idx 000011A7.dat. Copy these files to another 
+ directory or to external media.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>On 
+ the <a href="DLG_GROUPPROP_NAMEICON.htm">Properties for Selected Folders, 
+ Name and Type panel</a>, Agent now displays the Windows file name (with 
+ full pathname) and size for the selected folder’s database files. This 
+ can help you find the files you need to back up.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Secure Communications</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ SMTP (outbound email) servers we have added support for the StartTLS protocol 
+ for secure communications. This is an addition to the SSL support first 
+ introduced in Agent 3.2. You now have the following options available 
+ when defining your SMTP server:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Do 
+ not use a secure connection</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Connect 
+ securely on the standard SSL port</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Connect 
+ securely with TLS, if available</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Connect 
+ securely with TLS, fail if unavailable</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
+ the <span style="font-weight: bold;">Connection</span> description on 
+ the <a href="DLG_CONFIG_SMTPSERVER.htm">Outbound Email Server panel</a> 
+ (Servers and Accounts dialog) for details.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Also, 
+ attempts to send long email messages using SSL with Windows 98 would time 
+ out and the message would not be sent. This turned out to be a bug in 
+ the Windows 98 SSL library. We’ve implemented changes in Agent so this 
+ problem is avoided and users should no longer experience the timeout.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Critical Bugs 
+ Fixed</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Internal 
+ errors occurred doing a number of different operations.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would sometimes freeze for 10 seconds when you cancelled a task to retrieve 
+ email, or when the task failed for some reason.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would sometimes crash when closing. In particular, this would happen if 
+ one of Agent’s closing dialogs, such as the &quot;You have queued email&quot; 
+ query, displayed, you clicked &quot;Yes&quot;, the send task failed and 
+ you then tried to close Agent again.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would sometimes crash after you copied or deleted messages. The crash 
+ would occur if you managed to start the operation and then immediately 
+ caused Agent to switch the focus to a different folder before the operation 
+ got going.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would sometimes crash doing simple navigation in the browser window.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if you pressed &quot;Next&quot; twice really quickly during 
+ the Upgrade Personas wizard.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if you attempted to read an address book entry which had no 
+ data.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you opened the Newsgroup Directory window and then immediately closed 
+ it while the &quot;Processing...&quot; message was displayed, Agent would 
+ stall for 10 seconds.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you pressed the X key while the Message pane had the focus and there was 
+ no message to display, Agent would lock up, using all available system 
+ memory.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>At 
+ program startup the error message &quot;An error occurred starting the 
+ online task manager (error: mutex timeout)&quot; would appear, then Agent 
+ would freeze. This happened generally on older machines when a number 
+ of other programs were running.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ running Free Agent, Agent would crash if you closed the Servers and Accounts 
+ dialog when no outbound server was defined.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Bugs Fixed 
+ and Issues Addressed</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">General Functionality</span></p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you applied email filters to existing messages, and the messages had the 
+ Keep, Watch or Ignore flags set, and the filter moved the messages to 
+ a different folder, Agent would clear the flags. Now, Agent retains the 
+ current settings for the messages, unless the filter explicitly specifies 
+ a different setting.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ you did a Skip-to-Next-Unread operation and a folder contained unread 
+ messages that were hidden by the current view, Agent would nonetheless 
+ stop at that folder. Now, Agent will skip over a folder that has no unread 
+ messages in the view.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ running Free Agent, if you opened the Servers and Accounts dialog, and 
+ clicked on the outbound server panel, Agent would not let you leave the 
+ panel or save your changes if the host name was blank.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>On 
+ the <a href="DLG_CONFIGUPDATECHECKS.htm">Manage Automatic Update Alerts 
+ dialog</a>, the Configure Proxy Web Server button now remains enabled 
+ even when you turn off auto-alerts.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="DLG_SELECTDESK.htm">View Single Desk dialog</a> (View menu), 
+ which appears if you have more than 19 desks and you select &quot;More…&quot;, 
+ was too small. It can now be resized.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ shortcut key for the Address Book in the Tools menu was &quot;K&quot; 
+ in the composition window but &quot;B&quot; in the main browser. Now it’s 
+ &quot;B&quot; in all cases.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>We 
+ changed the Agent properties description in Windows to say &quot;Forte 
+ Agent.&quot; Previously it said &quot;Agent&quot; and this caused some 
+ confusion when other Windows programs reported errors.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">Personas, Properties, Message Fields</span></p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ the purpose of selecting personas, Agent was categorizing forwarded Usenet 
+ messages as &quot;Usenet email replies.&quot; This prevented you from 
+ using any email-only persona for the outbound message. Now, the program 
+ considers forwarded messages to be &quot;New email&quot; messages.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ replying to a Usenet message that has a Follow-up To field pointing to 
+ another newsgroup, Agent used the folder properties from the original 
+ newsgroup when initializing the reply message. Now Agent will attempt 
+ to user folder properties from the Follow-Up to group if that folder exists 
+ in Agent.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ sending a new copy of a message that was created prior to Agent 3.2 (when 
+ personas were introduced), the From address and other default fields (e.g. 
+ Organization, Reply-To) were not updated when you changed the persona.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Message 
+ fields were limited to 1024 characters. This limit has been removed.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ setup wizard (for new installations) would create an empty persona even 
+ though an email address was not specified for both email and Usenet messages. 
+ The persona created had the name &quot; [2]&quot;.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ setup wizard (for new installations) was not checking for a valid email 
+ address when creating a persona. If the address was not in valid form 
+ Agent would create a persona with the name &quot; [2]&quot; which included 
+ the invalid email address. Agent now validates the address.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">Task Management</span><span style="font-style: italic;">, 
+ Connections</span></p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you turned off the &quot;Stop Tasks&quot; confirmation, Agent would still 
+ prompt for confirmation when you stopped an individual task in the Task 
+ Manager.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
+ the <a href="Task_Manager_Window.htm">Task Manager</a>, the DEL key did 
+ not cancel the selected task.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ task progress indicator showed 0% after the email alert dialog was closed.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ closing a dial-up connection Agent closed all connections, not just those 
+ Agent had opened itself. You can now control this by checking <span style="font-weight: bold;">Only 
+ close connections opened by Agent </span>on the <a href="DLG_CONFIG_RAS.htm">Options 
+ dialog, Dial-Up Networking Panel</a>.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">Servers</span></p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ algorithm Agent used to come up with a display name for new servers didn't 
+ work very well for non-U.S. names, such as &quot;news.acme.co.uk&quot;. 
+ Now, Agent uses a regular expression, stored in AGENT.INI, to extract 
+ a display name from the host name. Agent will now remove standard prefixes 
+ such as &quot;news.&quot; &quot;pop.&quot; and &quot;mail.&quot;, and 
+ suffixes of the form &quot;.&lt;xxx&gt;&quot; and &quot;&lt;xxx&gt;.&lt;xx&gt;&quot;. 
+ You can change the regular expression to meet your specific requirements. 
+ The new agent.ini parameters are [Misc]ServerRenamePattern and [Misc]ServerRenameIndex.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">Email</span></p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would not send a Usenet message as an email if the To field was not filled 
+ in. Now the message will be sent if the To field is blank but the Cc or 
+ Bcc fields are filled in.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would retrieve duplicate emails if the Get Email task failed twice. If 
+ the task failed only once, then Agent would correctly notice that it had 
+ already retrieved some emails and not retrieve them again. But after the 
+ task restarted, if it failed again, Agent would re-retrieve the messages 
+ already retrieved.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ &quot;Have new email&quot; status displayed prematurely if a mail task 
+ failed, then retried. If the task later succeeded the status would not 
+ be displayed.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ getting email from several POP servers, it was possible to report, incorrectly, 
+ that no email had been retrieved. This happened if the final server had 
+ no email and during the retrieval you did something to clear the status 
+ message reported from other servers (e.g. read an email).</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ was not always clearing the &quot;new email&quot; indicator when you would 
+ expect it to. For example, if you received a single email message that 
+ happened to get the focus in the Message pane and was thereby marked read 
+ automatically, there would be no subsequent mark read operation that would 
+ clear the alert. Prior to Agent 3.3 Agent would clear the email alert 
+ indicator on the following events:</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Marking 
+ an individual unread inbound email message read</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Marking 
+ any set of multiple messages read</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Deleting 
+ any inbound email message (read or unread)</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Copying 
+ or moving any inbound email message (read or unread)</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 45.00pt;">Now, Agent also clears the alert indicator 
+ on the following events:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Closing 
+ the new email alert dialog box</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Performing 
+ any action that changes the message displayed in the Message pane and 
+ either the previously displayed message or the new message is an inbound 
+ email message</p></li>
+</ul>
+
+</body>
+
+</html>
