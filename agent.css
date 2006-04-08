@@ -3279,5 +3279,24 @@ SPAN.SeeAlsoCharacter {
 	color: #0000ff;
 }
 
+P.Dialog-Option-Head-Indent {
+	font-weight: bold;
+	font-style: normal;
+	margin-left: 24pt;
+	margin-top: 6pt;
+	margin-bottom: 6pt;
+}
+
+/*=(Generated Code)=================================================*/
+/*=(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)===================*/
+/*begin!kadov{{=====================================================*/ 
+LI.kadov-P-CDialog-Option-Head-Indent {
+	font-weight: bold;
+	font-style: normal;
+}
+/*}}end!kadov=======================================================*/ 
+
+
+
 
 /*=(===============================================================)*/
