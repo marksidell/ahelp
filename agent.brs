@@ -449,8 +449,6 @@ Get New Email Special command (Action menu)|agent\DLG_GETEMAILSPECIAL.htm
 Create Email Accounts and Servers Wizard|agent\DLG_POPSERVERWIZARD.htm
 SSL|agent\SSL.htm
 Check Addresses Dialog|agent\DLG_BADADRS.htm
-Move to Junk Help Tip|agent\MSG_TRAINJUNKTIP.htm
-Convert Folder to Zone Help Tip|agent\MSG_CONVERT_FOLDER_TO_ZONE.htm
 Revert Zone to Folder Help Tip|agent\MSG_REVERT_ZONE_TO_FOLDER.htm
 Move to Folder Dialog | agent\DLG_MOVE_TO_FOLDER.htm
 Persona Not Found dialog|agent\DLG_PERSONA_DOES_NOT_EXIST.htm
