@@ -24,7 +24,7 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Release Notes">
-      <param name="Local" value="agent\CM_HELPRELEASENOTES.htm">
+      <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Changes in Agent 3.2">
