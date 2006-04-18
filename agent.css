@@ -2891,6 +2891,7 @@ P.Dialog-Option-Text-Bulleted {
 	font-size: 10pt;
 	text-indent: -0pt;
 	margin-left: 23.8pt;
+	list-style: disc;
 }
 
 /*=(Generated Code)=================================================*/
@@ -2901,6 +2902,7 @@ LI.kadov-P-CDialog-Option-Text-Bulleted {
 	font-family: Arial;
 	font-size: 10pt;
 	text-indent: -0pt;
+	list-style: disc;
 }
 /*}}end!kadov=======================================================*/ 
 
