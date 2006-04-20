@@ -19,7 +19,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=993>
 <meta name=layout-width content=774>
 
 
@@ -42,24 +42,129 @@
  this dialog to add a new contact to your address book or to edit an existing 
  contact.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Full Name</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  name of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- name will also be used as part of the email address.</p>
+ name will also be used as part of the email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, in the email address &quot;Mark Prince &lt;markp@forteinc.com&gt;&quot;, 
+ &quot;Mark Prince&quot; is the full name.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folder(s)</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- name of the folder to which to route messages from this contact. </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
+ the name of the folder or folders to which this contact will be assigned. 
+ This folder assignment is used in two ways:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Inbound Email Routing</span>: If a single folder 
+ is entered, or you have defined a default folder from among several folders, 
+ then email received from this contact will be routed to this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note: 
+ If you enter more than one folder name then you specify a default folder 
+ using the Folder Helper dialog (below) or by entering an asterisk (*) 
+ after the folder name.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ more information, see How Route by Identity works. (WIP)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Outbound Email Filing</span>: When you send 
+ an email to a contact, this folder is used for filing your sent message 
+ if you have checked <span style="font-weight: bold;">Use contact folder 
+ assignments to help file messages</span> on the <a href="DLG_DEFGROUPPROP_POSTFILING.htm">Posting 
+ Messages, Message Filing panel of the Default Properties</a> or <a href="DLG_GROUPPROP_POSTFILING.htm">Properties 
+ for Selected Folders</a> dialog.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ more information, see How Agent determines the filing folder when you 
+ compose a message. (WIP)</p>
+
+<p class=Dialog-Option-Head-Indent>Folder Helper Button</p>
+
+<p class=Dialog-Option-Text-Indent>Click this button to open the <a href="Folder_Helper_Dialog.htm">Folder 
+ Helper dialog</a>, which will assist you in finding the folder to which 
+ you'll assign this mailing list..</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Properties</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ this area to enter information about the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can enter as little or as much information as you like about this contact. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note that 
+ the email address may have been filled in by Agent if you trained Agent 
+ to route messages from this contact.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Contact 
+ information is entered in rows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
+ row contains three cells, which contain the following information:</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Name</span>: 
+ The name of the contact property you're defining (e.g. email address, 
+ phone number). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Click 
+ in the name portion of any row and then either click again or start typing 
+ some text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ see that Agent provides several pre-defined property names, which you 
+ can select from the drop-down list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can also define your own name by typing it in the cell. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will remember this name and add it to the list of names in the drop-down 
+ list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(To 
+ see the new name, save the contact record first. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ next time you open a contact record the new name will appear in the list, 
+ not just for this contact but for any contact.)</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Value: 
+ </span>The value to be used for the name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if the name is &quot;Email&quot;, then the value is the email 
+ address.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Context</span>: 
+ This field is optional. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ is useful if you want to distinguish, say, a work email address from a 
+ personal or home email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ with the name cell, Agent provides some built-in entries for context, 
+ or you can enter your own text.</p>
+
+<p class=Dialog-Option-Text-Indent><span class=SeeAlsoCharacter>Tip</span>: 
+ This means that you do not need separate contact records for separate 
+ email addresses for a contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Enter 
+ each email address in the contact record and add a context so you know 
+ which is which. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you send a message to this contact Agent will present all addresses for 
+ the contact so you can choose the correct one. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ all cases, if Agent isn't sure which one to use it will ask you at the 
+ proper time.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can use the Tab key to move from cell to cell. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ Enter to move to the next cell down. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you enter a value in any cell, pressing Tab or Enter saves what you've 
+ typed before moving to the next cell.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ the three buttons to the right of the contact grid as follows:</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Add</span>: 
+ Click this button to add a new row of information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Fill 
+ in the name, value and context as described above.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Edit</span>: 
+ Select a cell then click this button to change the value in that cell. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Note that 
+ you can also simply type in the cell to edit the information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Tip: 
+ If you're selected an email address, clicking the Edit button will open 
+ the <a href="Email_Helper_Dialog_(Contact_Form).htm">Email Helper dialog</a>, 
+ where you can tell Agent exactly how you want this email address formatted 
+ when you send a message to this address.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Remove</span>: 
+ Click this button to remove the entire row, deleting this property from 
+ the contact record.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Notes</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
+ any notes you want to make regarding this list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is a free-form text area and you can enter anything you like. </p>
 
 </body>
 
