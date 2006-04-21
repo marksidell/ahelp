@@ -5,6 +5,13 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Outbound Distribution List">
+    <param name="Name" value="How to Create an Outbound Distribution List">
+    <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
+    <param name="Name" value="New Outbound Distribuion List Dialog">
+    <param name="Local" value="agent\New_Outbound_Distribuion_List_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -53,8 +60,6 @@
     <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
     <param name="Name" value="Email Filters Window">
     <param name="Local" value="agent\Email_Filters_Window.htm">
-    <param name="Name" value="New Addresses dialog box">
-    <param name="Local" value="agent\DLG_ADDADDRESS.htm">
     <param name="Name" value="New Desk dialog box">
     <param name="Local" value="agent\DLG_NEWDESK.htm">
     <param name="Name" value="New Folder dialog (Folder Menu)">
@@ -63,6 +68,8 @@
     <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
     <param name="Name" value="Usenet Filters Window">
     <param name="Local" value="agent\Usenet_Filters_Window.htm">
+    <param name="Name" value="New Contact Dialog (Address Book)">
+    <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -90,8 +97,8 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="new addresses">
-      <param name="Name" value="New Addresses dialog box">
-      <param name="Local" value="agent\DLG_ADDADDRESS.htm">
+      <param name="Name" value="New Contact Dialog (Address Book)">
+      <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="people to the Address Book">
@@ -136,8 +143,6 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Addresses">
-    <param name="Name" value="New Addresses dialog box">
-    <param name="Local" value="agent\DLG_ADDADDRESS.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -147,8 +152,8 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="adding new">
-      <param name="Name" value="New Addresses dialog box">
-      <param name="Local" value="agent\DLG_ADDADDRESS.htm">
+      <param name="Name" value="New Contact Dialog (Address Book)">
+      <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="adding URLs to">
@@ -1570,13 +1575,6 @@
     <param name="Local" value="agent\Agent_Features.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Field Text">
-    <param name="Name" value="How to Create a Group Mailing List">
-    <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
-    <param name="Name" value="New Addresses dialog box">
-    <param name="Local" value="agent\DLG_ADDADDRESS.htm">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value="Fields">
     <param name="Name" value="Default Properties for All Folders, Custom Fields Panel">
     <param name="Local" value="agent\DLG_DEFGROUPPROP_MSGFIELDS.htm">
@@ -1913,7 +1911,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Group mailing lists">
-    <param name="Name" value="How to Create a Group Mailing List">
+    <param name="Name" value="How to Create an Outbound Distribution List">
     <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
   </object>
   <li><object type="text/sitemap">
@@ -2310,7 +2308,7 @@
     <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
     <param name="Name" value="Address Book window">
     <param name="Local" value="agent\Address_Book_window.htm">
-    <param name="Name" value="How to Create a Group Mailing List">
+    <param name="Name" value="How to Create an Outbound Distribution List">
     <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
     <param name="Name" value="How to Use the Address Book">
     <param name="Local" value="agent\How_to_Use_the_Address_Book.htm">

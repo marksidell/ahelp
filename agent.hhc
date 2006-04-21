@@ -15,7 +15,11 @@
     <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Getting Started - Upgrade Users">
+    <param name="Name" value="Getting Started with Agent 4 (Upgrade from Agent 3)">
+    <param name="Local" value="agent\Getting_Started_with_Agent_4.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Getting Started - Agent 2.0 and 1.x Users">
     <param name="Local" value="agent\Getting_Started_with_Agent_3_0_Current_User.htm">
   </object>
   <li><object type="text/sitemap">
@@ -27,11 +31,11 @@
       <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="Changes in Agent 3.2">
+      <param name="Name" value="Changes introduced with  Agent 3.x">
       <param name="Local" value="agent\Changes_In_Agent_3_0.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="Upgrading to Agent 3.2 From Previous Versions of Agent">
+      <param name="Name" value="Upgrading to Agent 4.0 From Agent 2.0 or Agent 1.x">
       <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
     </object>
     <li><object type="text/sitemap">
@@ -258,7 +262,7 @@
         <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="How to Create a Group Mailing List">
+        <param name="Name" value="How to Create an Outbound Distribution List">
         <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
       </object>
       <li><object type="text/sitemap">
