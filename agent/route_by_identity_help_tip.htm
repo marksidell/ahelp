@@ -57,25 +57,70 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Route by Identity Help Tip</h1>
+<h1>Route by Identity Confirmation</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- <a href="javascript:BSSCPopup('gls_help_tips.htm');"
-	id=a1>help tip</a><!--begin!kadov{{--><script type="text/javascript"
-													language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov--> 
- appears when you move a message to a folder and you have not trained Agent 
- to automatically route messages from this sender.</p>
+ dialog appears when you move a message to a folder and</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
+ have not trained Agent to automatically route messages from this sender, 
+ or</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
+ folder to which you're moving this message has not been enabled for <a 
+ href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+	id=a2>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->.</p></li>
+</ul>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Training 
- Agent to route messages is a simple one-step process. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Simply 
- drag the message from a sender to a folder that has been enabled for training 
- (using the Email Routing Properties panel on the Folder menu). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- will create a contact from this sender and will assign the new folder 
- to this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
+ Agent to route messages from a sender to a folder <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->is 
+ a simple process:</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Enable 
+ the folder for route by identity using the <a href="Email_Routing_Properties_Dialog_(Folder_Menu).htm">Email 
+ Routing Properties panel of the Properties dialog</a>.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Drag 
+ the message from the sender to the folder that has been enabled</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Would you like 
+ to route messages from the sender to your &lt;folder name&gt; folder?</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
+ <span style="font-weight: bold;">Yes</span> and Agent will create a contact 
+ from this sender in the <a href="javascript:BSSCPopup('ZJPZRG.htm');"
+							id=a3>address book</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ and will assign the folder to this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
  subsequent messages from this contact will be routed automatically to 
- the new folder.</p>
+ the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ the operation is complete you will see the RBI Training Results dialog, 
+ confirming training for both the sender and the folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
+ <span style="font-weight: bold;">No</span> or close the dialog and the 
+ message will be moved to the folder but no training will be done.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not ask for 
+ confirmation in the future</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent will not display this dialog again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, Agent will always train the message, as if you had answered 
+ <span style="font-weight: bold;">Yes</span> above.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 </body>
 
