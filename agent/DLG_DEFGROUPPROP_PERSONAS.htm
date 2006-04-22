@@ -1,33 +1,192 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Default Properties for All Folders Dialog, Personas Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Default Properties for All Folders Dialog, Posting Messages</H1>
- <P class="Panel-Name" >Personas Panel</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this dialog to define your default folder settings.</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel controls the default <A href="javascript:BSSCPopup('gls_Persona.htm');">personas</A> used for email messages, Usenet messages and email replies to Usenet messages.  You can override these settings for selected folders using the <A href="DLG_GROUPPROP_PERSONAS.htm">Personas panel on the Properties for Selected Folders dialog</A>.</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >For each message type you can define the default persona that will be used for that type.  Simply select the persona name from the drop-down list.  If you do not want to have a default persona defined for a message type, select &quot;[None]&quot; from the drop-down list.  A persona will only appear in the drop-down list if you have enabled the persona for this message type when defining the persona (using the <A href="DLG_CONFIG_PERSONAS.htm">Personas panel on the Options dialog (Tools menu)</A>).</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note</font></span>: These values are the same as those found on Default Settings area of the <A href="DLG_CONFIG_PERSONAS.htm">Personas panel on the Options dialog (Tools menu)</A>.  You can set the default values in either location.  </P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Email Personas</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Email Messages</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select the persona to be used when you compose a new email message.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Override Default Settings</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Check this box to override the default persona for email messages and enable the following checkbox:</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Replies should use the persona on the original message</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">Check this box to have Agent determine the persona to use for an email reply by examining the email addresses used in the original message.  (See <A href="How_does_Agent_determine_the_reply_persona_.htm">How does Agent determine the reply persona?</A>)</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">If this box is not checked your default persona for email messages will be used when composing the reply message.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:42.50pt;">If personas share an address, choose the default persona</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:52.75pt;">This option is only available if you have checked the <span style="font-weight:bold; ">Replies should use the persona on the original message</span> box.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:52.75pt;">If a single address is shared by more than one persona, then each time you reply to a message sent to this address the <A href="DLG_AMBIGUOUSREPLYPERSONA.htm">Choose Persona for Reply dialog</A> will appear.  This can be annoying.  If you check this box and the default persona is one of the personas that use this address, then the default persona will be used.  (It can actually a bit more complicated that this, but in most cases this will be true.  See <A href="How_does_Agent_determine_the_reply_persona_.htm">How does Agent determine the reply persona?</A>)</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Usenet Personas</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Usenet Messages</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select the persona to be used when you compose a new Usenet message.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Usenet Email Replies</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select the persona to be used when you compose an email reply to a Usenet messages.  When you post a Usenet message you may want to use a persona that guards your identity. However for an email reply to a posting you may want to use more personal information.  For this reason Agent allows you to define different personas for Usenet messages and email replies to Usenet messages.</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>See Also</font></span>: <A href="Using_Personas_in_Agent.htm">Using Personas in Agent</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Default Properties for All Folders Dialog, Personas Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=961>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Default Properties for All Folders Dialog, Posting Messages</h1>
+
+<p class=Panel-Name>Personas Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ this dialog to define your default folder settings.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ panel controls the default <a href="javascript:BSSCPopup('gls_Persona.htm');"
+								id=A1>personas</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ used for email messages, Usenet messages and email replies to Usenet messages. 
+ You can override these settings for selected folders using the <a href="DLG_GROUPPROP_PERSONAS.htm">Personas 
+ panel on the Properties for Selected Folders dialog</a>.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ each message type you can define the default persona that will be used 
+ for that type. Simply select the persona name from the drop-down list. 
+ If you do not want to have a default persona defined for a message type, 
+ select &quot;[None]&quot; from the drop-down list. A persona will only 
+ appear in the drop-down list if you have enabled the persona for this 
+ message type when defining the persona (using the <a href="DLG_CONFIG_PERSONAS.htm">Personas 
+ panel on the Options dialog (Tools menu)</a>).</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>Note</font></span>: These 
+ values are the same as those found on Default Settings area of the <a 
+ href="DLG_CONFIG_PERSONAS.htm">Personas panel on the Options dialog (Tools 
+ menu)</a>. You can set the default values in either location. </p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Personas</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Email Messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select the persona to be used when you 
+ compose a new email message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Override Default Settings</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 42.50pt;">Check this box to override the default 
+ persona for email messages and enable the following checkbox:</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Use memorized personas in address book 
+ to choose the persona</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;">When you send an email message to someone 
+ Agent will remember the persona that was used when sending that message. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ check this box then the next time you send a message to this person Agent 
+ will use this memorized persona. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you do not check this box then Agent will determine the persona type for 
+ email for the current folder, which may be the default persona or a persona 
+ set specifically for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ general you'll want to check this box, so that you always communicate 
+ with this person in the same way.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;"><span class=SeeAlsoCharacter>Note</span>: 
+ When Agent memorizes the persona it associates it with the email address 
+ used for that contact, not with the contact name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ way, if you communicate with this contact differently depending on the 
+ email address used, Agent will remember and use the appropriate persona.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Replies should use the persona on the 
+ original message</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 42.50pt;">Check this box to have Agent determine 
+ the persona to use for an email reply by examining the email addresses 
+ used in the original message. (See <a href="How_does_Agent_determine_the_reply_persona_.htm">How 
+ does Agent determine the reply persona?</a>)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 42.50pt;">If this box is not checked your default 
+ persona for email messages will be used when composing the reply message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 42.50pt;">If personas share an address, choose 
+ the default persona</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 52.75pt;">This option is only available if you 
+ have checked the <span style="font-weight: bold;">Replies should use the 
+ persona on the original message</span> box.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 52.75pt;">If a single address is shared by more 
+ than one persona, then each time you reply to a message sent to this address 
+ the <a href="DLG_AMBIGUOUSREPLYPERSONA.htm">Choose Persona for Reply dialog</a> 
+ will appear. This can be annoying. If you check this box and the default 
+ persona is one of the personas that use this address, then the default 
+ persona will be used. (It can actually a bit more complicated that this, 
+ but in most cases this will be true. See <a href="How_does_Agent_determine_the_reply_persona_.htm">How 
+ does Agent determine the reply persona?</a>)</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usenet Personas</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Usenet Messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select the persona to be used when you 
+ compose a new Usenet message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Usenet Email Replies</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select the persona to be used when you 
+ compose an email reply to a Usenet messages. When you post a Usenet message 
+ you may want to use a persona that guards your identity. However for an 
+ email reply to a posting you may want to use more personal information. 
+ For this reason Agent allows you to define different personas for Usenet 
+ messages and email replies to Usenet messages.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>See Also</font></span>: 
+ <a href="Using_Personas_in_Agent.htm">Using Personas in Agent</a></p>
+
+</body>
+
+</html>
