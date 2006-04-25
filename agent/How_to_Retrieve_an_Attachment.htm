@@ -1,29 +1,254 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>How to Retrieve an Attachment</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>How to Retrieve an Attachment</H1>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><A href="javascript:BSSCPopup('B238P0Y.htm');">Attachments</A><font  color='#010100'> to messages can contain a wide variety of media data, typically image and sound files.  Large media-files may need to be broken into several message attachments.  When you retrieve messages with attachments, Agent makes quick work of processing the attachments so that you can launch or save them effortlessly.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>To retrieve an attachment:</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>1.&nbsp;Select any message in the attachment.  Note: If you checked &quot;Join multipart messages automatically&quot; on the </font><A href="DLG_GROUPPROP_RECEIVEFILE.htm">File Handling panel of the Properties for Selected Folders dialog</A><font  color='#010100'> (or Default Properties dialog), then you select the joined message.  If you did not configure the </font><font  color='#010100'>folder</font><font  color='#010100'> for automatic joining, then you must manually decode the attachment.  (See the procedure for manually decoding an attachment below.)</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>2.&nbsp;Retrieve and/or view the attachment by selecting Launch Attachment from the </font><font  color='#010100'>Attachments flyout on the </font><font  color='#010100'>File menu.  Alternatively, double-clicking the attachment will launch it if you have checked the option &quot;Double-clicking launches attachments&quot; on the </font><A href="DLG_DEFGROUPPROP_RECEIVEFILE.htm">Receive Files of the Default Properties for All Folders dialog</A><font  color='#010100'>.  If you select Save All Attachments from the File menu</font><font  color='#010100'> (Attachments flyout)</font><font  color='#010100'>, Agent will save all attachments in the directory entered in the </font><A href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment Folders panel of the Properties for Selected Folders dialog.</A></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>If you </font><font  color='#010100'>are online,</font><font  color='#010100'> Agent will immediately begin downloading and decoding the attachment.  Also, if you selected the Launch option, once the file has been saved, Agent will run the Windows application associated with the attachment's file type (see below).</font><span style="font-size:12pt; "><font  color='#010100'> </font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>If you are offline</font><font  color='#010100'>,</font><font  color='#010100'> Agent will mark all parts of the attachment for retrieval.  The next time you select Get Marked Message Bodies from the </font><font  color='#010100'>Action menu</font><font  color='#010100'>, Agent will download and decode the selected attachments (but not automatically launch them).</font><span style="font-size:12pt; "><font  color='#010100'> </font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Occasionally, you may find multi-part attachments whose subject lines do not match standard convention (e.g., they don't include the typical [1/2], [2/2] notation).  To decode such files, you must tell Agent about all of the attachments components.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>To manually decode an attachment:</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>1.&nbsp;Select all the messages that contain the attachment by clicking on one message and then, with the Control key pressed, clicking on the remaining messages.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>2.&nbsp;Select Join Sections from the Message menu.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>3.&nbsp;Make sure the messages are in order.  If they are not, use the Up and Down buttons in the </font><A href="DLG_VIEWATTACHMENT.htm">Join Sections dialog</A><font  color='#010100'> to order them.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>4.&nbsp;Launch or save the attachment by pressing the corresponding button.  If you are offline and have not yet retrieved the attachment's messages, Agent will immediately go online to download and decode the attachment.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>This causes Agent to launch the application associated with the attachment's </font><A href="javascript:BSSCPopup('DF9EXZ.htm');">MIME</A><font  color='#010100'> or file type.  The file type is determined by the attachment's filename extension.  For example, &quot;foo.gif&quot; is a GIF file.  For more information, see </font><A href="How_to_Configure_a_GIF_or_JPG_Viewer_to_Work_with_Agent.htm">How to Configure a GIF or JPG Viewer to Work with Agent.</A></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>After you have viewed an attachment, you may decide that you want to remove it from your hard drive.  Although you can obviously do this in another program such as File Manager, Agent makes it easy for you to remove attached files.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>To delete an attachment:</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>1.&nbsp;Select any message in the attachment.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>2.&nbsp;Choose Delete Saved Attachments from</font><font  color='#010100'> Attachments flyout on</font><font  color='#010100'> the File menu.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='red'>Important Note:</font></span><font  color='#010100'>  When you delete the attachment, Agent still retains the body of the message.  For example, you might see the Usenet message with attachments </font><IMG src="..\image\bodya.gif" border=0 height=14 width=14 alt="image\bodya.gif"><font  color='#010100'> icon next to the header, even though you have deleted the attachment.  For this reason, you might want to launch attachments from the message (using </font><A href="MER0QF.htm">Launch Attachment</A><font  color='#010100'>) and decide whether or not you want to keep it </font><span style="font-style:italic; "><font  color='#010100'>before</font></span><font  color='#010100'> saving it to file.</font></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How to Retrieve an Attachment</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=846>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>How to Retrieve an Attachment</h1>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><a href="javascript:BSSCPopup('B238P0Y.htm');"
+														id=A1>Attachments</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> to messages can contain a wide variety of media data, 
+ typically image and sound files. Large media-files may need to be broken 
+ into several message attachments. When you retrieve messages with attachments, 
+ Agent makes quick work of processing the attachments so that you can launch 
+ or save them effortlessly.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>To retrieve an attachment:</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>1.&nbsp;Select 
+ any message in the attachment. Note: If you checked &quot;Join multipart 
+ messages automatically&quot; on the </font><a href="DLG_GROUPPROP_RECEIVEFILE.htm">File 
+ Handling panel of the Properties for Selected Folders dialog</a><font 
+ style="color: #010100;"
+	color=#010100> (or Default Properties dialog), then you select the 
+ joined message. If you did not configure the </font><font style="color: #010100;"
+															color=#010100>folder</font><font 
+ style="color: #010100;"
+	color=#010100> for automatic joining, then you must manually decode 
+ the attachment. (See the procedure for manually decoding an attachment 
+ below.)</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>2.&nbsp;Retrieve 
+ and/or view the attachment by selecting Launch Attachment from the Attachments 
+ flyout on the File menu. Alternatively, double-clicking the attachment 
+ will launch it if you have checked the option &quot;Double-clicking launches 
+ attachments&quot; on the </font><a href="DLG_DEFGROUPPROP_RECEIVEFILE.htm">File 
+ Handling panel of the Default Properties for All Folders dialog</a><font 
+ style="color: #010100;"
+	color=#010100>. If you select Save All Attachments from the File menu 
+ (Attachments flyout), Agent will save all attachments in the directory 
+ entered in the </font><a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+ Folders panel of the Properties for Selected Folders dialog.</a></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>If you </font><font 
+ style="color: #010100;"
+	color=#010100>are online,</font><font style="color: #010100;"
+											color=#010100> Agent will immediately 
+ begin downloading and decoding the attachment. Also, if you selected the 
+ Launch option, once the file has been saved, Agent will run the Windows 
+ application associated with the attachment's file type (see below).</font><span 
+ style="font-size: 12pt;"><font style="color: #010100;"
+								color=#010100> </font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>If you are offline</font><font 
+ style="color: #010100;"
+	color=#010100>,</font><font style="color: #010100;"
+								color=#010100> Agent will mark all parts 
+ of the attachment for retrieval. The next time you select Get Marked Message 
+ Bodies from the </font><font style="color: #010100;"
+								color=#010100>Action menu</font><font style="color: #010100;"
+	color=#010100>, Agent will download and decode the selected attachments 
+ (but not automatically launch them).</font><span style="font-size: 12pt;"><font 
+ style="color: #010100;"
+	color=#010100> </font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Occasionally, 
+ you may find multi-part attachments whose subject lines do not match standard 
+ convention (e.g., they don't include the typical [1/2], [2/2] notation). 
+ To decode such files, you must tell Agent about all of the attachments 
+ components.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>To manually decode an attachment:</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>1.&nbsp;Select 
+ all the messages that contain the attachment by clicking on one message 
+ and then, with the Control key pressed, clicking on the remaining messages.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>2.&nbsp;Select 
+ Join Sections from the Message menu.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>3.&nbsp;Make 
+ sure the messages are in order. If they are not, use the Up and Down buttons 
+ in the </font><a href="DLG_VIEWATTACHMENT.htm">Join Sections dialog</a><font 
+ style="color: #010100;"
+	color=#010100> to order them.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>4.&nbsp;Launch 
+ or save the attachment by pressing the corresponding button. If you are 
+ offline and have not yet retrieved the attachment's messages, Agent will 
+ immediately go online to download and decode the attachment.</font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>This 
+ causes Agent to launch the application associated with the attachment's 
+ </font><a href="javascript:BSSCPopup('DF9EXZ.htm');"
+			id=A2>MIME</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> or file type. The file type is determined by the attachment's 
+ filename extension. For example, &quot;foo.gif&quot; is a GIF file. For 
+ more information, see </font><a href="How_to_Configure_a_GIF_or_JPG_Viewer_to_Work_with_Agent.htm">How 
+ to Configure a GIF or JPG Viewer to Work with Agent.</a></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>After 
+ you have viewed an attachment, you may decide that you want to remove 
+ it from your hard drive. Although you can obviously do this in another 
+ program such as File Manager, Agent makes it easy for you to remove attached 
+ files.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>To delete an attachment:</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>1.&nbsp;Select 
+ any message in the attachment.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="color: #010100;"
+											color=#010100>2.&nbsp;Choose 
+ Delete Saved Attachments from</font><font style="color: #010100;"
+											color=#010100> Attachments 
+ flyout on</font><font style="color: #010100;"
+						color=#010100> the File menu.</font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
+ style="color: #ff0000;"
+	color=#FF0000>Important Note:</font></span><font style="color: #010100;"
+													color=#010100> When 
+ you delete the attachment, Agent still retains the body of the message. 
+ For example, you might see the Usenet message with attachments </font><img 
+ src="..\image\bodya.gif"
+	alt="image\bodya.gif"
+	style="width: 14px;
+			height: 14px;
+			border-style: none;"
+	width=14
+	height=14
+	border=0><font style="color: #010100;"
+					color=#010100> icon next to the header, even though 
+ you have deleted the attachment. For this reason, you might want to launch 
+ attachments from the message (using </font><a href="MER0QF.htm">Launch 
+ Attachment</a><font style="color: #010100;"
+					color=#010100>) and decide whether or not you want 
+ to keep it </font><span style="font-style: italic;"><font style="color: #010100;"
+															color=#010100>before</font></span><font 
+ style="color: #010100;"
+	color=#010100> saving it to file.</font></p>
+
+</body>
+
+</html>
