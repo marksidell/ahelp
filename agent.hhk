@@ -5,11 +5,11 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Outbound Distribution List">
-    <param name="Name" value="How to Create an Outbound Distribution List">
-    <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
-    <param name="Name" value="New Outbound Distribuion List Dialog">
-    <param name="Local" value="agent\New_Outbound_Distribuion_List_Dialog.htm">
+    <param name="Name" value="Bayesian Filtering">
+    <param name="Name" value="Glossary, Bayesian Filtering">
+    <param name="Local" value="agent\Glossary,_Bayesian_Filtering.htm">
+    <param name="Name" value="Move to Junk Help Tip">
+    <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -1074,7 +1074,7 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="Active Desk">
+      <param name="Name" value="Active / Current Desk">
       <param name="Name" value="Active Desk">
       <param name="Local" value="agent\gls_Active_Desk.htm">
     </object>
@@ -1097,6 +1097,13 @@
       <param name="Name" value="Renaming">
       <param name="Name" value="Rename Desk Dialog">
       <param name="Local" value="agent\DLG_RENAMEDESK.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Selecting">
+      <param name="Name" value="How To Select Folders Tip">
+      <param name="Local" value="agent\DLG_FOLDERSELECTIONTIP.htm">
+      <param name="Name" value="Select Desks Dialog">
+      <param name="Local" value="agent\DLG_SELECTDESKS.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Working with Desks">
@@ -2124,6 +2131,17 @@
     <param name="Local" value="agent\DLG_VIEWATTACHMENT.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Attachments Folders Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Junk">
+    <param name="Name" value="Junk">
+    <param name="Local" value="agent\gls_Junk.htm">
+    <param name="Name" value="Junk Folder">
+    <param name="Local" value="agent\gls_Junk_Folder.htm">
+    <param name="Name" value="Move to Junk Command">
+    <param name="Local" value="agent\Move_to_Junk_Command.htm">
+    <param name="Name" value="Move to Junk Help Tip">
+    <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Keeping messages">
@@ -3214,6 +3232,13 @@
     <param name="Local" value="agent\Working_With_Desks.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Outbound Distribution List">
+    <param name="Name" value="How to Create an Outbound Distribution List">
+    <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
+    <param name="Name" value="New Outbound Distribuion List Dialog">
+    <param name="Local" value="agent\New_Outbound_Distribuion_List_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Outbox Folder">
     <param name="Name" value="Filing Messages in Folders">
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
@@ -3924,6 +3949,8 @@
     <param name="Local" value="agent\Commands_that_Affect_Multiple_Folders_and_Desks.htm">
     <param name="Name" value="Multiple Selection of Folders and Message Headers">
     <param name="Local" value="agent\Multiple_Selection_of_Folders_and_Message_Headers.htm">
+    <param name="Name" value="How To Select Folders Tip">
+    <param name="Local" value="agent\DLG_FOLDERSELECTIONTIP.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Selecting views">
