@@ -390,8 +390,6 @@ Rename Address Command|agent\Rename_Address_Command.htm
 Delete Address Command|agent\Delete_Address_Command.htm
 Save / Reset Commands|agent\Save_Reset_Commands.htm
 New Message To / Cc / Bcc Commands|agent\New_Message_To_Cc_Bcc_Commands.htm
-Confirm Edits Command|agent\Confirm_Edits_Command.htm
-Confirm Deletes Command|agent\Confirm_Deletes_Command.htm
 Menu Filter Windows|agent\Menu_Filter_Windows.htm
 View Menu Filter Window|agent\View_Menu_Filter_Window.htm
 Select View Command, Filter Window|agent\Select_View_Command_Filter_Window.htm
