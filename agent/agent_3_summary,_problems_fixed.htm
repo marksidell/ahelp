@@ -1,0 +1,246 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 3 Summary, Problems Fixed</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1516>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>Agent 3 Summary, Problems Fixed</h1>
+
+<p class=Panel-Name>Summary for Users Upgrading from Agent 2.0 or Agent 
+ 1.x</p>
+
+<p class=Panel-Name>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-style: italic;">The following GPF (program crash) items 
+ have been fixed:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Joining 
+ messages (with the dialog open) and, at the same time, getting headers 
+ in the same folder. </p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Sorting 
+ by author if there was a problem in the header fields of one or more messages.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ there was no result in the Find Global result list. (Did not occur consistently.)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Closing 
+ a Save File dialog. (Did not occur consistently.)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Opening 
+ an outbound message for editing if the message was blank or corrupt.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Viewing 
+ an address book entry that was corrupt.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ a font-size parameter in agent.ini specified a point size of zero.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if you attempted to read an address book entry which had no 
+ data.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you pressed the X key while the Message pane had the focus and there was 
+ no message to display, Agent would lock up, using all available system 
+ memory.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-style: italic;">General Functionality</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you applied email filters to existing messages, and the messages had the 
+ Keep, Watch or Ignore flags set, and the filter moved the messages to 
+ a different folder, Agent would clear the flags. Now, Agent retains the 
+ current settings for the messages, unless the filter explicitly specifies 
+ a different setting.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>On 
+ the <a href="DLG_CONFIGUPDATECHECKS.htm">Manage Automatic Update Alerts 
+ dialog</a>, the Configure Proxy Web Server button now remains enabled 
+ even when you turn off auto-alerts.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>We 
+ changed the Agent properties description in Windows to say &quot;Forte 
+ Agent.&quot; Previously it said &quot;Agent&quot; and this caused some 
+ confusion when other Windows programs reported errors.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ getting new headers, if you stop the operation in process Agent will not 
+ purge the folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
+ the message index (highlight a message and enter Ctrl+I), the &quot;To:&quot; 
+ and &quot;Author:&quot; labels were swapped. In other words, for a received 
+ message, the label said &quot;To:&quot; rather than &quot;Author:&quot;, 
+ and just the opposite for a sent message. Also, the &quot;Author:&quot; 
+ label said &quot;Aut&quot;.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
+ Agent 2.0 if you didn’t have Agent set to auto-disconnect or send keep-alive 
+ messages, the news server would time out but Agent wouldn’t know about 
+ this. The next time you attempted an online operation Agent would report 
+ an error. Agent 3.0 detects the disconnection and reconnects before attempting 
+ the online operation.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ default colors for Body Pane Quoted Text and Message Editor Quoted Text 
+ were set to custom colors rather than default color for Quoted Text. As 
+ a result if you changed the Quoted Text default the other colors were 
+ not changed.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ was not recognizing the character set &quot;iso646-us&quot;. It’s really 
+ an alias for the us-ascii charset, so we added the alias.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ a folder name was enclosed in brackets and had a hyphen in the name (e.g. 
+ [This-Folder]), you could not move or copy a message to that folder using 
+ the All Folders dialog.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ you changed various settings, such as your signatures or the default values 
+ for message header fields, the changes were not reflected in any open 
+ composition window. To see the changes you had to save the message, then 
+ close and re-open the window.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Check 
+ Addresses did not work for Usenet messages if you enabled MAPI for email.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ was not getting new headers from hive.net.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>&quot;Disable 
+ filter for this folder&quot; (Properties | Usenet Filters panel) did not 
+ work if you selected more than one folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Saving 
+ an attachment automatically would not overwrite the existing file if the 
+ filename already existed.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-style: italic;">Email</span></p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ retrieving email, if an error occurs while retrieving several messages, 
+ then on the next retrieval, Agent would get all messages again, including 
+ ones that had been successfully retrieved. Now Agent will get only those 
+ messages not yet retrieved.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would not send a Usenet message as an email if the To field was not filled 
+ in. Now the message will be sent if the To field is blank but the Cc or 
+ Bcc fields are filled in.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ was not always clearing the &quot;new email&quot; indicator when you would 
+ expect it to. For example, if you received a single email message that 
+ happened to get the focus in the Message pane and was thereby marked read 
+ automatically, there would be no subsequent mark read operation that would 
+ clear the alert. Prior to Agent 3.3 Agent would clear the email alert 
+ indicator on the following events:</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Marking 
+ an individual unread inbound email message read</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Marking 
+ any set of multiple messages read</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Deleting 
+ any inbound email message (read or unread)</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Copying 
+ or moving any inbound email message (read or unread)</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 45.00pt;">Now, Agent also clears the alert indicator 
+ on the following events:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Closing 
+ the new email alert dialog box</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60.00pt;">Performing 
+ any action that changes the message displayed in the Message pane and 
+ either the previously displayed message or the new message is an inbound 
+ email message</p></li>
+</ul>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ was failing to log in to some SMTP servers, mishandling a greeting line 
+ sent by the server, thinking it did not have to authenticate even though 
+ the server setting required it. This could cause the server to reject 
+ email sent from Agent. Also, Agent was not handling &quot;Use POP username 
+ and password&quot; correctly.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would not connect to SMTP servers which sent multi-line 220 greetings.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
+
+</body>
+
+</html>

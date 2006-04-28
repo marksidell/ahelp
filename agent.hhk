@@ -3672,7 +3672,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Release Notes">
-    <param name="Name" value="Agent 3.x Release Notes">
+    <param name="Name" value="Release Notes for Agent 3.x (Archive)">
     <param name="Local" value="agent\CM_HELPRELEASENOTES.htm">
     <param name="Name" value="Release Notes for Agent 1.x (Archive)">
     <param name="Local" value="agent\Release_Notes_for_Agent_1.htm">
@@ -4443,7 +4443,7 @@
     <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
     <param name="Name" value="Upgrading to Agent 3 From Previous Versions of Agent">
-    <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
+    <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="URLs">

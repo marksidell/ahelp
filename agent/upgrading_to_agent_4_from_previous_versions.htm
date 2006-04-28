@@ -1,0 +1,316 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Upgrading to Agent 4 From Previous Versions of Agent</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1363>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Upgrading to Agent 4 From Previous Versions of Agent</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">If you’re using Agent 3.3</span>: Your Agent 
+ address book will be converted to 4 format. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Your 
+ old address book will be untouched, but cannot be used in Agent 4.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">If you’re using Agent 3.0 or Agent 3.1</span>: 
+ Your user identity data will be upgraded to take advantage of the new 
+ <a href="javascript:BSSCPopup('gls_Persona.htm');"
+	id=A1>personas</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ feature. See the <a href="Agent_3_2_Release_Notes.htm">Agent 3.2 Release 
+ Notes</a> for details. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also 
+ your address will be converted to 4.0 format, as described above.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">If you’re using Agent 2.0 or Agent 1.x</span>:, 
+ When you install and run Agent 3.3 your existing Agent data will be upgraded 
+ as described below, after which your user identity data will be upgraded 
+ to take advantage of the new personas feature (see the <a href="Agent_3_2_Release_Notes.htm">Agent 
+ 3.2 Release Notes</a>.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Finally 
+ your Agent address book will be upgraded, as described above.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-weight: bold;">&nbsp;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-weight: bold;">Agent Data Upgrade Details for Agent 2.0 
+ and Agent 1.x Users</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Desks and Folders</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+		id=A2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--> 
+ you’ll see that these <a href="javascript:BSSCPopup('gls_desk.htm');"
+							id=A3>desks</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--> 
+ are created:</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">All 
+ </span><span style="font-weight: bold;">Folders</span>, containing all 
+ folders from your previous installation, all newsgroups contained in the 
+ Subscribed Groups and Sampled Groups desks (see below), and the special 
+ Outbox-related folders described in the next section.</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">Subscribed 
+ </span><span style="font-weight: bold;">Group</span><span style="font-weight: bold;">s</span>, 
+ where you’ll find all your subscribed groups and all your email message 
+ folders from the earlier version. <span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Note</font></span>: The command Get New Headers in Subscribed 
+ Groups has been replaced by the new Action menu command Get New Headers 
+ in Desks. See <a href="Changes_in_Agent_3_0_Online_Operations.htm">Changes 
+ in Agent Online Operations</a> for more details.</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">Sampled 
+ </span><span style="font-weight: bold;">Group</span><span style="font-weight: bold;">s</span>, 
+ where you will find all other groups in which you had messages or for 
+ which you had defined special properties. In earlier versions of Agent 
+ you would have found these groups in the All Groups view of the Groups 
+ pane, mixed in with all other groups available from your news server. 
+ If you have no such newsgroups, this desk will not be created.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ <a href="javascript:BSSCPopup('gls_All_Folders_Desk.htm');"
+	id=A4>All Folders desk</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov--> 
+ will be placed below the other two desks. All desks except the All Folders 
+ desk are initially expanded. Agent attempts to position on the message 
+ that was highlighted when the previous version was last closed. If the 
+ message appears in a folder contained in the Subscribed Groups desk, Agent 
+ highlights the folder in that desk. Otherwise, Agent expands the All Folders 
+ desk and highlights the folder there.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Special Folders</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 4 has done away with the Outbox, and creates special folders for posting 
+ Usenet messages and sending and receiving email messages. These folders 
+ will be created:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Inbox</span><span 
+ style="font-weight: bold;"> </span><img src="..\image\mail.gif"
+										alt="image\mail.gif"
+										style="width: 14px;
+												height: 14px;
+												border-style: none;"
+										width=14
+										height=14
+										border=0>, for receiving email 
+ messages.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Drafts</span><span 
+ style="font-weight: bold;"> </span><img src="..\image\draft.gif"
+										alt="image\draft.gif"
+										style="width: 14px;
+												height: 14px;
+												border-style: none;"
+										width=14
+										height=14
+										border=0>, for outbound messages 
+ that you’re not ready to send yet.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Outbox</span><span 
+ style="font-weight: bold;"> </span><img src="..\image\pend.gif"
+										alt="image\pend.gif"
+										style="width: 14px;
+												height: 14px;
+												border-style: none;"
+										width=14
+										height=14
+										border=0> (now a folder, not a 
+ window), for queuing messages you are ready to send (when you choose Send 
+ Later from the composition window).</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Sent 
+ </span><img src="..\image\sent.gif"
+			alt="image\sent.gif"
+			style="width: 14px;
+					height: 14px;
+					border-style: none;"
+			width=14
+			height=14
+			border=0>, the default folder for messages that have been sent. 
+ You still have, of course, the option to store sent messages in any folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Junk</span>, 
+ where junk (spam) email messages will be routed.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;">At installation, these folders are added 
+ to the <a href="javascript:BSSCPopup('gls_All_Folders_Desk.htm');"
+			id=A5>All Folders desk</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A5');
+//--></script><!--}}end!kadov-->. 
+ When upgrading to Agent 4 from a previous version of Agent, the special 
+ folders listed above will be created for you if they do not already exist 
+ in your version of Agent. However if the designated folders already exist, 
+ Agent 4 will assign them the corresponding special functionality. (For 
+ example, if you use Agent 2.0 to receive email, you have a folder that 
+ functions as your Inbox. Agent will recognize this and make that folder 
+ your Inbox in Agent 4.) The Outbox folder will be created and any messages 
+ that you might have had in the Outbox in earlier versions of Agent will 
+ be moved to the Outbox folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;">If for some reason Agent needs to create 
+ one of these special folders with a name (e.g. &quot;Sent&quot;) that 
+ is the same as an existing folder, and Agent doesn’t think the existing 
+ folder <span style="font-style: italic;">is</span> the special folder, 
+ then Agent appends a number to the new folder name (e.g. &quot;Sent (1)&quot;).</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Also, 
+ in Agent 4 the trash folder (<img src="..\image\trash.gif"
+									alt="image\trash.gif"
+									style="width: 14px;
+											height: 14px;
+											border-style: none;"
+									width=14
+									height=14
+									border=0>) is a permanent folder. If 
+ you used the trash folder in Agent 2.0, it will be present in Agent 4 
+ with the same contents (messages you had deleted in Agent 2.0 but had 
+ not yet been removed from your trash folder). If you did not use the trash 
+ folder in Agent 2.0, it will be created for you in Agent 4.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Servers and Newsgroups</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ will create a <a href="DLG_SERVEROPT_NEWSSERVER.htm">news server panel</a> 
+ entry for the NNTP server defined in your previous instance of Agent. 
+ All newsgroups (which you previously viewed in the All Groups view) are 
+ displayed in the <a href="DLG_GROUPDIR.htm">Newsgroup Directory</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Your 
+ email (inbound email) and SMTP (outbound email) server data will appear 
+ in their respective panels in the <a href="DLG_CONFIG_SERVERS.htm">Servers 
+ and Accounts dialog</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Personas</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 4 includes <a href="javascript:BSSCPopup('gls_Persona.htm');"
+				id=A6>personas</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A6');
+//--></script><!--}}end!kadov-->. 
+ As part of the upgrade process Agent will create one or more personas 
+ based on your existing folder properties. After you have upgraded view 
+ the <a href="DLG_CONFIG_PERSONAS.htm">Options Dialog, Posting Properties 
+ Personas panel</a> to see the personas Agent has created for you. For 
+ more details on this upgrade procedure see <a href="DLG_PERSONASUPGRADEWIZARD.htm">Agent 
+ Personas Upgrade Wizard</a>. To learn more about personas, see <a href="Using_Personas_in_Agent.htm">Using 
+ Personas in Agent</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Views 
+ and Folder Types</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ Agent 2.0 there were two <a href="javascript:BSSCPopup('gls_Folder_Types.htm');"
+							id=A7>folder types</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A7');
+//--></script><!--}}end!kadov-->: 
+ newsgroups and all other folders. Each type had its own <a href="javascript:BSSCPopup('gls_Message_Views.htm');"
+															id=A8>message 
+ view</a><!--begin!kadov{{--><script type="text/javascript"
+									language=JavaScript1.2><!--
+kadovFilePopupInit('A8');
+//--></script><!--}}end!kadov--> 
+ settings. In Agent 4 there are several folder types, including each of 
+ the special folders mentioned above. Each can have its own message view 
+ settings. When you upgrade Agent uses the current Agent 2.0 settings to 
+ initialize the Agent 4 per-type settings, as follows:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <span style="font-style: italic;">newsgroups</span> folder type is initialized 
+ with the view for 2.0 newsgroups.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <span style="font-style: italic;">general-purpose</span> and <span style="font-style: italic;">email</span> 
+ folder types are initialized with the view for <span style="font-style: italic;">all 
+ other folders.</span></p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ special folder types (<span style="font-style: italic;">Trash, Junk, Drafts, 
+ Sent</span>, and <span style="font-style: italic;">Outbox</span>) are 
+ initialized to the &quot;All Messages&quot; view.</p></li>
+</ul>
+
+</body>
+
+</html>

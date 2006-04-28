@@ -225,7 +225,7 @@ Options Dialog, Display|agent\DLG_CONFIG_DISPLAY.htm
 Options Dialog, URL and MIME Settings|agent\DLG_CONFIG_URLMIME.htm
 Options Dialog|agent\General_Preferences_Dialog.htm
 Downloading Dictionaries|agent\DLG_SPELLDICTQUERY.htm
-Upgrading to Agent 3|agent\DLG_TRIALINTROUPGRADE.htm
+Upgrading to Agent 4 | agent\DLG_TRIALINTROUPGRADE.htm
 Using Agent's Multi-Panel Dialogs|agent\Using_Multi_Panel_Dialogs.htm
 Header Font dialog|agent\DLG_FONT_HEADERS.htm
 Status Bar Font dialog|agent\DLG_FONT_STATUSBAR.htm
@@ -311,7 +311,7 @@ Inbox Folder|agent\Inbox_Folder.htm
 Outbox Folder|agent\Outbox_Folder.htm
 Posting Properties Not Found Dialog|agent\DLG_MSGPROPSNOTFOUND.htm
 How Agent Sends and Saves Messages|agent\How_Agent_Sends_and_Saves_Messages.htm
-Upgrading to Agent 3 From Previous Versions of Agent|agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm
+Upgrading to Agent 3 From Previous Versions of Agent| agent\Upgrading_To_Agent_4_From_Previous_Versions.htm
 Options Dialog, Folders Pane Panel|agent\DLG_CONFIG_CABWIN.htm
 Add Group to Desk dialog|agent\DLG_ADDGROUPSINGLE.htm
 Add Groups to Desk dialog|agent\DLG_ADDGROUPMULTI.htm

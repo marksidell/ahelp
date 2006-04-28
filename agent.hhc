@@ -36,7 +36,7 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Upgrading to Agent 4.0 From Agent 2.0 or Agent 1.x">
-      <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
+      <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Upgrading Multiple Instances of Agent">
@@ -53,7 +53,7 @@
     <ul>
       <li><object type="text/sitemap">
         <param name="Name" value="Upgrading to Agent 3.2 From Previous Versions of Agent">
-        <param name="Local" value="agent\Upgrading_To_Agent_3_0_From_Previous_Versions.htm">
+        <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
       </object>
       <li><object type="text/sitemap">
         <param name="Name" value="Upgrading Multiple Instances of Agent">
