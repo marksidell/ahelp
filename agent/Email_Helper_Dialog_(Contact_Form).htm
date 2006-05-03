@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Email Helper Dialog (Contact Form)</title>
+<title>Edit Email Property Dialog (Contact Form)</title>
 
 <!--(Meta)==========================================================-->
 
@@ -19,7 +19,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=617>
 <meta name=layout-width content=774>
 
 
@@ -36,25 +36,76 @@
 
 <body>
 
-<h1>Email Helper Dialog (Contact Form)</h1>
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Edit Email Property Dialog (Contact Form)</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this dialog to assist you in correctly formatting the email address for 
- a contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->An 
- email address has a name portion (e.g. John Doe) and an address portion 
- (e.g. jdoe@anywhere.org). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ this dialog to assist you in setting routing, display and persona properties 
+ for a contact's email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>An 
+ email address has a <a href="javascript:BSSCPopup('Glossary%2c_Full_Name.htm');"
+						id=a1>name portion</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ (e.g. John Doe) and an address portion (e.g. jdoe@anywhere.org). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  any email message only the address portion is required, but it is often 
  helpful to display the name also.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Address Portion</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Address</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Type 
- in the address portion of the email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you are editing an existing record, then you may edit the existing address 
- that is shown.</p>
+ in the <a href="javascript:BSSCPopup('Glossary%2c_Full_Name.htm');"
+			id=a2>address portion</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ of the email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you are editing an existing record, the current address will be displayed.</p>
+
+<p class=Dialog-Option-Head-Indent>Enable junk detection for this address</p>
+
+<p class=Dialog-Option-Text-Indent>Check this box to allow Agent to scan 
+ any email from this address and determine if the email is junk (spam). 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For addresses 
+ that you trust, leave this box unchecked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you're not sure, check the box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent's 
+ <a href="javascript:BSSCPopup('Glossary%2c_Bayesian_Filtering.htm');"
+	id=a3>Bayesian filtering</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ will determine if the message should be moved to the <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
+														id=a4>Junk folder.</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 8px;">Name Portion</p>
+	style="margin-left: 8px;">Name Formatting</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;">For the name portion of the email address 
@@ -74,12 +125,27 @@
 
 <p class=Dialog-Option-Text-Indent>Do not use anything for the name portion.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Actual format 
- of this email address</p>
+<p class=Dialog-Option-Head-Indent>Format</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
- assist you in construction the email address, this dialog displays what 
- the email address will look like with the options you have chosen.</p>
+<p class=Dialog-Option-Text-Indent>To assist you in construction the email 
+ address, this dialog displays what the email address will look like with 
+ the options you have chosen.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you upgrade your address book from previous versions Agent will set the 
+ correct option above for each of your contacts. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="How_Agent_Upgrades_Email_Addresses.htm">How Agent Upgrades Email 
+ Addresses</a> for details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Persona</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the <a href="javascript:BSSCPopup('gls_Persona.htm');"
+		id=a5>persona</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ that will be used whenever you send an email to this address.</p>
 
 </body>
 
