@@ -62,14 +62,15 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
  you are composing an email Agent attempts to determine the persona and 
  filing folder to use. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
- brief description of Agent's &quot;thinking&quot; iis given by the <a 
- href="javascript:BSSCPopup('gls_Advisor.htm');"
+ brief description of Agent's &quot;thinking&quot; is given by the <a href="javascript:BSSCPopup('gls_Advisor.htm');"
 	id=a1>advisor</a><!--begin!kadov{{--><script type="text/javascript"
 												language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
  at the top of the composition window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- Advisor dialog provides much more detailed information.</p>
+ Explain dialog (click the <span style="font-weight: bold;">Explain</span><span> 
+ button at the top of the composition window) </span>provides much more 
+ detailed information.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Properties 
  (determined by your address book)</p>
@@ -77,7 +78,38 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  dialog tells you what persona and filing folder Agent will use when you 
  send the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- Agent cannot determine </p>
+ Agent cannot determine the persona or filing folder it will tell you why. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
+ if you sent a message to two contacts, and you are configured to use a 
+ different persona or different filing folder for each, then Agent will 
+ report that there is no common persona or no common filing folder.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Contact Properties</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ dialog will list the persona and filing folder in effect for each person 
+ to whom you are sending the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can assist you in understanding why and where there might be a conflict.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Unresolved Contacts</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ dialog reports any contact for whom information is ambiguous or incomplete. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
+ you might have a contact with multiple email addresses and you have specified 
+ the name, not the email address, of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, Agent would report that the contact &quot;Matches multiple 
+ address book entries.&quot; <!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will also report of the contact is not in your address book.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: Entries in the Advisor Explain dialog 
+ are color coded to match the color scheme used in the <a href="javascript:BSSCPopup('gls_Advisor.htm');"
+															id=a2>advisor</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->.</p>
 
 </body>
 

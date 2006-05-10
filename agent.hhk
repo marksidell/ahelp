@@ -3817,6 +3817,15 @@
     <param name="Local" value="agent\New_Watch_Filter_Command_Tools_Menu_.htm">
     <param name="Name" value="Options Dialog, Default Email Folder Panel">
     <param name="Local" value="agent\DLG_CONFIG_MAILFOLDER.htm">
+    <param name="Name" value="Route by Identity">
+    <param name="Local" value="agent\gls_Route_by_Identity.htm">
+    <param name="Name" value="Route by Domain">
+    <param name="Local" value="agent\gls_Route_by_Domain.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Route by Identity">
+    <param name="Name" value="Route by Identity">
+    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
@@ -4348,6 +4357,11 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Training">
+    <param name="Name" value="Route by Identity">
+    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">
     <param name="Name" value="Empty Trash Confirmation dialog box">
     <param name="Local" value="agent\DLG_EMPTYTRASH.htm">
@@ -4774,16 +4788,6 @@
     <param name="Name" value="8-bit encoding">
     <param name="Name" value="Options Dialog, Languages Panel">
     <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Route by Identity">
-    <param name="Name" value="Route by Identity">
-    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Training">
-    <param name="Name" value="Route by Identity">
-    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
   </object>
 </ul>
 </html>
