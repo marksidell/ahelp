@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=722>
 <meta name=layout-width content=774>
 
 
@@ -98,7 +98,40 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;"><span style="font-weight: bold;">Contact 
  Form</span>: Double-click on any contact and you'll see the new <a href="New_Contact_Dialog_(Address_Book).htm">contact 
- form</a>, where you define all relevant information about this contact.</p>
+ form</a>, where you define all relevant information about this contact. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 4 
+ distinguishes the following types of contacts and displays a separate 
+ icon for each:</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Personal 
+ contact</span>: a &quot;normal&quot; contact, someone with whom you communicate 
+ directly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ uses <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+		id=a2>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ to make sure messages from each personal contact are routed to the correct 
+ folder.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Domain 
+ contact</span>: a company or other entity from whom you may receive email 
+ but with whom direct contact from you is unlikely. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ uses <a href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
+		id=a3>route by domain</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ to make sure messages from each domain contact are routed to the correct 
+ folder.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Outbound 
+ distribution list</span>: a group to whom you send a common email. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ group members are identified by name and/or email address.</p>
+
+<p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">Inbound 
+ email list</span>: a mailing list of which you are a part. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ automatically detects inbound email lists.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;"><span style="font-weight: bold;">Progressive 
@@ -122,8 +155,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  when you drag an email from a new contact into a folder, or when you compose 
  an email to a contact who is not yet in your address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Of 
  course you can also add contacts directly to the address book using the 
- <span style="font-weight: bold;">New Contact</span> command on the <span 
- style="font-weight: bold;">Action</span> menu.</p>
+ <span style="font-weight: bold;">New Contact</span> command on the address 
+ book <span style="font-weight: bold;">Action</span> menu.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;"><span style="font-weight: bold;">Outbound 

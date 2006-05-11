@@ -136,6 +136,13 @@
     <param name="Name" value="Address Book Menu Commands">
     <param name="Local" value="agent\Address_Book_Menu_Commands.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Upgrading">
+      <param name="Name" value="Address Book Upgrade">
+      <param name="Local" value="agent\Address_Book_Upgrade.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Address File Format">
     <param name="Name" value="Import/Export Address File Format">
@@ -4442,7 +4449,7 @@
     <param name="Local" value="agent\Checking_for_Updates_to_Agent.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading registration to Agent 3">
+    <param name="Name" value="Upgrading registration to Agent 4">
     <param name="Name" value="Forte Agent Trial Upgrade (Program Startup)">
     <param name="Local" value="agent\DLG_TRIALNAGUPGRADE.htm">
     <param name="Name" value="Forte Free Agent Trial Upgrade (Help Menu)">
@@ -4453,11 +4460,16 @@
     <param name="Local" value="agent\DLG_TRIALINTROUPGRADE.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 3 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading to Agent 4 From Previous Versions of Agent">
     <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
     <param name="Name" value="Upgrading to Agent 3 From Previous Versions of Agent">
     <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Upgrading Your Address Book">
+    <param name="Name" value="Address Book Upgrade">
+    <param name="Local" value="agent\Address_Book_Upgrade.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="URLs">
