@@ -2249,6 +2249,11 @@
     <param name="Local" value="agent\License_Agreement.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Logging routing information">
+    <param name="Name" value="How Agent Logs Routing Information">
+    <param name="Local" value="agent\How_Agent_Logs_Routing_Information.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Log window">
     <param name="Name" value="Log Window">
     <param name="Local" value="agent\Log_Window.htm">
@@ -3828,6 +3833,11 @@
     <param name="Local" value="agent\gls_Route_by_Identity.htm">
     <param name="Name" value="Route by Domain">
     <param name="Local" value="agent\gls_Route_by_Domain.htm">
+    <param name="Name" value="How Agent Logs Routing Information">
+    <param name="Local" value="agent\How_Agent_Logs_Routing_Information.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Route by Domain">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Identity">
