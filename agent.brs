@@ -448,7 +448,7 @@ Create Email Accounts and Servers Wizard|agent\DLG_POPSERVERWIZARD.htm
 SSL|agent\SSL.htm
 Check Addresses Dialog|agent\DLG_BADADRS.htm
 Revert Zone to Folder Help Tip|agent\MSG_REVERT_ZONE_TO_FOLDER.htm
-Move to Folder Dialog | agent\DLG_MOVE_TO_FOLDER.htm
+Move to Folder Dialog, New Contact | agent\DLG_MOVE_TO_FOLDER.htm
 Persona Not Found dialog|agent\DLG_PERSONA_DOES_NOT_EXIST.htm
 Using Personas in Agent|agent\Using_Personas_in_Agent.htm
 Using Personas Email Address|agent\Using_Personas_Email_Address.htm

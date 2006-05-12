@@ -2145,11 +2145,25 @@
     <param name="Local" value="agent\gls_Junk.htm">
     <param name="Name" value="Junk Folder">
     <param name="Local" value="agent\gls_Junk_Folder.htm">
-    <param name="Name" value="Move to Junk Command">
-    <param name="Local" value="agent\Move_to_Junk_Command.htm">
-    <param name="Name" value="Move to Junk Help Tip">
-    <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Detecting">
+      <param name="Name" value="How to Filter Out Spam">
+      <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Moving To">
+      <param name="Name" value="Move to Junk Command">
+      <param name="Local" value="agent\Move_to_Junk_Command.htm">
+      <param name="Name" value="Move to Junk Help Tip">
+      <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
+      <param name="Name" value="Move to Junk Dialog, Contact">
+      <param name="Local" value="agent\Move_to_Junk_Dialog.htm">
+      <param name="Name" value="Move to Junk Dialog, Domain Contact">
+      <param name="Local" value="agent\Move_to_Junk_Dialog,_Domain_Contact.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Keeping messages">
     <param name="Name" value="About Message Purging">
