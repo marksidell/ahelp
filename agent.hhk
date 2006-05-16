@@ -5,13 +5,6 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Bayesian Filtering">
-    <param name="Name" value="Glossary, Bayesian Filtering">
-    <param name="Local" value="agent\Glossary,_Bayesian_Filtering.htm">
-    <param name="Name" value="Move to Junk Help Tip">
-    <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -430,6 +423,13 @@
     <param name="Local" value="agent\DLG_CONFIG_USER.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Auto-fill">
+    <param name="Name" value="Auto-Fill">
+    <param name="Local" value="agent\gls_Auto-Fill.htm">
+    <param name="Name" value="Progressive Search">
+    <param name="Local" value="agent\gls_Progressive_Search.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Back Up command">
     <param name="Name" value="Go Back Command">
     <param name="Local" value="agent\Back_Up_Command.htm">
@@ -440,6 +440,13 @@
     <param name="Name" value="Backing Up Agent Data Files">
     <param name="Name" value="Backup Your Data">
     <param name="Local" value="agent\Backup_Your_Data.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Bayesian Filtering">
+    <param name="Name" value="Glossary, Bayesian Filtering">
+    <param name="Local" value="agent\Glossary,_Bayesian_Filtering.htm">
+    <param name="Name" value="Move to Junk Help Tip">
+    <param name="Local" value="agent\Move_to_Junk_Help_Tip.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Binary file attachments">
@@ -626,6 +633,11 @@
     <param name="Name" value="Color coding (message body icons)">
     <param name="Name" value="Message Body Icon Color Coding">
     <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Color coding (message composition)">
+    <param name="Name" value="Color Coding -- Message Composition">
+    <param name="Local" value="agent\gls_Color_Coding_Message_Composition.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Colors displayed">
@@ -3486,6 +3498,9 @@
     <param name="Local" value="agent\Progress_Indicator.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Progressive Search">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Properties">
     <param name="Name" value="Default Properties for All Folders Dialog, Attachment Folders Panel">
     <param name="Local" value="agent\DLG_DEFGROUPPROP_ATTACHDIR.htm">
@@ -3945,6 +3960,10 @@
     <param name="Local" value="agent\Finding_Messages.htm">
     <param name="Name" value="Fun Ways to Do Searching">
     <param name="Local" value="agent\Fun_Ways_to_Do_Searching.htm">
+    <param name="Name" value="Auto-Fill">
+    <param name="Local" value="agent\gls_Auto-Fill.htm">
+    <param name="Name" value="Progressive Search">
+    <param name="Local" value="agent\gls_Progressive_Search.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Searching for URLs">

@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=726>
 <meta name=layout-width content=774>
 
 
@@ -60,37 +60,105 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <h1>Filter and Routing Explanation Dialog</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- dialog provides detailed information on how Agent routed the selected 
- message.</p>
+ dialog explains how the selected message was routed to its current folder, 
+ and also explains how the message would be routed if you were to change 
+ any of the factors that affect routing. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ do this Agent <a href="How_Agent_Logs_Routing_Information.htm">logs</a> 
+ information about each message you receive.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Summary</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>A 
- brief summary of how Agent decided to route this message is given. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
- are the most common things you may see:</p>
-
-<p class=Dialog-Option-Head-Indent>Message was classified as Junk.</p>
-
-<p class=Dialog-Option-Text-Indent>You'll see this summary for messages 
- that are in our <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
-					id=a1>Junk folder</a><!--begin!kadov{{--><script type="text/javascript"
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ the <span style="font-weight: bold;">Explain Routing</span> command on 
+ the <span style="font-weight: bold;">Message</span> menu or click the 
+ <span style="font-weight: bold;">Explain</span> button on the right hand 
+ side of the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+				id=a1>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov-->.</p>
+//--></script><!--}}end!kadov--> 
+ header to open this dialog.</p>
 
-<p class=Dialog-Option-Head-Indent>Folder &lt;folder name&gt;: determined 
- by sender folder analysis</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Routing Summary</p>
 
-<p class=Dialog-Option-Text-Indent>You have trained Agent to recognize 
- messages from this sender and to route to a specific folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- general, after you train Agent one time it will always find the correct 
- folder based on the sender.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ summarizes each of the three routing operations:</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Analysis</p>
+<ul>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Filters</span>: The filter used to route the 
+ message is listed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ no filter was used Agent will report this.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">RBI</span>: The Route-by-Identity result is 
+ summarized. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Even 
+ if the message was routed using a filter, Agent will display what would 
+ have happened if RBI had been used. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can be useful in comparing results between the two methods or routing.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Junk</span>: Agent will report if the message 
+ was classified as <a href="javascript:BSSCPopup('gls_Junk.htm');"
+						id=a2>junk</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ or <a href="javascript:BSSCPopup('gls_legitimate_Email.htm');"
+		id=a3>legitimate</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->.</p></li>
+</ul>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Full 
- details of the process Agent went through to determine the correct folder 
- for routing this message.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ time of the routing decision is shown. followed by a statement of how 
+ Agent would route the message now, i.e. at the time you opened this dialog. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->These results 
+ will most often be the same. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ if you have changed any routing details (e.g. the routing folder for the 
+ contact who sent the message) then you can see how Agent would now route 
+ the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ provides a powerful &quot;what-if&quot; capability allowing you to see 
+ the effect of changing filters or routing parameters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you click &quot;if received today&quot; you can see a full analysis of 
+ routing using your current settings.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Filters</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ displays a list of filters that match the message and indicates if any 
+ of them were used for routing.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Route by Identity</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ results of Agent's RBI analysis are displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can see any decisions that were made based on the sender or on the receiver, 
+ i.e. the email address to which the email was sent.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Junk</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ junk probability is given as well as the junk sensitivity threshold, which 
+ is set on the <a href="Options_Dialog_Junk_and_Routing_Panel.htm">Junk 
+ and Routing panel of the Options dialog</a>. </p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Junk and Routing 
+ Sequence</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ displays all the details of the process it went through to determine possible 
+ routing and junk results for this message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>[Repeat of the 
+ above data]</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ above items are repeated using current filters and RBI settings. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you click &quot;if received today&quot; as described above Agent jumps 
+ to this section.</p>
 
 </body>
 
