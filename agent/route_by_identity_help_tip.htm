@@ -64,11 +64,11 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
  have not trained Agent to automatically route messages from this sender, 
  or</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
  folder to which you're moving this message has not been enabled for <a 
  href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
 	id=a2>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
@@ -83,42 +83,44 @@ kadovFilePopupInit('a2');
 
 <ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Enable 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Enable 
  the folder for route by identity using the <a href="Email_Routing_Properties_Dialog_(Folder_Menu).htm">Email 
  Routing Properties panel of the Properties dialog</a>.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Drag 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Drag 
  the message from the sender to the folder that has been enabled</p></li>
 </ul>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Would you like 
- to route messages from the sender to your &lt;folder name&gt; folder?</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Train &lt;email 
+ address&gt; to route to &lt;folder name&gt;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
- <span style="font-weight: bold;">Yes</span> and Agent will create a contact 
+ this box and Agent will create a contact (if it doesn't already exist) 
  from this sender in the <a href="javascript:BSSCPopup('ZJPZRG.htm');"
 							id=a3>address book</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a3');
 //--></script><!--}}end!kadov--> 
- and will assign the folder to this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
+ and will assign this contact to the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
  subsequent messages from this contact will be routed automatically to 
  the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
  the operation is complete you will see the RBI Training Results dialog, 
  confirming training for both the sender and the folder.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
- <span style="font-weight: bold;">No</span> or close the dialog and the 
- message will be moved to the folder but no training will be done.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you don't check the box the message will be moved to the folder but no 
+ training will be done.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not ask for 
  confirmation in the future</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
  this box and Agent will not display this dialog again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- this case, Agent will always train the message, as if you had answered 
- <span style="font-weight: bold;">Yes</span> above.</p>
+ this case, the next time you move a message under the conditions above 
+ the dialog will not appear and Agent will move the message and either 
+ train or not train depending on the status of the training option (checked 
+ or not checked) when the dialog was last closed.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
