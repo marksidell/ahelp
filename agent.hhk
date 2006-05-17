@@ -33,6 +33,11 @@
     <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Accuracy">
+    <param name="Name" value="Junk and Routing Statistics Dialog">
+    <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Acronyms">
     <param name="Name" value="Common Internet Acronyms">
     <param name="Local" value="agent\Common_Internet_Acronyms.htm">
@@ -1651,6 +1656,12 @@
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
     <param name="Name" value="Options Dialog, Default Email Folder Panel">
     <param name="Local" value="agent\DLG_CONFIG_MAILFOLDER.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Message Filing Panel">
+    <param name="Local" value="agent\DLG_GROUPPROP_POSTFILING.htm">
+    <param name="Name" value="Default Properties for All Folders Dialog, Message Filing Panel">
+    <param name="Local" value="agent\DLG_DEFGROUPPROP_POSTFILING.htm">
+    <param name="Name" value="Compose Email Message window">
+    <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Filters">
@@ -1660,6 +1671,11 @@
     <param name="Local" value="agent\Kill_and_Watch_filters.htm">
   </object>
   <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Accuracy">
+      <param name="Name" value="Junk and Routing Statistics Dialog">
+      <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
+    </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Message Filters">
       <param name="Name" value="Add Email Filter dialog box">
@@ -2159,6 +2175,13 @@
     <param name="Local" value="agent\gls_Junk_Folder.htm">
   </object>
   <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Accuracy">
+      <param name="Name" value="Junk and Routing Statistics Dialog">
+      <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
+      <param name="Name" value="Options Dialog, Junk and Routing Panel">
+      <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+    </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Detecting">
       <param name="Name" value="How to Filter Out Spam">
@@ -3847,6 +3870,13 @@
     <param name="Local" value="agent\ROT13_Encoding_and_Decoding.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Routing accuracy">
+    <param name="Name" value="Junk and Routing Statistics Dialog">
+    <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
+    <param name="Name" value="Options Dialog, Junk and Routing Panel">
+    <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Routing mail to folders">
     <param name="Name" value="Filing Messages in Folders">
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
@@ -3864,9 +3894,13 @@
     <param name="Local" value="agent\gls_Route_by_Domain.htm">
     <param name="Name" value="How Agent Logs Routing Information">
     <param name="Local" value="agent\How_Agent_Logs_Routing_Information.htm">
+    <param name="Name" value="How Route by Identity Works">
+    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Domain">
+    <param name="Name" value="Route by Domain">
+    <param name="Local" value="agent\gls_Route_by_Domain.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Identity">
@@ -4410,6 +4444,10 @@
     <param name="Name" value="Training">
     <param name="Name" value="Route by Identity">
     <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Email Training Panel">
+    <param name="Local" value="agent\Email_Training_Dialog_(Folder_Menu).htm">
+    <param name="Name" value="Default Properties for All Folder, Email Training Panel">
+    <param name="Local" value="agent\DefProps_EmailTrainingPanel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">

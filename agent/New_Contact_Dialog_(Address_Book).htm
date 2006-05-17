@@ -19,7 +19,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1034>
+<meta name=layout-height content=1026>
 <meta name=layout-width content=774>
 
 
@@ -73,7 +73,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
  the name of the folder or folders to which this contact will be assigned. 
- This folder assignment is used in two ways:</p>
+ Agent uses <a href="javascript:BSSCPopup('gls_Auto-Fill.htm');"
+				id=a2>optimistic auto-fill</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ to save you time in entering the folder name.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ folder assignment is used in two ways:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">Inbound Email Routing</span>: If a single folder 
@@ -83,10 +92,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  using the Folder Helper dialog (below) or by entering an asterisk (*) 
  after the folder name.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 48px;">For more information, see <a href="How_Route_by_Identity_Works.htm">How 
- Route by Identity Works</a>.</p>
-
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">Outbound Email Filing</span>: When you send 
  an email to a contact, this folder is used for filing your sent message 
@@ -95,13 +100,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Messages, Message Filing panel of the Default Properties</a> or <a href="DLG_GROUPPROP_POSTFILING.htm">Properties 
  for Selected Folders</a> dialog.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 48px;">For more information, see <a href="How_Route_by_Identity_Works.htm">How 
- Route by Identity Works</a>.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 48px;">Note: Agent uses <a href="gls_Auto-Fill.htm">optimistic 
- auto-fill</a> to save you time in entering the folder name.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ more information, see <a href="How_Route_by_Identity_Works.htm">How Route 
+ by Identity Works</a>.</p>
 
 <p class=Dialog-Option-Head-Indent>Folder Helper Button <span style="font-weight: normal;">(</span> 
  <img src="../image/folder.gif"

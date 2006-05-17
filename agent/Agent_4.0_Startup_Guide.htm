@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1411>
+<meta name=layout-height content=1571>
 <meta name=layout-width content=774>
 
 
@@ -59,8 +59,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>Agent 4.0 Email Startup Guide</h1>
 
-<p class=Panel-Name>For users of Agent 3.x</p>
-
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
  4.0 provides intelligent spam detection and message routing which:</p>
 
@@ -81,8 +79,24 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  compromise your identity</p></li>
 </ul>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Here's 
- how to get started.</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Getting Started</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you use Agent for email you can start using Agent 4 as described below. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you're 
+ cautious about immediately converting to Agent 4 you can check the <span 
+ style="font-weight: bold;">Leave messages on server</span> option on the 
+ <a href="DLG_CONFIG_POPSERVER.htm">Inbound Email Account panel of the 
+ Options dialog</a> in Agent 4, but leave this unchecked in your previous 
+ version. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ long as you receive messages in Agent 4 first you'll be able to get email 
+ in both instances. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ once you use Agent 4 the new features will make you want to cut over quite 
+ soon!</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="What_If_I_Don_t_Use_Agent_For_Email.htm">What if I don't use Agent 
+ for email?</a></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Locate your Junk 
  folder</p>
@@ -193,8 +207,10 @@ kadovFilePopupInit('a4');
  find a message in the Junk folder that isn't spam, drag it back to the 
  Inbox folder, or to the folder where it should be routed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  will retrain itself. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- should find that Agent will detect spam with better than 95% accuracy 
- in a very short time.</p></li>
+ should find that Agent will detect junk email with better than 95% accuracy 
+ in a very short time. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can adjust the sensitivity of Agent's junk detection using the <a href="Options_Dialog_Junk_and_Routing_Panel.htm">Junk 
+ and Routing panel on the Options dialog</a>.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>When 
  you receive email from a known contact, your email filters may have routed 
@@ -211,6 +227,20 @@ kadovFilePopupInit('a4');
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent will 
  add the contact to your address book and will route future emails from 
  this contact to this folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>For 
+ any email message you receive you can see how and why Agent processed 
+ it for routing. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Select 
+ the message and select <span style="font-weight: bold;">Email Routing</span> 
+ from the <span style="font-weight: bold;">Message</span> menu, or click 
+ the <span style="font-weight: bold;">Explain Routing</span> icon on the 
+ right-hand side of the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+							id=a12>Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a12');
+//--></script><!--}}end!kadov--> 
+ header bar.</p></li>
 </ol>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Compose email 
