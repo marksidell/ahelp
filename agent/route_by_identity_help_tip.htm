@@ -60,22 +60,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <h1>Route by Identity Confirmation</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- dialog appears when you move a message to a folder and</p>
-
-<ul>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
- have not trained Agent to automatically route messages from this sender, 
- or</p></li>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
- folder to which you're moving this message has not been enabled for <a 
- href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
-	id=a2>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
+ dialog appears when you move a message to a folder and the folder to which 
+ you're moving this message has not been enabled for <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+														id=a2>route by 
+ identity</a><!--begin!kadov{{--><script type="text/javascript"
+										language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
-//--></script><!--}}end!kadov-->.</p></li>
-</ul>
+//--></script><!--}}end!kadov-->.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Training 
  Agent to route messages from a sender to a folder <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->is 
@@ -116,13 +107,10 @@ kadovFilePopupInit('a3');
  confirmation in the future</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box and Agent will not display this dialog again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- this case, the next time you move a message under the conditions above 
- the dialog will not appear and Agent will move the message and either 
- train or not train depending on the status of the training option (checked 
- or not checked) when the dialog was last closed.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+ this box and Agent will not display the dialog again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, whenever you move a message to a folder which has not been 
+ enabled for training the message will be moved but training will not be 
+ done.</p>
 
 </body>
 

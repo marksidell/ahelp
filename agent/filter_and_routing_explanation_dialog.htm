@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=726>
+<meta name=layout-height content=798>
 <meta name=layout-width content=774>
 
 
@@ -69,9 +69,20 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
  the <span style="font-weight: bold;">Explain Routing</span> command on 
  the <span style="font-weight: bold;">Message</span> menu or click the 
- <span style="font-weight: bold;">Explain</span> button on the right hand 
- side of the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
-				id=a1>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
+ <span style="font-weight: bold;">Explain</span> button <img src="../image/analyzeblue.gif"
+															x-maintain-ratio=TRUE
+															style="border: none;
+	width: 11px;
+	height: 11px;
+	float: none;
+	border-style: none;
+	border-style: none;"
+															width=11
+															height=11
+															border=0> on 
+ the right hand side of the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+								id=a1>Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
@@ -123,6 +134,13 @@ kadovFilePopupInit('a3');
  you click &quot;if received today&quot; you can see a full analysis of 
  routing using your current settings.</p>
 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note: 
+ Agent by default keeps routing logs for 30 days. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the message is more than 30 days old you will see only how Agent would 
+ route the message today. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ 30 days isn't sufficient for your requirements, see <a href="How_Agent_Logs_Routing_Information.htm">How 
+ Agent Logs Routing Information</a> to learn how to change this value.</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Filters</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
@@ -134,7 +152,9 @@ kadovFilePopupInit('a3');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  results of Agent's RBI analysis are displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  can see any decisions that were made based on the sender or on the receiver, 
- i.e. the email address to which the email was sent.</p>
+ i.e. the email address to which the email was sent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="How_Route_by_Identity_Works.htm">How Route by Identity Works</a> 
+ for more details on the process.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Junk</p>
 

@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1195>
+<meta name=layout-height content=1227>
 <meta name=layout-width content=774>
 
 
@@ -97,17 +97,17 @@ kadovFilePopupInit('A2');
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">[Default] 
  &lt;persona name&gt; -- the default value defined for all folders</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">&lt;persona 
  name&gt; -- any other persona you have enable for this message type</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">[None] 
  – do not use a persona for this type of message for this folder</p></li>
 </ul>
@@ -118,22 +118,22 @@ kadovFilePopupInit('A2');
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">[Default] 
  &lt;persona name&gt; -- the default value defined for all folders</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">&lt;persona 
  name&gt; -- any other persona you have enable for this message type</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">[None] 
  – do not use a persona for this type of message for this folder</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+		class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
 														style="margin-left: 12.45pt;">[No 
  change] – appears only if the selected folders have different values for 
  this message type. Leaving the selection as [No change] tells Agent not 
@@ -167,8 +167,8 @@ kadovFilePopupInit('A2');
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
  check this box then the next time you send a message to this person Agent 
  will use this memorized persona. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you do not check this box then Agent will determine the persona type for 
- email for the current folder, which may be the default persona or a persona 
+ you do not check this box then Agent will use the persona type for email 
+ for the current folder, which may be the default persona or a persona 
  set specifically for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  general you'll want to check this box, so that you always communicate 
  with this person in the same way.</p>
@@ -178,7 +178,12 @@ kadovFilePopupInit('A2');
  When Agent memorizes the persona it associates it with the email address 
  used for that contact, not with the contact name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  way, if you communicate with this contact differently depending on the 
- email address used, Agent will remember and use the appropriate persona.</p>
+ email address used, Agent will remember and use the appropriate persona. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You can 
+ set the persona for each email address directly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ do this, open the contact record in the address book, select the email 
+ address and set the persona for that address using the <a href="Email_Helper_Dialog_(Contact_Form).htm">Edit 
+ Email Property dialog</a>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 30.25pt;">Replies should use the persona on the 
@@ -209,8 +214,8 @@ kadovFilePopupInit('A2');
  the <a href="DLG_AMBIGUOUSREPLYPERSONA.htm">Choose Persona for Reply dialog</a> 
  will appear. This can be annoying. If you check this box and the default 
  persona is one of the personas that use this address, then the default 
- persona will be used. (It can actually a bit more complicated that this, 
- but in most cases this will be true. See <a href="How_does_Agent_determine_the_reply_persona_.htm">How 
+ persona will be used. (It can actually be a bit more complicated that 
+ this, but in most cases this will be true. See <a href="How_does_Agent_determine_the_reply_persona_.htm">How 
  does Agent determine the reply persona?</a>)</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usenet Personas</p>

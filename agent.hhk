@@ -1314,6 +1314,11 @@
       <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Getting Started">
+      <param name="Name" value="Agent 4.0 Startup Guide">
+      <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="importing">
       <param name="Name" value="Import Messages dialog box">
       <param name="Local" value="agent\DLG_IMPORTMESSAGES.htm">
@@ -1915,8 +1920,15 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Getting Started - Upgrade Users">
-    <param name="Name" value="Getting Started with Agent 3 (Upgrade User)">
+    <param name="Name" value="Getting Started with Agent 4 (Upgrade from Agent 2)">
     <param name="Local" value="agent\Getting_Started_with_Agent_3_0_Current_User.htm">
+    <param name="Name" value="Getting Started with Agent 4 (Upgrade from Agent 3)">
+    <param name="Local" value="agent\Getting_Started_with_Agent_4.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Getting Started with Agent Email">
+    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="GIF file attachments">
@@ -2173,6 +2185,8 @@
     <param name="Local" value="agent\gls_Junk.htm">
     <param name="Name" value="Junk Folder">
     <param name="Local" value="agent\gls_Junk_Folder.htm">
+    <param name="Name" value="How to Filter Out Spam">
+    <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -3875,6 +3889,8 @@
     <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
     <param name="Name" value="Options Dialog, Junk and Routing Panel">
     <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+    <param name="Name" value="Filter and Routing Explanation Dialog">
+    <param name="Local" value="agent\filter_and_routing_explanation_dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Routing mail to folders">
@@ -3896,6 +3912,8 @@
     <param name="Local" value="agent\How_Agent_Logs_Routing_Information.htm">
     <param name="Name" value="How Route by Identity Works">
     <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+    <param name="Name" value="Filter and Routing Explanation Dialog">
+    <param name="Local" value="agent\filter_and_routing_explanation_dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Domain">
@@ -4244,10 +4262,10 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Spam">
-    <param name="Name" value="Expression Examples">
-    <param name="Local" value="agent\Expression_Examples.htm">
     <param name="Name" value="How to Filter Out Spam">
     <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+    <param name="Name" value="Junk Folder">
+    <param name="Local" value="agent\gls_Junk_Folder.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -4287,6 +4305,11 @@
     <param name="Name" value="SSL">
     <param name="Name" value="SSL">
     <param name="Local" value="agent\SSL.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Startup Guide for Agent Email">
+    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Status bar">

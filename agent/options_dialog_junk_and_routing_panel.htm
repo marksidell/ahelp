@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=830>
+<meta name=layout-height content=926>
 <meta name=layout-width content=774>
 
 
@@ -101,12 +101,17 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Head-Indent>Sensitivity</p>
 
 <p class=Dialog-Option-Text-Indent>Move the slider left or right to decrease 
- or increase the sensitivity of Agent's Bayesian junk detection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you first start using junk detection in Agent you will probably want to 
- have the number at 75 (the default). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- means that Agent will spot most junk with little training, but you might 
- begin to see several <a href="javascript:BSSCPopup('gls_False_Negative.htm');"
-						id=a3>false negatives</a><!--begin!kadov{{--><script 
+ or increase the sensitivity of Agent's Bayesian junk detection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ assigns a score to each message indicating its likeliness to be a junk 
+ message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ score is in the range of 0 (definitely junk) to 100 (definitely not junk).</p>
+
+<p class=Dialog-Option-Text-Indent>When you first start using junk detection 
+ in Agent you will probably want to have the number at 75 (the default). 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This means 
+ that Agent will spot most junk with little training, but you might begin 
+ to see several <a href="javascript:BSSCPopup('gls_False_Negative.htm');"
+					id=a3>false negatives</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a3');
@@ -124,6 +129,13 @@ kadovFilePopupInit('a4');
  positives are more serious, because it's possible you will not see an 
  important email.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Over 
  time you'll probably move the slider 2/3 to 3/4 of the way to the right.</p>
+
+<p class=Dialog-Option-Text-Indent><span class=SeeAlsoCharacter>Note</span>: 
+ As you increase the sensitivity, you decrease the junk score a message 
+ must have to be considered junk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ at the least sensitive setting a message must have a score of 100. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ the most sensitive setting, any message with a score greater than 0 will 
+ be considered to be junk.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Route by Identity 
  (RBI) Options</p>
@@ -143,18 +155,18 @@ kadovFilePopupInit('a4');
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It's 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It's 
  easy. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Simply 
  drag message from a contact to the desired folder and Agent is trained. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All subsequent 
  messages from that contact will route to that folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->No 
  rules or filters are necessary.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
  you compose messages Agent will know which persona and which filing folder 
  to use when you communicate with this contact.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  message is analyzed as a legitimate message when it is moved, so that 
  you add to the training of Agent's junk detection by telling it that this 
  is not a junk message.</p></li>

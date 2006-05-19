@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Move to Folder, Inbound Email List</title>
+<title>Move to Folder, Inbound Mailing List</title>
 
 <!--(Meta)==========================================================-->
 
@@ -77,10 +77,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 64px;">Move the message to the folder and add the 
- contact to the address book as an inbound email list entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- email list will be assigned to this folder and subsequent messages from 
- this email list will be routed directly to the folder when received. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<a 
- href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+ contact to the address book as an inbound mailing list entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ mailing list will be assigned to this folder and subsequent messages from 
+ this mailing list will be routed directly to the folder when received. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
 	id=a1>Route by Identity</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
@@ -91,8 +91,10 @@ kadovFilePopupInit('a1');
  &lt;contact email address&gt; to &lt;folder&gt;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;">Move the message to the folder and add the 
- contact to the address book as a normal contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+	style="margin-left: 64px;">Agent has not correctly identified this 
+ message as a mailing list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Move 
+ the message to the folder and add the contact to the address book as a 
+ normal contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  contact will be assigned to this folder and subsequent messages from this 
  contact will be routed directly to the folder when received. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<a 
  href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
@@ -106,10 +108,13 @@ kadovFilePopupInit('a2');
  the domain &lt;domain portion of email address&gt; to &lt;folder&gt;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;">Move the message to the folder and add the 
- contact as a domain contact to the address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Subsequent 
- messages from this contact, or any other contact from the same email domain. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<a href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
+	style="margin-left: 64px;">Agent has not correctly identified this 
+ message as a mailing list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Move 
+ the message to the folder and add the contact as a domain contact to the 
+ address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Subsequent 
+ messages from this contact, or any other contact from the same email domain, 
+ will be routed to the folder when received. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<a 
+ href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
 	id=a3>Route by Domain</a><!--begin!kadov{{--><script type="text/javascript"
 														language=JavaScript1.2><!--
 kadovFilePopupInit('a3');
