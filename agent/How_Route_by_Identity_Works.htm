@@ -19,7 +19,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=990>
+<meta name=layout-height content=1128>
 <meta name=layout-width content=774>
 
 
@@ -105,18 +105,34 @@ kadovFilePopupInit('a3');
  is not found, then Agent analyzes the incoming message using RBI.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>RBI 
- is a multi-step process that interleaves content analysis with identity 
- analysis to route an inbound message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ is a multi-step process that uses identity analysis, junk detection and 
+ content with identity analysis to route an inbound message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
  are the steps:</p>
 
 <ol>
 	
-	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Agent 
- looks up the sender in your address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the sender is found and the folder for that sender is defined, Agent routes 
- the message to that folder.</p></li>
-	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
+ the &quot;To&quot; address matches an <a href="javascript:BSSCPopup('Glossary%2c_Inbound_Mailing_List.htm');"
+											id=a8>inbound mailing list</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ then the message will route to the folder associated with that list.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Agent 
+ looks for the sender's address and will try to match either a contact 
+ or a domain, with the contact taking precedence. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the sender has a folder defined, then the message is routed to that folder. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The only 
+ exception is if you have turned on junk detection for the sender's email 
+ address (using the <a href="Email_Helper_Dialog_(Contact_Form).htm">Edit 
+ Email Property dialog</a> in the address book). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case Agent tests the message for junk, and if the message is found 
+ to be junk it will is routed to the Junk folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><p 
+ class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  the sender is not in the address book, Agent analyzes the content of a 
  text message (using <a href="javascript:BSSCPopup('Glossary%2c_Bayesian_Filtering.htm');"
 						id=a4>Bayesian filtering</a><!--begin!kadov{{--><script 
@@ -132,22 +148,15 @@ kadovFilePopupInit('a4');
 kadovFilePopupInit('a5');
 //--></script><!--}}end!kadov-->.</p></li>
 	
+	<li class=kadov-p-CDialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><p 
+ class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ looks at the message recipients in the message’s To and Cc fields. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ it finds a folder in common, the message is routed to that folder.</p></li>
+	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
- the message has not been routed to a folder or your Junk folder Agent 
+ the message has not been routed to a folder or your Junk folder, Agent 
  analyzes the content of your message to see if it can determine where 
  to route the message.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
- the message has still not yet been routed to a folder, Agent looks at 
- the message receivers in the message’s To and Cc fields. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the folder is conclusive from this analysis, the message is routed to 
- the correct folder.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
- a folder can not be conclusively determined, Agent will use any folder 
- information for personas found in the To or Cc fields. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the folder is conclusive based on your persona (the email address to whom 
- the message was addressed), Agent routes the message.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
  none of the above steps was successful, the message is placed in your 
@@ -197,9 +206,24 @@ kadovFilePopupInit('a6');
  can review this analysis by opening the Filter and Routing Explanation 
  dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Do 
  this by selecting <span style="font-weight: bold;">Explain Routing</span> 
- from the Message menu. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <a href="How_Agent_Logs_Routing_Information.htm">How Agent Logs Routing 
- Information</a> for more details.</p>
+ from the Message menu or clicking the <span style="font-weight: bold;">Explain 
+ Routing</span> button <img src="../image/analyzeyellow.gif"
+							x-maintain-ratio=TRUE
+							style="border: none;
+									width: 11px;
+									height: 11px;
+									float: none;"
+							width=11
+							height=11
+							border=0> on the top-right portion of the <a 
+ href="javascript:BSSCPopup('glsBodyPane.htm');"
+	id=a9>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a9');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See <a 
+ href="How_Agent_Logs_Routing_Information.htm">How Agent Logs Routing Information</a> 
+ for more details.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
  outbound messages, the <a href="javascript:BSSCPopup('gls_Advisor.htm');"
@@ -211,8 +235,24 @@ kadovFilePopupInit('a7');
  tells you at a glance how Agent has determined the persona and filing 
  folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  more details you can open the <a href="Advisor_Explain_Dialog.htm">Persona 
- and Filing Explained dialog</a> by clicking the Explain button at the 
- top right hand part of the composition window.</p>
+ and Filing Explained dialog</a> by clicking the <span style="font-weight: bold;">Explain</span> 
+ button <img src="../image/explain.gif"
+			x-maintain-ratio=TRUE
+			style="border: none;
+					width: 75px;
+					height: 23px;
+					float: none;"
+			width=75
+			height=23
+			border=0> at the top right hand part of the composition window.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 </body>
 

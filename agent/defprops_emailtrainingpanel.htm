@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1129>
+<meta name=layout-height content=897>
 <meta name=layout-width content=774>
 
 
@@ -73,24 +73,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	color=#010100>This panel controls how Agent trains folders for routing 
  messages.</font></p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Enable Route 
- by Identity (RBI) for this folder</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box to define the selected folder as a trainable folder to which 
- Agent can route incoming email messages using <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
-													id=a1>route by identity</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov-->.</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>RBI Training 
  Options</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- this section you'll define how the folder will be trained when messages 
- are moved to this folder.</p>
+ this section you'll define how folders will be trained when messages are 
+ moved to them..</p>
 
 <p class=Dialog-Option-Head-Indent>Train on the sender's:</p>
 
@@ -184,44 +172,6 @@ kadovFilePopupInit('a8');
  specific options for handling messages from mailing lists.</p>
 
 <p class=dialog-option-text-indent>&nbsp;</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="x-condition: Obsolete;">RBI Message Marking</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="x-condition: Obsolete;">Use this section to determine if messages 
- will be marked read or unread when routed to this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
- time you receive email Agent will tell you how many messages were marked 
- read and how many were marked unread.</p>
-
-<p class=Dialog-Option-Head-Indent
-	style="x-condition: Obsolete;">When an email is routed to this folder, 
- mark it:</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="x-condition: Obsolete;">Select <span style="font-weight: bold;">Read</span> 
- if you want any message routed to this folder marked read automatically. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
- once you have trained Agent for <a href="javascript:BSSCPopup('Glossary,_Bayesian_Filtering.htm');"
-									id=a3
-									style="x-condition: Obsolete;">junk 
- detection</a><!--begin!kadov{{--><script type="text/javascript"
-											language=JavaScript1.2><!--
-kadovFilePopupInit('a3');
-//--></script><!--}}end!kadov--> 
- you may want to have all messages routed to your <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
-													id=a7
-													style="x-condition: Obsolete;">Junk 
- folder</a><!--begin!kadov{{--><script type="text/javascript"
-										language=JavaScript1.2><!--
-kadovFilePopupInit('a7');
-//--></script><!--}}end!kadov--> 
- marked read.</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="x-condition: Obsolete;">Select <span style="font-weight: bold;">Unread</span> 
- if you want messages routed to this folder to be marked as unread. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- general you'll want to select this option.</p>
 
 <p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
