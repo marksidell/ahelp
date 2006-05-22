@@ -61,56 +61,68 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
  dialog appears when you move a message to a folder and the folder to which 
- you're moving this message has not been enabled for <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
-														id=a2>route by 
- identity</a><!--begin!kadov{{--><script type="text/javascript"
-										language=JavaScript1.2><!--
+ you're moving this message has not been <a href="javascript:BSSCPopup('gls_Training.htm');"
+											id=a1>enabled</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ for <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+		id=a2>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov-->.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Training 
- Agent to route messages from a sender to a folder <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->is 
- a simple process:</p>
+ Agent to route messages from a new contact to a folder is simple: drag 
+ the message to the folder.</p>
 
 <ul>
 	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Enable 
- the folder for route by identity using the <a href="Email_Training_Dialog_(Folder_Menu).htm">Email 
- Routing Properties panel of the Properties dialog</a>.</p></li>
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ the folder has not been enabled for training you will get this Route by 
+ Identity Confirmation dialog.</p></li>
 	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Drag 
- the message from the sender to the folder that has been enabled</p></li>
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ the folder has been enabled for training then you will see the <a href="DLG_MOVE_TO_FOLDER.htm">Move 
+ to Folder</a> dialog to allow you to tell Agent if you want all future 
+ messages from this contact to route to this folder.</p></li>
 </ul>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Train &lt;email 
- address&gt; to route to &lt;folder name&gt;</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do you want to 
+ turn on RBI training for the &lt;folder name&gt; folder?</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
- this box and Agent will create a contact (if it doesn't already exist) 
- from this sender in the <a href="javascript:BSSCPopup('ZJPZRG.htm');"
-							id=a3>address book</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a3');
-//--></script><!--}}end!kadov--> 
- and will assign this contact to the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
- subsequent messages from this contact will be routed automatically to 
- the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- the operation is complete you will see the RBI Training Results dialog, 
- confirming training for both the sender and the folder.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Yes</span>: The folder will be enabled for 
+ training. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ Move to Folder dialog will be displayed so you can indicate how you want 
+ the messages from this sender to be routed in the future.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
- you don't check the box the message will be moved to the folder but no 
- training will be done.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">No</span>: The folder will not be enabled for 
+ training. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ message will be moved to the folder but no training will take place. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is the option you would select if you want to archive a message in a folder, 
+ but continue to route messages from this sender to another folder.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not ask for 
- confirmation in the future</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Cancel Move</span>: Cancel the operation, don't 
+ move the message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not display 
+ this query in the future.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
  this box and Agent will not display the dialog again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  this case, whenever you move a message to a folder which has not been 
  enabled for training the message will be moved but training will not be 
  done.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: If you move more than one message 
+ at a time to a folder that has not been enabled for RBI you will not see 
+ this dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
+ the messages will be moved and no training will be done.</p>
 
 </body>
 

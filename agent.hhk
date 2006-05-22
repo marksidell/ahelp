@@ -2197,9 +2197,19 @@
       <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Configuration">
+      <param name="Name" value="Options Dialog, Junk and Routing Panel">
+      <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Detecting">
       <param name="Name" value="How to Filter Out Spam">
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Folder">
+      <param name="Name" value="Junk Folder">
+      <param name="Local" value="agent\gls_Junk_Folder.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Moving To">
@@ -2211,6 +2221,11 @@
       <param name="Local" value="agent\Move_to_Junk_Dialog.htm">
       <param name="Name" value="Move to Junk Dialog, Domain Contact">
       <param name="Local" value="agent\Move_to_Junk_Dialog,_Domain_Contact.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Statistics">
+      <param name="Name" value="Junk and Routing Statistics Dialog">
+      <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -4471,6 +4486,8 @@
     <param name="Local" value="agent\Email_Training_Dialog_(Folder_Menu).htm">
     <param name="Name" value="Default Properties for All Folder, Email Training Panel">
     <param name="Local" value="agent\DefProps_EmailTrainingPanel.htm">
+    <param name="Name" value="Training">
+    <param name="Local" value="agent\gls_Training.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">
