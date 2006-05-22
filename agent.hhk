@@ -4488,6 +4488,14 @@
     <param name="Local" value="agent\DefProps_EmailTrainingPanel.htm">
     <param name="Name" value="Training">
     <param name="Local" value="agent\gls_Training.htm">
+    <param name="Name" value="Folder Training Wizard Introduction Panel">
+    <param name="Local" value="agent\Folder_Training_Wizard_Introduction_Panel.htm">
+    <param name="Name" value="Message Training Wizard, Choice panel">
+    <param name="Local" value="agent\Message_Training_Wizard,_Choice_panel.htm">
+    <param name="Name" value="RBI Training Results Dialog">
+    <param name="Local" value="agent\RBI_Training_Results_Dialog.htm">
+    <param name="Name" value="Route by Identity Help TIp">
+    <param name="Local" value="agent\Route_by_Identity_Help_TIp.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">
