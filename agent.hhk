@@ -1324,6 +1324,13 @@
       <param name="Local" value="agent\DLG_IMPORTMESSAGES.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Lists">
+      <param name="Name" value="Working with Inbound Mailing Lists">
+      <param name="Local" value="agent\Inbound_Mailing_Lists.htm">
+      <param name="Name" value="How to Create an Outbound Distribution List">
+      <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="receiving">
       <param name="Name" value="Agent Features">
       <param name="Local" value="agent\Agent_Features.htm">
@@ -2063,6 +2070,11 @@
     <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Inbound Mailing Lists">
+    <param name="Name" value="Working with Inbound Mailing Lists">
+    <param name="Local" value="agent\Inbound_Mailing_Lists.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Index">
     <param name="Name" value="Message Index dialog box (Message menu)">
     <param name="Local" value="agent\DLG_MSGINDEX.htm">
@@ -2420,6 +2432,8 @@
     <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
     <param name="Name" value="How to Use the Address Book">
     <param name="Local" value="agent\How_to_Use_the_Address_Book.htm">
+    <param name="Name" value="Working with Inbound Mailing Lists">
+    <param name="Local" value="agent\Inbound_Mailing_Lists.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Main Window">

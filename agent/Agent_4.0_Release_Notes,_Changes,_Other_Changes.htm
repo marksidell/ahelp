@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=617>
 <meta name=layout-width content=774>
 
 
@@ -38,9 +38,55 @@
 
 <body>
 
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
 <h1 class=Panel-Name>Changes in Agent 4.0</h1>
 
 <p class=Panel-Name>Other Changes</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ now adds an X-Agent-Received field to received email messages. The field 
+ includes the name of the POP server, plus the server's host name in parentheses, 
+ and the date when the message was received. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example:</p>
+
+<p class=Topic-Text-Indent>X-Agent-Received: from sidell (mail.sidell.org); 
+ Wed, 24 May 2006 10:50:51 -0400</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can view this field in the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+								id=a1>Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ (use the <span style="font-weight: bold;">Show All Header Fields</span> 
+ command on the <span style="font-weight: bold;">View</span> menu) and 
+ include it in <a href="DLG_ADDMAILFILTER.htm"
+					id=a2>email filters</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you want to view the field at all times, add it to the list of fields 
+ in the MailBaseFields parameter in the [Article] Section of <a href="AGENT_INI.htm">AGENT.INI</a>.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Data Files</p>
 
@@ -50,16 +96,19 @@
 <!--(Table)=========================================================-->
 <table x-use-null-cells
 		style="x-cell-content-align: top;
-				border-spacing: 0;
 				width: 64.456%;
-				margin-left: 10px;"
-		width=64.456%
-		cellspacing=0>
+				margin-left: 10px;
+				border-spacing: 0px;
+				border-spacing: 0px;"
+		cellspacing=0
+		width=64.456%>
 <col style="width: 36.42%;">
 <col style="width: 63.58%;">
 
-<tr valign=top>
-<td style="border-left-width: 1px;
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 36.42%;
+			border-left-width: 1px;
 			border-left-color: #000000;
 			border-left-style: Solid;
 			border-top-style: Solid;
@@ -75,7 +124,8 @@
 			padding-left: 10px;"
 	width=36.42%>
 <p style="font-weight: bold;">File Name</td>
-<td style="border-top-style: Solid;
+<td style="width: 63.58%;
+			border-top-style: Solid;
 			border-top-color: #000000;
 			border-top-width: 1px;
 			border-right-width: 1px;
@@ -89,8 +139,10 @@
 	width=63.58%>
 <p style="font-weight: bold;">Function</td></tr>
 
-<tr valign=top>
-<td style="border-left-width: 1px;
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 36.42%;
+			border-left-width: 1px;
 			border-left-color: #000000;
 			border-left-style: Solid;
 			border-right-width: 1px;
@@ -103,7 +155,8 @@
 			padding-left: 10px;"
 	width=36.42%>
 <p>contact.xml</td>
-<td style="border-right-width: 1px;
+<td style="width: 63.58%;
+			border-right-width: 1px;
 			border-right-color: #000000;
 			border-right-style: Solid;
 			border-bottom-style: Solid;
@@ -114,8 +167,10 @@
 	width=63.58%>
 <p>Your address book data</td></tr>
 
-<tr valign=top>
-<td style="border-left-width: 1px;
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 36.42%;
+			border-left-width: 1px;
 			border-left-color: #000000;
 			border-left-style: Solid;
 			border-right-width: 1px;
@@ -128,7 +183,8 @@
 			padding-left: 10px;"
 	width=36.42%>
 <p>junk.zf</td>
-<td style="border-right-width: 1px;
+<td style="width: 63.58%;
+			border-right-width: 1px;
 			border-right-color: #000000;
 			border-right-style: Solid;
 			border-bottom-style: Solid;
@@ -140,8 +196,10 @@
 <p>Your junk &quot;corpus&quot;, the list of words and phrases that Agent 
  uses to determine if an inbound message is junk.</td></tr>
 
-<tr valign=top>
-<td style="border-left-width: 1px;
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 36.42%;
+			border-left-width: 1px;
 			border-left-color: #000000;
 			border-left-style: Solid;
 			border-right-width: 1px;
@@ -154,7 +212,8 @@
 			padding-left: 10px;"
 	width=36.42%>
 <p>content.zf</td>
-<td style="border-right-width: 1px;
+<td style="width: 63.58%;
+			border-right-width: 1px;
 			border-right-color: #000000;
 			border-right-style: Solid;
 			border-bottom-style: Solid;
@@ -165,8 +224,10 @@
 	width=63.58%>
 <p>&nbsp;</td></tr>
 
-<tr valign=top>
-<td style="border-left-width: 1px;
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 36.42%;
+			border-left-width: 1px;
 			border-left-color: #000000;
 			border-left-style: Solid;
 			border-right-width: 1px;
@@ -179,7 +240,8 @@
 			padding-left: 10px;"
 	width=36.42%>
 <p>zab-&lt;date&gt;.log</td>
-<td style="border-right-width: 1px;
+<td style="width: 63.58%;
+			border-right-width: 1px;
 			border-right-color: #000000;
 			border-right-style: Solid;
 			border-bottom-style: Solid;

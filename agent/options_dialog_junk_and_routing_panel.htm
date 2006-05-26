@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=926>
+<meta name=layout-height content=942>
 <meta name=layout-width content=774>
 
 
@@ -104,7 +104,7 @@ kadovFilePopupInit('a2');
  or increase the sensitivity of Agent's Bayesian junk detection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  assigns a score to each message indicating its likeliness to be a junk 
  message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- score is in the range of 0 (definitely junk) to 100 (definitely not junk).</p>
+ score is in the range of 0 (definitely not junk) to 100 (definitely junk).</p>
 
 <p class=Dialog-Option-Text-Indent>When you first start using junk detection 
  in Agent you will probably want to have the number at 75 (the default). 
@@ -132,10 +132,13 @@ kadovFilePopupInit('a4');
 
 <p class=Dialog-Option-Text-Indent><span class=SeeAlsoCharacter>Note</span>: 
  As you increase the sensitivity, you decrease the junk score a message 
- must have to be considered junk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
- at the least sensitive setting a message must have a score of 100. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ must have to be considered junk, thus making it more likely that a message 
+ will be identified as junk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ the least sensitive setting a message must have a score of 100, meaning 
+ very few messages will ever be identified as junk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
  the most sensitive setting, any message with a score greater than 0 will 
- be considered to be junk.</p>
+ be considered to be junk, meaning virtually every message will be identified 
+ as junk..</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Route by Identity 
  (RBI) Options</p>
