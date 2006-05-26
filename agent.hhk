@@ -3943,6 +3943,8 @@
     <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
     <param name="Name" value="Filter and Routing Explanation Dialog">
     <param name="Local" value="agent\filter_and_routing_explanation_dialog.htm">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Domain">
@@ -3953,6 +3955,8 @@
     <param name="Name" value="Route by Identity">
     <param name="Name" value="Route by Identity">
     <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
