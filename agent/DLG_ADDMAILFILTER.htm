@@ -1,47 +1,254 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Add Email Filter dialog box</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Add Email Filter dialog</H1>
- <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>Open this </font><font  color='#010100'>dialog</font><font  color='#010100'> to add a new </font><A href="javascript:BSSCPopup('Kill_and_Watch_filters.htm');">kill or watch email filter</A><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Filter Expression</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'>Enter the filter criteria on which you want Agent to search.  By default, when an email message is selected, Agent inserts the Any-Sender field followed by the author of the selected message (e.g., Any-Sender: tgold@forteinc.com).  Note: Any field name you enter is legal, as well as the special names &quot;any-sender&quot; and &quot;any-recipient&quot;.  </font><font  color='#010100'>To enter a line break into a filter expression, use &lt;ctrl&gt;+&lt;enter&gt;.  </font><font  color='#010100'>If you want to enter a certain expression and wish to refer to the reference topics about using expressions, click any of the following:</font></P>
- <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
- <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Paste Field</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>When an email message is selected, you can press this button to open the Paste Field </font><font  color='#010100'>dialog</font><font  color='#010100'> and select a field that you want pasted into the Match entry box above.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Lower Case</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Press this button to convert the selected text in the Match field to lower case.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Kill Action</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Kill filter, select the </font><A href="javascript:BSSCPopup('Kill_actions_2.htm');">Kill action</A><font  color='#010100'> that you want Agent to perform.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Watch Action</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Watch filter, select the </font><A href="javascript:BSSCPopup('Watch_actions_2.htm');">Watch action</A><font  color='#010100'> that you want Agent to perform.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>File in Folder</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Select the folder in which the inbound email will be filed.  </font><font  color='#010100'>If the folder you want to use doesn’t exist, c</font><font  color='#010100'>lick the </font><span style="font-weight:bold; "><font  color='#010100'>New Folder</font></span><font  color='#010100'> button to create </font><font  color='#010100'>it.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Do not leave on server</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box if you want Agent to remove from the server any email messages that match this filter.  If you have checked the option &quot;Leave messages on server&quot; on the </font><A href="DLG_CONFIG_POPSERVER.htm">Inbound Email Account panel (Servers and Accounts dialog)</A><font  color='#010100'> for any of your inbound email accounts, you can override this action for the filter you're creating by checking this box.  This is helpful for particular messages that you always want to remove from the server.  You will find this option to be useful, too, when you are receiving email at two sites (i.e., at work and at home).  If this situation applies to you, see the topic </font><A href="Receiving_Email_at_Two_Sites.htm">Receiving Email at Two Sites</A><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Priority</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Enter the priority for this filter, between 0 (lowest) and 1000 (highest).  If a message matches more than one filter, the filter with the highest priority will be applied.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Expire this filter in</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box if you want this filter to be automatically deleted after the number of days specified.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Disable filter</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to temporarily disable the filter.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Apply filters to </font></span><span style="font-weight:bold; "><font  color='#010100'>folder</font></span><span style="font-weight:bold; "><font  color='#010100'> immediately</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to apply all email filters to all of your email messages.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>This message only</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:7.00pt;"><font  color='#010100'>Check this box to apply all email filters to the selected email message, but not to any other email messages.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Create_Message_Filters.htm">How to Create Message Filters</A></P>
- <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
- <P style="margin-top:6.00pt;"><A href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</A></P>
- <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
- <P style="margin-top:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</A></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Create_View_Filters.htm">How to Create View Filters</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Add Email Filter dialog box</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1162>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Add Email Filter dialog</h1>
+
+<p style="margin-top: 6.00pt; margin-bottom: 3.00pt;"><font style="color: #010100;"
+															color=#010100>Open 
+ this </font><font style="color: #010100;"
+					color=#010100>dialog</font><font style="color: #010100;"
+													color=#010100> to add 
+ a new </font><a href="javascript:BSSCPopup('Kill_and_Watch_filters.htm');"
+				id=A1>kill or watch email filter</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Filter Expression</font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 4.00pt;"><font style="color: #010100;"
+															color=#010100>Enter 
+ the filter criteria on which you want Agent to search. By default, when 
+ an email message is selected, Agent inserts the Any-Sender field followed 
+ by the author of the selected message (e.g., Any-Sender: tgold@forteinc.com). 
+ Note: Any field name you enter is legal, as well as the special names 
+ &quot;any-sender&quot; and &quot;any-recipient&quot;. </font><font style="color: #010100;"
+	color=#010100>To enter a line break into a filter expression, use &lt;ctrl&gt;+&lt;enter&gt;. 
+ </font><font style="color: #010100;"
+				color=#010100>If you want to enter a certain expression 
+ and wish to refer to the reference topics about using expressions, click 
+ any of the following:</font></p>
+
+<p style="margin-top: 6.00pt;"><a href="Agent_s_Expression_Language.htm">Agent's 
+ Expression Language</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Regular_Expressions_Reference.htm">Regular 
+ Expressions Reference</a></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><a href="Expression_Examples.htm">Expression 
+ Examples</a></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Paste Field</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>When 
+ an email message is selected, you can press this button to open the Paste 
+ Field </font><font style="color: #010100;"
+					color=#010100>dialog</font><font style="color: #010100;"
+													color=#010100> and 
+ select a field that you want pasted into the Match entry box above.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Lower Case</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Press 
+ this button to convert the selected text in the Match field to lower case.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Kill Action</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>If 
+ you are creating a Kill filter, select the </font><a href="javascript:BSSCPopup('Kill_actions_2.htm');"
+														id=A2>Kill action</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> that you want Agent to perform.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Watch Action</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>If 
+ you are creating a Watch filter, select the </font><a href="javascript:BSSCPopup('Watch_actions_2.htm');"
+														id=A3>Watch action</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> that you want Agent to perform.</font></p>
+
+<p style="margin-top: 6.00pt;"><font style="color: #010100;"
+									color=#010100><span style="color: #010100; font-weight: bold;">Route 
+ to </span><span style="font-weight: bold;">Folder</span></font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			color: #010100;">Select the folder to which the inbound email 
+ will be routed. If the folder you want to use doesn’t exist, click the 
+ <span style="font-weight: bold;">New Folder</span> button to create it.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			color: #010100;">New Folder</p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Click 
+ this button to open the New Filter dialog.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Do not leave on server</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box if you want Agent to remove from the server any email messages 
+ that match this filter. If you have checked the option &quot;Leave messages 
+ on server&quot; on the </font><a href="DLG_CONFIG_POPSERVER.htm">Inbound 
+ Email Account panel (Servers and Accounts dialog)</a><font style="color: #010100;"
+															color=#010100> 
+ for any of your inbound email accounts, you can override this action for 
+ the filter you're creating by checking this box. This is helpful for particular 
+ messages that you always want to remove from the server. You will find 
+ this option to be useful, too, when you are receiving email at two sites 
+ (i.e., at work and at home). If this situation applies to you, see the 
+ topic </font><a href="Receiving_Email_at_Two_Sites.htm">Receiving Email 
+ at Two Sites</a><font style="color: #010100;"
+						color=#010100>.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Priority</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Enter 
+ the priority for this filter, between 0 (lowest) and 1000 (highest). If 
+ a message matches more than one filter, the filter with the highest priority 
+ will be applied.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Expire this filter in</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box if you want this filter to be automatically deleted after the 
+ number of days specified.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Disable filter</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box to temporarily disable the filter.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Apply filters to </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>folder</font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100> immediately</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box to apply all email filters to all of your email messages.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>This message only</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 7.00pt;"><font style="color: #010100;"
+											color=#010100>Check this box 
+ to apply all email filters to the selected email message, but not to any 
+ other email messages.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-top: 6.00pt;"><a href="How_to_Create_Message_Filters.htm">How 
+ to Create Message Filters</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Agent_s_Expression_Language.htm">Agent's 
+ Expression Language</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Characters_Used_in_Expressions.htm">Characters 
+ Used in Expressions</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Regular_Expressions_Reference.htm">Regular 
+ Expressions Reference</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Expression_Examples.htm">Expression 
+ Examples</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="How_to_Filter_Out_Spam.htm">How 
+ to Filter Out Spam</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="How_to_Create_View_Filters.htm">How 
+ to Create View Filters</a></p>
+
+</body>
+
+</html>

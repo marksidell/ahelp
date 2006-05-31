@@ -23,6 +23,10 @@
     <param name="Local" value="agent\Getting_Started_with_Agent_3_0_Current_User.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="What's New">
   </object>
   <ul>

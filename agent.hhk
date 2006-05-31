@@ -5,6 +5,16 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
+    <param name="Name" value=".INI file">
+    <param name="Name" value="AGENT.INI">
+    <param name="Local" value="agent\AGENT_INI.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="8-bit encoding">
+    <param name="Name" value="Options Dialog, Languages Panel">
+    <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -3340,7 +3350,7 @@
     <param name="Name" value="How to Create an Outbound Distribution List">
     <param name="Local" value="agent\How_to_Create_a_Group_Mailing_List.htm">
     <param name="Name" value="New Outbound Distribuion List Dialog">
-    <param name="Local" value="agent\New_Outbound_Distribuion_List_Dialog.htm">
+    <param name="Local" value="agent\New_Outbound_Distribution_List_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Outbox Folder">
@@ -4937,16 +4947,6 @@
     <param name="Name" value="Zoom Window command">
     <param name="Name" value="Navigating in Agent">
     <param name="Local" value="agent\Navigating_in_Agent.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value=".INI file">
-    <param name="Name" value="AGENT.INI">
-    <param name="Local" value="agent\AGENT_INI.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="8-bit encoding">
-    <param name="Name" value="Options Dialog, Languages Panel">
-    <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
   </object>
 </ul>
 </html>
