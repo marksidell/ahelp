@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=793>
 <meta name=layout-width content=774>
 
 
@@ -64,37 +64,108 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  filing folder to use. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  Explain dialog (click the <span style="font-weight: bold;">Explain</span> 
  button on the composition window) provides detailed information of how 
- Agent makes this determination. </p>
+ Agent makes this determination. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ for some reason Agent is unable to make a determination the <a href="javascript:BSSCPopup('gls_Advisor.htm');"
+	id=a2>Advisor</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ will appear with a brief explanation of the problem. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ Explain Properties dialog contains much more detailed information.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Properties 
- (determined by your address book)</p>
+ (determined by &lt;folder name or address book&gt;)</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  dialog tells you what persona and filing folder Agent will use when you 
- send the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ send the message.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ you first open the composition window the properties are determined by 
+ the folder that had focus when the window was opened. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ no folder was highlighted, then your default folder properties will be 
+ used.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ you enter a name in the <span style="font-weight: bold;">To:</span>, <span 
+ style="font-weight: bold;">Cc:</span>, or <span style="font-weight: bold;">Bcc:</span> 
+ fields and the name is in your address book, Agent will get its information 
+ from the address book.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  Agent cannot determine the persona or filing folder it will tell you why. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
- if you sent a message to two contacts, and you are configured to use a 
- different persona or different filing folder for each, then Agent will 
- report that there is no common persona or no common filing folder.</p>
+ if you sent a message to someone and not all information is in the address 
+ book, Agent will fill in what it can and use folder or default properties 
+ for the rest. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you are sending a message to two contacts, and you are configured to use 
+ a different persona or different filing folder for each, then Agent will 
+ report that there is a conflict.</p></li>
+</ul>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Contact Properties</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- dialog will list the persona and filing folder in effect for each person 
- to whom you are sending the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- can assist you in understanding why and where there might be a conflict.</p>
+ dialog will list information for each person to whom you are sending the 
+ message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can assist you in understanding why and where there might be a conflict. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The information 
+ shown is:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Source</span>: The field (<span style="font-weight: bold;">To:</span>, 
+ <span style="font-weight: bold;">Cc:</span>, <span style="font-weight: bold;">Bcc:</span>) 
+ in which you have entered the contact's name or address.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Contact &amp; Email Address</span>: The name 
+ and address of the contact.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Memorized Persona</span>: The persona attached 
+ to the email address for this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can set this directly in the address book, but generally this happens 
+ when you send a message to someone and select the persona. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ memorizes this selection and uses it the next time you send a message 
+ to this person. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ there is no memorized persona, Agent will report this.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Folder(s)</span>: The folder or folders to 
+ which this contact has been assigned.</p></li>
+</ul>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Unresolved Contacts</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  dialog reports any contact for whom information is ambiguous or incomplete. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
- you might have a contact with multiple email addresses and you have specified 
- the name, not the email address, of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The following 
+ information is displayed:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Source</span>: The field (<span style="font-weight: bold;">To:</span>, 
+ <span style="font-weight: bold;">Cc:</span>, <span style="font-weight: bold;">Bcc:</span>) 
+ in which you have entered the contact's name or address.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Name or Email Address</span>: The name and 
+ address of the contact.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Explanation</span>: The reason Agent cannot 
+ make a determination about information for this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you might have a contact with multiple email addresses and you 
+ have specified the name, not the email address, of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  this case, Agent would report that the contact &quot;Matches multiple 
  address book entries.&quot; <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- will also report if the contact is not in your address book.</p>
+ will also report if the contact is not in your address book.</p></li>
+</ul>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>Note</span>: Entries in the Explain Properties 

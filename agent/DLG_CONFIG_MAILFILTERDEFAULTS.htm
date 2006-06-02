@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1081>
+<meta name=layout-height content=1113>
 <meta name=layout-width content=774>
 
 
@@ -65,16 +65,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Settings Pane</font></span><span style="font-weight: bold;"><font style="color: #0000ff;"
 	color=#0000FF>l</font></span></p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
- style="color: #010100;"
-	color=#010100>Use this </font><font style="color: #010100;"
-										color=#010100>panel</font><font 
- style="color: #010100;"
-	color=#010100> to define the default watch actions you will see whenever 
- you open a new Add Watch Filter </font><font style="color: #010100;"
-												color=#010100>dialog</font><font 
- style="color: #010100;"
-	color=#010100>.</font></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">Use this panel to define the default watch 
+ actions you will see whenever you open a new Add Watch Filter dialog.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="color: #010100; font-weight: bold;">Expression</span></p>
 
@@ -87,23 +80,20 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
-	color=#010100>The fields </font><span style="font-weight: bold;">Any-Sender</span><font 
- style="color: #010100;"
-	color=#010100> and </font><span style="font-weight: bold;">Any-Recipient</span><font 
- style="color: #010100;"
-	color=#010100> have special meaning. </font><span style="font-weight: bold;">Any-Sender</span><font 
+	color=#010100>The fields </font>Any-Sender<font style="color: #010100;"
+													color=#010100> and 
+ </font>Any-Recipient<font style="color: #010100;"
+							color=#010100> have special meaning. </font>Any-Sender<font 
  style="color: #010100;"
 	color=#010100> matches the first non-empty field from this set of fields:</font><font 
  style="color: #0000ff;"
-	color=#0000FF> {<span style="color: #000000; font-weight: bold;">From, 
- Apparently-From, Sender, Reply-To, X-Sender</span>}</font><font style="color: #010100;"
-	color=#010100>. Similarly, </font><span style="font-weight: bold;">any 
- recipient</span><font style="color: #010100;"
-						color=#010100> matches the set <span style="color: #0000ff;">{</span></font><font 
- style="color: #0000ff;"
-	color=#0000FF><span style="color: #000000; font-weight: bold;">To, 
- Apparently-To, Cc, Bcc}</span></font><font style="color: #010100;"
-											color=#010100>.</font></p>
+	color=#0000FF> {From, Apparently-From, Sender, Reply-To, X-Sender}</font><font 
+ style="color: #010100;"
+	color=#010100>. Similarly, </font>any recipient<font style="color: #010100;"
+														color=#010100> 
+ matches the set {</font><span style="color: #0000ff;">To, Apparently-To, 
+ Cc, Bcc</span>}<font style="color: #010100;"
+						color=#010100>.</font></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -158,7 +148,19 @@ kadovFilePopupInit('A3');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
 	color=#010100>Select the folder to which you want a message that matches 
- this filter to be routed.</font></p>
+ this filter to be routed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you select the Junk folder than any message that matches this filter will 
+ route to the <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
+				id=a7>Junk folder</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ and will be <a href="javascript:BSSCPopup('gls_Training.htm');"
+				id=a8>trained</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ as junk.</font></p>
 
 <p class=Dialog-Option-Head-Indent><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -208,9 +210,14 @@ kadovFilePopupInit('A3');
 	color=#010100>Expire this filter in</font></span></p>
 
 <p class=Dialog-Option-Text-Indent
-	style="color: #010100;">Check this box if you want to limit the number 
- of days that this filter will be used, and enter the number of days that 
- the filter will be valid.</p>
+	style="color: #010100;">Check this box if you want this filter to be 
+ automatically deleted after the number of days specified. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Check 
+ the <span style="font-weight: bold;">of inactivity</span> box and Agent 
+ will delete the filter if it has not been used for the specified number 
+ of days. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't check the <span style="font-weight: bold;">of inactivity</span> 
+ box then Agent will delete the filter the specified number of days after 
+ it was created.</p>
 
 <p class=Dialog-Option-Head-Indent><font style="color: #010100;"
 										color=#010100>Detect junk messages 
@@ -230,29 +237,22 @@ kadovFilePopupInit('a4');
 kadovFilePopupInit('a5');
 //--></script><!--}}end!kadov-->.</p>
 
-<p class=Dialog-Option-Head-Indent>Train messages that match the filter 
+<p class=Dialog-Option-Head-Indent>Train all non-junk messages as legitimate 
  (to aid junk detection)</p>
 
 <p class=Dialog-Option-Text-Indent
-	style="color: #010100;">Check this box and Agent will <a href="javascript:BSSCPopup('gls_Training.htm');"
-															id=a6>train</a><!--begin!kadov{{--><script 
+	style="color: #010100;">Check this box and for any message that is 
+ not deleted by the filter (one of the Kill Filter options) or routed to 
+ the Trash folder or Junk folder, Agent will <a href="javascript:BSSCPopup('gls_Training.htm');"
+												id=a6>train</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a6');
 //--></script><!--}}end!kadov--> 
- on any message that matches this filter. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the filter will route the message to the Junk folder Agent will train 
- the message as <a href="javascript:BSSCPopup('gls_Junk.htm');"
-					id=a7>junk</a><!--begin!kadov{{--><script type="text/javascript"
+ the message as <a href="javascript:BSSCPopup('gls_legitimate_Email.htm');"
+					id=a9>legitimate</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
-kadovFilePopupInit('a7');
-//--></script><!--}}end!kadov-->. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise 
- it will train it as <a href="javascript:BSSCPopup('gls_legitimate_Email.htm');"
-						id=a8>legitimate</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a8');
+kadovFilePopupInit('a9');
 //--></script><!--}}end!kadov-->.</p>
 
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"

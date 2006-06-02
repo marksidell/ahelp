@@ -243,6 +243,10 @@
         <param name="Name" value="Expression Examples">
         <param name="Local" value="agent\Expression_Examples.htm">
       </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using Filters to Train RBI">
+        <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
+      </object>
       </ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Message Views">

@@ -5,6 +5,15 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Advisor">
+    <param name="Name" value="Advisor">
+    <param name="Local" value="agent\gls_Advisor.htm">
+    <param name="Name" value="Compose Email Message window">
+    <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
+    <param name="Name" value="Explain Properties Dialog">
+    <param name="Local" value="agent\Advisor_Explain_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value=".INI file">
     <param name="Name" value="AGENT.INI">
     <param name="Local" value="agent\AGENT_INI.htm">
@@ -142,7 +151,7 @@
     <param name="Name" value="Import/Export Address File Format">
     <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
     <param name="Name" value="Address Book Menu Commands">
-    <param name="Local" value="agent\Address_Book_Menu_Commands.htm">
+    <param name="Local" value="agent\Menu_Address_Book.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -709,6 +718,11 @@
     <param name="Name" value="Configuring Agent for multiple users and servers">
     <param name="Name" value="How to configure Agent for multiple users">
     <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Configuring Junk Detection and Route by Identity">
+    <param name="Name" value="Configuring Junk Detection and Route by Identity">
+    <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Configuring URL launching">
@@ -1548,6 +1562,8 @@
     <param name="Name" value="Expand Addresses command">
     <param name="Name" value="Expand Addresses Command">
     <param name="Local" value="agent\Expand_Addresses_Command.htm">
+    <param name="Name" value="Outbound Distribution List Dialog">
+    <param name="Local" value="agent\New_Outbound_Distribution_List_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Expanding threads">
@@ -1691,6 +1707,8 @@
     <param name="Local" value="agent\gls_Filter.htm">
     <param name="Name" value="Kill and Watch filters">
     <param name="Local" value="agent\Kill_and_Watch_filters.htm">
+    <param name="Name" value="Using Filters to Train RBI">
+    <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -1712,6 +1730,8 @@
       <param name="Local" value="agent\How_to_Create_Message_Filters.htm">
       <param name="Name" value="How to Filter Out Spam">
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+      <param name="Name" value="Using Filters to Train RBI">
+      <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="View Filters">
@@ -2222,11 +2242,17 @@
       <param name="Name" value="Configuration">
       <param name="Name" value="Options Dialog, Junk and Routing Panel">
       <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+      <param name="Name" value="Posting Messages, Memorization Panel">
+      <param name="Local" value="agent\Posting_Messages,_Memorization_Panel.htm">
+      <param name="Name" value="Configuring Junk Detection and Route by Identity">
+      <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Detecting">
       <param name="Name" value="How to Filter Out Spam">
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
+      <param name="Name" value="Introduction to Route by Identity">
+      <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Folder">
@@ -3967,6 +3993,12 @@
     <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
     <param name="Name" value="Introduction to Route by Identity">
     <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+    <param name="Name" value="Using Filters to Train RBI">
+    <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
+    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
+    <param name="Name" value="Configuring Junk Detection and Route by Identity">
+    <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
@@ -4309,6 +4341,8 @@
     <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
     <param name="Name" value="Junk Folder">
     <param name="Local" value="agent\gls_Junk_Folder.htm">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -4524,6 +4558,8 @@
     <param name="Local" value="agent\RBI_Training_Results_Dialog.htm">
     <param name="Name" value="Route by Identity Help TIp">
     <param name="Local" value="agent\Route_by_Identity_Help_TIp.htm">
+    <param name="Name" value="Using Filters to Train RBI">
+    <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">

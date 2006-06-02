@@ -1,48 +1,280 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Add Usenet Filter dialog box</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Add Usenet Filter dialog</H1>
- <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>Open this </font><font  color='#010100'>dialog</font><font  color='#010100'> to add a new </font><A href="javascript:BSSCPopup('Kill_and_Watch_filters.htm');">kill or watch filter</A><font  color='#010100'>.  The default settings that appear in most of the fields are specified on the </font><A href="DLG_DEFGROUPPROP_FILTERS.htm">Message Filters panel of the Default Folder Properties dialog</A><font  color='#010100'>. </font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Filter Expression</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'>Enter the filter criteria on which you want Agent to search.  If a message header is selected in the Message List pane, Agent automatically inserts the selected message's subject or author into this field.  </font><font  color='#010100'>To enter a line break into a filter expression, use &lt;ctrl&gt;+&lt;enter&gt;.  </font><font  color='#010100'>If you want to enter a certain expression and wish to refer to the reference topics about using expressions, click any of the following:</font></P>
- <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
- <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Paste Subject</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If a message header is selected in the Message List pane, you may press this button to paste the selected message's subject into the Search For field.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Paste Author</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If a message header is selected in the Message List pane, you may press this button to paste the selected message's author into the Search For field.  You can choose three different formats for the author's information; either the name of the author, the author's email address, or the entire field, which includes both the author's name and email address.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Lower Case</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Press this button to convert the selected text in the Search For field to lower case.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Kill Action</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Kill filter, select the </font><A href="javascript:BSSCPopup('Kill_actions_1.htm');">Kill action</A><font  color='#010100'> that you want Agent to perform.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Watch Action</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>If you are creating a Watch filter, select the </font><A href="javascript:BSSCPopup('Watch_actions_1.htm');">Watch action</A><font  color='#010100'> that you want Agent to perform.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Scope</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Select </font><span style="font-weight:bold; "><font  color='#010100'>Global</font></span><span style="font-style:italic; "><font  color='#010100'> </font></span><font  color='#010100'>if you want the filter to apply to all </font><font  color='#010100'>folders.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>S</font><font  color='#010100'>elect </font><span style="font-weight:bold; "><font  color='#010100'>Folder</font></span><font  color='#010100'>, and then choose a specific folder, </font><font  color='#010100'>if you want the filter to apply only to </font><font  color='#010100'>that folder</font><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Priority</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Enter the priority for this filter, between 0 (lowest) and 1000 (highest).  If a message matches more than one filter, the filter with the highest priority will be applied.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Expire this filter in</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box if you want this filter to be automatically deleted after the number of days specified.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Disable filter</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to temporarily disable the filter.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Apply filters to </font></span><span style="font-weight:bold; "><font  color='#010100'>folder</font></span><span style="font-weight:bold; "><font  color='#010100'> immediately</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to apply all filters to the selected </font><font  color='#010100'>folder</font><font  color='#010100'> when you add a new filter for that </font><font  color='#010100'>folder</font><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>This message only</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:8.00pt;"><font  color='#010100'>Check this box to apply all filters to the currently selected message.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='red'>Important Note!</font></span><font  color='#010100'>  </font><A href="javascript:BSSCPopup('Usenet_Filters_and_Multipart_Messages.htm');">Click to see how Usenet filters work when you receive multipart messages</A><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Create_Message_Filters.htm">How to Create Message Filters</A></P>
- <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
- <P style="margin-top:6.00pt;"><A href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</A></P>
- <P style="margin-top:6.00pt;"><A href="Regular_Expressions_Reference.htm">Regular Expressions Reference</A></P>
- <P style="margin-top:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Add Usenet Filter dialog box</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1057>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Add Usenet Filter dialog</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Open this </font><font style="color: #010100;"
+										color=#010100>dialog</font><font 
+ style="color: #010100;"
+	color=#010100> to add a new </font><a href="javascript:BSSCPopup('Kill_and_Watch_filters.htm');"
+											id=A1>kill or watch filter</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100>. The default settings that appear in most of the fields 
+ are specified on the </font><a href="DLG_DEFGROUPPROP_FILTERS.htm">Message 
+ Filters panel of the Default Folder Properties dialog</a><font style="color: #010100;"
+	color=#010100>. </font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Filter Expression</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Enter the filter criteria on which you want Agent to 
+ search. If a message header is selected in the Message List pane, Agent 
+ automatically inserts the selected message's subject or author into this 
+ field. </font><font style="color: #010100;"
+					color=#010100>To enter a line break into a filter expression, 
+ use &lt;ctrl&gt;+&lt;enter&gt;. </font><font style="color: #010100;"
+												color=#010100>If you want 
+ to enter a certain expression and wish to refer to the reference topics 
+ about using expressions, click any of the following:</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Expression_Language.htm">Agent's Expression Language</a></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Regular_Expressions_Reference.htm">Regular Expressions Reference</a></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Expression_Examples.htm">Expression Examples</a></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Paste Subject</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>If a message header is selected in the Message List pane, 
+ you may press this button to paste the selected message's subject into 
+ the Search For field.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Paste Author</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>If a message header is selected in the Message List pane, 
+ you may press this button to paste the selected message's author into 
+ the Search For field. You can choose three different formats for the author's 
+ information; either the name of the author, the author's email address, 
+ or the entire field, which includes both the author's name and email address.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Lower Case</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Press this button to convert the selected text in the 
+ Search For field to lower case.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Kill Action</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>If you are creating a Kill filter, select the </font><a 
+ href="javascript:BSSCPopup('Kill_actions_1.htm');"
+	id=A2>Kill action</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> that you want Agent to perform.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Watch Action</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>If you are creating a Watch filter, select the </font><a 
+ href="javascript:BSSCPopup('Watch_actions_1.htm');"
+	id=A3>Watch action</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> that you want Agent to perform.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Scope</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Select </font><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Global</font></span><span style="font-style: italic;"><font 
+ style="color: #010100;"
+	color=#010100> </font></span><font style="color: #010100;"
+										color=#010100>if you want the filter 
+ to apply to all </font><font style="color: #010100;"
+								color=#010100>folders.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>S</font><font style="color: #010100;"
+								color=#010100>elect </font><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Folder</font></span><font style="color: #010100;"
+											color=#010100>, and then choose 
+ a specific folder, </font><font style="color: #010100;"
+								color=#010100>if you want the filter to 
+ apply only to </font><font style="color: #010100;"
+							color=#010100>that folder</font><font style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Priority</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Enter the priority for this filter, between 0 (lowest) 
+ and 1000 (highest). If a message matches more than one filter, the filter 
+ with the highest priority will be applied.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Expire this filter in</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="color: #010100;">Check this box if you want this filter to be automatically 
+ deleted after the number of days specified. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Check 
+ the </span><span style="font-weight: bold;">of inactivity</span><span 
+ style="color: #010100;"> box and Agent will delete the filter if it has 
+ not been used for the specified number of days. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't check the </span><span style="font-weight: bold;">of inactivity</span><span 
+ style="color: #010100;"> box then Agent will delete the filter the specified 
+ number of days after it was created.</span></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Apply filters to </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>folder</font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100> immediately</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Check this box to apply all filters to the selected </font><font 
+ style="color: #010100;"
+	color=#010100>folder</font><font style="color: #010100;"
+									color=#010100> when you add a new filter 
+ for that </font><font style="color: #010100;"
+						color=#010100>folder</font><font style="color: #010100;"
+														color=#010100>.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>This message only</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Check this box to apply all filters to the currently 
+ selected message.</font></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #ff0000;"
+									color=#FF0000>Important Note!</font></span><font 
+ style="color: #010100;"
+	color=#010100> </font><a href="javascript:BSSCPopup('Usenet_Filters_and_Multipart_Messages.htm');"
+							id=A4>Click to see how Usenet filters work 
+ when you receive multipart messages</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>See Also:</font></span></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Create_Message_Filters.htm">How to Create Message Filters</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Expression_Language.htm">Agent's Expression Language</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Regular_Expressions_Reference.htm">Regular Expressions Reference</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Expression_Examples.htm">Expression Examples</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</a></p>
+
+</body>
+
+</html>
