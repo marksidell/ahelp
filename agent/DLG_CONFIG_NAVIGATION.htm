@@ -1,46 +1,294 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Options Dialog, Navigation Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Options Dialog, Navigation and Menus</H1>
- <P class="Panel-Name" >Navigation Panel</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel controls how Agent behaves when you are navigating within a browser window.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Skipping to the next unread message jumps to first unread message in next folder</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box and Agent will keep your focus in the same pane when you skip between messages in different folders.  Uncheck this box and Agent will return to the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A> after visiting all the unread messages in a folder.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Skipping to next unread folder jumps to next unread desk</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This option controls how navigation commands that cause Agent to skip to the next unread folder work when the next unread folder is not in the current <A href="javascript:BSSCPopup('gls_desk.htm');">desk</A>.  When this box is checked Agent will skip to the next unread folder, even if the next unread folder is in another desk.  When this box is not checked, Agent will not skip to the next desk when there are no more unread folders in the current desk.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This option only applies in the All Desks view in the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A>.  When viewing a single desk in the Folders pane, Agent never skips to another desk.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Expand desks to jump to next unread folder</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">This option controls whether the program expands desks to look for unread folders.  When this box is checked, if the next unread folder is in a collapsed desk, Agent expands the desk and jumps to the folder.  If this box is not checked, Agent skips over all collapsed desks, even if they contain folders with unread messages.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Return to first folder after reading all unread messages</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box and Agent returns to the first newsgroup folder when you invoke any navigation command and there are no unread messages below your current position.  This can be useful if you want to loop back to the beginning of the folders list after making a complete pass through all unread messages.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Marking or ignoring a message skips to the next unread message</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box and Agent will automatically skip to the next unread message after you mark a Usenet message for retrieval or select a <A href="javascript:BSSCPopup('Thread.htm');">thread</A> to be ignored.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Watching an Unread message skips to the next unread message</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box and Agent will automatically skip to the next unread message after you select Watch Thread (or press W) when an unread Usenet message is highlighted.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Single-Key Read views next unread message body</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Checking this box enables you to view the next unread body by simply pressing the Space bar, while the Folders pane or Message List pane has the focus.  (This has the same effect as using the View Next Unread Body command.)</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When unchecked, the behavior is as follows, depending on the current focus:</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>If the focus is in the Message pane, pressing Space bar causes Agent to skip to the next unread message in a thread.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>If the focus is in the Message List pane or Folders pane, pressing the Space bar causes Agent to skip to the next unread message.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Clicking mouse wheel Button (middle button) does single-key read</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you are using Microsoft's Intellimouse, you can check this box to do a single-key read by clicking the mouse wheel (see previous option).</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Page down before advancing to next message</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">If you're using a 3-button mouse, checking this box allows you to press the middle button to page-down before jumping to the next message.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Automatically mark messages read</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The first three options control when Agent will automatically mark messages read, depending on their appearance in the <A href="javascript:BSSCPopup('glsBodyPane.htm');">Message pane</A>.  Select the desired behavior, as described below:</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Whenever the message body is visible in the Message pane</span> - When this option is selected in three-pane mode, <font  color='#010100'>Agent</font> marks a message read whenever the body appears in the Message pane, no matter which pane has the focus.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Only when the Message pane is selected</span> - When this option is selected, <font  color='#010100'>Agent</font> will only mark a message read when the focus is on the Message pane.  <font  color='#010100'>This reduces the risk of accidentally marking a message read when just browsing in the Message List pane.</font></P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Never</span> - When this option is selected, <font  color='#010100'>Agent</font> will not automatically mark messages read when you are navigating in the panes.  In this case, you can manually<font  color='#010100'> mark messages read by highlighting the messages and selecting Mark Read from the Message menu.</font></P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:6.00pt;">The next two options define additional ways you can have Agent automatically mark messages read:</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">When Replying to or forwarding a message</span> - This option is self-explanatory.  When it's selected, <font  color='#010100'>Agent</font> will automatically mark messages read when you reply to or forward a message<font  color='#010100'>.</font></P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Skipping to the next unread folder marks all messages in current folder read - <span style="font-weight:normal; ">Check this box to have Agent automatically mark all the messages in the current folder read when you choose Skip to Next Unread Folder.</span></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="Navigating_in_Agent.htm">Navigating in Agent</A></P>
- <P style="margin-top:6.00pt;"><A href="Watching_and_Ignoring_Threads.htm">Watching and Ignoring Threads</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Options Dialog, Navigation Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1425>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Options Dialog, Navigation and Menus</h1>
+
+<p class=Panel-Name>Navigation Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ panel controls how Agent behaves when you are navigating within a browser 
+ window.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Skipping to the 
+ next unread message jumps to first unread message in next folder</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent will keep your focus in the same pane when you skip 
+ between messages in different folders. Uncheck this box and Agent will 
+ return to the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+					id=A1>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ after visiting all the unread messages in a folder.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Skipping to next 
+ unread folder jumps to next unread desk</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ option controls how navigation commands that cause Agent to skip to the 
+ next unread folder work when the next unread folder is not in the current 
+ <a href="javascript:BSSCPopup('gls_desk.htm');"
+	id=A2>desk</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov-->. 
+ When this box is checked Agent will skip to the next unread folder, even 
+ if the next unread folder is in another desk. When this box is not checked, 
+ Agent will not skip to the next desk when there are no more unread folders 
+ in the current desk.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ option only applies in the All Desks view in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+													id=A3>Folders pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov-->. 
+ When viewing a single desk in the Folders pane, Agent never skips to another 
+ desk.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Expand desks to jump to next unread folder</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">This option controls whether the program 
+ expands desks to look for unread folders. When this box is checked, if 
+ the next unread folder is in a collapsed desk, Agent expands the desk 
+ and jumps to the folder. If this box is not checked, Agent skips over 
+ all collapsed desks, even if they contain folders with unread messages.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Return to first 
+ folder after reading all unread messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent returns to the first newsgroup folder when you invoke 
+ any navigation command and there are no unread messages below your current 
+ position. This can be useful if you want to loop back to the beginning 
+ of the folders list after making a complete pass through all unread messages.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Marking or ignoring 
+ a message skips to the next unread message</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent will automatically skip to the next unread message 
+ after you mark a Usenet message for retrieval or select a <a href="javascript:BSSCPopup('Thread.htm');"
+	id=A4>thread</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov--> 
+ to be ignored.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Watching an Unread 
+ message skips to the next unread message</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent will automatically skip to the next unread message 
+ after you select Watch Thread (or press W) when an unread Usenet message 
+ is highlighted.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Keep focus on 
+ message list after retrieving a message body with a preview image</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Normally, 
+ when the focus is on the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+							id=a5>Message List pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov-->, 
+ and you press <span style="font-weight: bold;">Enter</span> or double-click 
+ to retrieve a Usenet body, Agent switches the focus to the body pane.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ this option is checked, Agent keeps the focus on the Message List pane. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then, when 
+ the retrieval task finishes, Agent keeps the focus on the Message List 
+ pane if no body was available or if the message contains an image and 
+ the <a href="Image_Preview_Window.htm">image preview window</a> is turned 
+ on. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise, 
+ Agent moves the focus to the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+								id=a6>Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Single-Key Read 
+ views next unread message body</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Checking 
+ this box enables you to view the next unread body by simply pressing the 
+ Space bar, while the Folders pane or Message List pane has the focus. 
+ (This has the same effect as using the View Next Unread Body command.)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ unchecked, the behavior is as follows, depending on the current focus:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>If 
+ the focus is in the Message pane, pressing Space bar causes Agent to skip 
+ to the next unread message in a thread.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>If 
+ the focus is in the Message List pane or Folders pane, pressing the Space 
+ bar causes Agent to skip to the next unread message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Clicking mouse 
+ wheel Button (middle button) does single-key read</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you are using Microsoft's Intellimouse, you can check this box to do a 
+ single-key read by clicking the mouse wheel (see previous option).</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Page down before advancing to next message</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">If you're using a 3-button mouse, checking 
+ this box allows you to press the middle button to page-down before jumping 
+ to the next message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Automatically 
+ mark messages read</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ first three options control when Agent will automatically mark messages 
+ read, depending on their appearance in the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+												id=A7>Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A7');
+//--></script><!--}}end!kadov-->. 
+ Select the desired behavior, as described below:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Whenever the message body is visible in the 
+ Message pane</span> - When this option is selected in three-pane mode, 
+ <font style="color: #010100;"
+		color=#010100>Agent</font> marks a message read whenever the body 
+ appears in the Message pane, no matter which pane has the focus.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Only when the Message pane is selected</span> 
+ - When this option is selected, <font style="color: #010100;"
+										color=#010100>Agent</font> will 
+ only mark a message read when the focus is on the Message pane. <font 
+ style="color: #010100;"
+	color=#010100>This reduces the risk of accidentally marking a message 
+ read when just browsing in the Message List pane.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Never</span> - When this option is selected, 
+ <font style="color: #010100;"
+		color=#010100>Agent</font> will not automatically mark messages 
+ read when you are navigating in the panes. In this case, you can manually<font 
+ style="color: #010100;"
+	color=#010100> mark messages read by highlighting the messages and 
+ selecting Mark Read from the Message menu.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-top: 6.00pt;">The next three options define additional 
+ ways you can have Agent automatically mark messages read:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-top: 6.00pt;"><font style="font-family: Symbol;"
+										face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">When an image is visible in the preview window</span> 
+ - When this option is checked, Agent marks messages read when they contain 
+ an image that is displayed in the <a href="Image_Preview_Window.htm">image 
+ preview window</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="font-family: Symbol;"
+									face=Symbol>·</span><span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">When Replying to or forwarding a message</span> 
+ - This option is self-explanatory. When it's selected, <font style="color: #010100;"
+	color=#010100>Agent</font> will automatically mark messages read when 
+ you reply to or forward a message<font style="color: #010100;"
+										color=#010100>.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;"><font style="font-family: Symbol;"
+										face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;</span></font>Skipping 
+ to the next unread folder marks all messages in current folder read - 
+ <span style="font-weight: normal;">Check this box to have Agent automatically 
+ mark all the messages in the current folder read when you choose Skip 
+ to Next Unread Folder.</span></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-top: 6.00pt;"><a href="Navigating_in_Agent.htm">Navigating 
+ in Agent</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Watching_and_Ignoring_Threads.htm">Watching 
+ and Ignoring Threads</a></p>
+
+</body>
+
+</html>

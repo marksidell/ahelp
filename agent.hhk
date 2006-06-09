@@ -1243,6 +1243,17 @@
     <param name="Local" value="agent\DLG_CONFIG_MSGDISPLAY.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Displaying Images">
+    <param name="Name" value="Image Preview Window">
+    <param name="Local" value="agent\Image_Preview_Window.htm">
+    <param name="Name" value="Options Dialog, Image Preview Panel">
+    <param name="Local" value="agent\Options_Dialog,_Image_Preview_Panel.htm">
+    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
+    <param name="Name" value="Options Dialog, Navigation Panel">
+    <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Disposition of a message section">
     <param name="Name" value="Disposition of a Message Section">
     <param name="Local" value="agent\Disposition_of_a_Message_Section.htm">
@@ -2068,6 +2079,17 @@
     <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Images">
+    <param name="Name" value="Image Preview Window">
+    <param name="Local" value="agent\Image_Preview_Window.htm">
+    <param name="Name" value="Options Dialog, Image Preview Panel">
+    <param name="Local" value="agent\Options_Dialog,_Image_Preview_Panel.htm">
+    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
+    <param name="Name" value="Options Dialog, Navigation Panel">
+    <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Importing">
     <param name="Name" value="Import Addresses dialog box">
     <param name="Local" value="agent\DLG_IMPORTADDRESSES.htm">
@@ -2549,6 +2571,15 @@
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
     <param name="Name" value="Properties for Selected Folders dialog, When to Mark Read Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_MARKREAD.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Memorization">
+    <param name="Name" value="Memorize Contact Confirmation Dialog">
+    <param name="Local" value="agent\Memorize_Contact_Confirmation_Dialog.htm">
+    <param name="Name" value="Posting Messages, Memorization Panel">
+    <param name="Local" value="agent\Posting_Messages,_Memorization_Panel.htm">
+    <param name="Name" value="Glossary, Memorization">
+    <param name="Local" value="agent\gls_Memorization.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Menu commands">
@@ -3498,6 +3529,13 @@
     <param name="Local" value="agent\DLG_ADRSBOOK.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Pictures">
+    <param name="Name" value="Image Preview Window">
+    <param name="Local" value="agent\Image_Preview_Window.htm">
+    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="POP server">
     <param name="Name" value="Common POP generated error">
     <param name="Local" value="agent\Common_POP_generated_error.htm">
@@ -3539,6 +3577,8 @@
     <param name="Local" value="agent\DLG_CONFIG_SPELLING.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Posting Messages Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_POSTING.htm">
+    <param name="Name" value="Glossary, Memorization">
+    <param name="Local" value="agent\gls_Memorization.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Preferences">
@@ -3738,6 +3778,17 @@
       <param name="Local" value="agent\Show_Raw_Message_command__Message_Command_.htm">
     </object>
     </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="RBI">
+    <param name="Name" value="How Route by Identity Works">
+    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+    <param name="Name" value="Route by Identity">
+    <param name="Local" value="agent\gls_Route_by_Identity.htm">
+    <param name="Name" value="Configuring Junk Detection and Route by Identity">
+    <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
+  </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Re-enable all help tips Help Menu">
     <param name="Name" value="Re-enable all help tips (Help Menu)">
@@ -4164,6 +4215,8 @@
     <param name="Local" value="agent\DLG_CONFIG_SMTPSERVER.htm">
     <param name="Name" value="SMTP Authentication dialog box">
     <param name="Local" value="agent\SMTP_Authentication_dialog_box.htm">
+    <param name="Name" value="Glossary, Memorization">
+    <param name="Local" value="agent\gls_Memorization.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Sending email with MAPI">
@@ -4198,6 +4251,8 @@
     <param name="Local" value="agent\DLG_CONFIG_MESSAGES.htm">
     <param name="Name" value="Sending a Digest">
     <param name="Local" value="agent\Sending_a_Digest.htm">
+    <param name="Name" value="Glossary, Memorization">
+    <param name="Local" value="agent\gls_Memorization.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Sending messages with file attachments">
