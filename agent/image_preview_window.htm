@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
+<meta name=layout-height content=896>
 <meta name=layout-width content=774>
 
 
@@ -57,32 +57,83 @@
 	style="border: none;
 			width: 18px;
 			height: 18px;
-			float: none;"
+			float: none;
+			border-style: none;
+			border-style: none;"
 	width=18
 	height=18
 	border=0> .</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>To maximize (show 
- full-screen) the image preview window</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can have the window always appear in the same position, or you can have 
+ it track the position of the highlighted message in the message list pane. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Right 
+ click in the window and select <span style="font-weight: bold;">Position 
+ at current message</span><span> to enable tracking.) <!--kadov_tag{{<spaces>}}-->&nbsp;</span><!--kadov_tag{{</spaces>}}-->The 
+ window is resizable, so make it whatever size you like. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ below for details.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the image is smaller than the preview window the image will be displayed 
+ at its original size and will not expand to fit the window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ maintains the best image quality possible. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>To zoom (magnify) 
+ the image preview window</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- the <span style="font-weight: bold;">Maximize Image Preview</span> command 
+ the <span style="font-weight: bold;">Zoom Image Preview</span> command 
  on the <span style="font-weight: bold;">View</span> menu, enter <span 
  style="font-weight: bold;">F8</span> or use the toolbar button <img src="../image/vmip.gif"
 	x-maintain-ratio=TRUE
 	style="border: none;
 			width: 18px;
 			height: 18px;
-			float: none;"
+			float: none;
+			border-style: none;
+			border-style: none;"
 	width=18
 	height=18
-	border=0> .</p>
+	border=0> . <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Initially 
+ the zoomed image preview window will be full-screen. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
+ you can resize and reposition this window and Agent will remember these 
+ settings. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then 
+ each time you zoom the window it will open in the same place with the 
+ same size.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Position and 
+ size of the window</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ preview window has three position/size settings that it remembers.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Fixed normal position</span>: This position 
+ is used when you don't have tracking turned on and the window is not zoomed.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Fixed zoomed position:</span> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ position is used when the window is zoomed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you first use the preview window, Agent adjusts the zoomed size so that 
+ it fills the screen, but you can move and resize the zoomed window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Thus, 
+ you can think of the normal and zoomed positions as two window positions 
+ that you can configure any way you want.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Tracking position:</span> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ position is used when tracking is turned on and the window is not zoomed. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ move the window when in tracking mode, Agent remembers the position of 
+ the window relative to the lower left-hand corner of the highlighted message 
+ in the Message List pane. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ the highlighted message changes or the Message List pane moves, Agent 
+ maintains this relative position.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>To set your preferences 
  for image display</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Right-click 
- inside the preview window, or use a menu command to open the following 
+ inside the preview window, or use Agent's menu commands to open the following 
  dialogs:</p>
 
 <ul>
@@ -90,13 +141,37 @@
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Use 
  the <a href="Options_Dialog%2c_Image_Preview_Panel.htm">Image Preview 
  panel in the Display section of the Options dialog</a> (<span style="font-weight: bold;">Tools</span> 
- menu) to control when and where the image preview window will appear.</p></li>
+ menu) to control when and where the image preview window will appear. 
+ (These are the options available by right-clicking in the image preview 
+ window.)</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Use 
  the <a href="DLG_CONFIG_NAVIGATION.htm">Navigation panel in the Navigation 
  and Menus section of the Options dialog</a> (<span style="font-weight: bold;">Tools</span> 
  menu) to specify where Agent sets the focus when you download images and 
- how Agent marks messages read when you preview images.</p></li>
+ how Agent marks messages read when you preview images. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you're working in single pane mode with the Message List pane 
+ zoomed, you may want to do the following:</p></li>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Check 
+ the option <span style="font-weight: bold;">Keep focus on message list 
+ after retrieving a message body with a preview image</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Normally, 
+ if you double click a message or hit &lt;Enter&gt; the focus would shift 
+ to the Message pane. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ this can be a nuisance if you want to stay in the Message List pane and 
+ view images selectively. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Checking 
+ this option keeps the focus in the Message List pane.</p></li>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Check 
+ the option Automatically mark message read <span style="font-weight: bold;">When 
+ an image is visible in the preview window</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't check this box then as long as you stay in the Message List 
+ pane messages will not be marked read. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you check this box (and the box mentioned just above) then you can stay 
+ in the Message List pane and keep your message read/unread status managed.</p></li>
+	</ul>
 </ul>
 
 <p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>

@@ -1248,7 +1248,7 @@
     <param name="Local" value="agent\Image_Preview_Window.htm">
     <param name="Name" value="Options Dialog, Image Preview Panel">
     <param name="Local" value="agent\Options_Dialog,_Image_Preview_Panel.htm">
-    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Name" value="Show / Zoom Image Preview Command">
     <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
     <param name="Name" value="Options Dialog, Navigation Panel">
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
@@ -2084,7 +2084,7 @@
     <param name="Local" value="agent\Image_Preview_Window.htm">
     <param name="Name" value="Options Dialog, Image Preview Panel">
     <param name="Local" value="agent\Options_Dialog,_Image_Preview_Panel.htm">
-    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Name" value="Show / Zoom Image Preview Command">
     <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
     <param name="Name" value="Options Dialog, Navigation Panel">
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
@@ -3532,7 +3532,7 @@
     <param name="Name" value="Pictures">
     <param name="Name" value="Image Preview Window">
     <param name="Local" value="agent\Image_Preview_Window.htm">
-    <param name="Name" value="Show / Maximize Image Preview Command">
+    <param name="Name" value="Show / Zoom Image Preview Command">
     <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
   </object>
   <li><object type="text/sitemap">
