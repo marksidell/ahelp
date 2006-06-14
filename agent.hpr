@@ -235,7 +235,7 @@ m_strIndexFont=
 DestinationProjectName=release\agent.chm
 BuildExpression=NOT HTML AND NOT Obsolete
 PublishString=
-CreateProjectTime=13:48, June 09, 2006
+CreateProjectTime=16:55, June 14, 2006
 CreateProjectUser=Tom Gold
 PublishOptions=0
 SSDefaultTopic=agent\Contents.htm
@@ -245,8 +245,8 @@ ActionID For Generation=1002
 Remove Folder with prompt=1
 ViewFileName=release\agent.chm
 ResultStatus=0
-BuildTimeHi=29789191
-BuildTimeLow=-1338796082
+BuildTimeHi=29790222
+BuildTimeLow=1011741953
 Enable Result Dialog=1
 [Target:JavaHelp]
 ResultFileName=!SSL!\JavaHelp\agent.hs
@@ -508,7 +508,7 @@ Baggage Files=C:\w\ahelp\agent.trb
 Skin List=C:\w\ahelp\agent.trk
 OriginalHhk=C:\w\ahelp\agent.hhk
 Default Topic=C:\w\ahelp\agent\Contents.htm
-Build Tags0=31217;Obsolete | Agent40 | HTML
+Build Tags0=20509;Obsolete | Agent40 | HTML
 Build Tags=
 Build Expression=
 Language ID=1033
@@ -516,7 +516,7 @@ Language Name=English
 Language=C:\Program Files\RoboHelp Office\RoboHTML\Language\English\RoboHHRE.lng
 Stop List=C:\Program Files\RoboHelp Office\RoboHTML\Language\English\System.stp
 [SS Settings: RoboHtml For OracleHelp]
-WindowType0=3271;TRUE;main;;;;;;;;;;
+WindowType0=4034;TRUE;main;;;;;;;;;;
 WindowType1=15986;TRUE;main;;;;;;;;;;
 WindowType2=15986;FALSE;WinHelp4;;;;;;;;;;
 [Global Build Tag Expressions]
