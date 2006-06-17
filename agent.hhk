@@ -5,15 +5,6 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Advisor">
-    <param name="Name" value="Advisor">
-    <param name="Local" value="agent\gls_Advisor.htm">
-    <param name="Name" value="Compose Email Message window">
-    <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
-    <param name="Name" value="Explain Properties Dialog">
-    <param name="Local" value="agent\Advisor_Explain_Dialog.htm">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value=".INI file">
     <param name="Name" value="AGENT.INI">
     <param name="Local" value="agent\AGENT_INI.htm">
@@ -213,6 +204,15 @@
     <param name="Name" value="Advanced News Server Settings">
     <param name="Name" value="News Server Panel, Advanced Settings Dialog">
     <param name="Local" value="agent\DLG_NEWSSERVERADVANCED.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Advisor">
+    <param name="Name" value="Advisor">
+    <param name="Local" value="agent\gls_Advisor.htm">
+    <param name="Name" value="Compose Email Message window">
+    <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
+    <param name="Name" value="Explain Properties Dialog">
+    <param name="Local" value="agent\Advisor_Explain_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Agent features">
@@ -780,6 +780,13 @@
       <param name="Local" value="agent\Tasks_in_Agent.htm">
     </object>
     </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Contact">
+    <param name="Name" value="New Contact Dialog (Address Book)">
+    <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
+    <param name="Name" value="Adding People to the Address Book">
+    <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+  </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Contacting Forté">
     <param name="Name" value="How to Receive Technical Support">
@@ -1852,6 +1859,13 @@
       <param name="Name" value="Renaming">
       <param name="Name" value="Rename Folder dialog box">
       <param name="Local" value="agent\DLG_RENAMEFOLDER.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Routing to">
+      <param name="Name" value="Route by Identity">
+      <param name="Local" value="agent\gls_Route_by_Identity.htm">
+      <param name="Name" value="Introduction to Route by Identity">
+      <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Selecting">
