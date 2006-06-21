@@ -1831,6 +1831,13 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
+      <param name="Name" value="Assigning to Contacts">
+      <param name="Name" value="Folder Helper Dialog">
+      <param name="Local" value="agent\Folder_Helper_Dialog.htm">
+      <param name="Name" value="New/Edit Contact Dialog (Address Book)">
+      <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Compacting">
       <param name="Name" value="Compacting Agent's Folders">
       <param name="Local" value="agent\Compacting_Agent_s_Database_Files.htm">
@@ -2045,6 +2052,11 @@
     <param name="Name" value="Help Tips">
     <param name="Name" value="Help Tips">
     <param name="Local" value="agent\gls_help_tips.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Helper (Folder Helper Dialog)">
+    <param name="Name" value="Folder Helper Dialog">
+    <param name="Local" value="agent\Folder_Helper_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="How to Manually Add a Newsgroup">
