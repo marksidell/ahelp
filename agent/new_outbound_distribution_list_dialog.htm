@@ -90,15 +90,6 @@ kadovFilePopupInit('a1');
  work and a home email address, and you want to use Jim's home address 
  in the list, then enter this name: Jim Powers/Home.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Exclude the distribution 
- list from the address picker</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box if you do not want this distribution list to appear in the address 
- picker when composing messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- may want to do this to assure that you don't accidentally include a distribution 
- list in an email message.</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folder(s)</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
@@ -118,6 +109,29 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Indent>Click this button to open the <a href="Folder_Helper_Dialog.htm">Folder 
  Helper dialog</a>, which will assist you in finding the folder to which 
  you'll assign this distribution list.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Persona</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the <a href="javascript:BSSCPopup('gls_Persona.htm');"
+		id=a5>persona</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ that will be used whenever you send an email to this list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Only 
+ personas that are enabled for email messages will be shown in the drop-down 
+ list of choices.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="x-condition: Agent40, Obsolete;">Pick Persona Button <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="x-condition: Agent40, Obsolete;">Click this button to open the 
+ <a href="Persona_Helper_Dialog.htm"
+	style="x-condition: Agent40, Obsolete;">Persona Helper dialog</a>, 
+ which will assist you in finding the persona which you'll associate with 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->this distribution 
+ list.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Names and Addresses</p>
 
@@ -153,7 +167,7 @@ kadovFilePopupInit('a1');
 
 <p class=Dialog-Option-Head-Indent>Check</p>
 
-<p class=Dialog-Option-Text-Indent>Click this book to have Agent verify 
+<p class=Dialog-Option-Text-Indent>Click this button to have Agent verify 
  :</p>
 
 <ul>
@@ -168,12 +182,12 @@ kadovFilePopupInit('a1');
  server.</p></li>
 </ul>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use this text 
- to hide the addresses when you send an email</p>
+<p class=Dialog-Option-Head-Indent>Use this text to hide the addresses 
+ when you send an email</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box, then supply the text that will appear in the <span style="font-weight: bold;">To:</span> 
- field for each of your recipients. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+<p class=Dialog-Option-Text-Indent>Check this box, then supply the text 
+ that will appear in the <span style="font-weight: bold;">To:</span> field 
+ for each of your recipients. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you do not check this box, then recipients will see the full list of email 
  addresses in the <span style="font-weight: bold;">To:</span> field when 
  they receive the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
@@ -188,35 +202,24 @@ kadovFilePopupInit('a1');
  example, you might use something like &quot;breakfast@group.com&quot; 
  for a group with whom you meet regularly for breakfast.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
- you have the <a href="Expand_Addresses_Command.htm"
-				id=a2>Expand Addresses</a> option checked on the <span 
- style="font-weight: bold;">Action</span> menu of the address book and 
- also have this &quot;Use this text ...&quot; option checked, Agent will 
- warn you that it will show all recipients in the <span style="font-weight: bold;">To:</span> 
- field if you proceed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+<p class=Dialog-Option-Text-Indent>If you have the <a href="Expand_Addresses_Command.htm"
+														id=a2>Expand Addresses</a> 
+ option checked on the <span style="font-weight: bold;">Action</span> menu 
+ of the address book and also have this &quot;Use this text ...&quot; option 
+ checked, Agent will warn you that it will show all recipients in the <span 
+ style="font-weight: bold;">To:</span> field if you proceed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you answer <span style="font-weight: bold;">No</span> to this dialog, 
  only the text entered here will be placed in the <span style="font-weight: bold;">To:</span> 
  field.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Persona</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Exclude the distribution 
+ list from the address picker</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
- the <a href="javascript:BSSCPopup('gls_Persona.htm');"
-		id=a5>persona</a><!--begin!kadov{{--><script type="text/javascript"
-													language=JavaScript1.2><!--
-kadovFilePopupInit('a5');
-//--></script><!--}}end!kadov--> 
- that will be used whenever you send an email to this list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Only 
- personas that are enabled for email messages will be shown in the drop-down 
- list of choices.</p>
-
-<p class=Dialog-Option-Head-Indent>Pick Persona Button <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
-
-<p class=Dialog-Option-Text-Indent>Click this button to open the <a href="Folder_Helper_Dialog.htm">Persona 
- Helper dialog</a>, which will assist you in finding the persona which 
- you'll associate with <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->this 
- distribution list.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box if you do not want this distribution list to appear in the address 
+ picker when composing messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may want to do this to assure that you don't accidentally include a distribution 
+ list in an email message.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Notes</p>
 
