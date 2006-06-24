@@ -574,10 +574,6 @@
         <param name="Local" value="agent\Headers_Messages_are_marked_as_read_after_performing_an_online_task.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Pressing any buttons while offline causes Agent to hang">
-        <param name="Local" value="agent\Pressing_any_buttons_while_offline_causes_Agent_to_hang.htm">
-      </object>
-      <li><object type="text/sitemap">
         <param name="Name" value="Pressing (M)ark or (I)gnore causes Agent to jump around">
         <param name="Local" value="agent\Pressing__M_ark_or__I_gnore_causes_Agent_to_jump_around.htm">
       </object>

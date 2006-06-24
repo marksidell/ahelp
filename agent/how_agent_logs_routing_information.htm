@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=564>
-<meta name=layout-width content=774>
+<meta name=layout-height content=594>
+<meta name=layout-width content=787>
 
 
 <!--(Links)=========================================================-->
@@ -41,25 +41,27 @@
 <h1>How Agent Logs Routing Information</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- records routing information about every email you receive. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- can be useful for a number of reasons:</p>
+ records routing information about every email you send and receive, allowing 
+ the following features:</p>
 
 <ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
- want to test an email filter to see if it is being used for routing.</p></li>
+	<li class=kadov-p><p><a href="Review_Recent_Email_Command.htm">The 
+ Review Recent Email command</a></p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>A 
- message is not going to the folder you expect and you don't know why.</p></li>
-	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
- want to compare how Agent would route a message using route by identity 
- vs. using an email filter.</p></li>
+	<li class=kadov-p><p><a href="Explain_Routing_Command.htm">The Explain 
+ Routing command</a></p></li>
 </ul>
 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>These 
+ features allow you to track where (and why) your messages are being routed. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The Explain 
+ Routing command can be used to perform &quot;what-if&quot; comparisons 
+ of how a message would route if you changed contact or filter information.</p>
+
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
- enable this, Agent keeps a daily record of routing information in the 
- log directory, which is a subdirectory of your <a href="Agent_s_Directories_and_Files.htm">data 
+ enable these features, Agent keeps a daily record of routing information 
+ in the log directory, which is a subdirectory of your <a href="Agent_s_Directories_and_Files.htm">data 
  directory</a>, using files named RouterLog-&lt;date&gt;.xml. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
  default Agent will keep each file for 30 days, then remove it, so that 
  the log directory does not grow too large.</p>
@@ -68,7 +70,9 @@
  can view the files directly using any program that will display XML files 
  (e.g. a web browser), but the best way to view the results is to select 
  a message and use the <span style="font-weight: bold;">Explain Routing</span> 
- command from the <span style="font-weight: bold;">Message</span> menu.</p>
+ command from the <span style="font-weight: bold;">Message</span> menu, 
+ or select the <span style="font-weight: bold;">Review Recent Email </span><span>command 
+ from the </span><span style="font-weight: bold;">Tools</span><span> menu.</span>.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
  can control routing log behavior using the following parameters in the 
@@ -76,13 +80,13 @@
 
 <ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogEnable=1 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogEnable=1 
  (set to 0 to disable logging)</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogPath=log\ 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogPath=log\ 
  (a subdirectory of the data directory)</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogDaysToKeep=30 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>LogDaysToKeep=30 
  (set to any number of days)</p></li>
 </ul>
 

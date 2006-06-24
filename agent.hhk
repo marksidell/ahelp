@@ -2085,8 +2085,8 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="HTML Email">
-    <param name="Name" value="How to Read an HTML Email">
-    <param name="Local" value="agent\How_to_Read_an_HTML_Email.htm">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Icons">
@@ -2114,6 +2114,8 @@
     <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
     <param name="Name" value="Options Dialog, Navigation Panel">
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
+    <param name="Name" value="Options Dialog, MIME Types Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MIME.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Importing">
@@ -3058,21 +3060,6 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="configuration options">
-      <param name="Name" value="MIME Configuration Options">
-      <param name="Local" value="agent\MIME_Configuration_Options.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="examples">
-      <param name="Name" value="MIME Message Examples">
-      <param name="Local" value="agent\MIME_Message_Examples.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="receiving and sending MIME messages">
-      <param name="Name" value="MIME Configuration Options">
-      <param name="Local" value="agent\MIME_Configuration_Options.htm">
-    </object>
-    <li><object type="text/sitemap">
       <param name="Name" value="attachments">
       <param name="Name" value="All About Attachments">
       <param name="Local" value="agent\All_About_Attachments.htm">
@@ -3088,8 +3075,15 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="configuration options">
+      <param name="Name" value="MIME Configuration Options">
+      <param name="Local" value="agent\MIME_Configuration_Options.htm">
       <param name="Name" value="Options Dialog, URL and MIME Settings">
       <param name="Local" value="agent\DLG_CONFIG_URLMIME.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="examples">
+      <param name="Name" value="MIME Message Examples">
+      <param name="Local" value="agent\MIME_Message_Examples.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="format">
@@ -3100,6 +3094,11 @@
       <param name="Name" value="quoted-printable">
       <param name="Name" value="Using MIME Quoted-Printable">
       <param name="Local" value="agent\Using_MIME_Quoted_Printable.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="receiving and sending MIME messages">
+      <param name="Name" value="MIME Configuration Options">
+      <param name="Local" value="agent\MIME_Configuration_Options.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -3836,8 +3835,8 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reading HTML Email">
-    <param name="Name" value="How to Read an HTML Email">
-    <param name="Local" value="agent\How_to_Read_an_HTML_Email.htm">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reading news">
@@ -3855,14 +3854,14 @@
     <param name="Name" value="Receiving email">
     <param name="Name" value="Filing Messages in Folders">
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
-    <param name="Name" value="How to Read an HTML Email">
-    <param name="Local" value="agent\How_to_Read_an_HTML_Email.htm">
     <param name="Name" value="How to Receive Email">
     <param name="Local" value="agent\How_to_Receive_Email.htm">
     <param name="Name" value="Multiple Inbound (POP) Email Accounts in Agent">
     <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
     <param name="Name" value="Receiving Email at Two Sites">
     <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Receiving messages with attachments">
