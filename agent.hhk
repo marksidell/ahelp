@@ -1392,6 +1392,11 @@
       <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Routing Report">
+      <param name="Name" value="Review Recent Email Command (Tools Menu)">
+      <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="sending">
       <param name="Name" value="Change Language dialog box">
       <param name="Local" value="agent\DLG_MESSAGELOCALE.htm">
@@ -1436,6 +1441,8 @@
     <param name="Local" value="agent\Regular_Expressions_Reference.htm">
     <param name="Name" value="Select View dialog box (Email filters)">
     <param name="Local" value="agent\DLG_MAILFILTERVIEW.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Email Filters window">
@@ -1718,6 +1725,8 @@
     <param name="Local" value="agent\DLG_DEFGROUPPROP_POSTFILING.htm">
     <param name="Name" value="Compose Email Message window">
     <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Filters">
@@ -1873,6 +1882,8 @@
       <param name="Local" value="agent\gls_Route_by_Identity.htm">
       <param name="Name" value="Introduction to Route by Identity">
       <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+      <param name="Name" value="Review Recent Email Command (Tools Menu)">
+      <param name="Local" value="agent\Review_Recent_Email_Command.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Selecting">
@@ -2085,8 +2096,14 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="HTML Email">
-    <param name="Name" value="Viewing HTML Messages in Agent">
-    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    <param name="Name" value="Viewing HTML Images in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+    <param name="Name" value="Default Properties for All Folders, HTML Messages Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders,_HTML_Messages_Panel.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, HTML Messages Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">
+    <param name="Name" value="Download HTML Images Command (Message Menu)">
+    <param name="Local" value="agent\Download_HTML_Images_Command_(Message_Menu).htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Icons">
@@ -2467,6 +2484,8 @@
     <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
     <param name="Name" value="Servers and Accounts Dialog, Outbound Email Server Panel">
     <param name="Local" value="agent\DLG_CONFIG_SMTPSERVER.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -2486,6 +2505,11 @@
       <param name="Local" value="agent\DLG_CONFIG_MAILFOLDER.htm">
       <param name="Name" value="Servers and Accounts Dialog, Inbound Email Account Panel">
       <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Routing report">
+      <param name="Name" value="Review Recent Email Command (Tools Menu)">
+      <param name="Local" value="agent\Review_Recent_Email_Command.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="sending">
@@ -3835,8 +3859,8 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reading HTML Email">
-    <param name="Name" value="Viewing HTML Messages in Agent">
-    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    <param name="Name" value="Viewing HTML Images in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reading news">
@@ -3860,8 +3884,10 @@
     <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
     <param name="Name" value="Receiving Email at Two Sites">
     <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
-    <param name="Name" value="Viewing HTML Messages in Agent">
-    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    <param name="Name" value="Viewing HTML Images in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Receiving messages with attachments">
@@ -4018,6 +4044,11 @@
     <param name="Local" value="agent\DLG_GROUPPROP_RETRIEVE.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Reviewing Recent Emails">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="ROT13">
     <param name="Name" value="Apply ROT13 Command (Edit Menu)">
     <param name="Local" value="agent\CUE5X15.htm">
@@ -4057,6 +4088,8 @@
     <param name="Local" value="agent\filter_and_routing_explanation_dialog.htm">
     <param name="Name" value="Introduction to Route by Identity">
     <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Route by Domain">
@@ -4075,6 +4108,13 @@
     <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
     <param name="Name" value="Configuring Junk Detection and Route by Identity">
     <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Routing Report">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
