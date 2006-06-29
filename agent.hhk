@@ -2104,6 +2104,12 @@
     <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">
     <param name="Name" value="Download HTML Images Command (Message Menu)">
     <param name="Local" value="agent\Download_HTML_Images_Command_(Message_Menu).htm">
+    <param name="Name" value="Launch in Browser Command (Message Menu)">
+    <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
+    <param name="Name" value="Display HTML Messages (View Menu)">
+    <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Icons">
@@ -2934,6 +2940,8 @@
       <param name="Local" value="agent\About_Message_Sorting.htm">
       <param name="Name" value="Message Text Display Options">
       <param name="Local" value="agent\Message_Text_Display_Options.htm">
+      <param name="Name" value="Launch in Browser Command (Message Menu)">
+      <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="filing">
@@ -2948,6 +2956,23 @@
       <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
       <param name="Name" value="Using MIME Quoted-Printable">
       <param name="Local" value="agent\Using_MIME_Quoted_Printable.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="HTML">
+      <param name="Name" value="Launch in Browser Command (Message Menu)">
+      <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
+      <param name="Name" value="Default Properties for All Folders, HTML Messages Panel">
+      <param name="Local" value="agent\Default_Properties_for_All_Folders,_HTML_Messages_Panel.htm">
+      <param name="Name" value="Download HTML Images Command (Message Menu)">
+      <param name="Local" value="agent\Download_HTML_Images_Command_(Message_Menu).htm">
+      <param name="Name" value="Properties for Selected Folders Dialog, HTML Messages Panel">
+      <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">
+      <param name="Name" value="Viewing HTML Images in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+      <param name="Name" value="Display HTML Messages (View Menu)">
+      <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="importing">
@@ -3068,6 +3093,12 @@
       <param name="Local" value="agent\DLG_GROUPPROP_MSGVIEW.htm">
       <param name="Name" value="Properties for Selected Folders Dialog, Name and Type Panel">
       <param name="Local" value="agent\DLG_GROUPPROP_NAMEICON.htm">
+      <param name="Name" value="Launch in Browser Command (Message Menu)">
+      <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
+      <param name="Name" value="Display HTML Messages (View Menu)">
+      <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -4936,6 +4967,15 @@
     <param name="Local" value="agent\Lesson_2_Using_a_Binary_Newsgroup.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Attachments Folders Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Viewing HTML Messages">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    <param name="Name" value="Display HTML Messages (View Menu)">
+    <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+    <param name="Name" value="Launch in Browser Command (Message Menu)">
+    <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Views">
