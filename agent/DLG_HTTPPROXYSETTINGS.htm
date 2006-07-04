@@ -59,33 +59,43 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <h1>Configure Web Proxy Server Dialog</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this dialog to tell Agent how to check for updates when you are behind 
- a firewall and Agent cannot make a normal HTTP request.</p>
+ this dialog to tell Agent how to <a href="DLG_CHECKFORUPDATE.htm">check 
+ for updates</a> or for <a href="Viewing_HTML_Images_in_Agent.htm">downloading 
+ HTML images</a> when you are behind a firewall and Agent cannot make a 
+ normal HTTP request.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use an HTTP proxy 
- to connect to the Forte web server</p>
+ to connect to web servers</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box to instruct Agent to use a proxy server when checking for updates. 
- You will need to get the <span style="font-weight: bold;">Host</span> 
- name (e.g. proxy.mycompany.com) and <span style="font-weight: bold;">Port</span> 
- number from your system administrator. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Provide 
- an <a href="javascript:BSSCPopup('gls_SSL.htm');"
+ this box to instruct Agent to use a proxy server when connecting to a 
+ web. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ Agent is configured to use a proxy it sends the HTTP request to the proxy, 
+ on the specified port, instead of sending the request directly to a web 
+ server.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use an HTTP SSL 
+ proxy to connect to web servers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to instruct Agent to use a proxy server when connecting to a 
+ secure web server. Enter the host name, or check the <span style="font-weight: bold;">Use 
+ the HTTP Proxy Host</span> box to use the host name specified above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Provide 
+ the <a href="javascript:BSSCPopup('gls_SSL.htm');"
 		id=a1>SSL</a><!--begin!kadov{{--><script type="text/javascript"
 												language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
- <span style="font-weight: bold;">port</span> number if you will be connecting 
- to the proxy over a secure connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- Agent is configured to use a proxy it sends the update alert HTTP request 
- to the proxy, on the specified port, instead of sending the request to 
- alerts.forteinc.com.</p>
+ <span style="font-weight: bold;">port</span> number you will be using 
+ to connect to the proxy.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;"><font style="color: #0000ff;"
 									color=#0000FF>Note</font></span>: Agent 
  does not support autoproxy protocols. Agent will report an error if you 
  tell it to connect using an autoproxy URL.</p>
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
 </body>
 

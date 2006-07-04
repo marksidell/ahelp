@@ -62,8 +62,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Panel-Name>HTTP Proxy Panel</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this panel to tell Agent connect to a web server when you are behind a 
- firewall and Agent cannot make a normal HTTP request. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ this panel to tell Agent now to connect to a web server when you are behind 
+ a firewall and Agent cannot make a normal HTTP request. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may use separate settings for normal and for secure connections. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  connects to web servers for the following reasons:</p>
 
 <ul>
@@ -88,21 +89,27 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
  this box to instruct Agent to use a proxy server when connecting to a 
- web server. You will need to get the <span style="font-weight: bold;">Host</span> 
- name (e.g. proxy.mycompany.com) and <span style="font-weight: bold;">Port</span> 
- number from your system administrator. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Provide 
- an <a href="javascript:BSSCPopup('gls_SSL.htm');"
-		id=a1>SSL</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov--> 
- <span style="font-weight: bold;">port</span> number if you will be connecting 
- to the proxy over a secure connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ web. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
  Agent is configured to use a proxy it sends the HTTP request to the proxy, 
  on the specified port, instead of sending the request directly to a web 
  server.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use an HTTP SSL 
+ proxy to connect to web servers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to instruct Agent to use a proxy server when connecting to a 
+ secure web server. Enter the host name, or check the <span style="font-weight: bold;">Use 
+ the HTTP Proxy Host</span> box to use the host name specified above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Provide 
+ the <a href="javascript:BSSCPopup('gls_SSL.htm');"
+		id=a2>SSL</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ <span style="font-weight: bold;">port</span> number you will be using 
+ to connect to the proxy.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;"><font style="color: #0000ff;"
 									color=#0000FF>Note</font></span>: Agent 
  does not support autoproxy protocols. Agent will report an error if you 

@@ -1248,6 +1248,8 @@
     <param name="Local" value="agent\DLG_CONFIG_MAINWINDOW.htm">
     <param name="Name" value="Options Dialog, Message Body Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGDISPLAY.htm">
+    <param name="Name" value="Options Dialog, Message Body Images Panel">
+    <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Displaying Images">
@@ -1259,6 +1261,12 @@
     <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
     <param name="Name" value="Options Dialog, Navigation Panel">
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
+    <param name="Name" value="Options Dialog, Message Body Images Panel">
+    <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    <param name="Name" value="Viewing HTML Images in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+    <param name="Name" value="Viewing Images in Agent">
+    <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Disposition of a message section">
@@ -2139,6 +2147,10 @@
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
     <param name="Name" value="Options Dialog, MIME Types Panel">
     <param name="Local" value="agent\DLG_CONFIG_MIME.htm">
+    <param name="Name" value="Options Dialog, Message Body Images Panel">
+    <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    <param name="Name" value="Viewing Images in Agent">
+    <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Importing">
@@ -4954,7 +4966,7 @@
     <param name="Local" value="agent\Navigating_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Viewing attachments">
+    <param name="Name" value="Viewing">
     <param name="Name" value="Default Properties for All Folders Dialog, Attachment Folders Panel">
     <param name="Local" value="agent\DLG_DEFGROUPPROP_ATTACHDIR.htm">
     <param name="Name" value="How to Retrieve an Attachment">
@@ -4967,7 +4979,44 @@
     <param name="Local" value="agent\Lesson_2_Using_a_Binary_Newsgroup.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Attachments Folders Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
+    <param name="Name" value="Options Dialog, Message Body Images Panel">
+    <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    <param name="Name" value="Viewing Images in Agent">
+    <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Attachments">
+      <param name="Name" value="All About Attachments">
+      <param name="Local" value="agent\All_About_Attachments.htm">
+      <param name="Name" value="How to Retrieve an Attachment">
+      <param name="Local" value="agent\How_to_Retrieve_an_Attachment.htm">
+      <param name="Name" value="How to Save and Launch Attachments">
+      <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
+      <param name="Name" value="Viewing Images in Agent">
+      <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="HTML Messages">
+      <param name="Name" value="Viewing HTML Images in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Images">
+      <param name="Name" value="Viewing Images in Agent">
+      <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
+      <param name="Name" value="Image Preview Window">
+      <param name="Local" value="agent\Image_Preview_Window.htm">
+      <param name="Name" value="Show / Zoom Image Preview Command">
+      <param name="Local" value="agent\Show_Maximize_Image_Preview_Command.htm">
+      <param name="Name" value="Viewing HTML Images in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+      <param name="Name" value="Options Dialog, Message Body Images Panel">
+      <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Viewing HTML Messages">
     <param name="Name" value="Viewing HTML Messages in Agent">
