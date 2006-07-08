@@ -2162,6 +2162,8 @@
     <param name="Local" value="agent\DLG_IMPORTMESSAGES.htm">
     <param name="Name" value="Import/Export Address File Format">
     <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
+    <param name="Name" value="Import Addresses Confirmation Dialog">
+    <param name="Local" value="agent\Import_Addresses_Confirmation_Dialog.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -2170,6 +2172,8 @@
       <param name="Local" value="agent\DLG_IMPORTADDRESSES.htm">
       <param name="Name" value="Import/Export Address File Format">
       <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
+      <param name="Name" value="Import Addresses Confirmation Dialog">
+      <param name="Local" value="agent\Import_Addresses_Confirmation_Dialog.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="messages">
