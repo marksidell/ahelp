@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=753>
+<meta name=layout-height content=881>
 <meta name=layout-width content=787>
 
 
@@ -89,14 +89,22 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="color: #010100;">Check this box to enable display of attachments 
  that are images. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- this box is not checked, you will see a thumbnail of each image.</p>
+ this box is not checked you will see a thumbnail of each image.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="color: #010100;">Display 
  images that are inline in the message body</span></p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="color: #010100;">Check this box to enable display of images that 
- are sent inline as part of the message body.</span></p>
+ are sent inline as part of the message body. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this box is not checked you will see a description of the image which 
+ includes the image name and it's size.</span></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ an image has a text description it will be displayed above the image. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Other image 
+ information (filename, dimensions, size, and possible error information) 
+ will appear as a caption below the image.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
  each of the above options, if you enable image display you then have these 
@@ -143,6 +151,15 @@ kadovFilePopupInit('a2');
 kadovFilePopupInit('a3');
 //--></script><!--}}end!kadov--> 
  or as a percentage of the height of the Message pane.</p>
+
+<p class=Dialog-Option-Text-Indent>The height of the image takes into account 
+ both the image itself and its caption text (name, dimensions and file 
+ size) so if you set this value to 100% you will see the image and its 
+ caption. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you want just the image to fill the message pane, set the value larger 
+ than 100% (say 110%). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may need to experiment with the exact value to take into account the size 
+ of your Message pane and your default font size.</p>
 
 <p class=Dialog-Option-Head-Indent>Resize Image</p>
 

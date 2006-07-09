@@ -1161,6 +1161,11 @@
       <param name="Local" value="agent\DLG_SELECTDESKS.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Sorting Folders in Desks">
+      <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
+      <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Working with Desks">
       <param name="Name" value="Working With Desks">
       <param name="Local" value="agent\Working_With_Desks.htm">
@@ -1899,6 +1904,11 @@
       <param name="Local" value="agent\DLG_FOLDERSELECTIONTIP.htm">
       <param name="Name" value="Multiple Selection of Folders and Message Headers">
       <param name="Local" value="agent\Multiple_Selection_of_Folders_and_Message_Headers.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Sorting">
+      <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
+      <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -4501,7 +4511,25 @@
     <param name="Local" value="agent\DLG_CONFIG_SORT.htm">
     <param name="Name" value="Options Dialog, Navigation and Menus">
     <param name="Local" value="agent\DLG_CONFIG_MENUNAV.htm">
+    <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
+    <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Folders">
+      <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
+      <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Messages">
+      <param name="Name" value="About Message Sorting">
+      <param name="Local" value="agent\About_Message_Sorting.htm">
+      <param name="Name" value="Options Dialog, Message Sorting Panel">
+      <param name="Local" value="agent\DLG_CONFIG_SORT.htm">
+      <param name="Name" value="Options Dialog, Navigation and Menus">
+      <param name="Local" value="agent\DLG_CONFIG_MENUNAV.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Spam">
     <param name="Name" value="How to Filter Out Spam">
