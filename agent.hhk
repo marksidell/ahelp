@@ -2124,7 +2124,7 @@
     <param name="Local" value="agent\Download_HTML_Images_Command_(Message_Menu).htm">
     <param name="Name" value="Launch in Browser Command (Message Menu)">
     <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
-    <param name="Name" value="Display HTML Messages (View Menu)">
+    <param name="Name" value="Display HTML Content (View Menu)">
     <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
     <param name="Name" value="Viewing HTML Messages in Agent">
     <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
@@ -4113,6 +4113,26 @@
     <param name="Local" value="agent\ROT13_Encoding_and_Decoding.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Route by Domain">
+    <param name="Name" value="Route by Domain">
+    <param name="Local" value="agent\gls_Route_by_Domain.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Route by Identity">
+    <param name="Name" value="Route by Identity">
+    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
+    <param name="Name" value="Introduction to Route by Identity">
+    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+    <param name="Name" value="Using Filters to Train RBI">
+    <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
+    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
+    <param name="Name" value="Configuring Junk Detection and Route by Identity">
+    <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
+    <param name="Name" value="Review Recent Email Command (Tools Menu)">
+    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Routing accuracy">
     <param name="Name" value="Junk and Routing Statistics Dialog">
     <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
@@ -4145,26 +4165,6 @@
     <param name="Local" value="agent\filter_and_routing_explanation_dialog.htm">
     <param name="Name" value="Introduction to Route by Identity">
     <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
-    <param name="Name" value="Review Recent Email Command (Tools Menu)">
-    <param name="Local" value="agent\Review_Recent_Email_Command.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Route by Domain">
-    <param name="Name" value="Route by Domain">
-    <param name="Local" value="agent\gls_Route_by_Domain.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Route by Identity">
-    <param name="Name" value="Route by Identity">
-    <param name="Local" value="agent\How_Route_by_Identity_Works.htm">
-    <param name="Name" value="Introduction to Route by Identity">
-    <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
-    <param name="Name" value="Using Filters to Train RBI">
-    <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
-    <param name="Name" value="Agent 4.0 Startup Guide">
-    <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
-    <param name="Name" value="Configuring Junk Detection and Route by Identity">
-    <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
   </object>
@@ -5053,7 +5053,7 @@
     <param name="Name" value="Viewing HTML Messages">
     <param name="Name" value="Viewing HTML Messages in Agent">
     <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
-    <param name="Name" value="Display HTML Messages (View Menu)">
+    <param name="Name" value="Display HTML Content (View Menu)">
     <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
     <param name="Name" value="Launch in Browser Command (Message Menu)">
     <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
