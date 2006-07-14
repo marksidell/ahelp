@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=594>
+<meta name=layout-height content=902>
 <meta name=layout-width content=787>
 
 
@@ -38,19 +38,151 @@
 
 <body>
 
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
 <h1>Using Folder Property Schemes</h1>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Folder 
- properties blah blah blah...</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
+	id=a1>Property schemes</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ allow you to define default folder properties for a related set of folders. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ an overview of how to use them.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Dialog Option 
- Header</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Why use property 
+ schemes?</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Dialog 
- option text</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Property 
+ schemes provide a fast way to assign specific properties to a related 
+ set of folders all at once.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Schemes 
+ provide a flexible, easy way to change properties for folders as you iterate 
+ to the best set of properties. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you may not know how you want to handle binary newsgroups, but 
+ you know that you want to treat them the same. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you assign a property scheme to these newsgroup folders, then when you 
+ change the property setting in the scheme you are changing it for all 
+ the folders using that scheme.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can automatically set properties for newsgroup folders based on the newsgroup 
+ name.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How do property 
+ schemes work?</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Each 
+ folder has a set of properties that tell Agent how to perform a variety 
+ of operations when using that folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, folder properties tell Agent when to mark messages read, or what 
+ messages to purge, or what directory to use when filing attachments. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ determine the property setting that should be used for a folder Agent 
+ follows a three-step process:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Assign 
+ to the folder the properties defined in the Default Properties for All 
+ Folders dialog.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Overwrite 
+ these properties with any changes specified in the property scheme assigned 
+ to the folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Overwrite 
+ and of the properties above (from the Default settings or from the property 
+ scheme settings) with settings defined specifically for this folder using 
+ the Properties for Selected Folders dialog.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>So 
+ property schemes are used to refine the default properties for all folders 
+ by defining a set of properties that override the default properties and 
+ can be assigned to any number of folders.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Creating and 
+ Modifying Property Schemes</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you install Agent (either as a new or an upgrade installation) four pre-defined 
+ property schemes are created: General-Purpose Folders; Email Folders; 
+ Text Newsgroups; Binary Newsgroups.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ the <a href="Folder_Property_Schemes_Dialog%2c_Manage_Schemes_Tab.htm">Folder 
+ Property Schemes dialog, Manage Schemes tab</a> (Folder menu) to create 
+ new property schemes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ the <span style="font-weight: bold;">Add</span> button to create the scheme, 
+ then use the <span style="font-weight: bold;">Edit</span> button to define 
+ the property settings for the scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can also use the <span style="font-weight: bold;">Edit</span> button to 
+ modify the settings for an existing scheme.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Assigning Schemes 
+ to Folders</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>There 
+ are a number of ways to assign schemes to folders when using Agent:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ new installations, Agent assigns schemes to the pre-defined folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ Email Folders scheme is assigned to the Inbox folder and the General-Purpose 
+ Folders scheme is assigned to all other special folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ upgrade installations the General-Purpose Folders scheme is assigned to 
+ all existing folders.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you <a href="DLG_NEWFOLDER.htm">create a new folder</a> or <a href="DLG_ADDGROUPSINGLE.htm">add 
+ a newsgroup folder to a desk</a> you can specify the property scheme directly 
+ on the dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will use the default property schemes that are defined on the <a href="Folder_Property_Schemes_Dialog%2c_Schemes_for_New_Folders_Tab.htm">Folder 
+ Property Schemes dialog, Schemes for New Folders tab</a> (<span style="font-weight: bold;">Folder</span> 
+ menu) but you can override this assignment at any time. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ newsgroup folders Agent will assign a property scheme based on the newsgroup 
+ name. See the <a href="Folder_Property_Schemes_Dialog%2c_Schemes_for_New_Folders_Tab.htm">Schemes 
+ for New Folders tab</a> for details.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ a folder on the <a href="Folder_Property_Schemes_Dialog%2c_Manage_Schemes_Tab.htm">Manage 
+ Schemes tab</a>, then click the <span style="font-weight: bold;">Assign 
+ Schemes to Folder</span> button on the tab. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will display a list of all your folders and you can select the folders 
+ to which you want to assign the selected scheme.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Finally, 
+ select one or more folders and open the <a href="DLG_GROUPPROP_NAMEICON.htm">Name 
+ and Type panel on the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->On 
+ this dialog select the property scheme that will be assigned to the selected 
+ folders.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- style="margin-left: 36.00pt;">Topic intro text</span></p>
+ class=SeeAlsoCharacter>See Also</span>:</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="About_Folder_Properties.htm">About Folder Properties</a></p>
 
 </body>
 

@@ -1845,6 +1845,8 @@
     <param name="Local" value="agent\L75H_P.htm">
     <param name="Name" value="Using Agent's Multi-Panel Dialogs">
     <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Folders">
@@ -1897,6 +1899,15 @@
       <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
       <param name="Name" value="Review Recent Email Command (Tools Menu)">
       <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Schemes">
+      <param name="Name" value="Using Folder Property Schemes">
+      <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+      <param name="Name" value="Folder Property Schemes Dialog">
+      <param name="Local" value="agent\Folder_Properties_Schemes_Dialog.htm">
+      <param name="Name" value="About Folder Properties">
+      <param name="Local" value="agent\About_Folder_Properties.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Selecting">
@@ -3746,9 +3757,6 @@
     <param name="Local" value="agent\Progress_Indicator.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Progressive Search">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value="Properties">
     <param name="Name" value="Default Properties for All Folders Dialog, Attachment Folders Panel">
     <param name="Local" value="agent\DLG_DEFGROUPPROP_ATTACHDIR.htm">
@@ -3806,11 +3814,22 @@
       <param name="Local" value="agent\L75H_P.htm">
       <param name="Name" value="Using Agent's Multi-Panel Dialogs">
       <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
+      <param name="Name" value="Using Folder Property Schemes">
+      <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="message">
       <param name="Name" value="Message Properties dialog box">
       <param name="Local" value="agent\DLG_MESSAGEPROPS.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="property schemes">
+      <param name="Name" value="Using Folder Property Schemes">
+      <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+      <param name="Name" value="Folder Property Schemes Dialog">
+      <param name="Local" value="agent\Folder_Properties_Schemes_Dialog.htm">
+      <param name="Name" value="About Folder Properties">
+      <param name="Local" value="agent\About_Folder_Properties.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -4233,6 +4252,15 @@
     <param name="Local" value="agent\How_Agent_Sends_and_Saves_Messages.htm">
     <param name="Name" value="Save Messages As dialog box">
     <param name="Local" value="agent\DLG_SAVEFILEAS.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Schemes">
+    <param name="Name" value="About Folder Properties">
+    <param name="Local" value="agent\About_Folder_Properties.htm">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+    <param name="Name" value="Folder Property Schemes Dialog">
+    <param name="Local" value="agent\Folder_Properties_Schemes_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SCRL">
@@ -5224,6 +5252,11 @@
     <param name="Name" value="Zoom Window command">
     <param name="Name" value="Navigating in Agent">
     <param name="Local" value="agent\Navigating_in_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Property Schemes">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
 </ul>
 </html>

@@ -1,67 +1,367 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Properties for Selected Folders Dialog, Name and Type Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Properties for Selected Folders Dialog</H1>
- <P class="Panel-Name" >Name and Type Panel</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this dialog to define settings for the selected folder.  <span style="font-weight:bold; "><font  color='blue'>TIP:</font></span>  If you highlight several folders before opening this dialog, you will be changing the settings for all the selected folders at once.</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel allows you to define the name for the selected folder and the icon displayed with the folder name in the Folder Pane.  Note: You may change the icon for several folders at once, but you may change the name only if a single folder is selected.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Name</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The name of the selected folder is displayed.  Edit this name to whatever you like.  When you hit Apply or OK the folder name will be changed.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Type</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The type of folder, which determines:</P>
- <UL>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >The icon used when displaying the folder in the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A>.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >How message views affect display of this folder in the <A href="javascript:BSSCPopup('glsArticlePane.htm');">Message List pane</A>.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >The default sort used when viewing the folder in the Message List pane.</P></LI>
- </UL>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >All folders of the same type have the same icon, use the same default sort, and they use the same message view unless you <A href="DLG_GROUPPROP_MSGVIEW.htm">override the message view for specific folders</A>.  Here are the folder types, with their icons.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:0;margin-bottom:0">&nbsp;</P>
- <TABLE width="466" cellspacing='0' cellpadding="1" style="margin-left:31.50pt;">
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Drafts</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\draft.gif" border=0 height=14 width=14 alt="image\draft.gif"></P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >General-purpose</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\folder.gif" border=0 height=14 width=14 alt="image\folder.gif"> </P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Mail</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\mail.gif" border=0 height=14 width=14 alt="image\mail.gif"> </P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Newsgroup</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\group.gif" border=0 height=14 width=14 alt="image\group.gif"> </P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Outbox</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\pend.gif" border=0 height=14 width=14 alt="image\pend.gif"> </P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Sent</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\sent.gif" border=0 height=14 width=14 alt="image\sent.gif"> </P></TD></TR>
-  <TR valign=top>
-  <TD width="252">
-  <P class="Dialog-Option-Text-Indent-Char-Char" >Trash</P></TD>
-  <TD width="214">
-  <P class="Dialog-Option-Text-Indent-Char-Char" ><IMG src="..\image\trash.gif" border=0 height=14 width=14 alt="image\trash.gif"> </P></TD></TR>
- </TABLE>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Folder Database Files</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Each folder in Agent has two corresponding files in Windows that contain the folder’s data.  The actual file names (with full path names so you can find them easily in Windows) and files sizes are displayed here.  This information can be helpful when you need to <A href="Backup_Your_Data.htm">back up your Agent data</A>.  See <A href="Agent_s_Directories_and_Files.htm">Agent’s Directories and Files</A> for more information on Agent’s data files and their location.</P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Properties for Selected Folders Dialog, Name and Type Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=780>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Properties for Selected Folders Dialog</h1>
+
+<p class=Panel-Name>Name and Type Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ this dialog to define settings for the selected folder. <span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>TIP:</font></span> If you highlight several folders before 
+ opening this dialog, you will be changing the settings for all the selected 
+ folders at once.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ panel allows you to define the name for the selected folder and the icon 
+ displayed with the folder name in the Folder Pane. Note: You may change 
+ the icon for several folders at once, but you may change the name only 
+ if a single folder is selected.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Name</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ name of the selected folder is displayed. Edit this name to whatever you 
+ like. When you hit Apply or OK the folder name will be changed.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Type</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ type of folder, which determines:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ icon used when displaying the folder in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+												id=A1>Folders pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov-->.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>How 
+ message views affect display of this folder in the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+														id=A2>Message List 
+ pane</a><!--begin!kadov{{--><script type="text/javascript"
+									language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov-->.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ default sort used when viewing the folder in the Message List pane.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>All 
+ folders of the same type have the same icon, use the same default sort, 
+ and they use the same message view unless you <a href="DLG_GROUPPROP_MSGVIEW.htm">override 
+ the message view for specific folders</a>. Here are the folder types, 
+ with their icons.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+
+<!--(Table)=========================================================-->
+<table x-use-null-cells
+		style="width: 466px;
+				margin-left: 31.50pt;
+				border-spacing: 0px;
+				border-spacing: 0px;"
+		cellspacing=0
+		width=466>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Drafts</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\draft.gif"
+													alt="image\draft.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0></td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>General purpose</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\folder.gif"
+													alt="image\folder.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Mail</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\mail.gif"
+													alt="image\mail.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Newsgroup</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\group.gif"
+													alt="image\group.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Outbox</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\pend.gif"
+													alt="image\pend.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Sent</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\sent.gif"
+													alt="image\sent.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Trash</td>
+<td style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="..\image\trash.gif"
+													alt="image\trash.gif"
+													style="width: 14px;
+															height: 14px;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td colspan=1
+	rowspan=1
+	style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Junk</td>
+<td colspan=1
+	rowspan=1
+	style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="../image/junk.gif"
+													x-maintain-ratio=TRUE
+													style="border: none;
+															width: 14px;
+															height: 14px;
+															float: none;
+															border-style: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0></td></tr>
+</table>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Property Scheme</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
+		id=a3>property scheme</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ that will be associated with this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that when you change this value, all panels on the Properties dialog will 
+ reflect the new properties defined by this scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="Using_Folder_Property_Schemes.htm">Using Folder Property Schemes</a> 
+ for details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folder Database 
+ Files</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Each 
+ folder in Agent has two corresponding files in Windows that contain the 
+ folder’s data. The actual file names (with full path names so you can 
+ find them easily in Windows) and files sizes are displayed here. This 
+ information can be helpful when you need to <a href="Backup_Your_Data.htm">back 
+ up your Agent data</a>. See <a href="Agent_s_Directories_and_Files.htm">Agent’s 
+ Directories and Files</a> for more information on Agent’s data files and 
+ their location.</p>
+
+</body>
+
+</html>
