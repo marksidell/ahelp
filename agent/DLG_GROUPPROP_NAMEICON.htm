@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Properties for Selected Folders Dialog, Name and Type Panel</title>
+<title>Properties for Selected Folders Dialog, Name and Scheme Panel</title>
 
 <!--(Meta)==========================================================-->
 
@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=780>
+<meta name=layout-height content=868>
 <meta name=layout-width content=787>
 
 
@@ -58,7 +58,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>Properties for Selected Folders Dialog</h1>
 
-<p class=Panel-Name>Name and Type Panel</p>
+<p class=Panel-Name>Name and Scheme Panel</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
  this dialog to define settings for the selected folder. <span style="font-weight: bold;"><font 
@@ -79,10 +79,33 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  name of the selected folder is displayed. Edit this name to whatever you 
  like. When you hit Apply or OK the folder name will be changed.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Type</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Base this folder's 
+ properties on scheme</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- type of folder, which determines:</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
+		id=a3>property scheme</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ that will be associated with this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that when you change this value, all panels on the Properties dialog will 
+ reflect the new properties defined by this scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you do not want to base properties for this folder on an existing property 
+ scheme, select [None]. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="Using_Folder_Property_Schemes.htm">Using Folder Property Schemes</a> 
+ for details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Overwrite Default 
+ Settings</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to override the following setting:</p>
+
+<p class=Dialog-Option-Head-Indent>Message view category and folder icon</p>
+
+<p class=Dialog-Option-Text-Indent>Select the category of this folder, 
+ which determines:</p>
 
 <ul>
 	
@@ -109,11 +132,10 @@ kadovFilePopupInit('A2');
  default sort used when viewing the folder in the Message List pane.</p></li>
 </ul>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>All 
- folders of the same type have the same icon, use the same default sort, 
- and they use the same message view unless you <a href="DLG_GROUPPROP_MSGVIEW.htm">override 
- the message view for specific folders</a>. Here are the folder types, 
- with their icons.</p>
+<p class=Dialog-Option-Text-Indent>All folders of the same category have 
+ the same icon, use the same default sort, and use the same message view 
+ unless you <a href="DLG_GROUPPROP_MSGVIEW.htm">override the message view 
+ for specific folders</a>. Here are the folder categories, with their icons.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
@@ -176,6 +198,36 @@ kadovFilePopupInit('A2');
 													width=14
 													height=14
 													border=0> </td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td colspan=1
+	rowspan=1
+	style="width: 252px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=252px>
+<p class=Dialog-Option-Text-Indent-Char-Char>Junk</td>
+<td colspan=1
+	rowspan=1
+	style="width: 214px;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=214px>
+<p class=Dialog-Option-Text-Indent-Char-Char><img src="../image/junk.gif"
+													x-maintain-ratio=TRUE
+													style="border: none;
+															width: 14px;
+															height: 14px;
+															float: none;
+															border-style: none;"
+													width=14
+													height=14
+													border=0></td></tr>
 
 <tr style="x-cell-content-align: top;"
 	valign=top>
@@ -301,54 +353,11 @@ kadovFilePopupInit('A2');
 													width=14
 													height=14
 													border=0> </td></tr>
-
-<tr style="x-cell-content-align: top;"
-	valign=top>
-<td colspan=1
-	rowspan=1
-	style="width: 252px;
-			padding-left: 1px;
-			padding-top: 1px;
-			padding-right: 1px;
-			padding-bottom: 1px;"
-	width=252px>
-<p class=Dialog-Option-Text-Indent-Char-Char>Junk</td>
-<td colspan=1
-	rowspan=1
-	style="width: 214px;
-			padding-left: 1px;
-			padding-top: 1px;
-			padding-right: 1px;
-			padding-bottom: 1px;"
-	width=214px>
-<p class=Dialog-Option-Text-Indent-Char-Char><img src="../image/junk.gif"
-													x-maintain-ratio=TRUE
-													style="border: none;
-															width: 14px;
-															height: 14px;
-															float: none;
-															border-style: none;
-															border-style: none;"
-													width=14
-													height=14
-													border=0></td></tr>
 </table>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Property Scheme</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
- the <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
-		id=a3>property scheme</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
-kadovFilePopupInit('a3');
-//--></script><!--}}end!kadov--> 
- that will be associated with this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
- that when you change this value, all panels on the Properties dialog will 
- reflect the new properties defined by this scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <a href="Using_Folder_Property_Schemes.htm">Using Folder Property Schemes</a> 
- for details.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folder Database 
  Files</p>

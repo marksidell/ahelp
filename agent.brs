@@ -273,7 +273,7 @@ How Message Body Retrieval Works for Virtual Servers|agent\How_Message_Body_Retr
 News Access Plan Panel, Posting Messages Tab|agent\News_Access_Plan_Panel_Posting_Messages_Tab.htm
 Posting Messages Options|agent\Posting_Messages_Options.htm
 How to Manually Add a Newsgroup|agent\How_to_Manually_Add_a_Newsgroup.htm
-Properties for Selected Folders Dialog, Name and Type Panel|agent\DLG_GROUPPROP_NAMEICON.htm
+Properties for Selected Folders Dialog, Name and Scheme Panel | agent\DLG_GROUPPROP_NAMEICON.htm
 Properties for Selected Folders Dialog, Message Views Panel|agent\DLG_GROUPPROP_MSGVIEW.htm
 Default Properties for All Folders, Message Views Panel|agent\DLG_DEFGROUPPROP_MSGVIEW.htm
 New Folder Wizard, Intro Panel (Obsolete)|agent\DLG_NEWFOLDERPANEL_INTRO.htm

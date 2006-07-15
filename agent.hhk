@@ -2752,7 +2752,7 @@
     <param name="Local" value="agent\DLG_GROUPPROP_RECEIVEFILE.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Message Views Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_MSGVIEW.htm">
-    <param name="Name" value="Properties for Selected Folders Dialog, Name and Type Panel">
+    <param name="Name" value="Properties for Selected Folders Dialog, Name and Scheme Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_NAMEICON.htm">
   </object>
   <ul>
@@ -2904,7 +2904,7 @@
     <param name="Local" value="agent\Printing_Messages.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Message Views Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_MSGVIEW.htm">
-    <param name="Name" value="Properties for Selected Folders Dialog, Name and Type Panel">
+    <param name="Name" value="Properties for Selected Folders Dialog, Name and Scheme Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_NAMEICON.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Usenet Messages Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_RETRIEVE.htm">

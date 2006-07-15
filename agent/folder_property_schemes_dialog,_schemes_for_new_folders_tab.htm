@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=857>
+<meta name=layout-height content=809>
 <meta name=layout-width content=787>
 
 
@@ -44,45 +44,45 @@
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
  this tab to define the scheme that will be assigned by default to any 
- new folder you create or any folder created when you import messages and 
- the import operation creates folders automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- can always change this assignment, but this panel allows you to set default 
+ new folder you create or any folder created automatically when you import 
+ messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can always change this assignment, but this tab allows you to set default 
  schemes for each folder type.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>General Folders</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Base new general-purpose 
+ folders on scheme:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
  the default scheme that will be assigned to folder you create from the 
- <a href="DLG_NEWFOLDER.htm">New Folders dialog</a> (Folder menu). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ <a href="DLG_NEWFOLDER.htm">New Folders dialog (Folder menu)</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  scheme will also be used for any folder created when <a href="DLG_IMPORTMESSAGES.htm">importing 
  messages</a>.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Folders</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Base new email 
+ folders on scheme:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
  the default scheme that will be assigned to any email folder you create. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This scheme 
- will be used when you create a new folder from the address book, using 
+ will be used when you create a new folder from the address book using 
  the <a href="New_Contact_Dialog_(Address_Book).htm">New/Edit Contact dialog</a>.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Newsgroups</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
- the default scheme that will be assigned to any newsgroup folder you create 
- if Agent is unable to assign a scheme based on the newsgroup name (see 
- below)..</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Newsgroup Scheme 
- Selection Patterns</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>For newsgroup 
+ folders, use the newsgroup name to choose a scheme</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
  newsgroup folders, Agent uses newsgroup name patterns to choose a scheme. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For a given 
  newsgroup name, Agent goes through the list of patterns specified here 
+ (the <span style="font-weight: bold;">For Groups Containing</span> column) 
  and finds the first pattern string that is contained anywhere in the newsgroup 
  name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- Agent finds a match it assigns the associated scheme to the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- there is not match, it assigns the default newsgroups scheme defined above.</p>
+ Agent finds a match it assigns the associated scheme (the <span style="font-weight: bold;">Use 
+ This Scheme</span> column) to the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ there is no match it assigns the newsgroups scheme at the bottom of the 
+ list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ can change this default assignment using the <span style="font-weight: bold;">Edit</span> 
+ button, explained below.)</p>
 
 <p class=Dialog-Option-Head-Indent>Insert</p>
 
@@ -90,17 +90,15 @@
  Newsgroup Scheme Pattern dialog</a> and insert a new pattern/scheme pair 
  into the list of patterns. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  new pattern/scheme will be inserted directly above the currently selected 
- pattern. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
- insert a pattern/scheme pair at the end of the list, select the blank 
- line just below the last list entry, then click the <span style="font-weight: bold;">Insert</span> 
- button.</p>
+ pattern. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that the default scheme is always at the bottom of the list.</p>
 
 <p class=Dialog-Option-Head-Indent>Edit</p>
 
 <p class=Dialog-Option-Text-Indent>Click this button to change either the 
  pattern or the associated folder for an existing pattern. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Clicking 
  the button opens the <a href="Edit_Newsgroup_Scheme_Pattern_Dialog.htm">Edit 
- Newsgroup Scheme Patterns</a>.</p>
+ Newsgroup Scheme Patterns dialog</a>.</p>
 
 <p class=Dialog-Option-Head-Indent>Delete</p>
 
