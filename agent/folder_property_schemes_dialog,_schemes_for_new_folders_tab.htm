@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=809>
+<meta name=layout-height content=825>
 <meta name=layout-width content=787>
 
 
@@ -46,14 +46,14 @@
  this tab to define the scheme that will be assigned by default to any 
  new folder you create or any folder created automatically when you import 
  messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- can always change this assignment, but this tab allows you to set default 
- schemes for each folder type.</p>
+ can always change this assignment, but this tab allows you to set a default 
+ scheme for each folder type.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Base new general-purpose 
  folders on scheme:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
- the default scheme that will be assigned to folder you create from the 
+ the default scheme that will be assigned to folders you create from the 
  <a href="DLG_NEWFOLDER.htm">New Folders dialog (Folder menu)</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  scheme will also be used for any folder created when <a href="DLG_IMPORTMESSAGES.htm">importing 
  messages</a>.</p>
@@ -68,21 +68,18 @@
  the <a href="New_Contact_Dialog_(Address_Book).htm">New/Edit Contact dialog</a>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>For newsgroup 
- folders, use the newsgroup name to choose a scheme</p>
+ folders, use the newsgroup name to choose a scheme:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
- newsgroup folders, Agent uses newsgroup name patterns to choose a scheme. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For a given 
- newsgroup name, Agent goes through the list of patterns specified here 
- (the <span style="font-weight: bold;">For Groups Containing</span> column) 
- and finds the first pattern string that is contained anywhere in the newsgroup 
- name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ newsgroup folders, Agent uses the newsgroup name to choose a scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ a given newsgroup name, Agent searches through the list of patterns specified 
+ in this dialog (the <span style="font-weight: bold;">For Groups Containing</span> 
+ column) and finds the first pattern string that is contained anywhere 
+ in the newsgroup name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  Agent finds a match it assigns the associated scheme (the <span style="font-weight: bold;">Use 
  This Scheme</span> column) to the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- there is no match it assigns the newsgroups scheme at the bottom of the 
- list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
- can change this default assignment using the <span style="font-weight: bold;">Edit</span> 
- button, explained below.)</p>
+ there is no match it assigns the newsgroup scheme at the bottom of the 
+ list, corresponding to <span style="font-weight: bold;">[All Others]</span>.</p>
 
 <p class=Dialog-Option-Head-Indent>Insert</p>
 
@@ -98,19 +95,23 @@
 <p class=Dialog-Option-Text-Indent>Click this button to change either the 
  pattern or the associated folder for an existing pattern. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Clicking 
  the button opens the <a href="Edit_Newsgroup_Scheme_Pattern_Dialog.htm">Edit 
- Newsgroup Scheme Patterns dialog</a>.</p>
+ Newsgroup Scheme Patterns dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ this option to change the scheme associated with the [All Others] option. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note in 
+ this case that you cannot edit the value [All Others] but you can change 
+ the scheme name.</p>
 
 <p class=Dialog-Option-Head-Indent>Delete</p>
 
-<p class=Dialog-Option-Text-Indent>Click this button to remove a patten 
- and scheme association from the list.</p>
+<p class=Dialog-Option-Text-Indent>Click this button to remove a patten/scheme 
+ association from the list.</p>
 
 <p class=Dialog-Option-Head-Indent>Move Up</p>
 
 <p class=Dialog-Option-Text-Indent>Move the selected pattern/scheme up 
- in the list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- goes through the list from top to bottom and stops as soon as it finds 
- a match. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Moving 
+ in the list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ looking for a match Agent goes through the list from top to bottom and 
+ stops as soon as it finds a match. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Moving 
  an item up means Agent will look at it before items below it on the list. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
@@ -128,7 +129,7 @@
  the property scheme <span style="font-weight: bold;">Binary Newsgroups</span> 
  would be assigned. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
  when you create a newsgroup folder for <span style="font-weight: bold;">alt.binaries.pictures.autos</span> 
- the scheme <span style="font-weight: bold;">Cars</span> would be use.</p>
+ the scheme <span style="font-weight: bold;">Cars</span> would be used.</p>
 
 <p class=Dialog-Option-Head-Indent>Move Down</p>
 
