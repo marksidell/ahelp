@@ -67,15 +67,44 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
  to one or more folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- open this dialog from the <a href="Folder_Properties_Schemes_Dialog.htm">Folder 
- Property Schemes dialog</a>.</p>
+ open this dialog from the <a href="Manage_Folder_Properties_Dialog.htm">Manage 
+ Folder Properties dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can assign a single scheme to selected folder(s) or have Agent assign 
+ a scheme.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folders</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Assign one scheme 
+ to all the selected folders</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>A 
- list of all your folders, with check boxes indicating which folders are 
- assigned to the selected scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Check 
- a box to assign the scheme, uncheck a box to remove the assignment.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ from the drop-down list the scheme to assign to all the folders selected 
+ when you opened this dialog on the Manage Folder Properties dialog.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Choose a scheme 
+ based on the folder type</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you select this second option then Agent will choose a scheme for the 
+ selected folders as follows:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the folder is a newsgroup folder (i.e. if it is enabled for news and has 
+ a newsgroup defined), Agent assigns a newsgroup scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the checkbox <span style="font-weight: bold;">For newsgroup folders, use 
+ the group name to choose the scheme</span> is checked then Agent uses 
+ the group name to select the name, as described in the <a href="Folder_Property_Schemes_Dialog%2c_Schemes_for_New_Folders_Tab.htm">Schemes 
+ for New Folders tab of the Folder Property Schemes dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the box is not checked then Agent assigns the default scheme for newsgroups 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(also defined 
+ on the <a href="Folder_Property_Schemes_Dialog%2c_Schemes_for_New_Folders_Tab.htm">Schemes 
+ for New Folders tab</a>).</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the folder has the email icon then Agent uses the default scheme for email 
+ folders.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span>If 
+ the folder is neither a newsgroup folder or an email folder then Agent 
+ uses the default scheme for general purpose folders.</span></p>
 
 </body>
 
