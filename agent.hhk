@@ -146,6 +146,11 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
+      <param name="Name" value="Menu Commands">
+      <param name="Name" value="Address Book Menu Commands">
+      <param name="Local" value="agent\Address_Book_Menu_Commands.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Upgrading">
       <param name="Name" value="Address Book Upgrade">
       <param name="Local" value="agent\Address_Book_Upgrade.htm">
@@ -2148,6 +2153,17 @@
     <param name="Local" value="agent\Making_Sure_Messages_Were_Sent_Properly.htm">
     <param name="Name" value="Message Body Icon Color Coding">
     <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Identity">
+    <param name="Name" value="Persona">
+    <param name="Local" value="agent\gls_Persona.htm">
+    <param name="Name" value="Persona Example 1">
+    <param name="Local" value="agent\Persona_Example_1.htm">
+    <param name="Name" value="Persona Example 2">
+    <param name="Local" value="agent\Persona_Example_2.htm">
+    <param name="Name" value="Persona Example 3">
+    <param name="Local" value="agent\Persona_Example_3.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Ignore Thread command">

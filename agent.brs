@@ -151,7 +151,7 @@ Get Bodies Mini Tutorial Step 2|agent\Get_Bodies_Mini_Tutorial_Step_2.htm
 Lesson 2: Using a Binary Newsgroup|agent\Lesson_2_Using_a_Binary_Newsgroup.htm
 Binary Newsgroups Mini Tutorial|agent\Binary_Newsgroups_Mini_Tutorial_Step_1.htm
 Binary Attachments Mini Tutorial|agent\Binary_Attachments_Mini_Tutorial_Step_1.htm
-Launching Attachments Mini Tutorial|agent\Launching_Attachments_Mini_Tutorial_Step_1.htm
+Viewing Images Mini Tutorial Step 1 | agent\Viewing_Images_Mini_Tutorial_Step_1.htm
 Lesson 3: Organizing Folders and Messages|agent\Lesson_3_Organizing_Folders_and_Messages.htm
 Organizing Folders Mini Tutorial|agent\Organizing_Folders_Mini_Tutorial.htm
 Create Desk Mini Tutorial|agent\Create_Desk_Mini_Tutorial.htm
