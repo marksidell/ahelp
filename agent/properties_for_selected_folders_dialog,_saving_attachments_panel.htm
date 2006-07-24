@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1011>
+<meta name=layout-height content=1294>
 <meta name=layout-width content=787>
 
 
@@ -38,25 +38,6 @@
 
 <body>
 
-<!--(Generated Script Links)========================================-->
-<!--(Generated Code)================================================-->
-<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
-<!--begin!kadov{{===================================================-->
-<script type="text/javascript"
-		language=JavaScript1.2
-		src="../ehlpdhtm.js"
-		x-save-method=compute-relative></script>
-<script type="text/javascript"
-		language=JavaScript1.2>
-<!-- 
-if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
- //-->
-</script>
-
-<!--}}end!kadov=====================================================-->
-<!--(==============================================================)-->
-
-
 <h1>Properties for Selected Folders Dialog</h1>
 
 <p class=Panel-Name>Saving Attachments Panel</p>
@@ -64,14 +45,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
 	color=#010100>Use this dialog to define settings for the selected folder. 
- This panel controls how Agent saves </font><a href="javascript:BSSCPopup('B238P0Y.htm');"
-												id=a1>attachments</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov--><font 
- style="color: #010100;"
-	color=#010100>.</font></p>
+ This panel controls how Agent saves attachments in received messages. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To set 
+ properties for individual folders use the <a href="Default_Properties_for_All_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
+ Attachments panel on the Default Properties for All Folders dialog</a>.</font></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -83,31 +60,58 @@ kadovFilePopupInit('a1');
  instead of those defined in the </font><a href="Default_Properties_for_All_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Default 
  Properties for All Folders dialog.</a></p>
 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Use the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+ Folders panel of the Properties for Selected Folders dialog</a> to specify 
+ where Agent should save attachments.</font></p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
-	color=#010100>Save attachments automatically</font></span></p>
+	color=#010100>Saving Attachments Automatically</font></span></p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
- style="color: #010100;"
-	color=#010100>When this box is checked, Agent automatically saves all 
- </font><a href="javascript:BSSCPopup('C_ZHO0S.htm');"
-			id=a2>uuencoded</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
-kadovFilePopupInit('a2');
-//--></script><!--}}end!kadov-->, 
- <a href="About_yEnc.htm">yenc</a><font style="color: #010100;"
-										color=#010100> and </font><a href="javascript:BSSCPopup('DF9EXZ.htm');"
-	id=a3>MIME</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
-kadovFilePopupInit('a3');
-//--></script><!--}}end!kadov--><font 
- style="color: #010100;"
-	color=#010100> attachments to disk. When this box is unchecked, Agent 
- stores all attachments in the message, so that you can save them manually 
- later. Note: The options following this option apply not only if attachments 
- are saved automatically, but they also apply if you manually save attachments 
- using either the &quot;Save All Attachments&quot; command or &quot;Launch 
- Attachment&quot; command on the File menu.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can have Agent automatically save message attachments to the Windows file 
+ system while downloading the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Choose 
+ one of these three options to tell Agent if you want attachments saved 
+ automatically and if so, which attachments.</p>
+
+<p class=Dialog-Option-Head-Indent>Do not save attachments automatically</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will not 
+ save attachments while downloading messages.</p>
+
+<p class=Dialog-Option-Head-Indent>Save all attachments</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and for all messages 
+ received Agent will save all attachments in those message.</p>
+
+<p class=Dialog-Option-Head-Indent>Save selected types of file only</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option if you want Agent 
+ to save only messages of specified file types. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can be very useful in newsgroups that have various types of files posted. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Often you 
+ will want to save those types which Agent cannot deal with directly (e.g. 
+ RAR and PAR files), but not save, for example, messages that contain images.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">File name extensions to save:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">The list of extensions, separated by spaces, 
+ tabs, and/or commas. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
+ extension can include a leading dot &quot;.&quot;, but this is not required. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The extensions 
+ are case-insensitive. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default Agent includes these types: rar, par, par2, avi, wmv, img, mpg, 
+ mp3, mp4.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ options indented below this checkbox apply not only if attachments are 
+ saved automatically, but also if you manually save attachments using either 
+ &quot;Save All Attachments&quot; or &quot;Launch Attachment&quot; on the 
+ File menu.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -128,7 +132,7 @@ kadovFilePopupInit('a3');
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
-	color=#010100>If a Decoding error occurs</font></span></p>
+	color=#010100>If a decoding Error occurs</font></span></p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
@@ -145,10 +149,11 @@ kadovFilePopupInit('a3');
  style="color: #010100;"
 	color=#010100>After saving an attachment, remove it from the message</font></span></p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
- style="color: #010100;"
-	color=#010100>Unless overridden by some error event, this option controls 
- whether Agent should leave data in the message after saving it to file.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="color: #010100;">Check this box and Agent will remove the attachment 
+ from the message after saving it to a file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can be very useful for large files so that you don't have duplicate copies 
+ taking space in Agent's database and in the Windows file system.</span></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -168,15 +173,15 @@ kadovFilePopupInit('a3');
  style="color: #010100;"
 	color=#010100>Select the filename conversion method you want Agent 
  to use when saving an attachment. Note: Changing this setting here also 
- changes the corresponding setting in the </font><a href="Default_Properties_for_All_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
- Attachments panel of the Default Properties for All Folders dialog.</a><font 
+ changes the corresponding setting in the </font><a href="Properties_for_Selected_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
+ Attachments panel of the Properties for Selected Folders dialog.</a><font 
  style="color: #010100;"
 	color=#010100> </font></p>
 
 <ul>
 	
 	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;"><font style="color: #010100;"
 									color=#010100>Retain original filename, 
  if possible</font></span><font style="color: #010100;"
@@ -185,7 +190,7 @@ kadovFilePopupInit('a3');
  Various file systems disallow certain characters and limit the maximum 
  filename length, in which case Agent makes the necessary adjustments.</font></p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Convert to DOS 8.3 filename when saving to 
  a DOS volume</span><font style="color: #010100;"
 							color=#010100> - If the destination file system 
@@ -198,7 +203,7 @@ kadovFilePopupInit('a3');
  option is useful if you intend to copy the files to other systems where 
  long filenames are not supported. </font></p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Always convert to DOS 8.3 </span><span style="font-weight: bold;"><font 
  style="color: #010100;"
 	color=#010100>filename</font></span><font style="color: #010100;"
@@ -224,8 +229,6 @@ kadovFilePopupInit('a3');
 
 <p style="margin-top: 6.00pt;"><a href="Using_Folder_Property_Schemes.htm">Using 
  Folder Property Schemes</a></p>
-
-<p>&nbsp;</p>
 
 </body>
 
