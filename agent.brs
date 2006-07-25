@@ -44,7 +44,7 @@ XHDR/XOVER|agent\gls_XHDR_XOVER.htm
 [Folder Pane]|agent\_Folder_Pane_.htm
 Attachments Flyout Menu|agent\Attachments_Flyout_Menu.htm
 Save Attachments As Command (File Menu)|agent\Save_Attachments_As_Command_File_Menu_.htm
-Save All Attachments As Command (File Menu)|agent\DLG_SAVEALLATTACHMENTS.htm
+Save All Attachments Command (File Menu) | agent\DLG_SAVEALLATTACHMENTS.htm
 Copy to Clipboard Command (File Menu)|agent\Copy_to_Clipboard_Command_File_Menu_.htm
 Import and Export Flyout Menu|agent\Import_and_Export_Flyout_Menu.htm
 Purge and Compact Flyout Menu|agent\Purge_and_Compact_Flyout_Menu.htm
