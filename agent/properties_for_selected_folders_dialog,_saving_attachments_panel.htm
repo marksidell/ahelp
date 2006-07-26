@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1294>
+<meta name=layout-height content=1422>
 <meta name=layout-width content=787>
 
 
@@ -37,6 +37,25 @@
 
 
 <body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
 
 <h1>Properties for Selected Folders Dialog</h1>
 
@@ -100,18 +119,38 @@
 
 <p class=Dialog-Option-Text-Indent
 	style="margin-left: 88px;">The list of extensions, separated by spaces, 
- tabs, and/or commas. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
- extension can include a leading dot &quot;.&quot;, but this is not required. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The extensions 
- are case-insensitive. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
- default Agent includes these types: rar, par, par2, avi, wmv, img, mpg, 
- mp3, mp4.</p>
+ tabs, and/or commas and should not contain a leading period. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
+ example, use &quot;mpg&quot;, not &quot;.mpg&quot;.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ extensions are case insensitive. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may use <a href="Regular_Expressions_Reference.htm">regular expressions</a> 
+ to specify more general extensions.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">By default Agent includes these types: ace, 
+ avi, img, mpg, mp4, par, par2, rar, vob, wma, zip. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ actual entry used is this regular expression:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px;">[0-9]+ ace avi c[0-9]+ img mpg mp4 par 
+ par2 rar r[0-9]+ vob wma zip</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">which allows you to specify extensions like 
+ &quot;001&quot;, &quot;002&quot;, etc. or &quot;r01&quot;, &quot;r02&quot;, 
+ etc., in addition to the specific extension listed above.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;"><a href="javascript:BSSCPopup('How_does_Agent_match_an_extension_entry_.htm');"
+									id=a1>How does Agent match a file name 
+ against an entry in this list?</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--></p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- options indented below this checkbox apply not only if attachments are 
- saved automatically, but also if you manually save attachments using either 
- &quot;Save All Attachments&quot; or &quot;Launch Attachment&quot; on the 
- File menu.</p>
+ options indented below apply not only if attachments are saved automatically, 
+ but also if you manually save attachments using either &quot;Save All 
+ Attachments&quot; or &quot;Launch Attachment&quot; on the File menu.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"

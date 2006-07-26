@@ -1854,6 +1854,19 @@
     <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Folder Property Schemes">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+    <param name="Name" value="Folder Property Schemes Dialog, Manage Schemes Tab">
+    <param name="Local" value="agent\Folder_Property_Schemes_Dialog,_Manage_Schemes_Tab.htm">
+    <param name="Name" value="Folder Property Schemes Dialog, Schemes for New Folders Tab">
+    <param name="Local" value="agent\Folder_Property_Schemes_Dialog,_Schemes_for_New_Folders_Tab.htm">
+    <param name="Name" value="Property Schemes">
+    <param name="Local" value="agent\gls_Property_Schemes.htm">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Folders">
     <param name="Name" value="New Folder dialog (Folder Menu)">
     <param name="Local" value="agent\DLG_NEWFOLDER.htm">
@@ -2610,6 +2623,13 @@
     <param name="Local" value="agent\Agent_s_Three_Pane_User_Interface.htm">
     <param name="Name" value="Options Dialog, Main Window Panel">
     <param name="Local" value="agent\DLG_CONFIG_MAINWINDOW.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Managing bookmarks">
@@ -3849,6 +3869,11 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Property Schemes">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Purging messages">
     <param name="Name" value="About Message Purging">
     <param name="Local" value="agent\About_Usenet_Message_Purging.htm">
@@ -4277,6 +4302,8 @@
     <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
     <param name="Name" value="Folder Property Schemes Dialog">
     <param name="Local" value="agent\Folder_Properties_Schemes_Dialog.htm">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SCRL">
@@ -5268,11 +5295,6 @@
     <param name="Name" value="Zoom Window command">
     <param name="Name" value="Navigating in Agent">
     <param name="Local" value="agent\Navigating_in_Agent.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Property Schemes">
-    <param name="Name" value="Using Folder Property Schemes">
-    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
 </ul>
 </html>
