@@ -1,17 +1,176 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>How Crosspost Management Works</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>How Crosspost Management Works</H1>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Whenever you retrieve headers, Agent compares each header against a list of headers that have already been retrieved in all </font><font  color='#010100'>newsgroup folder</font><font  color='#010100'>s.  If the list indicates that a header has already been retrieved in another </font><font  color='#010100'>folder</font><font  color='#010100'>, Agent can be configured either to mark the duplicate header read, or to skip it altogether.  Thus, a </font><A href="javascript:BSSCPopup('XBZNU5.htm');">crossposted</A><font  color='#010100'> message will appear unread only in the first </font><font  color='#010100'>newsgroup </font><font  color='#010100'>folder</font><font  color='#010100'> in which it is retrieved, and will be either marked read or skipped in all subsequent </font><font  color='#010100'>folder</font><font  color='#010100'>s.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The list of already-retrieved headers can contain up to 65,000 entries.  When the list fills up, Agent begins discarding the oldest entries to make room for new headers.  We think this limit should be sufficient for most users.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;"><font  color='#010100'>By default, Agent checks for crossposted messages only when you retrieve new headers (for example, when you retrieve new headers in </font><font  color='#010100'>selected</font><font  color='#010100'> </font><font  color='#010100'>folders</font><font  color='#010100'>).  Thus, if you retrieve *all* headers in a particular </font><font  color='#010100'>folder</font><font  color='#010100'>, Agent does not remove any crossposted messages.  This is to allow you to really retrieve all headers if you want to.  There is an option on the </font><A href="DLG_DEFGROUPPROP_XPOST.htm">Folder Properties dialog</A><font  color='#010100'> to enable crosspost checking for all header operations.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="DLG_DEFGROUPPROP_XPOST.htm">Default Properties for All Folders Crosspost Management panel</A></P>
- <P style="margin-top:6.00pt;"><A href="DLG_GROUPPROP_XPOST.htm">Properties for Selected Folders Crosspost Management panel</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How Crosspost Management Works</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=929>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+<!--(Scripts)=======================================================-->
+
+<script LANGUAGE=JavaScript
+		TITLE="BSSC Special Effects"
+		src="..\ehlpdhtm.js"></script>
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>How Crosspost Management Works</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;"><span style="color: #010100;">When retrieving 
+ headers, Agent uses the <span style="font-weight: bold;">xref</span> field 
+ that nearly all modern news servers include in the overview data to determine 
+ which groups a message was posted to. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ is possible that some old servers don't include the <span style="font-weight: bold;">xref</span> 
+ data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also, 
+ if a server doesn't support the <span style="font-weight: bold;">xover</span> 
+ command, or if you have configured a server to use the <span style="font-weight: bold;">xhdr</span> 
+ command instead of <span style="font-weight: bold;">xover</span> (on the 
+ <a href="DLG_NEWSSERVERADVANCED.htm">News Server panel Advanced Settings 
+ dialog</a>), then crosspost detection won't work.</span></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ <span style="font-weight: bold;">xref</span> data lists all of the groups 
+ to which a given message was posted. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ uses this list to determine whether the folder for which headers are being 
+ retrieved is the &quot;highest-priority&quot; folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Based 
+ on that determination, Agent applies either the highest-priority or lower-priority 
+ action (retrieve the header normally, mark the header read or skip the 
+ header).</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ priority order is determined by the order of folders in a desk you specify 
+ on the <a href="DLG_DEFGROUPPROP_XPOST.htm">Usenet Crossposting panel 
+ of the Default Properties for All Folders dialog</a> or the <a href="DLG_GROUPPROP_XPOST.htm">Properties 
+ for Selected Folders dialog</a> . <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ a given message, the current folder is the highest priority folder, if 
+ from the set of folders to which the message was posted, the folder is 
+ the first folder in the desk.</p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
+															color=#010100>By 
+ default, Agent checks for crossposted messages only when you retrieve 
+ new headers (for example, when you retrieve new headers in selected folders). 
+ Thus, if you retrieve *all* headers in a particular folder, Agent does 
+ not remove any crossposted messages. This is to allow you to retrieve 
+ all headers if you want to. There is an option on the </font><a href="DLG_DEFGROUPPROP_XPOST.htm">Folder 
+ Properties dialog</a><font style="color: #010100;"
+							color=#010100> to enable crosspost checking 
+ for all header operations.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">Examples</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>A</font>ssume the desk used to determine crosspost folder 
+ priorities contains folders alpha, bravo, and charlie, in that order. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also, in 
+ the discussion below, the &quot;priority action&quot; refers to the action 
+ specified for the highest-priority folder, and the &quot;other action&quot; 
+ refers to the action for all other folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Finally, 
+ &quot;current folder&quot; refers to the folder for which headers are 
+ being retrieved.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Let's 
+ assume that bravo is the current folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a message is posted to exactly one group (which should be bravo), then 
+ Agent always performs the priority action.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a message is posted to alpha and bravo, then because bravo is not the 
+ highest-priority folder to which the message was posted, Agent will apply 
+ the other action. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you later retrieve headers for alpha, Agent will apply the priority action 
+ for the alpha folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a message is posted to bravo and charlie, then because bravo is the highest-priority 
+ folder, Agent will apply the priority action. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Since 
+ the message was not posted to alpha, it is not considered, even though 
+ it is the first folder in the desk.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a message is posted to foobar and bravo, Agent will apply the priority 
+ action. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is because foobar is not one of the folders listed in the desk.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Special Cases</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the current folder is not in the specified desk, Agent will not perform 
+ crosspost detection for the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ raises the question of how best to manage the list of folders in the priority 
+ desk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Probably 
+ the easiest method is to use the All Folders desk. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then 
+ you don't have to worry about keeping the desk up to date. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you are regularly following a given set of folders, then it probably doesn't 
+ matter much which folder a given message appears in. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->What's 
+ more important is that the message is skipped or marked read in all of 
+ the other folders you follow, and that messages appear in the folders 
+ in some deterministic way. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Using 
+ the All Folders desk satisfies these requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Another 
+ approach would be to use whatever you consider your &quot;subscribed groups&quot; 
+ desk to be. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->That 
+ way, you'll be sure to keep the list of folders in the desk up-to-date, 
+ and the priority ordering will match the order in which you usually read 
+ through your groups.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a higher-priority folder in the desk is configured to retrieve headers 
+ for the same newsgroup as the current folder, Agent will always act as 
+ if the current folder is not the highest-priority folder, and will always 
+ perform the other action.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note 
+ that you can configure the crosspost options for each folder (or scheme). 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In particular, 
+ you can define different priority control desks for various groups of 
+ folders.</p>
+
+<p style="margin-top: 6.00pt;
+			margin-bottom: 12.00pt;
+			color: #010100;">&nbsp;</p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-top: 6.00pt;"><a href="DLG_DEFGROUPPROP_XPOST.htm">Default 
+ Properties for All Folders Crosspost Management panel</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="DLG_GROUPPROP_XPOST.htm">Properties 
+ for Selected Folders Crosspost Management panel</a></p>
+
+</body>
+
+</html>
