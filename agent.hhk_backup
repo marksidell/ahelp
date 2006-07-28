@@ -1777,6 +1777,13 @@
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
       <param name="Name" value="Using Filters to Train RBI">
       <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
+      <param name="Name" value="Filtering on the Newsgroups Field">
+      <param name="Local" value="agent\Filtering_on_the_Newsgroups_Field.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="On the newsgroups: field">
+      <param name="Name" value="Filtering on the Newsgroups Field">
+      <param name="Local" value="agent\Filtering_on_the_Newsgroups_Field.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="View Filters">
@@ -1852,6 +1859,19 @@
     <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
     <param name="Name" value="Using Folder Property Schemes">
     <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Folder Property Schemes">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+    <param name="Name" value="Folder Property Schemes Dialog, Manage Schemes Tab">
+    <param name="Local" value="agent\Folder_Property_Schemes_Dialog,_Manage_Schemes_Tab.htm">
+    <param name="Name" value="Folder Property Schemes Dialog, Schemes for New Folders Tab">
+    <param name="Local" value="agent\Folder_Property_Schemes_Dialog,_Schemes_for_New_Folders_Tab.htm">
+    <param name="Name" value="Property Schemes">
+    <param name="Local" value="agent\gls_Property_Schemes.htm">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Folders">
@@ -2164,6 +2184,13 @@
     <param name="Local" value="agent\Persona_Example_2.htm">
     <param name="Name" value="Persona Example 3">
     <param name="Local" value="agent\Persona_Example_3.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Ignore Subthread">
+    <param name="Name" value="Ignore Thread Command (Message Menu)">
+    <param name="Local" value="agent\MLAONN.htm">
+    <param name="Name" value="Watching and Ignoring Threads">
+    <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Ignore Thread command">
@@ -2610,6 +2637,13 @@
     <param name="Local" value="agent\Agent_s_Three_Pane_User_Interface.htm">
     <param name="Name" value="Options Dialog, Main Window Panel">
     <param name="Local" value="agent\DLG_CONFIG_MAINWINDOW.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Managing bookmarks">
@@ -3410,6 +3444,11 @@
     <param name="Local" value="agent\Group_Directory_Display_Expressions.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="newsgoups: field">
+    <param name="Name" value="Filtering on the Newsgroups Field">
+    <param name="Local" value="agent\Filtering_on_the_Newsgroups_Field.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Newsrc files">
     <param name="Name" value="About Newsrc Files">
     <param name="Local" value="agent\About_Newsrc_Files.htm">
@@ -3849,6 +3888,11 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Property Schemes">
+    <param name="Name" value="Using Folder Property Schemes">
+    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Purging messages">
     <param name="Name" value="About Message Purging">
     <param name="Local" value="agent\About_Usenet_Message_Purging.htm">
@@ -4277,6 +4321,8 @@
     <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
     <param name="Name" value="Folder Property Schemes Dialog">
     <param name="Local" value="agent\Folder_Properties_Schemes_Dialog.htm">
+    <param name="Name" value="Manage Folder Properties Dialog">
+    <param name="Local" value="agent\Manage_Folder_Properties_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SCRL">
@@ -5268,11 +5314,6 @@
     <param name="Name" value="Zoom Window command">
     <param name="Name" value="Navigating in Agent">
     <param name="Local" value="agent\Navigating_in_Agent.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Property Schemes">
-    <param name="Name" value="Using Folder Property Schemes">
-    <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
   </object>
 </ul>
 </html>

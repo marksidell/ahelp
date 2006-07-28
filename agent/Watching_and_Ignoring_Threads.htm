@@ -1,24 +1,254 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Watching and Ignoring Threads</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Watching and Ignoring Threads</H1>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>As you probably already know, some </font><font  color='#010100'>newsgroup</font><font  color='#010100'>s on the Internet are very active.  There can be several hundred new postings a day.  To help you cut through some of this noise, Agent provides you with two very powerful yet very simple features: Watching </font><A href="javascript:BSSCPopup('Thread.htm');">threads</A><font  color='#010100'> and ignoring threads.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Watching Threads</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>When you're browsing though messages and come upon one that you know you'll be interested in responses to, select Watch Thread from the Message menu or press &quot;W.&quot;  The Watch Thread icon, </font><IMG src="..\image\watch.gif" border=0 height=14 width=14 alt="image\watch.gif"><font  color='#010100'>, will appear next to the message.  Agent automatically retrieves the </font><A href="javascript:BSSCPopup('AGUWSIJ.htm');">bodies</A><font  color='#010100'> of all responses to watched threads when retrieving message headers.</font><span style="font-size:12pt; "><font  color='#010100'> </font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Note: When you watch a thread with unretrieved messages, Agent automatically marks all the unretrieved messages in the thread for retrieval and, if the </font><span style="font-style:italic; "><font  color='#010100'>selected</font></span><font  color='#010100'> message is unretrieved, skips to the next unread message (outside of the current thread).  To retrieve the marked messages, select Get Marked Message Bodies from the </font><font  color='#010100'>Action</font><font  color='#010100'> menu (for details, see </font><A href="How_to_Use_Agent_as_an_Offline_Newsreader.htm">How to Use Agent as an Offline Newsreader</A><font  color='#010100'>).  To keep Agent from skipping to the next unread message, uncheck the &quot;Watching an unread message skips to the next unread message&quot; box on the </font><A href="DLG_CONFIG_NAVIGATION.htm">Navigation panel of the Options dialog.</A></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Ignoring Threads</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The opposite of watching threads is ignoring threads.  When you run across a message that you know you won't be interested in responses to, select Ignore Thread from the Message menu or press &quot;I.&quot;  The Ignore Thread icon, </font><IMG src="..\image\ignore.gif" border=0 height=14 width=14 alt="image\ignore.gif"><font  color='#010100'>, will appear next to all the messages in the thread.  After that, each time you retrieve new headers, Agent will not retrieve any new headers in the ignored thread.  This can significantly reduce the number of new, unread messages presented to you each time you get new message headers.</font><span style="font-size:12pt; "><font  color='#010100'> </font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Note:  After you ignore a thread, Agent automatically skips to the next unread message.  To turn this behavior off (keep the focus on the current message), uncheck the &quot;Watching an unread message skips to the next unread message&quot; box on the </font><A href="DLG_CONFIG_NAVIGATION.htm">Navigation panel of the Options dialog.</A></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='red'>Important Notes!</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  color='#010100'>If you change your mind and switch from ignoring to watching the thread, the next time you get new headers Agent will get all headers in the thread from the moment you removed the Ignore icon and tagged the thread with the watch icon.  All headers in the thread prior to the moment you removed the Ignore icon will NOT be retrieved.  To get ALL the headers in the thread, you must use the &quot;Get All Headers in Selected </font><font  color='#010100'>Folder</font><font  color='#010100'>s&quot; command on the </font><font  color='#010100'>Action</font><font  color='#010100'> menu.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:10.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  color='#010100'>Be sure to keep at least one header in a watched or ignored thread in order for this feature to work.  This ensures that the feature will work, no matter how you have set the purge properties.  These settings are on the </font><font  color='#010100'>What to </font><font  color='#010100'>Purge </font><font  color='#010100'>panel</font><font  color='#010100'> of the </font><font  color='#010100'>Folder</font><font  color='#010100'> Properties dialogs.  To find the </font><font  color='#010100'>What to </font><font  color='#010100'>Purge </font><font  color='#010100'>panel</font><font  color='#010100'>, select either Properties (for selected </font><font  color='#010100'>folder</font><font  color='#010100'>s) or Default Properties from the </font><font  color='#010100'>Folder menu</font><font  color='#010100'> and click </font><font  color='#010100'>What to Purge</font><font  color='#010100'>.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="Navigating_in_Agent.htm">Navigating in Agent</A></P>
- <P style="margin-top:6.00pt;"><A href="Marking_Messages_Read.htm">Marking Messages Read</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Watching and Ignoring Threads</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=786>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Watching and Ignoring Threads</h1>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>As 
+ you probably already know, some </font><font style="color: #010100;"
+												color=#010100>newsgroup</font><font 
+ style="color: #010100;"
+	color=#010100>s on the Internet are very active. There can be several 
+ hundred new postings a day. To help you cut through some of this noise, 
+ Agent provides you with two very powerful yet very simple features: Watching 
+ </font><a href="javascript:BSSCPopup('Thread.htm');"
+			id=A1>threads</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> and ignoring threads.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Watching Threads</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>When you're browsing 
+ though messages and come upon one that you know you'll be interested in 
+ responses to, select Watch Thread from the Message menu or press &quot;W.&quot; 
+ The Watch Thread icon, </font><img src="..\image\watch.gif"
+									alt="image\watch.gif"
+									style="width: 14px;
+											height: 14px;
+											border-style: none;
+											border-style: none;"
+									width=14
+									height=14
+									border=0><font style="color: #010100;"
+													color=#010100>, will 
+ appear next to the message. Agent automatically retrieves the </font><a 
+ href="javascript:BSSCPopup('AGUWSIJ.htm');"
+	id=A2>bodies</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> of all responses to watched threads when retrieving 
+ message headers.</font><span style="font-size: 12pt;"><font style="color: #010100;"
+															color=#010100> 
+ </font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>Note: When you 
+ watch a thread with unretrieved messages, Agent automatically marks all 
+ the unretrieved messages in the thread for retrieval and, if the </font><span 
+ style="font-style: italic;"><font style="color: #010100;"
+									color=#010100>selected</font></span><font 
+ style="color: #010100;"
+	color=#010100> message is unretrieved, skips to the next unread message 
+ (outside of the current thread). To retrieve the marked messages, select 
+ Get Marked Message Bodies from the </font><font style="color: #010100;"
+												color=#010100>Action</font><font 
+ style="color: #010100;"
+	color=#010100> menu (for details, see </font><a href="How_to_Use_Agent_as_an_Offline_Newsreader.htm">How 
+ to Use Agent as an Offline Newsreader</a><font style="color: #010100;"
+												color=#010100>). To keep 
+ Agent from skipping to the next unread message, uncheck the &quot;Watching 
+ an unread message skips to the next unread message&quot; box on the </font><a 
+ href="DLG_CONFIG_NAVIGATION.htm">Navigation panel of the Options dialog.</a></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Ignoring Threads</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>The opposite 
+ of watching threads is ignoring threads. When you run across a message 
+ that you know you won't be interested in responses to, select Ignore Thread 
+ from the Message menu or press &quot;I.&quot; The Ignore Thread icon, 
+ </font><img src="..\image\ignore.gif"
+			alt="image\ignore.gif"
+			style="width: 14px;
+					height: 14px;
+					border-style: none;
+					border-style: none;"
+			width=14
+			height=14
+			border=0><font style="color: #010100;"
+							color=#010100>, will appear next to all the 
+ messages in the thread. After that, each time you retrieve new headers, 
+ Agent will not retrieve any new headers in the ignored thread. This can 
+ significantly reduce the number of new, unread messages presented to you 
+ each time you get new message headers.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			color: #010100;">You can use the ignore command <a href="javascript:BSSCPopup('gls_Ignore_Subthread.htm');"
+	id=a3>ignore any subthread</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
+ within the main thread of the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will ignore all messages nested below the message you choose to ignore 
+ but not other messages in the main thread, unless you choose to ignore 
+ them also. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you hold down the SHIFT key while invoking the command the entire message 
+ (all threads from the top down) are marked to ignore. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you mark any part of a thread watch and then mark a subthread of the watched 
+ thread ignore, everything but the ignored subthread remains watched.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;"><font style="color: #010100;"
+											color=#010100>Note: After you 
+ ignore a thread, Agent automatically skips to the next unread message. 
+ To turn this behavior off (keep the focus on the current message), uncheck 
+ the &quot;Watching an unread message skips to the next unread message&quot; 
+ box on the </font><a href="DLG_CONFIG_NAVIGATION.htm">Navigation panel 
+ of the Options dialog.</a></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
+ style="color: #ff0000;"
+	color=#FF0000>Important Notes!</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><font 
+ style="color: #010100;"
+	color=#010100>If you change your mind and switch from ignoring to watching 
+ the thread, the next time you get new headers Agent will get all headers 
+ in the thread from the moment you removed the Ignore icon and tagged the 
+ thread with the watch icon. All headers in the thread prior to the moment 
+ you removed the Ignore icon will NOT be retrieved. To get ALL the headers 
+ in the thread, you must use the &quot;Get All Headers in Selected </font><font 
+ style="color: #010100;"
+	color=#010100>Folder</font><font style="color: #010100;"
+									color=#010100>s&quot; command on the 
+ </font><font style="color: #010100;"
+				color=#010100>Action</font><font style="color: #010100;"
+												color=#010100> menu.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 10.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><font 
+ style="color: #010100;"
+	color=#010100>Be sure to keep at least one header in a watched or ignored 
+ thread in order for this feature to work. This ensures that the feature 
+ will work, no matter how you have set the purge properties. These settings 
+ are on the </font><font style="color: #010100;"
+						color=#010100>What to </font><font style="color: #010100;"
+															color=#010100>Purge 
+ </font><font style="color: #010100;"
+				color=#010100>panel</font><font style="color: #010100;"
+												color=#010100> of the </font><font 
+ style="color: #010100;"
+	color=#010100>Folder</font><font style="color: #010100;"
+									color=#010100> Properties dialogs. 
+ To find the </font><font style="color: #010100;"
+							color=#010100>What to </font><font style="color: #010100;"
+	color=#010100>Purge </font><font style="color: #010100;"
+									color=#010100>panel</font><font style="color: #010100;"
+	color=#010100>, select either Properties (for selected </font><font 
+ style="color: #010100;"
+	color=#010100>folder</font><font style="color: #010100;"
+									color=#010100>s) or Default Properties 
+ from the </font><font style="color: #010100;"
+						color=#010100>Folder menu</font><font style="color: #010100;"
+	color=#010100> and click </font><font style="color: #010100;"
+											color=#010100>What to Purge</font><font 
+ style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-top: 6.00pt;"><a href="Navigating_in_Agent.htm">Navigating 
+ in Agent</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Marking_Messages_Read.htm">Marking 
+ Messages Read</a></p>
+
+</body>
+
+</html>

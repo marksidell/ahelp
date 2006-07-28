@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=945>
+<meta name=layout-height content=1246>
 <meta name=layout-width content=787>
 
 
@@ -112,11 +112,66 @@ kadovFilePopupInit('A1');
  Properties for All Folders Crosspost Management Panel</a><font style="color: #010100;"
 	color=#010100>.</font></p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
- style="color: #010100;"
-	color=#010100>For messages posted to multiple newsgroups:</font></span></p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="color: #010100;"><span style="color: #010100;">If a message 
+ is posted to &lt;n&gt; or more newsgroups</span></p>
 
-<p class=Dialog-Option-Head-Indent>If this is the highest-priority folder:</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ the box for this option if you want Agent to perform a crosspost action 
+ on any message that is posted to a number of newsgroups that you define. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This can 
+ be used to help filter out spam messages that are broadcast to a large 
+ number of newsgroups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ checks the Newsgroups field and if the number of groups in that field 
+ is equal to or greater than the number you specify for this option then 
+ Agent will take one of the following actions, which you select:</p>
+
+<p class=Dialog-Option-Text-Indent><a href="javascript:BSSCPopup('EMS7KJU.htm');"
+										id=a12>Retrieve the header normally</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a12');
+//--></script><!--}}end!kadov--></p>
+
+<p class=Dialog-Option-Text-Indent><a href="javascript:BSSCPopup('S55_UD.htm');"
+										id=a13>Mark the header read</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a13');
+//--></script><!--}}end!kadov--></p>
+
+<p class=Dialog-Option-Text-Indent><a href="javascript:BSSCPopup('PNL93_.htm');"
+										id=a14>Skip the header (do not 
+ retrieve it)</a><!--begin!kadov{{--><script type="text/javascript"
+											language=JavaScript1.2><!--
+kadovFilePopupInit('a14');
+//--></script><!--}}end!kadov--></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">Otherwise, if a message is posted to multiple 
+ newsgroups:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ will perform this operation if you have checked <span style="font-weight: bold;">Enable 
+ crosspost checking</span>, above, and:</p>
+
+<ul>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ checked the option <span style="font-weight: bold;">If a message is posted 
+ to &lt;n&gt; or more newsgroups</span> and the number of newsgroups was 
+ less than n (i.e. the test for the option failed), or</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ did not check the option <span style="font-weight: bold;">If a message 
+ is posted to &lt;n&gt; or more newsgroups</span> </p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ this case Agent will perform the crosspost check as described in <a href="How_Crosspost_Management_Works.htm">How 
+ crosspost management works</a>.</p>
+
+<p class=Dialog-Option-Head-Indent>For the highest-priority folder:</p>
 
 <p class=Dialog-Option-Text-Indent><font style="color: #010100;"
 										color=#010100>Select one of the 
@@ -143,7 +198,7 @@ kadovFilePopupInit('A3');
 kadovFilePopupInit('A4');
 //--></script><!--}}end!kadov--></p>
 
-<p class=Dialog-Option-Head-Indent>If this is a lower-priority folder:</p>
+<p class=Dialog-Option-Head-Indent>For all other folders:</p>
 
 <p class=Dialog-Option-Text-Indent><font style="color: #010100;"
 										color=#010100>Select one of the 

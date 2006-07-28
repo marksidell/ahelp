@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=929>
+<meta name=layout-height content=1083>
 <meta name=layout-width content=787>
 
 
@@ -45,35 +45,46 @@
 <h1>How Crosspost Management Works</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="color: #010100;"><span style="color: #010100;">When retrieving 
- headers, Agent uses the <span style="font-weight: bold;">xref</span> field 
- that nearly all modern news servers include in the overview data to determine 
- which groups a message was posted to. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+	style="color: #010100;">When retrieving headers, Agent uses the <span 
+ style="font-weight: bold;">xref</span> field that nearly all modern news 
+ servers include in the overview data to determine which groups a message 
+ was posted to. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
  is possible that some old servers don't include the <span style="font-weight: bold;">xref</span> 
  data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also, 
  if a server doesn't support the <span style="font-weight: bold;">xover</span> 
  command, or if you have configured a server to use the <span style="font-weight: bold;">xhdr</span> 
  command instead of <span style="font-weight: bold;">xover</span> (on the 
  <a href="DLG_NEWSSERVERADVANCED.htm">News Server panel Advanced Settings 
- dialog</a>), then crosspost detection won't work.</span></p>
+ dialog</a>), then crosspost detection won't work.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  <span style="font-weight: bold;">xref</span> data lists all of the groups 
- to which a given message was posted. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ to which a given message was posted. Based on this list Agent checks for 
+ crossposted messages in one of two ways:</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ the message is posted to too many groups (a number you define) then Agent 
+ will take one of the specified actions (retrieve the header normally, 
+ mark the header read or skip the header) on the message. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't want to check for the number of groups, or if the threshold 
+ for the number of groups is not met, then...</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
  uses this list to determine whether the folder for which headers are being 
  retrieved is the &quot;highest-priority&quot; folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Based 
  on that determination, Agent applies either the highest-priority or lower-priority 
  action (retrieve the header normally, mark the header read or skip the 
- header).</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ header). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  priority order is determined by the order of folders in a desk you specify 
  on the <a href="DLG_DEFGROUPPROP_XPOST.htm">Usenet Crossposting panel 
  of the Default Properties for All Folders dialog</a> or the <a href="DLG_GROUPPROP_XPOST.htm">Properties 
  for Selected Folders dialog</a> . <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  a given message, the current folder is the highest priority folder, if 
  from the set of folders to which the message was posted, the folder is 
- the first folder in the desk.</p>
+ the first folder in the desk.</p></li>
+</ul>
 
 <p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
 															color=#010100>By 
@@ -85,6 +96,12 @@
  Properties dialog</a><font style="color: #010100;"
 							color=#010100> to enable crosspost checking 
  for all header operations.</font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
+															color=#010100>Finally, 
+ remember that crosspost management is a folder property, so you can set 
+ the various options described above on individual folders or groups of 
+ folders.</font></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="color: #010100;">Examples</p>
