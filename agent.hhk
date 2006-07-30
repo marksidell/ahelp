@@ -262,6 +262,8 @@
     <param name="Local" value="agent\gls_All_Folders_Desk.htm">
     <param name="Name" value="Working With Desks">
     <param name="Local" value="agent\Working_With_Desks.htm">
+    <param name="Name" value="Hide All Folders Desk (View Menu)">
+    <param name="Local" value="agent\Hide_Desk_(View_Menu).htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Application to launch">
@@ -2124,6 +2126,11 @@
     <param name="Local" value="agent\Folder_Helper_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Hide All Folders Desk command">
+    <param name="Name" value="Hide All Folders Desk (View Menu)">
+    <param name="Local" value="agent\Hide_Desk_(View_Menu).htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="How to Manually Add a Newsgroup">
     <param name="Name" value="How to Manually Add a Newsgroup">
     <param name="Local" value="agent\How_to_Manually_Add_a_Newsgroup.htm">
@@ -2149,7 +2156,7 @@
     <param name="Local" value="agent\CM_HELPHOWTO.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="HTML Email">
+    <param name="Name" value="HTML Messages">
     <param name="Name" value="Viewing HTML Images in Agent">
     <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
     <param name="Name" value="Default Properties for All Folders, HTML Messages Panel">
@@ -5224,6 +5231,8 @@
     <param name="Name" value="Watch Thread command">
     <param name="Name" value="Watching and Ignoring Threads">
     <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
+    <param name="Name" value="Watch Thread Command (Message Menu)">
+    <param name="Local" value="agent\WU_0YZ.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Web">

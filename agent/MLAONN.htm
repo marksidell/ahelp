@@ -75,7 +75,14 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  automatically marks the message and any responses to it as read (even 
  those retrieved in later sessions). This can significantly reduce the 
  number of new, unread messages presented to you each time you get new 
- message headers.</font></p>
+ message headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ Ignore Thread command is a <a href="javascript:BSSCPopup('gls_Toggle.htm');"
+								id=a2>toggle</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->, 
+ so to turn off the Ignore state, use the same command again.</font></p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
 															color=#010100>You 
@@ -90,9 +97,31 @@ kadovFilePopupInit('a1');
  but not other messages in the main thread, unless you choose to ignore 
  them also. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you hold down the SHIFT key while invoking the command the entire message 
- (all threads from the top down) are marked to ignore. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ (all threads from the top down) are marked to ignore. </font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>If 
  you mark any part of a thread watch and then mark a subthread of the watched 
- thread ignore, everything but the ignored subthread remains watched.</font></p>
+ thread ignore, everything but the ignored subthread remains watched. <!--kadov_tag{{<spaces>}}-->&nbsp;</font><!--kadov_tag{{</spaces>}}--></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100><span 
+ style="color: #010100;">I</span>f you choose to &quot;un-ignore&quot; 
+ a subthread, then Agent will look for the highest level thread containing 
+ the selected message and will &quot;un-ignore&quot; that entire thread. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The newly 
+ cleared thread will then inherit the state of its enclosing thread. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So 
+ if the thread is marked watch, then the cleared thread will become watched 
+ also, since it's part of the main thread.</font></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>If, 
+ from previous versions of Agent, you are used to using the Ignore command 
+ (I) to ignore the entire message, you can restore this behavior by unchecking 
+ the box <span style="font-weight: bold;">The Ignore command applies to 
+ subthreads only</span> on the <a href="DLG_CONFIG_NAVIGATION.htm">Navigation 
+ panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you uncheck this box, then Ignore will ignore the entire thread and SHIFT+Ignore 
+ will ignore the subthread only.</p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
 															color=#010100><span 

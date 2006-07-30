@@ -262,6 +262,8 @@
     <param name="Local" value="agent\gls_All_Folders_Desk.htm">
     <param name="Name" value="Working With Desks">
     <param name="Local" value="agent\Working_With_Desks.htm">
+    <param name="Name" value="Hide All Folders Desk (View Menu)">
+    <param name="Local" value="agent\Hide_Desk_(View_Menu).htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Application to launch">
@@ -2124,6 +2126,11 @@
     <param name="Local" value="agent\Folder_Helper_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Hide All Folders Desk command">
+    <param name="Name" value="Hide All Folders Desk (View Menu)">
+    <param name="Local" value="agent\Hide_Desk_(View_Menu).htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="How to Manually Add a Newsgroup">
     <param name="Name" value="How to Manually Add a Newsgroup">
     <param name="Local" value="agent\How_to_Manually_Add_a_Newsgroup.htm">
@@ -2191,6 +2198,8 @@
     <param name="Local" value="agent\MLAONN.htm">
     <param name="Name" value="Watching and Ignoring Threads">
     <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
+    <param name="Name" value="Ignore Subthread">
+    <param name="Local" value="agent\gls_Ignore_Subthread.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Ignore Thread command">
@@ -2198,6 +2207,8 @@
     <param name="Local" value="agent\Pressing__M_ark_or__I_gnore_causes_Agent_to_jump_around.htm">
     <param name="Name" value="Watching and Ignoring Threads">
     <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
+    <param name="Name" value="Ignore Subthread">
+    <param name="Local" value="agent\gls_Ignore_Subthread.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Images">
@@ -4688,6 +4699,13 @@
     <param name="Name" value="Subscribing">
     <param name="Name" value="Subscribe">
     <param name="Local" value="agent\COBL_1V.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Subthread">
+    <param name="Name" value="Ignore Subthread">
+    <param name="Local" value="agent\gls_Ignore_Subthread.htm">
+    <param name="Name" value="Ignore Thread Command (Message Menu)">
+    <param name="Local" value="agent\MLAONN.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Support">

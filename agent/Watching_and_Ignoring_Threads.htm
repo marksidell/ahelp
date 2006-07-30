@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=858>
+<meta name=layout-height content=1077>
 <meta name=layout-width content=787>
 
 
@@ -56,7 +56,24 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Watching and Ignoring Threads</h1>
+<h1>Watching <img src="../image/watch.gif"
+					x-maintain-ratio=TRUE
+					style="border: none;
+							width: 14px;
+							height: 14px;
+							float: none;"
+					width=14
+					height=14
+					border=0> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->and 
+ Ignoring <img src="../image/ignore.gif"
+				x-maintain-ratio=TRUE
+				style="border: none;
+						width: 14px;
+						height: 14px;
+						float: none;"
+				width=14
+				height=14
+				border=0> Threads</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
@@ -160,6 +177,15 @@ kadovFilePopupInit('a3');
  you mark any part of a thread watch and then mark a subthread of the watched 
  thread ignore, everything but the ignored subthread remains watched.</p>
 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If, 
+ from previous versions of Agent, you are used to using the Ignore command 
+ (I) to ignore the entire message, you can restore this behavior by unchecking 
+ the box <span style="font-weight: bold;">The Ignore command applies to 
+ subthreads only</span> on the <a href="DLG_CONFIG_NAVIGATION.htm">Navigation 
+ panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you uncheck this box, then Ignore will ignore the entire thread and SHIFT+Ignore 
+ will ignore the subthread only.</p>
+
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
 	color=#010100>Note: After you ignore a thread, Agent automatically 
@@ -175,41 +201,59 @@ kadovFilePopupInit('a3');
 <ul>
 	
 	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
  style="color: #010100;"
 	color=#010100>If you change your mind and switch from ignoring to watching 
  the thread, the next time you get new headers Agent will get all headers 
  in the thread from the moment you removed the Ignore icon and tagged the 
  thread with the watch icon. All headers in the thread prior to the moment 
  you removed the Ignore icon will NOT be retrieved. To get ALL the headers 
- in the thread, you must use the &quot;Get All Headers in Selected </font><font 
- style="color: #010100;"
-	color=#010100>Folder</font><font style="color: #010100;"
-									color=#010100>s&quot; command on the 
- </font><font style="color: #010100;"
-				color=#010100>Action</font><font style="color: #010100;"
-												color=#010100> menu.</font></p></li>
+ in the thread, you must use the <a href="CKACHZO.htm">Get All Headers 
+ command on the Action menu</a>.</font></p></li>
 	
 	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
  style="color: #010100;"
 	color=#010100>Be sure to keep at least one header in a watched or ignored 
  thread in order for this feature to work. This ensures that the feature 
  will work, no matter how you have set the purge properties. These settings 
- are on the What to Purge panel of the Folder Properties dialogs. To find 
- the What to Purge panel, select either Properties (for selected folders) 
- or Default Properties from the Folder menu and click What to Purge.</font></p></li>
+ are on the <a href="DLG_DEFGROUPPROP_PURGE.htm">What to Purge panel of 
+ the Default Properties for All Folders</a> or the <a href="DLG_GROUPPROP_PURGE.htm">Properties 
+ for Selected Folders</a> dialog.</font></p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  you are configured to have Agent purge messages whenever you get new headers 
  then Agent will purge all preexisting messages without bodies that are 
  marked <span style="font-weight: bold;">Ignore</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
  Agent will always keep at least one message in the thread marked Ignore 
  so that future messages in this thread will continue to be ignored.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you use message filters when<span style="margin-top: 6.00pt;"> retrieving 
+ headers, when two filters fire on the same message, then the higher-priority 
+ filter applies, as you would expect. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ it can get tricky if multiple filters fire on the messages in a thread, 
+ or if some messages in the thread are already marked watch or ignore. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In this 
+ case Agent will do the following, in the order listed:</span></p></li>
 </ul>
 
-<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
-	color=#0000FF>See Also:</font></span></p>
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered
+														style="margin-left: 60px;">Any 
+ ignore flag on any message in the thread is propagated to the entire subthread 
+ rooted by that message, replacing any watches set on messages in the subthread.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered
+														style="margin-left: 60px;">Any 
+ watch flag on any message in the thread is propagated to the entire thread, 
+ except that it is not propagated to any subthread that is marked ignore.</p></li>
+</ol>
+
+<p style="margin-top: 6.00pt;
+			font-weight: bold;
+			color: #0000ff;">See Also:</p>
 
 <p style="margin-top: 6.00pt;"><a href="Navigating_in_Agent.htm">Navigating 
  in Agent</a></p>
