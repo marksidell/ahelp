@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1457>
+<meta name=layout-height content=1566>
 <meta name=layout-width content=787>
 
 
@@ -205,9 +205,28 @@ kadovFilePopupInit('a2');
 
 <p class=Dialog-Option-Text-Indent
 	style="color: #010100;"><span style="font-weight: bold;">My temporary 
- folder</span>: Your temporary folder will the folder defined by the Windows 
- TEMP environment variable. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(If, 
- for some reason, no TEMP variable is found, this option will not be available.)</p>
+ folder</span>: Your temporary folder will the folder defined by one of 
+ the following:</p>
+
+<ul>
+	
+	<ol>
+		
+		<li style="color: #010100; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered><span 
+ style="color: #010100;">The path specified by the TMP environment variable. 
+ </span></p></li>
+		
+		<li style="color: #010100;"
+			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
+ path specified by the TEMP environment variable, if TMP is not defined. 
+ </p></li>
+		
+		<li style="color: #010100;"
+			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
+ Windows directory, if both TMP and TEMP are not defined. </p></li>
+	</ol>
+</ul>
 
 <p class=Dialog-Option-Text-Indent><span style="color: #010100; font-weight: bold;">Agent's 
  DATA folder</span><span style="color: #010100;"> Your temporary folder 
@@ -247,7 +266,12 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Indent><span class=SeeAlsoCharacter>TIP</span>: 
  As you make your selection and type in the appropriate folder name you 
  can see the actual Windows folder name in the Full Path field below. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- can help you determine if you are setting things up the way you want.</p>
+ can help you determine if you are setting things up the way you want. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ choose &quot;My temporary folder&quot; above then the path name will be 
+ displayed in the older DOS format. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is done by Windows to ensure compatibility with older programs that don't 
+ support long filenames.</p>
 
 <p class=Dialog-Option-Text-Indent
 	style="font-weight: bold;">Browse</p>

@@ -364,6 +364,8 @@
     <param name="Local" value="agent\DLG_LAUNCHEXEQUERY.htm">
     <param name="Name" value="Manage Launch Confirmations dialog">
     <param name="Local" value="agent\DLG_MANAGESAFETYPES.htm">
+    <param name="Name" value="Open Attachment Folder Command (File Menu)">
+    <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -423,6 +425,8 @@
       <param name="Name" value="Saving">
       <param name="Name" value="How to Save and Launch Attachments">
       <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
+      <param name="Name" value="Open Attachment Folder Command (File Menu)">
+      <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="sending">
@@ -683,9 +687,9 @@
     <param name="Local" value="agent\Using_a_Command_Line_Parameter.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Command Not Available dialog box">
-    <param name="Name" value="Command Not Available dialog box">
-    <param name="Local" value="agent\DLG_TRIALFREEMENU.htm">
+    <param name="Name" value="Command Not Available">
+    <param name="Name" value="Forte Agent Trial Expired Dialog">
+    <param name="Local" value="agent\Forte_Agent_Trial_Expired_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Common Internet acronyms">
@@ -3505,6 +3509,11 @@
     <param name="Local" value="agent\DLG_SERVEROPT_NEWSSERVER.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Open Attachment Folder command">
+    <param name="Name" value="Open Attachment Folder Command (File Menu)">
+    <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Open Log command">
     <param name="Name" value="Log Window">
     <param name="Local" value="agent\Log_Window_1.htm">
@@ -4884,13 +4893,6 @@
     <param name="Name" value="Trialware">
     <param name="Name" value="Agent Trialware">
     <param name="Local" value="agent\Agent_Trialware.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Try Out Agent (Help Menu)">
-    <param name="Name" value="Try Out Agent (Help Menu)">
-    <param name="Local" value="agent\Try_Out_Agent_Help_Menu_.htm">
-    <param name="Name" value="Try Out Agent dialog box">
-    <param name="Local" value="agent\DLG_TRIALFREEHELP.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Tuning Performance">

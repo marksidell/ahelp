@@ -364,6 +364,8 @@
     <param name="Local" value="agent\DLG_LAUNCHEXEQUERY.htm">
     <param name="Name" value="Manage Launch Confirmations dialog">
     <param name="Local" value="agent\DLG_MANAGESAFETYPES.htm">
+    <param name="Name" value="Open Attachment Folder Command (File Menu)">
+    <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -423,6 +425,8 @@
       <param name="Name" value="Saving">
       <param name="Name" value="How to Save and Launch Attachments">
       <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
+      <param name="Name" value="Open Attachment Folder Command (File Menu)">
+      <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="sending">
@@ -683,9 +687,9 @@
     <param name="Local" value="agent\Using_a_Command_Line_Parameter.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Command Not Available dialog box">
-    <param name="Name" value="Command Not Available dialog box">
-    <param name="Local" value="agent\DLG_TRIALFREEMENU.htm">
+    <param name="Name" value="Command Not Available">
+    <param name="Name" value="Forte Agent Trial Expired Dialog">
+    <param name="Local" value="agent\Forte_Agent_Trial_Expired_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Common Internet acronyms">
@@ -2156,7 +2160,7 @@
     <param name="Local" value="agent\CM_HELPHOWTO.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="HTML Email">
+    <param name="Name" value="HTML Messages">
     <param name="Name" value="Viewing HTML Images in Agent">
     <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
     <param name="Name" value="Default Properties for All Folders, HTML Messages Panel">
@@ -3503,6 +3507,11 @@
     <param name="Name" value="Online settings">
     <param name="Name" value="Servers and Accounts Dialog, News Server Panel">
     <param name="Local" value="agent\DLG_SERVEROPT_NEWSSERVER.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Open Attachment Folder command">
+    <param name="Name" value="Open Attachment Folder Command (File Menu)">
+    <param name="Local" value="agent\Open_Attachment_Folder_Command_(File_Menu).htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Open Log command">
@@ -5231,6 +5240,8 @@
     <param name="Name" value="Watch Thread command">
     <param name="Name" value="Watching and Ignoring Threads">
     <param name="Local" value="agent\Watching_and_Ignoring_Threads.htm">
+    <param name="Name" value="Watch Thread Command (Message Menu)">
+    <param name="Local" value="agent\WU_0YZ.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Web">
