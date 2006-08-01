@@ -1,29 +1,492 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Task Priorities in Agent</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Task Priorities in Agent</H1>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The commands on the Action menu invoke <A href="javascript:BSSCPopup('AN8ZCH4.htm');">tasks</A>.  Agent allows you to queue and to execute many tasks at the same time.  Normally, tasks are executed in the order they are invoked.  However, you may want some tasks to execute before others.  Agent allows you to control task priority and execution in two ways:</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Normal Tasks and Priority Tasks</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent recognizes that while you’re downloading headers and retrieving message bodies, you may come across messages that you want to retrieve right away, not waiting for other tasks to complete.  For this reason, the operation <span style="font-weight:bold; ">Get </span><span style="font-weight:bold; ">Bodies for </span><span style="font-weight:bold; ">Selected Messages</span> (on the Action menu) is considered to be a high priority task and will be executed before other tasks.  In the Active Task pane of the <A href="Task_Manager_Window.htm">Task Manager window</A> you will see that all <span style="font-weight:bold; ">Get </span><span style="font-weight:bold; ">Bodies for </span><span style="font-weight:bold; ">Selected Messages</span> tasks are placed above other tasks (and are listed in the order in which you have invoked them).  Other tasks will not stop execution, but the priority tasks will be executed as soon as a server connection becomes available.  </P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You can tell Agent not to treat <span style="font-weight:bold; ">Get</span><span style="font-weight:bold; "> Bodies for</span><span style="font-weight:bold; "> Selected Messags</span> as a priority task by unchecking the <span style="font-weight:bold; ">Enable priority message retrieval</span> box on the <A href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</A>. By default, this box is checked.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you launch an attachment and the message body has not yet been retrieved, you can configure Agent, using the <span style="font-weight:bold; ">Enable priority attachment retrieval</span> checkbox on the <A href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</A>, to get the attachment as a priority task.  By default, this box is unchecked, meaning the retrieval task will have normal priority, acting as if you were getting a marked message.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >All other online tasks (Get/Sample Headers, Get Bodies for Marked Messages and Update Newsgroup Directory) are normal tasks and will be placed at the bottom of the task queue when invoked.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Using the Task Manager</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent’s Task Manager allows you detailed control over the order in which tasks will be executed.  Open the <A href="Task_Manager_Window.htm">Task Manager window</A> from the Tools menu.  All tasks executing and queued for execution are listed in the Active Tasks pane, in the order in which they will be executed.  (See the note below.)  You can control this order by highlighting various tasks and moving them up or down in the list.   You can even move a &quot;normal&quot; task above a priority task.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; ">N</span><span style="font-weight:bold; ">ote</span>: In general, tasks are executed in the order in which they appear in the Task Manager Window.  If you are using a single news server, this will always be the case.  However, when using multiple servers, tasks are executed as connections to each news server become available.  Depending on the order of tasks invoked, your <A href="javascript:BSSCPopup('gls_Access_Plan.htm');">access plans</A> defined, and use of priority tasks (see above) you may see some tasks executing that appear below other pending tasks in the Task Manager window.  Tasks for each server will be executed in the order in which they appear in the Task Manager, but these may be interspersed with active and pending tasks for other news servers.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Examples of using task priorities</P>
- <UL>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >You have several tasks running which will take a while to complete and you come across a newsgroup that you would like to sample immediately.  Add the group to the <A href="javascript:BSSCPopup('gls_FoldersPane.htm');">Folders pane</A>, create a new newsgroup folder.  Double-click on the empty folder and select your sampling options.  Then go to the <A href="Task_Manager_Window.htm">Task Manager</A>, find the task that is getting headers for this new folder and move the task to the top of the task list.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >You’re downloading some very large files (comprised of many message bodies), and while this is happening you want to be able to retrieve other message bodies immediately.  For the large files, retrieve them by marking the message bodies you want to retrieve, then selecting <A href="BLBW4VS.htm">Get Bodies for Marked Messages</A> from the Action menu.  For smaller messages, get the bodies immediately, using <A href="DRX9_KL.htm">Get Bodies for Selected Messages</A> from the Action menu.  Because Get Bodies for Selected Messages is a priority task, it will take precedence over the tasks that are retrieving marked messages.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >You have a task queued and realize it won’t complete until other tasks are finished.  You want it to get done as soon as possible.  In the <A href="Task_Manager_Window.htm">Task Manager</A>, find the task and move it to the top of the list of active tasks, or drag it to whatever priority position you want.</P></LI>
- </UL>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Task Priorities in Agent</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1639>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>&nbsp;</h1>
+
+<h1>Task Priorities in Agent</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ commands on the Action menu invoke <a href="javascript:BSSCPopup('AN8ZCH4.htm');"
+										id=A1>tasks</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov-->. 
+ Agent allows you to queue and to execute many tasks at the same time. 
+ Normally, tasks are executed in the order they are invoked. However, you 
+ may want some tasks to execute before others. Agent allows you to control 
+ task priority and execution in two ways:</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Define the priority 
+ of your tasks when you invoke them</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Every 
+ task in Agent is assigned a priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ define the priority of certain kinds of tasks using the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
+ Tasks panel on the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ also can set any task to be top priority by holding the SHIFT key when 
+ you invoke the task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ are the list of possible task priorities, listed in order of priority, 
+ highest to lowest.</p>
+
+<!--(Table)=========================================================-->
+<table x-use-null-cells
+		style="x-cell-content-align: top;
+				margin-left: 18px;
+				width: 93.351%;
+				border-spacing: 0px;
+				border-spacing: 0px;"
+		cellspacing=0
+		width=93.351%>
+<col style="width: 34.567%;">
+<col style="width: 65.433%;">
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-top-style: Solid;
+			border-top-color: #000000;
+			border-top-width: 1px;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p style="font-weight: bold;">Priority</td>
+<td style="width: 65.433%;
+			border-top-style: Solid;
+			border-top-color: #000000;
+			border-top-width: 1px;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p style="font-weight: bold;">Type of Task</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p>Top </td>
+<td style="width: 65.433%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p>Any tasks submitted with the SHIFT key pressed.</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p>Top Special</td>
+<td style="width: 65.433%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p>Special tasks that should go to the top of the queue, but below other 
+ Top Special tasks already queued (see details below.)</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p>Small Posts</td>
+<td style="width: 65.433%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p>Tasks to post Usenet messages that have no attachments</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td colspan=1
+	rowspan=1
+	style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p>Small Bodies</td>
+<td colspan=1
+	rowspan=1
+	style="width: 65.433%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p>Tasks to retrieve Usenet message bodies for which every body being retrieved 
+ that has fewer than &lt;n&gt; lines (specified in the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
+ Tasks panel</a>).</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 34.567%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=34.567%>
+<p>Headers</td>
+<td style="width: 65.433%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=65.433%>
+<p>Tasks to retrieve Usenet headers</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td colspan=1
+	rowspan=1
+	style="width: 34.567%;
+			padding-right: 10px;
+			padding-left: 10px;
+			border-left-style: Solid;
+			border-left-color: #000000;
+			border-left-width: 1px;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-right-width: 1px;
+			border-bottom-width: 1px;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;"
+	width=34.567%>
+<p>Bottom</td>
+<td colspan=1
+	rowspan=1
+	style="width: 65.433%;
+			padding-right: 10px;
+			padding-left: 10px;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-right-width: 1px;
+			border-bottom-width: 1px;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;"
+	width=65.433%>
+<p>All other tasks, except as noted below</td></tr>
+</table>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ placing a task in the queue, Agent does the following:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Always 
+ place TOP priority tasks at the top of the queue, even above other TOP 
+ priority tasks already on the queue.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ non-TOP tasks, insert the task above all tasks with a lower priority, 
+ but below any task with the same or higher priority.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Indent>Details</p>
+
+<p class=Dialog-Option-Text-Indent>The following tasks are Top Special. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The rationale 
+ is that these are tasks you almost always wants to run immediately. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ these tasks are queued in order of creation.</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ optional header retrieval task invoked when you create a newsgroup folder 
+ from the <a href="DLG_GROUPDIR.htm">Newsgroup Directory</a>.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Tasks 
+ to retrieve messages by message-id, invoked if you search for a message 
+ and Agent cannot find it in a folder.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent>To place a post-message task at the 
+ top of the queue, hold the SHIFT key down when you invoke the <a href="Send_Now_Command.htm">Send 
+ Now</a> command from the composition window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ Agent does a spell check when you send a message, it remembers whether 
+ you held the SHIFT key down when you invoked the command.</p>
+
+<p class=Dialog-Option-Text-Indent>You can also use the SHIFT key when 
+ selecting the <a href="javascript:BSSCPopup('CZ8JCG.htm');"
+					id=a4>Send Messages in Outbox</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--> 
+ command on the <span style="font-weight: bold;">Action</span> menu to 
+ place all of the messages in the <a href="javascript:BSSCPopup('Outbox_Folder.htm');"
+									id=a5>Outbox folder</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ at the top of the task queue.</p>
+
+<p class=Dialog-Option-Text-Indent>When you close Agent, it will ask if 
+ you want to send the messages in the Outbox folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ this point, there is no way to force the tasks to the top of the queue, 
+ so SHIFT will not work here. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ in most cases the task queue will be empty.</p>
+
+<p class=Dialog-Option-Text-Indent>You cannot use SHIFT to alter the priority 
+ of the get-bodies task invoked as a side effect of manually applying filters 
+ to a folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Agent recognizes that while you’re downloading 
+ headers and retrieving message bodies, you may come across messages that 
+ you want to retrieve right away, not waiting for other tasks to complete. 
+ For this reason, the operation <span style="font-weight: bold;">Get Bodies 
+ for Selected Messages</span> (on the Action menu) is considered to be 
+ a high priority task and will be executed before other tasks. In the Active 
+ Task pane of the <a href="Task_Manager_Window.htm"
+					style="x-condition: Obsolete;">Task Manager window</a> 
+ you will see that all <span style="font-weight: bold;">Get Bodies for 
+ Selected Messages</span> tasks are placed above other tasks (and are listed 
+ in the order in which you have invoked them). Other tasks will not stop 
+ execution, but the priority tasks will be executed as soon as a server 
+ connection becomes available. </p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">You can tell Agent not to treat <span 
+ style="font-weight: bold;">Get Bodies for Selected Messags</span> as a 
+ priority task by unchecking the <span style="font-weight: bold;">Enable 
+ priority message retrieval</span> box on the <a href="DLG_CONFIG_ONLINE.htm"
+												style="x-condition: Obsolete;">Task 
+ Settings panel of the Options dialog</a>. By default, this box is checked.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">If you launch an attachment and the 
+ message body has not yet been retrieved, you can configure Agent, using 
+ the <span style="font-weight: bold;">Enable priority attachment retrieval</span> 
+ checkbox on the <a href="DLG_CONFIG_ONLINE.htm"
+					style="x-condition: Obsolete;">Task Settings panel 
+ of the Options dialog</a>, to get the attachment as a priority task. By 
+ default, this box is unchecked, meaning the retrieval task will have normal 
+ priority, acting as if you were getting a marked message.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">All other online tasks (Get/Sample Headers, 
+ Get Bodies for Marked Messages and Update Newsgroup Directory) are normal 
+ tasks and will be placed at the bottom of the task queue when invoked.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Using the Task 
+ Manager</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent’s 
+ Task Manager allows you detailed control over the order in which tasks 
+ will be executed. Open the <a href="Task_Manager_Window.htm">Task Manager 
+ window</a> from the Tools menu. All tasks executing and queued for execution 
+ are listed in the Active Tasks pane, in the order in which they will be 
+ executed. (See the note below.) You can control this order by highlighting 
+ various tasks and moving them up or down in the list. You can even move 
+ a &quot;normal&quot; task above a priority task.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">N</span><span style="font-weight: bold;">ote</span>: 
+ In general, tasks are executed in the order in which they appear in the 
+ Task Manager Window. If you are using a single news server, this will 
+ always be the case. However, when using multiple servers, tasks are executed 
+ as connections to each news server become available. Depending on the 
+ order of tasks invoked, your <a href="javascript:BSSCPopup('gls_Access_Plan.htm');"
+								id=A2>access plans</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--> 
+ defined, and use of priority tasks (see above) you may see some tasks 
+ executing that appear below other pending tasks in the Task Manager window. 
+ Tasks for each server will be executed in the order in which they appear 
+ in the Task Manager, but these may be interspersed with active and pending 
+ tasks for other news servers.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Examples of using 
+ task priorities</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ have several tasks running which will take a while to complete and you 
+ come across a newsgroup that you would like to sample immediately. Add 
+ the group to the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+					id=A3>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov-->, 
+ creating a new newsgroup folder. Double-click on the empty folder and 
+ select your sampling options. Agent will get new headers before any of 
+ your long-running tasks but after some of the smaller tasks currently 
+ queued. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you hold the SHIFT key down Agent will sample the headers immediately.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You’re 
+ downloading some very large files (comprised of many message bodies), 
+ and while this is happening you want to be able to retrieve other message 
+ bodies immediately. For the large files, retrieve them by marking the 
+ message bodies you want to retrieve, then selecting <a href="BLBW4VS.htm">Get 
+ Bodies for Marked Messages</a> from the <span style="font-weight: bold;">Action</span> 
+ menu, or by selecting them and using <a href="DRX9_KL.htm">Get Bodies 
+ for Selected Messages</a> from the <span style="font-weight: bold;">Action</span> 
+ menu. For smaller messages, if their size is lower than the threshold 
+ you set on the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
+ Tasks panel on the Options dialog</a>, simply use <span style="font-weight: bold;">Get 
+ Bodies for Selected Messages</span> on these messages and Agent will get 
+ them first.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ have a task queued and realize it won’t complete until other tasks are 
+ finished. You want it to get done as soon as possible. In the <a href="Task_Manager_Window.htm">Task 
+ Manager</a>, find the task and move it to the top of the list of active 
+ tasks, or drag it to whatever priority position you want.</p></li>
+</ul>
+
+</body>
+
+</html>

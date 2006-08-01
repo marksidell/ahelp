@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=921>
+<meta name=layout-height content=1153>
 <meta name=layout-width content=787>
 
 
@@ -61,7 +61,73 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Panel-Name>Other Changes</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Task Management</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 4.0 changes the way tasks are prioritized, giving you much greater control 
+ over setting task priorities and executing tasks immediately. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</a> for 
+ details. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ what has changed from previous versions:</p>
+
+<p class=Dialog-Option-Text-Indent>There is no longer a notion of a dual-priority 
+ system. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that Get Bodies for Selected Messages is no longer a higher priority 
+ task than Get Bodies for Marked Messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ no longer have to balance between these two commands to get some messages 
+ more quickly than others.</p>
+
+<p class=Dialog-Option-Text-Indent>Because of the above change, we removed 
+ the <span style="font-weight: bold;">Connections reserved for priority 
+ tasks</span> from the News Server panel for each defined server.</p>
+
+<p class=Dialog-Option-Text-Indent>Again, full details are in <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can tell Agent how to set priorities for certain kinds of tasks on the 
+ <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet Tasks panel of 
+ the Options dialog</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Crosspost Management</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Crosspost 
+ management works differently in Agent 4.0 than in previous versions. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="How_Crosspost_Management_Works.htm">How Crosspost Management 
+ Works</a> for the details of the new implementation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ how it's different from previous versions:</p>
+
+<p class=Dialog-Option-Text-Indent>The old method used a cache that only 
+ had space for 65,000 entries. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ meant that it missed most crossposts if you regularly retrieved more headers 
+ than that across all of your groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
+ users of binary groups, note that each section, not each message, was 
+ a separate entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ was quite easy to fill the old cache, which means that crosspost detection 
+ essentially did not work for those groups.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ new method uses no cache and has no such limitation.</p>
+
+<p class=Dialog-Option-Text-Indent>The order in which the old method would 
+ detect crossposted messages depended on a combination of when messages 
+ were posted and the order in which you retrieved headers from your various 
+ groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So 
+ it was possible for messages that should have been grouped together to 
+ get split into different folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ new method always uses the desk folder order to select the priority folder, 
+ so messages will always be retrieved (that is, not skipped or marked read) 
+ in the same folder.</p>
+
+<p class=Dialog-Option-Text-Indent>The old method was capable of detecting 
+ certain crossposted (actually multi-posted) messages, even if the same 
+ message was posted to multiple groups, one at a time. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ algorithm was able to do this because it checked for message equality 
+ by comparing the subject, author, and date. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ the date, it allowed a range of +- 30 minutes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Thus, 
+ if a message with the same subject and author was posted to multiple groups 
+ within a 60-minute period, Agent would catch it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ new method only uses the xref data supplied by the server to detect crossposts. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, it 
+ cannot detect the same message posted separately to multiple groups.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
  now adds an X-Agent-Received field to received email messages. The field 
@@ -86,45 +152,7 @@ kadovFilePopupInit('a1');
  you want to view the field at all times, add it to the list of fields 
  in the MailBaseFields parameter in the [Article] Section of <a href="AGENT_INI.htm">AGENT.INI</a>.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Crosspost 
- management works differently in Agent 4.0 than in previous versions. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <a href="How_Crosspost_Management_Works.htm">How Crosspost Management 
- Works</a> for the details of the new implementation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
- how it's different from previous versions:</p>
-
-<p class=Topic-Text-Indent>The old method used a cache that only had space 
- for 65,000 entries. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- meant that it missed most crossposts if you regularly retrieved more headers 
- than that across all of your groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
- users of binary groups, note that each section, not each message, was 
- a separate entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
- was quite easy to fill the old cache, which means that crosspost detection 
- essentially did not work for those groups.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- new method uses no cache and has no such limitation.</p>
-
-<p class=Topic-Text-Indent>The order in which the old method would detect 
- crossposted messages depended on a combination of when messages were posted 
- and the order in which you retrieved headers from your various groups. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So it was 
- possible for messages that should have been grouped together to get split 
- into different folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- new method always uses the desk folder order to select the priority folder, 
- so messages will always be retrieved (that is, not skipped or marked read) 
- in the same folder.</p>
-
-<p class=Topic-Text-Indent>The old method was capable of detecting certain 
- crossposted (actually multi-posted) messages, even if the same message 
- was posted to multiple groups, one at a time. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- algorithm was able to do this because it checked for message equality 
- by comparing the subject, author, and date. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- the date, it allowed a range of +- 30 minutes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Thus, 
- if a message with the same subject and author was posted to multiple groups 
- within a 60-minute period, Agent would catch it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- new method only uses the xref data supplied by the server to detect crossposts. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, it 
- cannot detect the same message posted separately to multiple groups.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=topic-intro-char-char-char-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Data Files</p>
 

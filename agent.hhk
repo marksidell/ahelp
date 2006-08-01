@@ -2176,6 +2176,31 @@
     <param name="Name" value="Viewing HTML Messages in Agent">
     <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Printing">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Settings">
+      <param name="Name" value="Default Properties for All Folders, HTML Messages Panel">
+      <param name="Local" value="agent\Default_Properties_for_All_Folders,_HTML_Messages_Panel.htm">
+      <param name="Name" value="Properties for Selected Folders Dialog, HTML Messages Panel">
+      <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">
+      <param name="Name" value="Options Dialog, Message Body Pane Panel">
+      <param name="Local" value="agent\DLG_CONFIG_MSGDISPLAY.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Viewing">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+      <param name="Name" value="Viewing HTML Images in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
+      <param name="Name" value="Display HTML Content (View Menu)">
+      <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Icons">
     <param name="Name" value="Agent's Three-Pane User Interface">
@@ -2542,6 +2567,23 @@
     <param name="Name" value="License Agreement">
     <param name="Local" value="agent\License_Agreement.htm">
   </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Links">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Contact">
+      <param name="Name" value="Explain Properties Dialog">
+      <param name="Local" value="agent\Advisor_Explain_Dialog.htm">
+      <param name="Name" value="Explain Routing Command">
+      <param name="Local" value="agent\Explain_Routing_Command.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="HTML">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Logging routing information">
     <param name="Name" value="How Agent Logs Routing Information">
@@ -3120,6 +3162,8 @@
       <param name="Local" value="agent\PRINT.htm">
       <param name="Name" value="Printing Messages">
       <param name="Local" value="agent\Printing_Messages.htm">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="re-sending">
@@ -3825,6 +3869,22 @@
     <param name="Local" value="agent\PRINT.htm">
     <param name="Name" value="Printing Messages">
     <param name="Local" value="agent\Printing_Messages.htm">
+    <param name="Name" value="Viewing HTML Messages in Agent">
+    <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="HTML Messages">
+      <param name="Name" value="Viewing HTML Messages in Agent">
+      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Priorities">
+    <param name="Name" value="Task Priorities in Agent">
+    <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
+    <param name="Name" value="Options Dialog, Usenet Tasks Panel">
+    <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Progress indicator">
@@ -4792,7 +4852,20 @@
     <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
     <param name="Name" value="Tasks in Agent">
     <param name="Local" value="agent\Tasks_in_Agent.htm">
+    <param name="Name" value="Options Dialog, Usenet Tasks Panel">
+    <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
+    <param name="Name" value="Options Dialog, Settings for All Tasks Panel">
+    <param name="Local" value="agent\DLG_CONFIG_ONLINE.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Priorities">
+      <param name="Name" value="Task Priorities in Agent">
+      <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
+      <param name="Name" value="Options Dialog, Usenet Tasks Panel">
+      <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Technical support">
     <param name="Name" value="How to Receive Technical Support">

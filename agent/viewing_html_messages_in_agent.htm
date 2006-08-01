@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=733>
+<meta name=layout-height content=1154>
 <meta name=layout-width content=787>
 
 
@@ -113,6 +113,7 @@ kadovFilePopupInit('a1');
 						width: 14px;
 						height: 14px;
 						float: none;
+						border-style: none;
 						border-style: none;"
 				width=14
 				height=14
@@ -121,26 +122,33 @@ kadovFilePopupInit('a1');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  you receive a message that is HTML only and you have HTML display turned 
- off, Agent will display the following information in the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
-															id=a2>Message 
- pane</a><!--begin!kadov{{--><script type="text/javascript"
-									language=JavaScript1.2><!--
+ off, Agent converts the message to plain text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ appearance of this plain text conversion depends on the quality and complexity 
+ of the underlying HTML.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">the following information in the <a 
+ href="javascript:BSSCPopup('glsBodyPane.htm');"
+	id=a2
+	style="x-condition: Obsolete;">Message pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
  to remind you of your options.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;"><img src="../image/htmldisplayvariable.gif"
-									x-maintain-ratio=TRUE
-									style="border: none;
-											width: 494px;
-											height: 78px;
-											float: none;
-											border-style: none;
-											border-style: none;"
-									width=494
-									height=78
-									border=0></p>
+	style="margin-left: 64px; x-condition: Obsolete;"><img src="../image/htmldisplayvariable.gif"
+															x-maintain-ratio=TRUE
+															style="border: none;
+	width: 494px;
+	height: 78px;
+	float: none;
+	border-style: none;
+	border-style: none;"
+															width=494
+															height=78
+															border=0></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Viewing Images 
  Contained in HTML Messages</p>
@@ -178,7 +186,82 @@ kadovFilePopupInit('a2');
  <a href="Viewing_HTML_Images_in_Agent.htm">Viewing HTML Images in Agent</a> 
  for details.</p>
 
-<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Fonts</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ the text of HTML messages Agent will always use the variable font for 
+ the message body set on the <a href="DLG_CONFIG_FONTS.htm">Fonts panel 
+ of the Options dialog</a>, unless otherwise specified in the HTML itself. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ Agent will use the current <a href="javascript:BSSCPopup('F52R0L0.htm');"
+								id=a4>fixed font</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--> 
+ or <a href="javascript:BSSCPopup('Use_Variable_Font_command_View_Menu_.htm');"
+		id=a5>variable font</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ selection on the <span style="font-weight: bold;">View</span> menu for: 
+ header fields; message section headers; image captions; and plain-text 
+ sections that are rendered in a mixed-media message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Using Links in 
+ HTML Messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ may use the links in HTML messages to open your browser to display the 
+ linked object. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->There 
+ are two things to note:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Unlink 
+ a browser, you must double-click any images or URLs to link to them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ maintains consistency with plain text messages, which require double clicking. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It also 
+ provides an extra layer of security for you, so that you don't accidentally 
+ click a link you didn't mean to click.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ you move your mouse over a link you will see the actual URL displayed 
+ in Agent's <a href="javascript:BSSCPopup('glsStatusBar.htm');"
+				id=a3>status bar</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This will 
+ allow you to check that the URL is really what it claims to be before 
+ double-clicking.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Printing HTML 
+ Messages</p>
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>Agent 
+ prints HTML messages as plain text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ messages that have both renditions, Agent prints the plain text version. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If the 
+ message contains HTML only, Agent converts it to plain text before printing. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The appearance 
+ of this plain text conversion depends on the quality and complexity of 
+ the underlying HTML.</p>
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char
+	style="x-condition: Obsolete;">Agent does not print message that have 
+ HTML-only content. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will print a single sheet explaining this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ print the message, open the message in a browser using the <a href="Launch_in_Browser_Command_(Message_Menu).htm"
+	style="x-condition: Obsolete;">Launch in Browser command</a> on the 
+ <span style="font-weight: bold;">Message</span> menu (or using the shortcut 
+ <span style="font-weight: bold;">Ctrl+L</span>) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can then print the message from your browser.</p>
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char
+	style="x-condition: Obsolete;">If a message contains a plain text and 
+ an HTML version of the message, then Agent will print the plain text version.</p>
 
 </body>
 

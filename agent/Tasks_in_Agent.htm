@@ -1,111 +1,616 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Tasks in Agent</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Tasks in Agent</H1>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This topic provides an overview for how to initiate, monitor, and control <A href="javascript:BSSCPopup('AN8ZCH4.htm');">tasks</A> in Agent.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Initiating Tasks</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >All tasks are initiated from the <A href="Action_Menu_Commands.htm">Action menu</A>.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Some tasks, when initiated, will run immediately, inserting themselves in front of other tasks.  See <A href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</A> for more details.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Monitoring Tasks</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The <A href="Task_Manager_Window.htm">Task Manager Window</A> provides status for queued and active tasks, shows the final result for each completed task, and monitors and displays any errors that occurred during the execution of a task.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The <A href="javascript:BSSCPopup('glsStatusBar.htm');">status bar</A> displays the status of the first task to report its status (generally the first task initiated.)  When that task completes, status of the next task at the top the queue is displayed.  For multiple tasks, the Task Manager window provides the best view into what Agent is doing.  However, if you have initiated only a single task, the status bar will give you the same information as the Task Manager.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The status bar also indicates if Agent is online, and if so if tasks are being executed.  If the taskbar says <span style="font-weight:bold; ">Offline</span>, then Agent is not connected to any servers and no tasks are active.  <span style="font-weight:bold; ">Online (idle)</span> means that Agent is connected to one or more servers but no tasks are active.  <span style="font-weight:bold; ">Tasks: &lt;n&gt;</span> (e.g. Tasks: 3) means that &lt;n&gt; tasks are active.  This indicator changes to red whenever a task error occurs.  It changes back to black after you check on the status of the error, either by displaying the <A href="DLG_TASKERROR.htm">Agent Task Error dialog</A> or by viewing the error in the <A href="Task_Manager_Window.htm">Task Manager Window</A>.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Double-clicking on the task status area of the status bar will open the Task Manager window.  Right-clicking in this area will display a menu of task-related actions.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Finally, you can check the status bar to see if updates to Agent are available.  Double-click the update alert icon (<IMG src="..\image\update.gif" border=0 height=14 width=14 alt="image\update.gif">) to see the update information.  For more details on this, see <A href="Checking_for_Updates_to_Agent.htm">Checking for Updates to Agent</A>.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Controlling Tasks</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Tasks may be paused or stopped.  The order of tasks queued for execution can be changed.  Individual parts of multiple-request tasks may be removed from the task.  Here’s a summary of what you can do:</P>
- <TABLE width="570" cellspacing="0" cellpadding="1" style="margin-left:18.00pt;border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; " border="1">
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To stop a task</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>, select the task(s) you want to stop, then</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Hit the <span style="font-weight:bold; ">Del</span><span style="font-weight:bold; ">ete</span> (or <span style="font-weight:bold; ">Del</span>) key on you keyboard</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use the tool bar button <IMG src="..\image\TC.gif" border=0 height=18 width=18 alt="image\TC.gif"> or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Stop</span><span style="font-weight:bold; "> </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Stop</span> from the context menu</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To stop all tasks</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the Action menu, select <span style="font-weight:bold; ">Stop All Tasks</span>, or click the Stop button  <IMG src="..\image\OSAT.gif" border=0 height=18 width=18 alt="image\OSAT.gif">  on Agent’s toolbar.</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>,</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Stop</span><span style="font-weight:bold; "> All </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Stop</span><span style="font-weight:bold; "> All</span> from the context menu or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select all tasks in the Active Task pane and use any of the options above to stop a task</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To pause a task</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>, select the task(s) you want to pause, then</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use the tool bar button <IMG src="..\image\TP.gif" border=0 height=18 width=18 alt="image\TP.gif"> or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Pause </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Pause</span> from the context menu</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >In addition to the above, you can pause a single task by double-clicking the task in the Task Manger, or selecting the task and hitting &lt;Enter&gt; from the keyboard.</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note: When you pause a task, Agent completes that part of the task that is currently active, then stops.  For example, if Agent is downloading multiple bodies or multiple sections of a multi-part message, it will finish those bodies or sections before pausing.  For tasks that do only one thing, for example downloading headers for a single folder, pausing the task will not take effect until the download is complete.  The task will then pause before updating the folder.</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To pause all tasks</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>,</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use the tool bar button <IMG src="..\image\tpa.gif" border=0 height=18 width=18 alt="image\tpa.gif"> or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Pause All </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Pause All</span> from the context menu or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select all tasks in the Active Task pane and use any of the options above to pause a task</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To resume a paused task</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>, select the task(s) you want to resume, then</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use the tool bar button <IMG src="..\image\TR.gif" border=0 height=18 width=18 alt="image\TR.gif"> or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Resume </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Resume</span> from the context menu</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >In addition to the above, you can resume a single paused task by double-clicking the task in the Task Manger, or selecting the task and hitting &lt;Enter&gt; from the keyboard.</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To resume all paused tasks</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>,</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use the tool bar button <IMG src="..\image\tra.gif" border=0 height=18 width=18 alt="image\tra.gif"> or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select <span style="font-weight:bold; ">Resume All </span>from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select <span style="font-weight:bold; ">Resume All</span> from the context menu or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select all tasks in the Active Task pane and use any of the options above to resume a task</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To reorder tasks</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You can move selected tasks up or down one task at a time, or move a task directly to the top or bottom of the task queue order … or move them anywhere you like.</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From the <A href="Task_Manager_Window.htm">Task Manager Window</A>, select the task(s) you want to reorder, then</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Use one of these tool bar buttons</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:21.60pt;"><IMG src="..\image\TMU.gif" border=0 height=18 width=18 alt="image\TMU.gif">  Move Up</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:21.60pt;"><IMG src="..\image\TMD.gif" border=0 height=18 width=18 alt="image\TMD.gif">  Move Down</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:21.60pt;"><IMG src="..\image\TMTT.gif" border=0 height=18 width=18 alt="image\TMTT.gif">  Move to Top</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:21.60pt;"><IMG src="..\image\TMTB.gif" border=0 height=18 width=18 alt="image\TMTB.gif">  Move to Bottom or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select  the appropriate move option from the Task menu or </P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click and select the appropriate move option from the context menu or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Select one or more tasks and drag them anywhere in the task order.</P></TD></TR>
-  <TR valign=top>
-  <TD width="198" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >To stop the download of specific message bodies</P></TD>
-  <TD width="372" style="border-top:0.50pt solid black; border-bottom:0.50pt solid black; border-left:0.50pt solid black; border-right:0.50pt solid black; ">
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You can stop download of message bodies from a multiple-body retrieval task without stopping the entire task.</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >From Agent’s <A href="javascript:BSSCPopup('R7VDLK.htm');">browser window</A> (not the Task Manager window) select the folder which contains the task you want to remove from the list.  In the <A href="javascript:BSSCPopup('glsArticlePane.htm');">Message List pane</A>, select the message or messages you want to remove from the task.  You can then use</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Action menu | Cancel Retrieval of Selected Bodies or</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:8.10pt;">Right-click context menu | <A href="Cancel_Body_Retrieval_Command.htm">Cancel Body Retrieval</A></P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >to stop download of this message body.</P>
-  <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Note that the retrieval icon (<IMG src="..\image\down.gif" border=0 height=14 width=14 alt="image\down.gif">) will be removed in the Message List pane.</P></TD></TR>
- </TABLE>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:0;margin-bottom:0">&nbsp;</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Task errors and Task Retry Behavior</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent tracks two types of errors.  A fatal error cannot be remedied by simply re-trying the task.  A non-fatal error is one that occurs because of some issue that may be only a temporary condition and may not occur when the task is re-attempted.  For example, if you receive a &quot;No response from server (timeout)&quot; error, it is possible that the next time the task is attempted, the server will respond and the task will succeed.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Task errors are reported in Error pane of the <A href="Task_Manager_Window.htm">Task Manager window</A>.  In addition, you can configure (via the <A href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</A>) Agent to display a <A href="DLG_TASKERROR.htm">pop-up dialog</A> for fatal errors, non-fatal errors, or both.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If a non-fatal error occurs, you can configure (also via the <A href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</A>) Agent to attempt to retry the task after a specified interval.  </P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also</font></span>:</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="Tuning_Agent_s_Performance.htm">Tuning Agent’s Performance</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Tasks in Agent</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=2457>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Tasks in Agent</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ topic provides an overview for how to initiate, monitor, and control <a 
+ href="javascript:BSSCPopup('AN8ZCH4.htm');"
+	id=A1>tasks</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ in Agent.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Initiating Tasks</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>All 
+ tasks are initiated from the <a href="Action_Menu_Commands.htm">Action 
+ menu</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Some 
+ tasks, when initiated, will run immediately, inserting themselves in front 
+ of other tasks. See <a href="Task_Priorities_in_Agent.htm">Task Priorities 
+ in Agent</a> for more details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Monitoring Tasks</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ <a href="Task_Manager_Window.htm">Task Manager Window</a> provides status 
+ for queued and active tasks, shows the final result for each completed 
+ task, and monitors and displays any errors that occurred during the execution 
+ of a task.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ <a href="javascript:BSSCPopup('glsStatusBar.htm');"
+	id=A2>status bar</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--> 
+ displays the status of the first task to report its status (generally 
+ the first task initiated.) When that task completes, status of the next 
+ task at the top the queue is displayed. For multiple tasks, the Task Manager 
+ window provides the best view into what Agent is doing. However, if you 
+ have initiated only a single task, the status bar will give you the same 
+ information as the Task Manager.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ status bar also indicates if Agent is online, and if so if tasks are being 
+ executed. If the taskbar says <span style="font-weight: bold;">Offline</span>, 
+ then Agent is not connected to any servers and no tasks are active. <span 
+ style="font-weight: bold;">Online (idle)</span> means that Agent is connected 
+ to one or more servers but no tasks are active. <span style="font-weight: bold;">Tasks: 
+ &lt;n&gt;</span> (e.g. Tasks: 3) means that &lt;n&gt; tasks are active. 
+ This indicator changes to red whenever a task error occurs. It changes 
+ back to black after you check on the status of the error, either by displaying 
+ the <a href="DLG_TASKERROR.htm">Agent Task Error dialog</a> or by viewing 
+ the error in the <a href="Task_Manager_Window.htm">Task Manager Window</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Double-clicking 
+ on the task status area of the status bar will open the Task Manager window. 
+ Right-clicking in this area will display a menu of task-related actions.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Finally, 
+ you can check the status bar to see if updates to Agent are available. 
+ Double-click the update alert icon (<img src="..\image\update.gif"
+											alt="image\update.gif"
+											style="width: 14px;
+													height: 14px;
+													border-style: none;"
+											width=14
+											height=14
+											border=0>) to see the update 
+ information. For more details on this, see <a href="Checking_for_Updates_to_Agent.htm">Checking 
+ for Updates to Agent</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Controlling Tasks</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Tasks 
+ may be paused or stopped. The order of tasks queued for execution can 
+ be changed. Individual parts of multiple-request tasks may be removed 
+ from the task. Here’s a summary of what you can do:</p>
+
+<!--(Table)=========================================================-->
+<table x-use-null-cells
+		style="width: 570px;
+				margin-left: 18.00pt;
+				border-top: 0.50pt solid #000000;
+				border-bottom: 0.50pt solid #000000;
+				border-left: 0.50pt solid #000000;
+				border-right: 0.50pt solid #000000;
+				x-border-left: 1px table-solid;
+				x-border-top: 1px table-solid;
+				x-border-right: 1px table-solid;
+				x-border-bottom: 1px table-solid;
+				border-collapse: separate;
+				border-spacing: 0px;"
+		cellspacing=0
+		width=570>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ stop a task</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>, select 
+ the task(s) you want to stop, then</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Hit the <span style="font-weight: bold;">Del</span><span 
+ style="font-weight: bold;">ete</span> (or <span style="font-weight: bold;">Del</span>) 
+ key on you keyboard</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use the tool bar button <img src="..\image\TC.gif"
+	alt="image\TC.gif"
+	style="width: 18px;
+			height: 18px;
+			border-style: none;"
+	width=18
+	height=18
+	border=0> or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Stop</span><span 
+ style="font-weight: bold;"> </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Stop</span> 
+ from the context menu</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ stop all tasks</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the Action menu, select <span style="font-weight: bold;">Stop All Tasks</span>, 
+ or click the Stop button <img src="..\image\OSAT.gif"
+								alt="image\OSAT.gif"
+								style="width: 18px;
+										height: 18px;
+										border-style: none;"
+								width=18
+								height=18
+								border=0> on Agent’s toolbar.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>,</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Stop</span><span 
+ style="font-weight: bold;"> All </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Stop</span><span 
+ style="font-weight: bold;"> All</span> from the context menu or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select all tasks in the Active Task pane 
+ and use any of the options above to stop a task</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ pause a task</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>, select 
+ the task(s) you want to pause, then</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use the tool bar button <img src="..\image\TP.gif"
+	alt="image\TP.gif"
+	style="width: 18px;
+			height: 18px;
+			border-style: none;"
+	width=18
+	height=18
+	border=0> or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Pause 
+ </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Pause</span> 
+ from the context menu</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ addition to the above, you can pause a single task by double-clicking 
+ the task in the Task Manger, or selecting the task and hitting &lt;Enter&gt; 
+ from the keyboard.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note: 
+ When you pause a task, Agent completes that part of the task that is currently 
+ active, then stops. For example, if Agent is downloading multiple bodies 
+ or multiple sections of a multi-part message, it will finish those bodies 
+ or sections before pausing. For tasks that do only one thing, for example 
+ downloading headers for a single folder, pausing the task will not take 
+ effect until the download is complete. The task will then pause before 
+ updating the folder.</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ pause all tasks</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>,</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use the tool bar button <img src="..\image\tpa.gif"
+	alt="image\tpa.gif"
+	style="width: 18px;
+			height: 18px;
+			border-style: none;"
+	width=18
+	height=18
+	border=0> or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Pause 
+ All </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Pause 
+ All</span> from the context menu or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select all tasks in the Active Task pane 
+ and use any of the options above to pause a task</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ resume a paused task</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>, select 
+ the task(s) you want to resume, then</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use the tool bar button <img src="..\image\TR.gif"
+	alt="image\TR.gif"
+	style="width: 18px;
+			height: 18px;
+			border-style: none;"
+	width=18
+	height=18
+	border=0> or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Resume 
+ </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Resume</span> 
+ from the context menu</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ addition to the above, you can resume a single paused task by double-clicking 
+ the task in the Task Manger, or selecting the task and hitting &lt;Enter&gt; 
+ from the keyboard.</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ resume all paused tasks</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>,</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use the tool bar button <img src="..\image\tra.gif"
+	alt="image\tra.gif"
+	style="width: 18px;
+			height: 18px;
+			border-style: none;"
+	width=18
+	height=18
+	border=0> or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select <span style="font-weight: bold;">Resume 
+ All </span>from the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select <span style="font-weight: bold;">Resume 
+ All</span> from the context menu or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select all tasks in the Active Task pane 
+ and use any of the options above to resume a task</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ reorder tasks</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can move selected tasks up or down one task at a time, or move a task 
+ directly to the top or bottom of the task queue order … or move them anywhere 
+ you like.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ the <a href="Task_Manager_Window.htm">Task Manager Window</a>, select 
+ the task(s) you want to reorder, then</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Use one of these tool bar buttons</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 21.60pt;"><img src="..\image\TMU.gif"
+										alt="image\TMU.gif"
+										style="width: 18px;
+												height: 18px;
+												border-style: none;"
+										width=18
+										height=18
+										border=0> Move Up</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 21.60pt;"><img src="..\image\TMD.gif"
+										alt="image\TMD.gif"
+										style="width: 18px;
+												height: 18px;
+												border-style: none;"
+										width=18
+										height=18
+										border=0> Move Down</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 21.60pt;"><img src="..\image\TMTT.gif"
+										alt="image\TMTT.gif"
+										style="width: 18px;
+												height: 18px;
+												border-style: none;"
+										width=18
+										height=18
+										border=0> Move to Top</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 21.60pt;"><img src="..\image\TMTB.gif"
+										alt="image\TMTB.gif"
+										style="width: 18px;
+												height: 18px;
+												border-style: none;"
+										width=18
+										height=18
+										border=0> Move to Bottom or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select the appropriate move option from 
+ the Task menu or </p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click and select the appropriate 
+ move option from the context menu or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Select one or more tasks and drag them 
+ anywhere in the task order.</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 198px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=198px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ stop the download of specific message bodies</td>
+<td style="width: 372px;
+			border-top: 0.50pt solid #000000;
+			border-bottom: 0.50pt solid #000000;
+			border-left: 0.50pt solid #000000;
+			border-right: 0.50pt solid #000000;
+			padding-left: 1px;
+			padding-top: 1px;
+			padding-right: 1px;
+			padding-bottom: 1px;"
+	width=372px>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can stop download of message bodies from a multiple-body retrieval task 
+ without stopping the entire task.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>From 
+ Agent’s <a href="javascript:BSSCPopup('R7VDLK.htm');"
+			id=A3>browser window</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--> 
+ (not the Task Manager window) select the folder which contains the task 
+ you want to remove from the list. In the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+											id=A4>Message List pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov-->, 
+ select the message or messages you want to remove from the task. You can 
+ then use</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Action menu | Cancel Retrieval of Selected 
+ Bodies or</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 8.10pt;">Right-click context menu | <a href="Cancel_Body_Retrieval_Command.htm">Cancel 
+ Body Retrieval</a></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>to 
+ stop download of this message body.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note 
+ that the retrieval icon (<img src="..\image\down.gif"
+								alt="image\down.gif"
+								style="width: 14px;
+										height: 14px;
+										border-style: none;"
+								width=14
+								height=14
+								border=0>) will be removed in the Message 
+ List pane.</td></tr>
+</table>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Task errors and 
+ Task Retry Behavior</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ tracks two types of errors. A fatal error cannot be remedied by simply 
+ re-trying the task. A non-fatal error is one that occurs because of some 
+ issue that may be only a temporary condition and may not occur when the 
+ task is re-attempted. For example, if you receive a &quot;No response 
+ from server (timeout)&quot; error, it is possible that the next time the 
+ task is attempted, the server will respond and the task will succeed.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Task 
+ errors are reported in Error pane of the <a href="Task_Manager_Window.htm">Task 
+ Manager window</a>. In addition, you can configure (via the <a href="DLG_CONFIG_ONLINE.htm">Settings 
+ for All Tasks panel of the Options dialog</a>) Agent to display a <a href="DLG_TASKERROR.htm">pop-up 
+ dialog</a> for fatal errors, non-fatal errors, or both.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a non-fatal error occurs, you can configure (also via the <a href="DLG_CONFIG_ONLINE.htm">Settings 
+ for All asks panel of the Options dialog</a>) Agent to attempt to retry 
+ the task after a specified interval. </p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>See Also</font></span>:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Tuning_Agent_s_Performance.htm">Tuning Agent’s Performance</a></p>
+
+</body>
+
+</html>
