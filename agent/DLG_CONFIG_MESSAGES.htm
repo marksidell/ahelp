@@ -1,60 +1,287 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Posting Messages, Composition Window Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Options Dialog, Posting Messages</H1>
- <P class="Panel-Name" >Composition Window Panel</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This panel controls how messages that you send are formatted and what Agent does when you post replies to more than one newsgroup.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Word-wrap quoted printable messages</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When checked, Agent word-wraps all quoted-printable messages.  Unchecking this box turns off the word-wrap function.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Allow drag-and-drop text editing</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When checked, drag-and-drop operations are enabled for editing.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Use the TAB key to move directly from the Subject to the Text window</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When this option is checked, tabbing out of the Subject field moves you directly to the Text window.  If you seldom need to fill in the other settings this can be an efficient way for you to go directly to the text area.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When this option is unchecked (the default), tabbing out of the Subject jumps to the next field, depending on which fields you have chosen to view, using the <span style="font-weight:bold; ">View</span> menu options.  When you hit the last field, Tab skips over the Persona and Attachment areas, and over the action buttons if you have them displayed.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Use the letter O as the accelerator for the To field</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When checked, the keyboard shortcut Alt+O will change focus to the To field.  If unchecked, the keyboard shortcut Alt+T is used to focus on the To field.  Normally Alt+T selects the Tools menu.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Validate email addresses</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  color='#010100'>When checked, Agent</font> validates all email address fields (To:, Cc:, etc.) before sending messages.  Uncheck this box if you need to enter non-standard addresses.  Note: When checked, <font  color='#010100'>Agent</font> does not verify that the email address exists.  It simply checks the format to make sure it is a valid Internet email address.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Require that local addresses be in Address Book</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('YOQC8T.htm');">Local addresses</A> are handy for corresponding with people in your own domain.  However, Agent cannot necessarily distinguish between a local address and the name of an address book entry.  You can use this option to eliminate this ambiguity.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box to have Agent warn you when any address without the domain part is not in the address book.  You have the option of correcting the address, if you entered it incorrectly, or telling Agent to assume that it is a local address and transmit it unchanged.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If you uncheck this box, Agent assumes that any address without the @domain and which is not in the address book is a local address.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>TIP:</font></span><span style="font-weight:bold; "> </span> Most of the time, you will probably want to leave this option checked.  If you ever want to force Agent to assume that an address is a local address, you can simply append an @ to it (e.g., <font  color='blue'>barbara@</font>).  This tells Agent that the address is definitely a local address.</P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Saving </font></span><span style="font-weight:bold; "><font  color='#010100'>draft </font></span><span style="font-weight:bold; "><font  color='#010100'>message also </font></span><span style="font-weight:bold; "><font  color='#010100'>c</font></span><span style="font-weight:bold; "><font  color='#010100'>loses compo</font></span><span style="font-weight:bold; ">s</span><span style="font-weight:bold; "><font  color='#010100'>ition window</font></span></P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When checked, pressing the Save as Draft button on the composition window also closes the window.  When unchecked, pressing the Save as Draft button saves the composed message but does not close the composition window.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Warn if message contains characters that cannot be encoded</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box if you want Agent to prompt you if the text of the message contains characters that cannot be encoded using the current <A href="DLG_CONFIG_LOCALES.htm">Send As choice for the current Language</A>.  See <A href="DLG_MIMECHARSETQUERY.htm">Choosing an Alternative Charset</A> for further explanation.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Warn if subject is blank for Usenet Messages/Email Messages</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check either or both of these boxes if you want Agent to prompt you each time you attempt to send a message without a subject.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Line length</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the maximum number of characters that can appear on a single line.  Agent automatically word-wraps any lines longer than this.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Follow-up crosspost action</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Specify what you want Agent to do each time you post a reply to more than one newsgroup:</P>
- <UL>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >Post the reply to all newsgroups.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >Post the reply to selected newsgroups only.</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Dialog-Option-Text-Bulleted" >Prompt you each time you post a reply, so that you can choose an action on a case-by-case basis.</P></LI>
- </UL>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Quoting</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Include original text in follow-ups and replies</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Check this box to include a copy of the original text in follow-up Usenet messages and email replies.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Prefix for Quoted Lines</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">For follow-up and reply messages, enter the character(s) that signify that the text on the same line is quoted from the original message.  (For more information, see <A href="Paste_As_Quote_command.htm">Paste as Quote</A>.)</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >How to update message settings when changing the persona or folder</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >While composing a message you might decide to change the <A href="javascript:BSSCPopup('gls_Persona.htm');">persona</A> or the <A href="How_are_properties_personas_and_fields_determined_for_outbound_messages_.htm">folder that defines the message properties</A>.  When you do this some of the message’s settings may be changed.  (For example, the From address or the filing folder may change.)  Use this option to tell Agent what to do when your message settings will be changed.  See <A href="How_are_properties_personas_and_fields_determined_for_outbound_messages_.htm">How are properties, personas and fields determined for outbound messages?</A> for more details.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Prompt for action if I have modified any settings</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option to have Agent display the <A href="DLG_UPDATEMSGFIELDSQUERY.htm">Update Settings dialog</A> whenever you change personas or folders and in doing so one or more of your message settings will change.  This will allow you to tell Agent what to do for the specific message you’re composing.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Always replace all items with the new settings</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option to have Agent replace all settings with those of the new persona or folder.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Always keep the current settings for modified items</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option to have Agent keep the settings you have changed., In this case Agent will not override the specific changes you made but will update all other settings affected by the new persona or folder.</P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Posting Messages, Composition Window Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1574>
+<meta name=layout-width content=787>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Options Dialog, Posting Messages</h1>
+
+<p class=Panel-Name>Composition Window Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ panel controls how messages that you send are formatted and what Agent 
+ does when you post replies to more than one newsgroup.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Word-wrap quoted 
+ printable messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ checked, Agent word-wraps all quoted-printable messages. Unchecking this 
+ box turns off the word-wrap function.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Allow drag-and-drop 
+ text editing</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ checked, drag-and-drop operations are enabled for editing.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use the TAB key 
+ to move directly from the Subject to the Text window</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ this option is checked, tabbing out of the Subject field moves you directly 
+ to the Text window. If you seldom need to fill in the other settings this 
+ can be an efficient way for you to go directly to the text area.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ this option is unchecked (the default), tabbing out of the Subject jumps 
+ to the next field, depending on which fields you have chosen to view, 
+ using the <span style="font-weight: bold;">View</span> menu options. When 
+ you hit the last field, Tab skips over the Persona and Attachment areas, 
+ and over the action buttons if you have them displayed.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use the letter 
+ O as the accelerator for the To field</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ checked, the keyboard shortcut Alt+O will change focus to the To field. 
+ If unchecked, the keyboard shortcut Alt+T is used to focus on the To field. 
+ Normally Alt+T selects the Tools menu.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use a hand-shaped 
+ cursor for URLs</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Switch 
+ the cursor to a hand with pointing finger whenever you hover over a URL. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If this 
+ box is not checked, Agent will display an arrow when hovering over URLs.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Validate email 
+ addresses</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>When checked, Agent</font> validates all email address 
+ fields (To:, Cc:, etc.) before sending messages. Uncheck this box if you 
+ need to enter non-standard addresses. Note: When checked, <font style="color: #010100;"
+	color=#010100>Agent</font> does not verify that the email address exists. 
+ It simply checks the format to make sure it is a valid Internet email 
+ address.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Require that 
+ local addresses be in Address Book</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="javascript:BSSCPopup('YOQC8T.htm');"
+	id=A1>Local addresses</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ are handy for corresponding with people in your own domain. However, Agent 
+ cannot necessarily distinguish between a local address and the name of 
+ an address book entry. You can use this option to eliminate this ambiguity.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to have Agent warn you when any address without the domain part 
+ is not in the address book. You have the option of correcting the address, 
+ if you entered it incorrectly, or telling Agent to assume that it is a 
+ local address and transmit it unchanged.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you uncheck this box, Agent assumes that any address without the @domain 
+ and which is not in the address book is a local address.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>TIP:</font></span><span 
+ style="font-weight: bold;"> </span>Most of the time, you will probably 
+ want to leave this option checked. If you ever want to force Agent to 
+ assume that an address is a local address, you can simply append an @ 
+ to it (e.g., <font style="color: #0000ff;"
+					color=#0000FF>barbara@</font>). This tells Agent that 
+ the address is definitely a local address.</p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Saving </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>draft </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>message also </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>c</font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>loses compo</font></span><span style="font-weight: bold;">s</span><span 
+ style="font-weight: bold;"><font style="color: #010100;"
+									color=#010100>ition window</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ checked, pressing the Save as Draft button on the composition window also 
+ closes the window. When unchecked, pressing the Save as Draft button saves 
+ the composed message but does not close the composition window.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Warn if message 
+ contains characters that cannot be encoded</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box if you want Agent to prompt you if the text of the message contains 
+ characters that cannot be encoded using the current <a href="DLG_CONFIG_LOCALES.htm">Send 
+ As choice for the current Language</a>. See <a href="DLG_MIMECHARSETQUERY.htm">Choosing 
+ an Alternative Charset</a> for further explanation.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Warn if subject 
+ is blank for Usenet Messages/Email Messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ either or both of these boxes if you want Agent to prompt you each time 
+ you attempt to send a message without a subject.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Line length</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
+ the maximum number of characters that can appear on a single line. Agent 
+ automatically word-wraps any lines longer than this.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Follow-up crosspost 
+ action</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Specify 
+ what you want Agent to do each time you post a reply to more than one 
+ newsgroup:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Post 
+ the reply to all newsgroups.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Post 
+ the reply to selected newsgroups only.</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Prompt 
+ you each time you post a reply, so that you can choose an action on a 
+ case-by-case basis.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Quoting</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Include original text in follow-ups and 
+ replies</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Check this box to include a copy of the 
+ original text in follow-up Usenet messages and email replies.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Prefix for Quoted Lines</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">For follow-up and reply messages, enter 
+ the character(s) that signify that the text on the same line is quoted 
+ from the original message. (For more information, see <a href="Paste_As_Quote_command.htm">Paste 
+ as Quote</a>.)</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to update 
+ message settings when changing the persona or folder</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>While 
+ composing a message you might decide to change the <a href="javascript:BSSCPopup('gls_Persona.htm');"
+														id=A2>persona</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--> 
+ or the <a href="How_are_properties_personas_and_fields_determined_for_outbound_messages_.htm">folder 
+ that defines the message properties</a>. When you do this some of the 
+ message’s settings may be changed. (For example, the From address or the 
+ filing folder may change.) Use this option to tell Agent what to do when 
+ your message settings will be changed. See <a href="How_are_properties_personas_and_fields_determined_for_outbound_messages_.htm">How 
+ are properties, personas and fields determined for outbound messages?</a> 
+ for more details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Prompt for action if I have modified 
+ any settings</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select this option to have Agent display 
+ the <a href="DLG_UPDATEMSGFIELDSQUERY.htm">Update Settings dialog</a> 
+ whenever you change personas or folders and in doing so one or more of 
+ your message settings will change. This will allow you to tell Agent what 
+ to do for the specific message you’re composing.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Always replace all items with the new 
+ settings</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select this option to have Agent replace 
+ all settings with those of the new persona or folder.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Always keep the current settings for 
+ modified items</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select this option to have Agent keep 
+ the settings you have changed., In this case Agent will not override the 
+ specific changes you made but will update all other settings affected 
+ by the new persona or folder.</p>
+
+</body>
+
+</html>

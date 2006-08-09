@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1689>
+<meta name=layout-height content=1734>
 <meta name=layout-width content=787>
 
 
@@ -55,8 +55,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--}}end!kadov=====================================================-->
 <!--(==============================================================)-->
 
-
-<h1>&nbsp;</h1>
 
 <h1>Task Priorities in Agent</h1>
 
@@ -163,7 +161,8 @@ kadovFilePopupInit('A1');
 		style="border: none;
 				width: 14px;
 				height: 14px;
-				float: none;"
+				float: none;
+				border-style: none;"
 		width=14
 		height=14
 		border=0>) in the Message List pane. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Other 
@@ -172,7 +171,8 @@ kadovFilePopupInit('A1');
 															style="border: none;
 	width: 14px;
 	height: 14px;
-	float: none;"
+	float: none;
+	border-style: none;"
 															width=14
 															height=14
 															border=0>).</td></tr>
@@ -313,6 +313,39 @@ kadovFilePopupInit('A1');
 			border-bottom-color: #000000;
 			border-bottom-style: Solid;"
 	width=34.567%>
+<p>Ad Hoc Bodies</td>
+<td colspan=1
+	rowspan=1
+	style="width: 65.433%;
+			padding-right: 10px;
+			padding-left: 10px;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-right-width: 1px;
+			border-bottom-width: 1px;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;"
+	width=65.433%>
+<p>Tasks to retrieve bodies invoked manually by the user, that aren't otherwise 
+ designated Small Body tasks</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td colspan=1
+	rowspan=1
+	style="width: 34.567%;
+			padding-right: 10px;
+			padding-left: 10px;
+			border-left-style: Solid;
+			border-left-color: #000000;
+			border-left-width: 1px;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-right-width: 1px;
+			border-bottom-width: 1px;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;"
+	width=34.567%>
 <p>Bottom</td>
 <td colspan=1
 	rowspan=1
@@ -326,7 +359,8 @@ kadovFilePopupInit('A1');
 			border-bottom-color: #000000;
 			border-bottom-style: Solid;"
 	width=65.433%>
-<p>All other tasks, except as noted below</td></tr>
+<p>All other tasks, except as noted below. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Get 
+ Bodies for Marked Messages is always run as a bottom priority task.</td></tr>
 </table>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
@@ -492,9 +526,11 @@ kadovFilePopupInit('A3');
  Bodies for Marked Messages</a> from the <span style="font-weight: bold;">Action</span> 
  menu, or by selecting them and using <a href="DRX9_KL.htm">Get Bodies 
  for Selected Messages</a> from the <span style="font-weight: bold;">Action</span> 
- menu. For smaller messages, if their size is lower than the threshold 
- you set on the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
- Tasks panel on the Options dialog</a>, simply use <span style="font-weight: bold;">Get 
+ menu. (Getting bodies for marked messages will always be a bottom priority 
+ task, but this may be fine for your needs.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ smaller messages, if their size is lower than the threshold you set on 
+ the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet Tasks panel 
+ on the Options dialog</a>, simply use <span style="font-weight: bold;">Get 
  Bodies for Selected Messages</span> on these messages and Agent will get 
  them first.</p></li>
 	
