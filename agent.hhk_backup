@@ -4852,24 +4852,17 @@
     <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
     <param name="Name" value="Tasks in Agent">
     <param name="Local" value="agent\Tasks_in_Agent.htm">
-    <param name="Name" value="Options Dialog, Usenet Task Scheduling Panel">
+    <param name="Name" value="Options Dialog, Usenet Tasks Panel">
     <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
     <param name="Name" value="Options Dialog, Settings for All Tasks Panel">
     <param name="Local" value="agent\DLG_CONFIG_ONLINE.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="Scheduling">
-      <param name="Name" value="Options Dialog, Usenet Task Scheduling Panel">
-      <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
-      <param name="Name" value="Task Priorities in Agent">
-      <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
-    </object>
-    <li><object type="text/sitemap">
       <param name="Name" value="Priorities">
       <param name="Name" value="Task Priorities in Agent">
       <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
-      <param name="Name" value="Options Dialog, Usenet Task Scheduling Panel">
+      <param name="Name" value="Options Dialog, Usenet Tasks Panel">
       <param name="Local" value="agent\Options_Dialog,_Usenet_Tasks_Panel.htm">
     </object>
     </ul>
