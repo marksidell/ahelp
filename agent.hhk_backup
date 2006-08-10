@@ -799,6 +799,11 @@
     <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="contact.xml">
+    <param name="Name" value="Contact.xml">
+    <param name="Local" value="agent\Contact_xml.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Contacting Forté">
     <param name="Name" value="How to Receive Technical Support">
     <param name="Local" value="agent\How_to_Receive_Technical_Support.htm">
@@ -2209,6 +2214,8 @@
     <param name="Local" value="agent\Making_Sure_Messages_Were_Sent_Properly.htm">
     <param name="Name" value="Message Body Icon Color Coding">
     <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
+    <param name="Name" value="Icons Used in Agent">
+    <param name="Local" value="agent\Icons_Used_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Identity">

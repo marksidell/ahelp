@@ -160,6 +160,8 @@
     <param name="Name" value="Address File Format">
     <param name="Name" value="Import/Export Address File Format">
     <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
+    <param name="Name" value="Importing Addresses">
+    <param name="Local" value="agent\Importing_Addresses.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Addresses">
@@ -187,8 +189,8 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="importing">
-      <param name="Name" value="Import Addresses dialog box">
-      <param name="Local" value="agent\DLG_IMPORTADDRESSES.htm">
+      <param name="Name" value="Importing Addresses">
+      <param name="Local" value="agent\Importing_Addresses.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="renaming">
@@ -797,6 +799,11 @@
     <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
     <param name="Name" value="Adding People to the Address Book">
     <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="contact.xml">
+    <param name="Name" value="Contact.xml">
+    <param name="Local" value="agent\Contact_xml.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Contacting Forté">
@@ -2280,6 +2287,8 @@
       <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
       <param name="Name" value="Import Addresses Confirmation Dialog">
       <param name="Local" value="agent\Import_Addresses_Confirmation_Dialog.htm">
+      <param name="Name" value="Importing Addresses">
+      <param name="Local" value="agent\Importing_Addresses.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="messages">
