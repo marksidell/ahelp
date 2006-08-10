@@ -160,6 +160,8 @@
     <param name="Name" value="Address File Format">
     <param name="Name" value="Import/Export Address File Format">
     <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
+    <param name="Name" value="Importing Addresses">
+    <param name="Local" value="agent\Importing_Addresses.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Addresses">
@@ -187,8 +189,8 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="importing">
-      <param name="Name" value="Import Addresses dialog box">
-      <param name="Local" value="agent\DLG_IMPORTADDRESSES.htm">
+      <param name="Name" value="Importing Addresses">
+      <param name="Local" value="agent\Importing_Addresses.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="renaming">
@@ -945,6 +947,8 @@
     <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Crosspost Management Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_XPOST.htm">
+    <param name="Name" value="Agent 4.0 Release Notes, Changes, Other Changes">
+    <param name="Local" value="agent\Agent_4.0_Release_Notes,_Changes,_Other_Changes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Custom dictionaries">
@@ -2285,6 +2289,8 @@
       <param name="Local" value="agent\Import_Export_Address_File_Format.htm">
       <param name="Name" value="Import Addresses Confirmation Dialog">
       <param name="Local" value="agent\Import_Addresses_Confirmation_Dialog.htm">
+      <param name="Name" value="Importing Addresses">
+      <param name="Local" value="agent\Importing_Addresses.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="messages">
@@ -4120,6 +4126,11 @@
     <param name="Local" value="agent\DLG_GROUPPROP_RECEIVEFILE.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Recipient routing">
+    <param name="Name" value="Recipient Routing">
+    <param name="Local" value="agent\gls_Recipient_Routing.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Redo">
     <param name="Name" value="Undo_Redo">
     <param name="Local" value="agent\Undo_Redo.htm">
@@ -4333,6 +4344,8 @@
     <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    <param name="Name" value="Recipient Routing">
+    <param name="Local" value="agent\gls_Recipient_Routing.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Routing Report">

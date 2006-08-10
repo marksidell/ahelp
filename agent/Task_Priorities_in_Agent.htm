@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1734>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1716>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -162,6 +162,7 @@ kadovFilePopupInit('A1');
 				width: 14px;
 				height: 14px;
 				float: none;
+				border-style: none;
 				border-style: none;"
 		width=14
 		height=14
@@ -172,6 +173,7 @@ kadovFilePopupInit('A1');
 	width: 14px;
 	height: 14px;
 	float: none;
+	border-style: none;
 	border-style: none;"
 															width=14
 															height=14
@@ -265,8 +267,8 @@ kadovFilePopupInit('A1');
 			padding-left: 10px;"
 	width=65.433%>
 <p>Tasks to retrieve Usenet message bodies for which every body being retrieved 
- that has fewer than &lt;n&gt; lines (specified in the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
- Tasks panel</a>).</td></tr>
+ that has fewer than &lt;n&gt; lines (specified in the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Options 
+ dialog, Usenet Tasks panel</a>).</td></tr>
 
 <tr style="x-cell-content-align: top;"
 	valign=top>
@@ -359,8 +361,9 @@ kadovFilePopupInit('A1');
 			border-bottom-color: #000000;
 			border-bottom-style: Solid;"
 	width=65.433%>
-<p>All other tasks, except as noted below. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Get 
- Bodies for Marked Messages is always run as a bottom priority task.</td></tr>
+<p>All other tasks, except as noted below. <!--kadov_tag{{<spaces>}}-->&nbsp;<a 
+ href="BLBW4VS.htm"><!--kadov_tag{{</spaces>}}-->Get Bodies for Marked 
+ Messages</a> is always run as a bottom priority task.</td></tr>
 </table>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
@@ -378,6 +381,17 @@ kadovFilePopupInit('A1');
  non-TOP tasks, insert the task above all tasks with a lower priority, 
  but below any task with the same or higher priority.</p></li>
 </ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can reserve <a href="javascript:BSSCPopup('gls_Connection.htm');"
+				id=a6>connections</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ to be used only for higher priority tasks. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ the <span style="font-weight: bold;">Connections reserved for priority 
+ tasks</span> open on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News Server 
+ Panel</a> for each news server you have defined.</p>
 
 <p class=Dialog-Option-Head-Indent>Details</p>
 
@@ -521,18 +535,34 @@ kadovFilePopupInit('A3');
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You’re 
  downloading some very large files (comprised of many message bodies), 
  and while this is happening you want to be able to retrieve other message 
- bodies immediately. For the large files, retrieve them by marking the 
- message bodies you want to retrieve, then selecting <a href="BLBW4VS.htm">Get 
+ bodies immediately. There are several ways you can accomplish this. For 
+ example:</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 84px;">For the large files, retrieve them by marking 
+ the message bodies you want to retrieve, then selecting <a href="BLBW4VS.htm">Get 
  Bodies for Marked Messages</a> from the <span style="font-weight: bold;">Action</span> 
- menu, or by selecting them and using <a href="DRX9_KL.htm">Get Bodies 
- for Selected Messages</a> from the <span style="font-weight: bold;">Action</span> 
- menu. (Getting bodies for marked messages will always be a bottom priority 
- task, but this may be fine for your needs.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- smaller messages, if their size is lower than the threshold you set on 
- the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet Tasks panel 
- on the Options dialog</a>, simply use <span style="font-weight: bold;">Get 
+ menu. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is Agent's lowest priority task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ the smaller messages, select them and use<a href="DRX9_KL.htm"> Get Bodies 
+ for Selected Messages</a> and the messages will be downloaded ahead of 
+ the larger files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is how Agent has always worked and continues to work in Agent 4.</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 84px;">For the large files, retrieve them using 
+ <a href="DRX9_KL.htm">Get Bodies for Selected Messages</a> from the <span 
+ style="font-weight: bold;">Action</span> menu. For smaller messages, if 
+ their size is lower than the threshold you set on the <a href="Options_Dialog,_Usenet_Tasks_Panel.htm">Usenet 
+ Tasks panel on the Options dialog</a>, simply use <span style="font-weight: bold;">Get 
  Bodies for Selected Messages</span> on these messages and Agent will get 
- them first.</p></li>
+ them first. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the messages are not below the threshold, hold the SHIFT key when getting 
+ the message bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ will place the task at the very top of the queue.</p>
+
+<ul>
 	
 	<li style="font-size: 10pt;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 

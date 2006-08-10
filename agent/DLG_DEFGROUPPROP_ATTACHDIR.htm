@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1566>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1502>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -65,25 +65,25 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p style="margin-top: 6.00pt; margin-bottom: 3.00pt;"><font style="color: #010100;"
 															color=#010100>Use 
  this dialog to define your default folder settings. This panel defines 
- the Windows folder (or directory) where Agent saves file </font><a href="javascript:BSSCPopup('B238P0Y.htm');"
+ the Windows folder (directory) where Agent saves file </font><a href="javascript:BSSCPopup('B238P0Y.htm');"
 	id=A1>attachments</a><!--begin!kadov{{--><script type="text/javascript"
 													language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov--> 
- and the temporary Windows folder (or directory) Agent uses when launching 
+ and the temporary Windows folder (directory) Agent uses when launching 
  files.</p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 3.00pt;">You can define each 
  folder as an absolute path (i.e. the explicit path name of the folder) 
  or a path relative to your My Documents folder or Agent's <a href="Agent_s_Directories_and_Files.htm">data 
- folder</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If, 
+ directory</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If, 
  external to Agent, you change the location of your My Documents folder 
  or Agent's Data folder Agent will automatically re-compute the location 
  of your attachment folder when you open this dialog.</p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 3.00pt;">To help you make 
- sure you are defining the directory you want Agent displays the full path 
- name of the folder based on your selections. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+ sure you are defining the directory you want, Agent displays the full 
+ path name of the folder based on your selections. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
 	color=#010100>Folder</font></span><span style="font-weight: bold;"><font 
@@ -115,8 +115,8 @@ kadovFilePopupInit('A1');
  field below.</p>
 
 <p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">[Absolute 
- Path]</span>: Select this option to define the top-level folder under 
- which Agent's attachments folder will reside.</p>
+ Path]</span>: Select this option to define the full path where Agent's 
+ attachments folder will reside.</p>
 
 <p class=Dialog-Option-Head-Indent>Sub-Folder or Full path to folder</p>
 
@@ -161,7 +161,7 @@ kadovFilePopupInit('A1');
  path to folder</span> field. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise 
  Agent leaves the <span style="font-weight: bold;">Root Folder</span> selection 
  as is and places the portion of your selection that is a sub-folder of 
- the root folder in the <span style="font-weight: bold;">Sub-Folder field</span>.</p>
+ the root folder in the <span style="font-weight: bold;">Sub-Folder </span>field.</p>
 
 <p class=Dialog-Option-Text-Indent
 	style="font-weight: bold;">Append the Agent folder name as a sub-folder</p>
@@ -206,24 +206,24 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Indent
 	style="color: #010100;"><span style="font-weight: bold;">My temporary 
  folder</span>: Your temporary folder will the folder defined by one of 
- the following:</p>
+ the following Windows options:</p>
 
 <ul>
 	
 	<ol>
 		
 		<li style="color: #010100; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
-			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered><span 
+			class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered><span 
  style="color: #010100;">The path specified by the TMP environment variable. 
  </span></p></li>
 		
 		<li style="color: #010100;"
-			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
+			class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
  path specified by the TEMP environment variable, if TMP is not defined. 
  </p></li>
 		
 		<li style="color: #010100;"
-			class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
+			class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
  Windows directory, if both TMP and TEMP are not defined. </p></li>
 	</ol>
 </ul>
@@ -238,8 +238,8 @@ kadovFilePopupInit('a2');
  value (below) to &quot;temp&quot;.</p>
 
 <p class=Dialog-Option-Text-Indent><span style="font-weight: bold;">[Absolute 
- Path]</span>: Select this option to define the top-level folder under 
- which Agent's temporary folder will reside.</p>
+ Path]</span>: Select this option to define the full path where Agent's 
+ temporary folder will reside.</p>
 
 <p class=Dialog-Option-Head-Indent>Sub-Folder or Full path to folder</p>
 

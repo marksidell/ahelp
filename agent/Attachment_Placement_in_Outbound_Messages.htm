@@ -1,22 +1,146 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Attachment Placement in Outbound Messages</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Attachment Placement in Outbound Messages</H1>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>When you have finished creating a message and are ready to send it, Agent will build it in the following order:</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>1.&nbsp;Writes the main body of the message.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>2.&nbsp;Adds any &quot;Insert in body&quot; </font><A href="javascript:BSSCPopup('glsAttachment.htm');">attachments</A><font  color='#010100'> in the main body, in the order in which these attachments appear in the Attachments </font><font  color='#010100'>dialog</font><font  color='#010100'>.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>3.&nbsp;Adds the </font><A href="javascript:BSSCPopup('C9EEZHY.htm');">signature</A><font  color='#010100'>, if any.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>4.&nbsp;Adds all other attachments (i.e., all attachments which are not &quot;Insert in text body&quot;) in the order in which they appear in the Attachments </font><font  color='#010100'>dialog</font><font  color='#010100'>.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:9.00pt;text-indent:-17.50pt;"><font  color='#010100'>&nbsp;On the Attachments </font><font  color='#010100'>dialog</font><font  color='#010100'>, you can use the Up and Down buttons to change the ordering of the attachments.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Two additional items to note:</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:5.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  color='#010100'>Even if &quot;Insert in text body&quot; attachments are interspersed with other attachments, all &quot;Insert in text body&quot; attachments are inserted as a </font><font  color='#010100'>group</font><font  color='#010100'>, followed by all other attachments.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:9.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  face='Helv'>If you have checked &quot;Send attached message as a Digest&quot; on the </font><A href="DLG_DEFGROUPPROP_SENDFILEEMAIL.htm">Email Attachments panel</A><font  color='#010100'> or the </font><A href="DLG_DEFGROUPPROP_SENDFILEUSENET.htm">Usenet Attachments panel</A><font  face='Helv'>,</font><font  face='Helv'> Agent places the digest at the end of the message, after all other attachments.  Otherwise, it places the messages along with the other attachments.  For uuencoded messages, Agent ignores the options.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><A href="All_About_Attachments.htm">All About Attachments</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Attachment Placement in Outbound Messages</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=594>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Attachment Placement in Outbound Messages</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>When you have finished creating a message and are ready 
+ to send it, Agent will build it in the following order:</font></p>
+
+<p class=Topic-Text-Numbered
+	style="margin-left: 24px;"><font style="color: #010100;"
+									color=#010100>1.&nbsp;Write the main 
+ body of the message.</font></p>
+
+<p class=Topic-Text-Numbered
+	style="margin-left: 24px;"><font style="color: #010100;"
+									color=#010100>2.&nbsp;Add any &quot;Insert 
+ in body&quot; </font><a href="javascript:BSSCPopup('glsAttachment.htm');"
+						id=A1>attachments</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> in the main body, in the order in which these attachments 
+ appear in the Attachments </font><font style="color: #010100;"
+										color=#010100>dialog</font><font 
+ style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p class=Topic-Text-Numbered
+	style="margin-left: 24px;"><font style="color: #010100;"
+									color=#010100>3.&nbsp;Add the </font><a 
+ href="javascript:BSSCPopup('C9EEZHY.htm');"
+	id=A2>signature</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100>, if any.</font></p>
+
+<p class=Topic-Text-Numbered
+	style="margin-left: 24px;"><font style="color: #010100;"
+									color=#010100>4.&nbsp;Add all other 
+ attachments (i.e., all attachments which are not &quot;Insert in text 
+ body&quot;) in the order in which they appear in the Attachments dialog. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&nbsp;On 
+ the Attachments dialog, you can use the Up and Down buttons to change 
+ the ordering of the attachments.</font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Two 
+ additional items to note:</font></p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>Even if &quot;Insert in text body&quot; attachments are 
+ interspersed with other attachments, all &quot;Insert in text body&quot; 
+ attachments are inserted as a </font><font style="color: #010100;"
+											color=#010100>group</font><font 
+ style="color: #010100;"
+	color=#010100>, followed by all other attachments.</font></p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted
+												style="font-family: Arial, sans-serif;">If 
+ you have checked &quot;Send attached message as a Digest&quot; on the 
+ <a href="DLG_DEFGROUPPROP_SENDFILEEMAIL.htm"
+	style="font-family: Arial, sans-serif;">Email Attachments panel</a><font 
+ style="color: #010100;"
+	color=#010100> or the </font><a href="DLG_DEFGROUPPROP_SENDFILEUSENET.htm"
+									style="font-family: Arial, sans-serif;">Usenet 
+ Attachments panel</a>, Agent places the digest at the end of the message, 
+ after all other attachments. Otherwise, it places the messages along with 
+ the other attachments. For uuencoded messages, Agent ignores the options.</p></li>
+</ul>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><a href="All_About_Attachments.htm">All 
+ About Attachments</a></p>
+
+</body>
+
+</html>

@@ -947,6 +947,8 @@
     <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Crosspost Management Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_XPOST.htm">
+    <param name="Name" value="Agent 4.0 Release Notes, Changes, Other Changes">
+    <param name="Local" value="agent\Agent_4.0_Release_Notes,_Changes,_Other_Changes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Custom dictionaries">
@@ -3535,6 +3537,16 @@
     <param name="Local" value="agent\glsNewsreader.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="nfo files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="nzb files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Offline">
     <param name="Name" value="How to Use Agent as an Offline Newsreader">
     <param name="Local" value="agent\How_to_Use_Agent_as_an_Offline_Newsreader.htm">
@@ -4124,6 +4136,11 @@
     <param name="Local" value="agent\DLG_GROUPPROP_RECEIVEFILE.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Recipient routing">
+    <param name="Name" value="Recipient Routing">
+    <param name="Local" value="agent\gls_Recipient_Routing.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Redo">
     <param name="Name" value="Undo_Redo">
     <param name="Local" value="agent\Undo_Redo.htm">
@@ -4337,6 +4354,8 @@
     <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    <param name="Name" value="Recipient Routing">
+    <param name="Local" value="agent\gls_Recipient_Routing.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Routing Report">
@@ -4883,6 +4902,11 @@
     <param name="Local" value="agent\How_to_Receive_Technical_Support.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Text Attachments">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Threads">
     <param name="Name" value="Expand Active Threads">
     <param name="Local" value="agent\Expand_Active_Threads.htm">
@@ -4987,6 +5011,11 @@
     <param name="Name" value="Tutorials">
     <param name="Name" value="Getting Started">
     <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="txt files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Undelete command (Message Menu)">
@@ -5221,6 +5250,8 @@
       <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
       <param name="Name" value="Viewing Images in Agent">
       <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
+      <param name="Name" value="Viewing Text Attachments">
+      <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="HTML Messages">
@@ -5241,6 +5272,11 @@
       <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
       <param name="Name" value="Options Dialog, Message Body Images Panel">
       <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Text attachments">
+      <param name="Name" value="Viewing Text Attachments">
+      <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
