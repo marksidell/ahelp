@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=950>
+<meta name=layout-height content=1152>
 <meta name=layout-width content=870>
 
 
@@ -68,35 +68,21 @@ kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov--><font 
  style="color: #010100;"
 	color=#010100> are saved. You can have Agent save attachments automatically 
- or you can save attachments manually.</font></p>
+ or you can save attachments manually. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ also provides several ways for you to launch attachments.</font></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Saving attachments 
  automatically:</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">You can set up Agent to save attachments automatically 
+ while retrieving bodies or receiving email. You can tell Agent to save 
+ all attachments in a folder (or a group of folders, or even all folders) 
+ or to save automatically only certain file types, e.g. .rar files. <!--kadov_tag{{<spaces>}}-->&nbsp;<font 
  style="color: #010100;"
-	color=#010100>You can set up Agent to save attachments automatically 
- while retrieving bodies or receiving email. To do this, check the <span 
- style="font-weight: bold;">Save attachments automatically</span> box on 
- the </font><a href="Default_Properties_for_All_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
- Attachments panel of the Default Properties for All Folders dialog</a><font 
- style="color: #010100;"
-	color=#010100>. This approach is convenient if you know you'll always 
- want to save all attachments as files.</font></p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- style="font-weight: bold;"><font style="color: #010100;"
-									color=#010100>Note:</font></span><font 
- style="color: #010100;"
-	color=#010100> There is no option to prompt for instructions if an 
- error is detected while auto-saving during message retrieval because it 
- is difficult to stop an online task for a prompt and then resume it.</font></p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
- style="color: #010100;"
-	color=#010100>When choosing to save attachments automatically, you 
- may also choose whether or not to leave the attachment data in the message. 
- These options are included under the <span style="font-weight: bold;">Save 
+	color=#010100><!--kadov_tag{{</spaces>}}-->When choosing to save attachments 
+ automatically, you may also choose whether or not to leave the attachment 
+ data in the message. These options are included under the <span style="font-weight: bold;">Save 
  attachments automatically</span> box on the </font><a href="Default_Properties_for_All_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
  Attachments panel of the Default Properties for All Folders</a> or <a 
  href="Properties_for_Selected_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Properties 
@@ -117,8 +103,8 @@ kadovFilePopupInit('a2');
  automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
  for groups which have many messages with large attachments, you should 
  have Agent save them to disk, then delete them automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- stores message and attachment information in folder database files. For 
- folders with a large number of large attachments you can hit the file 
+ stores message and attachment information in folder database files and 
+ for folders with a large number of large attachments you can hit the file 
  size limit for Agent's database files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you save and delete automatically you won't hit the limit.</font></p>
 
@@ -188,11 +174,15 @@ kadovFilePopupInit('a2');
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Select 
  a message, then select the <a href="MER0QF.htm"
 								style="font-weight: normal;">Launch Attachment</a> 
- command <span style="font-weight: bold;">File</span> menu to launch the 
- first non-text section of the message. If the section has been saved to 
- a file, Agent launches the saved file. If the section has not been saved 
- to a file, Agent saves the section to a temporary file and then launches 
- the file.</p></li>
+ command on the <span style="font-weight: bold;">File</span> menu to launch 
+ the first non-text section of the message. If the section has been saved 
+ to a file, Agent launches the saved file. If the section has not been 
+ saved to a file, Agent saves the section to a temporary file and then 
+ launches the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will save the file when you launch it if you have checked the <span style="font-weight: bold;">When 
+ launching an attachment, first save it as a file</span> on the <a href="DLG_DEFGROUPPROP_RECEIVEFILE.htm">File 
+ Handling panel of the Default Properties for All Folders</a> or <a href="DLG_GROUPPROP_RECEIVEFILE.htm">Properties 
+ for Selected Folders dialog</a>.</p></li>
 </ul>
 
 <ul>
@@ -208,22 +198,61 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Setting the default 
  directory to which attachments will be saved:</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>Use 
- the </font><span style="color: #010100;"><a href="DLG_DEFGROUPPROP_ATTACHDIR.htm">Attachment 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Use the </font><span style="color: #010100;"><a href="DLG_DEFGROUPPROP_ATTACHDIR.htm">Attachment 
  Folders panel of the Default Properties for All Folders</a> or <a href="DLG_GROUPPROP_ATTACHDIR.htm">Properties 
  for Selected Folder</a> dialog.</span></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="color: #010100;">Deleting 
  Saved Attachments</span></p>
 
-<p style="margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			color: #010100;">At times, you may save an attachment, then 
- decide you no longer want it. In such cases, use the <a href="Delete_Saved_Attachments_command__File_menu_.htm">Delete 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>At 
+ times, you may save an attachment, then decide you no longer want it. 
+ In such cases, use the <a href="Delete_Saved_Attachments_command__File_menu_.htm">Delete 
  Saved Attachments</a> command on the <span style="font-weight: bold;">File</span> 
  menu. Use <a href="Message_Body_Icon_Color_Coding.htm">Agent's icons in 
  the Message List pane</a> to tell at a glance the status of your attachments.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Launching an 
+ Attachment</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the message, then use any of the following methods to launch an attachment.</p>
+
+<ul>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Select 
+ the <a href="MER0QF.htm">Launch Attachment command</a> on the File menu, 
+ enter <span style="font-weight: bold;">L</span> from the keyboard, or 
+ use the Launch Attachment toolbar button <img src="../image/FLA.bmp"
+												x-maintain-ratio=TRUE
+												style="border: none;
+														width: 18px;
+														height: 18px;
+														float: none;"
+												width=18
+												height=18
+												border=0> .</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you have checked the option <span style="font-weight: bold;">Double-clicking 
+ launches attachments</span> on the the <a href="DLG_DEFGROUPPROP_RECEIVEFILE.htm">File 
+ Handling panel of the Default Properties for All Folders</a> or <a href="DLG_GROUPPROP_RECEIVEFILE.htm">Properties 
+ for Selected Folders dialog</a>, the double click on the message or hit 
+ &lt;Enter&gt; on your keyboard. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the message has not yet been retrieved then Agent will first retrieve 
+ it, then launch the attachment.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Select 
+ <span style="font-weight: bold;">Index</span> from the <span style="font-weight: bold;">Message</span> 
+ menu (or enter Ctrl+I). The <a href="DLG_MSGINDEX.htm">Message Index dialog</a><font 
+ style="color: #010100;"
+	color=#010100> will appear, allowing you to view the message's index 
+ and launch individual sections of the message.</font></p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 </body>
 

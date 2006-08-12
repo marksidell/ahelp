@@ -3537,6 +3537,16 @@
     <param name="Local" value="agent\glsNewsreader.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="nfo files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="nzb files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Offline">
     <param name="Name" value="How to Use Agent as an Offline Newsreader">
     <param name="Local" value="agent\How_to_Use_Agent_as_an_Offline_Newsreader.htm">
@@ -4892,6 +4902,11 @@
     <param name="Local" value="agent\How_to_Receive_Technical_Support.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Text Attachments">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Threads">
     <param name="Name" value="Expand Active Threads">
     <param name="Local" value="agent\Expand_Active_Threads.htm">
@@ -4996,6 +5011,11 @@
     <param name="Name" value="Tutorials">
     <param name="Name" value="Getting Started">
     <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="txt files">
+    <param name="Name" value="Viewing Text Attachments">
+    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Undelete command (Message Menu)">
@@ -5230,6 +5250,8 @@
       <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
       <param name="Name" value="Viewing Images in Agent">
       <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
+      <param name="Name" value="Viewing Text Attachments">
+      <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="HTML Messages">
@@ -5250,6 +5272,11 @@
       <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
       <param name="Name" value="Options Dialog, Message Body Images Panel">
       <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Text attachments">
+      <param name="Name" value="Viewing Text Attachments">
+      <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">

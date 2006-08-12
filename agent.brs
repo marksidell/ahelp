@@ -322,7 +322,7 @@ Agent 3 Upgrade Description|agent\DLG_UPGRADE30HELPTOPIC.htm
 Agent 3 Data Upgrade|agent\DLG_UPGRADE30INTRO.htm
 Upgrading a Single Instance of Agent 2.0 to Agent 3|agent\Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm
 Upgrading Multiple Instances|agent\Upgrading_Multiple_Instances.htm
-Backup Your Data|agent\Backup_Your_Data.htm
+back up Your Data | agent\Backup_Your_Data.htm
 Drag Group Help Tip|agent\DLG_ADDGROUPDRAGTIP.htm
 New Server Get Newsgroups Query|agent\MSG_NEWGETGROUPS.htm
 Newsgroup Directory Get Newsgroups Query|agent\MSG_UPDATEGROUPSDIR.htm
