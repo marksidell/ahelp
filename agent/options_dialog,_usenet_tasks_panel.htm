@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1134>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1174>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -137,27 +137,37 @@ kadovFilePopupInit('a7');
 	style="margin-left: 18.00pt;">Body Retrieval Tasks</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 18.00pt;">Enable priority message retrieval</p>
+	style="margin-left: 18.00pt;">Use reserved connections to get bodies 
+ for selected messages</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 30.25pt;">When this box is checked, Agent opens 
- a second channel to the news server when you attempt to retrieve the <a 
- href="javascript:BSSCPopup('AGUWSIJ.htm');"
-	id=A1>body</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
+ a second <a href="javascript:BSSCPopup('gls_Connection.htm');"
+			id=a8>connection</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ to the news server when you attempt to retrieve the <a href="javascript:BSSCPopup('AGUWSIJ.htm');"
+														id=A1>body</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov--> 
  of a message while Agent is already busy performing other online operations. 
- This makes it possible for you to begin reading new messages in one folder 
- while retrieving <a href="javascript:BSSCPopup('BZBGZ0D.htm');"
-					id=A2>headers</a><!--begin!kadov{{--><script type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('A2');
-//--></script><!--}}end!kadov--> 
- in another.</p>
+ This makes it possible for you to begin reading new messages as soon as 
+ possible, not having to wait for other tasks to complete. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ uses the connections you reserve for each news server using the <span 
+ style="font-weight: bold;">Connections reserved for body retrieval tasks</span> 
+ on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News Server panel of the 
+ Servers and Accounts dialog (Options menu)</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 18.00pt;">Enable priority attachment retrieval</p>
+	style="margin-left: 18.00pt;">Use reserved connections to save and 
+ launch attachments</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 30.25pt;">When this box is checked, any attempt 
@@ -169,9 +179,20 @@ kadovFilePopupInit('A3');
  that results in Agent retrieving the message body will cause the retrieval 
  to be done as a priority task. If this box is not checked, then the retrieval 
  occurs using normal priority, as if you had marked the message for retrieval. 
- Note: This option is independent of the <span style="font-weight: bold;">Enable 
- priority message retrieval</span> optiConnections reserved for priority 
- tasks</p>
+ Agent uses the connections you reserve for each news server using the 
+ <span style="font-weight: bold;">Connections reserved for body retrieval 
+ tasks</span> on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News Server 
+ panel of the Servers and Accounts dialog (Options menu)</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;"><span class=SeeAlsoCharacter>Note</span>: 
+ This option is independent of the <span style="font-weight: bold;">Use 
+ reserved connections go get bodies for selected messages</span> described 
+ above.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 18.00pt;">Limit body retrieval rate / Maximum bodies 

@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1729>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1617>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -209,41 +209,46 @@ kadovFilePopupInit('A4');
  connections</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
- the number of connections allowed by your news server. Agent will not 
- attempt to open more connections than specified. If you use a number greater 
- than that allowed by your service provider Agent may display an error 
- from your news service provider. (Using <span style="font-weight: bold;">A</span><span 
- style="font-weight: bold;">utomatically</span><span style="font-weight: bold;"> 
- adjust maximum connections</span>, described below, will prevent Agent 
- from displaying this error.)</p>
+ the number of <a href="javascript:BSSCPopup('gls_Connection.htm');"
+					id=a7>connections</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ allowed by your news server. Agent will not attempt to open more connections 
+ than specified. If you use a number greater than that allowed by your 
+ service provider Agent may display an error from your news service provider. 
+ (Using <span style="font-weight: bold;">Automatically adjust maximum connections</span>, 
+ described below, will prevent Agent from displaying this error.)</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Connections reserved 
- for priority tasks</p>
+ for body retrieval tasks.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
- the number of connections to hold for priority <a href="javascript:BSSCPopup('AN8ZCH4.htm');"
-													id=A5>tasks</a><!--begin!kadov{{--><script 
+ the number of <a href="javascript:BSSCPopup('gls_Connection.htm');"
+					id=a8>connections</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ to reserve for body retrieval <a href="javascript:BSSCPopup('AN8ZCH4.htm');"
+									id=A5>tasks</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A5');
 //--></script><!--}}end!kadov-->. 
- <span style="x-condition: Obsolete;">Agent will use any available connection 
- to the news server when you attempt to retrieve the </span><a href="javascript:BSSCPopup('AGUWSIJ.htm');"
-	id=A6
-	style="x-condition: Obsolete;">body</a><!--begin!kadov{{--><script 
- type="text/javascript"
+ Agent will use any available connection to the news server when you attempt 
+ to retrieve the <a href="javascript:BSSCPopup('AGUWSIJ.htm');"
+					id=A6>body</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A6');
-//--></script><!--}}end!kadov--><span 
- style="x-condition: Obsolete;"> of a message while Agent is already busy 
- performing other online operations. </span>By default, Agent will reserve 
- one connection (out of the <span style="font-weight: bold;">Maximum allowed 
- connections</span>, above) for priority tasks. You can set this value 
- to reserve more connections for priority tasks, or to reserve no connections. 
- (You cannot, however, reserve all connections for priority tasks. At least 
- one connection must be available for non-priority, or &quot;normal&quot; 
- tasks.) See <a href="Task_Priorities_in_Agent.htm">Task Priorities in 
- Agent</a> for more details.</p>
+//--></script><!--}}end!kadov--> 
+ of a message while Agent is already busy performing other online operations. 
+ By default, Agent will reserve one connection (out of the <span style="font-weight: bold;">Maximum 
+ allowed connections</span>, above) for body retrieval tasks. You can set 
+ this value to reserve more connections for body retrieval tasks, or to 
+ reserve no connections. (You cannot, however, reserve all connections 
+ for priority tasks. At least one connection must be available for non-priority, 
+ or &quot;normal&quot; tasks.) See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for more details.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Automatically 
  adjust maximum connections</p>

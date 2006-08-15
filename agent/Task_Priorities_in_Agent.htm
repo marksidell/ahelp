@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1716>
+<meta name=layout-height content=1812>
 <meta name=layout-width content=870>
 
 
@@ -64,8 +64,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
-//--></script><!--}}end!kadov-->. 
- Agent allows you to queue and to execute many tasks at the same time. 
+//--></script><!--}}end!kadov-->, 
+ and Agent allows you to queue and to execute many tasks at the same time. 
  Normally, tasks are executed in the order they are invoked. However, you 
  may want some tasks to execute before others. Agent allows you to control 
  task priority and execution in two ways:</p>
@@ -388,10 +388,23 @@ kadovFilePopupInit('A1');
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a6');
 //--></script><!--}}end!kadov--> 
- to be used only for higher priority tasks. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
- the <span style="font-weight: bold;">Connections reserved for priority 
- tasks</span> open on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News Server 
- Panel</a> for each news server you have defined.</p>
+ to be used for Get Bodies tasks. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ the <span style="font-weight: bold;">Connections reserved for body retrieval 
+ tasks</span> option on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News 
+ Server Panel</a> to reserve one or more connections for each news server 
+ you have defined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can then specify what types of tasks take advantage of any reserved connections. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By default 
+ any Get Bodies task will use a reserved connection if it is available. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(The exception 
+ is a Get Bodies for Marked Message command, which never uses a reserved 
+ connection.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can also tell Agent to use a reserved connection for any task that retrieves 
+ an attachment (e.g. Launch Attachment, Save Attachment), but by default 
+ these commands will not use reserved connections. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ the <a href="Options_Dialog%2c_Usenet_Tasks_Panel.htm">Usenet Tasks panel 
+ on the Options dialog</a> to override the default settings and control 
+ how Agent uses the connections you that have reserved.</p>
 
 <p class=Dialog-Option-Head-Indent>Details</p>
 
@@ -441,7 +454,8 @@ kadovFilePopupInit('a5');
 
 <p class=Dialog-Option-Text-Indent>You cannot use SHIFT to alter the priority 
  of the get-bodies task invoked as a side effect of manually applying filters 
- to a folder.</p>
+ to a folder or to alter the priority of Get Bodies for Marked Messages 
+ tasks.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="x-condition: Obsolete;">Agent recognizes that while you’re downloading 
