@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1102>
+<meta name=layout-height content=1161>
 <meta name=layout-width content=870>
 
 
@@ -59,41 +59,11 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1 class=Panel-Name>&nbsp;</h1>
 
+<h1 class=Panel-Name>&nbsp;</h1>
+
 <h1 class=Panel-Name>Changes in Agent 4.0</h1>
 
 <p class=Panel-Name>Other Changes</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="x-condition: Obsolete;">Task Management</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="x-condition: Obsolete;">Agent 4.0 changes the way tasks are 
- prioritized, giving you much greater control over setting task priorities 
- and executing tasks immediately. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <a href="Task_Priorities_in_Agent.htm"
-	style="x-condition: Obsolete;">Task Priorities in Agent</a> for details. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
- what has changed from previous versions:</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="x-condition: Obsolete;">There is no longer a notion of a dual-priority 
- system. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- means that Get Bodies for Selected Messages is no longer a higher priority 
- task than Get Bodies for Marked Messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- no longer have to balance between these two commands to get some messages 
- more quickly than others.</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="x-condition: Obsolete;">Because of the above change, we removed 
- the <span style="font-weight: bold;">Connections reserved for priority 
- tasks</span> from the News Server panel for each defined server.</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="x-condition: Obsolete;">Again, full details are in <a href="Task_Priorities_in_Agent.htm"
-	style="x-condition: Obsolete;">Task Priorities in Agent</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- can tell Agent how to set priorities for certain kinds of tasks on the 
- <a href="Options_Dialog,_Usenet_Tasks_Panel.htm"
-	style="x-condition: Obsolete;">Usenet Tasks panel of the Options dialog</a>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Crosspost Management</p>
 
@@ -160,6 +130,32 @@ kadovFilePopupInit('a1');
 					id=a2>email filters</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you want to view the field at all times, add it to the list of fields 
  in the MailBaseFields parameter in the [Article] Section of <a href="AGENT_INI.htm">AGENT.INI</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ now uses the Shift key in conjunction with items on the Action menu to 
+ invoke high priority tasks. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(See 
+ <a href="Task_Priorities_in_Agent.htm">Task Priorities in Agent</a>.) 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This has 
+ altered the behavior of Shift+Double-click. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Previously, 
+ Shift+Double-click launched an attachment independent of the <span style="font-weight: bold;">Double-clicking 
+ launches attachments</span> option on the Folder Properties dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ it invokes a priority action if a single message is selected, or it selects 
+ a range of messages but does not initiate any action if the double-click 
+ is on a message that does not have the focus. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Remember 
+ that Shift+Click selects a contiguous region. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ new behavior protects you from inadvertently performing the double-click 
+ action on a range of messages.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ users who prefer the old behavior, we have added an INI option to control 
+ whether Shift+Double-click launches the attachment. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ default is OFF, because Shift now generally means &quot;queue a high-priority 
+ task&quot;. </p>
+
+<p class=Dialog-Option-Text-Indent>[Browser]</p>
+
+<p class=Dialog-Option-Text-Indent>ShiftDblClkLaunches=1</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Also, 
+ you can press L to launch attachments instead of using Shift+Double-click.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Data Files</p>
 
@@ -346,6 +342,12 @@ kadovFilePopupInit('a1');
  was a feature in Agent 1.x and Agent 2.0 which was not carried through 
  to Agent 3.0. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
  has been re-implemented in Agent 4.0.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ will not mark for retrieval watched multipart messages which are incomplete. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The messages 
+ will be watched, but Agent will not download the incomplete portion of 
+ the message.</p>
 
 </body>
 

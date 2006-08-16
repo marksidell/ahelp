@@ -838,6 +838,11 @@
     <param name="Local" value="agent\Copyrights.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Corpus">
+    <param name="Name" value="Junk Corpus">
+    <param name="Local" value="agent\gls_Junk_Corpus.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Crash Dump dialog">
     <param name="Name" value="Agent Crash Dump dialog">
     <param name="Local" value="agent\DLG_CRASHDUMP.htm">
@@ -2443,6 +2448,8 @@
       <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
       <param name="Name" value="Options Dialog, Junk and Routing Panel">
       <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+      <param name="Name" value="How Agent's Junk Corpus Gets Built">
+      <param name="Local" value="agent\How_Agent_s_Junk_Corpus_Gets_Built.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Configuration">
@@ -2459,6 +2466,8 @@
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
       <param name="Name" value="Introduction to Route by Identity">
       <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
+      <param name="Name" value="How Agent's Junk Corpus Gets Built">
+      <param name="Local" value="agent\How_Agent_s_Junk_Corpus_Gets_Built.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Folder">
@@ -2574,6 +2583,15 @@
     <param name="Local" value="agent\DLG_CONFIG_URLTYPES.htm">
     <param name="Name" value="Options Dialog, URLs Panel">
     <param name="Local" value="agent\DLG_CONFIG_URLS.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Legitimate email">
+    <param name="Name" value="Legitimate Email">
+    <param name="Local" value="agent\gls_legitimate_Email.htm">
+    <param name="Name" value="Message Training Wizard, Legitimate Panel">
+    <param name="Local" value="agent\Message_Training_Wizard,_Legitimate_Panel.htm">
+    <param name="Name" value="How Agent's Junk Corpus Gets Built">
+    <param name="Local" value="agent\How_Agent_s_Junk_Corpus_Gets_Built.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="License agreement">
@@ -4990,6 +5008,8 @@
     <param name="Local" value="agent\Route_by_Identity_Help_TIp.htm">
     <param name="Name" value="Using Filters to Train RBI">
     <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
+    <param name="Name" value="How Agent's Junk Corpus Gets Built">
+    <param name="Local" value="agent\How_Agent_s_Junk_Corpus_Gets_Built.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Trash Folder">

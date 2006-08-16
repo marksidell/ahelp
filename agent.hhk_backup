@@ -838,6 +838,11 @@
     <param name="Local" value="agent\Copyrights.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Corpus">
+    <param name="Name" value="Junk Corpus">
+    <param name="Local" value="agent\gls_Junk_Corpus.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Crash Dump dialog">
     <param name="Name" value="Agent Crash Dump dialog">
     <param name="Local" value="agent\DLG_CRASHDUMP.htm">
@@ -3885,6 +3890,11 @@
     <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Previous version of Agent">
+    <param name="Name" value="How to Restore A Previous Version of Agent">
+    <param name="Local" value="agent\How_to_Restore_A_Previous_Version_of_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Printing messages">
     <param name="Name" value="Page Setup dialog box">
     <param name="Local" value="agent\DLG_PAGESETUP.htm">
@@ -4262,6 +4272,11 @@
     <param name="Name" value="Restoring a news server">
     <param name="Name" value="Deleting and Restoring a News Server">
     <param name="Local" value="agent\Deleting_and_Restoring_a_News_Server.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Restoring a previous version of Agent">
+    <param name="Name" value="How to Restore A Previous Version of Agent">
+    <param name="Local" value="agent\How_to_Restore_A_Previous_Version_of_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Restoring Deleted Files">

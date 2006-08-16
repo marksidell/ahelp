@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1656>
+<meta name=layout-height content=1880>
 <meta name=layout-width content=870>
 
 
@@ -126,23 +126,67 @@ kadovFilePopupInit('a1');
  you don't want to check for the number of groups, or if the threshold 
  for the number of groups is not met, then...</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Agent uses folder priority order to determine 
- what to do with the message: </span>Agent uses the list of newsgroups 
- to which the messages was posted to determine whether the folder for which 
- headers are being retrieved is the &quot;highest-priority&quot; folder. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Based on 
- that determination, Agent applies either the highest-priority or lower-priority 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="font-weight: bold;">Agent 
+ uses the order of folders within a desk to determine what to do with the 
+ message: <span style="font-weight: normal;">You get headers folder by 
+ folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ crosspost detection is enabled, then for each folder Agent looks at each 
+ message to be retrieved for that folder to determine the appropriate actions 
+ to take (download normally, mark read or skip). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->How 
+ does Agent know what to do with the message? <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It's 
+ easy.</span></p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px; font-weight: normal;">Create 
+ a desk (or use an exiting desk) and order the folders in that desk so 
+ that the topmost desk is the one you want crossposted messages to appear 
+ in.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;">On 
+ the <a href="DLG_DEFGROUPPROP_XPOST.htm"
+		style="font-weight: normal;">Usenet Crossposting panel of the Default 
+ Properties for All Folders dialog</a> or the <a href="DLG_GROUPPROP_XPOST.htm"
+												style="font-weight: normal;">Properties 
+ for Selected Folders dialog</a> tell Agent the name of this desk.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;">On 
+ the same dialog, specify two actions -- the action for the highest-priority 
+ folder (which usually will be the first folder in the desk) and the action 
+ for all other folders in the desk.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;">If 
+ the current folder is the highest priority folder in the specified desk, 
+ Agent takes the highest-priority action. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise, 
+ Agent takes the lower-priority action.</p></li>
+	
+	<li style="x-condition: Obsolete;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="font-weight: bold;">&nbsp;</p></li>
+	
+	<li style="x-condition: Obsolete;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ the current folder is in the list of newsgroups to which the message was 
+ posted to determine whether the folder for which headers are being retrieved 
+ is the &quot;highest-priority&quot; folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Based 
+ on that determination, Agent applies either the highest-priority or lower-priority 
  <a href="javascript:BSSCPopup('How_Crosspost_Works_Popup_2.htm');"
-	id=a2>action</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
+	id=a2
+	style="font-weight: normal; x-condition: Obsolete;">action</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov-->. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The priority 
  order is determined by the order of folders in a desk you specify on the 
- <a href="DLG_DEFGROUPPROP_XPOST.htm">Usenet Crossposting panel of the 
- Default Properties for All Folders dialog</a> or the <a href="DLG_GROUPPROP_XPOST.htm">Properties 
- for Selected Folders dialog</a> . <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ <a href="DLG_DEFGROUPPROP_XPOST.htm"
+	style="font-weight: normal; x-condition: Obsolete;">Usenet Crossposting 
+ panel of the Default Properties for All Folders dialog</a> or the <a href="DLG_GROUPPROP_XPOST.htm"
+	style="font-weight: normal; x-condition: Obsolete;">Properties for 
+ Selected Folders dialog</a> . <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  a given message, the current folder is the highest priority folder, if 
  from the set of folders to which the message was posted, the folder is 
  the first folder in the desk.</p></li>
@@ -150,18 +194,18 @@ kadovFilePopupInit('a2');
 
 <p class=Dialog-Option-Text-Bulleted>This isn't as complicated as it sounds. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In general 
- it may reflect the way you use Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ it will reflect the way you use Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, if you use desks to group together similar folders (and for which 
  crossposting is likely), and within the desks your folders are ordered 
  as you like to read them, then setting up Agent for crossposting is quite 
  easy. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Select 
  all folders in a desk, and set your crossposting properties to use this 
  desk to check for folder priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- then will retrieve all headers for the first folder (set the highest priority 
- folder to retrieve messages normally), and as you work your way down the 
- list of folders in the desk you'll find more and more headers marked read 
- or not downloaded at all, depending on your settings for the lower priority 
- folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ then will retrieve all headers for the first folder (you should set the 
+ highest priority folder to retrieve messages normally), and as you work 
+ your way down the list of folders in the desk you'll find more and more 
+ headers marked read or not downloaded at all, depending on your settings 
+ for the lower priority folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  should give you just what you want -- crosspost checking against folders 
  that are likely to have posts in common, but not against other folders.</p>
 
