@@ -1,0 +1,126 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How Agent's Junk Corpus Gets Built</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=594>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>How Agent's Junk Corpus Gets Built</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent's 
+ <a href="javascript:BSSCPopup('gls_Junk_Corpus.htm');"
+	id=a1>junk corpus</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ contains the information necessary to detect junk email messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ information is contained in the file junk.zf, which resides in Agent's 
+ <a href="Agent_s_Directories_and_Files.htm">data directory</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ builds the junk corpus using three methods: </p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Automatic Training</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ Agent junk training is enabled, every email processed by Agent is analyzed 
+ and incorporated into the junk corpus. When Agent receives an email, it 
+ analyzes the email to determine whether it is <a href="javascript:BSSCPopup('gls_Junk.htm');"
+													id=a2>junk</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ or <a href="javascript:BSSCPopup('gls_legitimate_Email.htm');"
+		id=a3>legitimate</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->. 
+ If it cannot make a determination (for example, the junk corpus does not 
+ have enough data yet), then it will assume the message is legitimate. 
+ After the email is routed, it will be used to train Agent, either as a 
+ junk or as a legitimate email. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ allows Agent to build up the junk corpus automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ other words, there may be enough information to spot the email as junk 
+ already, but the contents of this email are used to train Agent even more 
+ finely for junk detection.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Outgoing Email</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you create and send an email, Agent will train the junk corpus to recognize 
+ that contents of that email are legitimate.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Moving Messages 
+ to a Folder</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you find an email that Agent has classified improperly, you should move 
+ it to the appropriate folder. If it is junk that was missed, move it to 
+ the <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
+		id=a4>Junk folder</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
+ move it to a legitimate folder when a legitimate email was classified 
+ as junk. When you move an email Agent will undo its automatic training 
+ and them retrain the message for the proper classification. </p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>These 
+ techniques allow Agent to quickly build its junk corpus while minimizing 
+ user action.</p>
+
+</body>
+
+</html>

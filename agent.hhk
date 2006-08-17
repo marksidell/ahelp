@@ -2192,6 +2192,11 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
+      <param name="Name" value="Limitations">
+      <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+      <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Printing">
       <param name="Name" value="Viewing HTML Messages in Agent">
       <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
@@ -2213,6 +2218,10 @@
       <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
       <param name="Name" value="Display HTML Content (View Menu)">
       <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
+      <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+      <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
+      <param name="Name" value="View HTML Help Tip">
+      <param name="Local" value="agent\View_HTML_Help_Tip.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -2597,6 +2606,13 @@
     <param name="Name" value="License agreement">
     <param name="Name" value="License Agreement">
     <param name="Local" value="agent\License_Agreement.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Limitations to HTML Display">
+    <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+    <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
+    <param name="Name" value="View HTML Help Tip">
+    <param name="Local" value="agent\View_HTML_Help_Tip.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Links">
@@ -3148,6 +3164,8 @@
       <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
       <param name="Name" value="Viewing HTML Messages in Agent">
       <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+      <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+      <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="importing">
@@ -5289,6 +5307,10 @@
       <param name="Local" value="agent\Viewing_HTML_Images_in_Agent.htm">
       <param name="Name" value="Viewing HTML Messages in Agent">
       <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+      <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+      <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
+      <param name="Name" value="View HTML Help Tip">
+      <param name="Local" value="agent\View_HTML_Help_Tip.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Images">
@@ -5317,6 +5339,10 @@
     <param name="Local" value="agent\Display_HTML_Messages_(View_Menu).htm">
     <param name="Name" value="Launch in Browser Command (Message Menu)">
     <param name="Local" value="agent\Launch_in_Browser_Command_(Message_Menu).htm">
+    <param name="Name" value="View HTML Help Tip">
+    <param name="Local" value="agent\View_HTML_Help_Tip.htm">
+    <param name="Name" value="Why Are There Limitations to Agent's HTML Display?">
+    <param name="Local" value="agent\Why_Are_There_Limitations_to_Agent_s_HTML_Display_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Views">
