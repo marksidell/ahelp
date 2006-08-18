@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1107>
+<meta name=layout-height content=1139>
 <meta name=layout-width content=870>
 
 
@@ -73,8 +73,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  had space for 65,000 entries. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  meant that it missed most crossposts if you regularly retrieved more headers 
  than that across all of your groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
- users of binary groups, note that each section, not each message, was 
- a separate entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ users of binary groups, note that each section, not each message, is a 
+ separate entry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
  was quite easy to fill the old cache, which means that crosspost detection 
  essentially did not work for those groups.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  new method uses no cache and has no such limitation.</p>
@@ -258,8 +258,13 @@ kadovFilePopupInit('a1');
 			padding-right: 10px;
 			padding-left: 10px;"
 	width=63.58%>
-<p>Your junk &quot;corpus&quot;, the list of words and phrases that Agent 
- uses to determine if an inbound message is junk.</td></tr>
+<p>Your <a href="javascript:BSSCPopup('gls_Junk_Corpus.htm');"
+			id=a3>junk corpus</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->, 
+ the list of words and phrases that Agent uses to determine if an inbound 
+ message is junk.</td></tr>
 
 <tr style="x-cell-content-align: top;"
 	valign=top>
@@ -287,7 +292,9 @@ kadovFilePopupInit('a1');
 			padding-right: 10px;
 			padding-left: 10px;"
 	width=63.58%>
-<p>&nbsp;</td></tr>
+<p>Your legitimate email corpus, the list of words and phrases that Agent 
+ uses as a complement to junk.zf when determining if an inbound message 
+ is junk.</td></tr>
 
 <tr style="x-cell-content-align: top;"
 	valign=top>
@@ -304,7 +311,7 @@ kadovFilePopupInit('a1');
 			padding-right: 10px;
 			padding-left: 10px;"
 	width=36.42%>
-<p>zab-&lt;date&gt;.log</td>
+<p>RouterLog-&lt;date&gt;.xml</td>
 <td style="width: 63.58%;
 			border-right-width: 1px;
 			border-right-color: #000000;
