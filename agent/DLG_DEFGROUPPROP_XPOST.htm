@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1190>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1246>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -104,9 +104,9 @@ kadovFilePopupInit('A1');
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This can 
  be used to help filter out spam messages that are broadcast to a large 
  number of newsgroups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- checks the Newsgroups field and if the number of groups in that field 
- is equal to or greater than the number you specify for this option then 
- Agent will take one of the following actions, which you select:</p>
+ checks the XRef field and if the number of groups in that field is equal 
+ to or greater than the number you specify for this option then Agent will 
+ take one of the following actions, which you select:</p>
 
 <p class=Dialog-Option-Text-Indent><a href="javascript:BSSCPopup('EMS7KJU.htm');"
 										id=a12>Retrieve the header normally</a><!--begin!kadov{{--><script 
@@ -128,6 +128,14 @@ kadovFilePopupInit('a13');
 											language=JavaScript1.2><!--
 kadovFilePopupInit('a14');
 //--></script><!--}}end!kadov--></p>
+
+<p class=Dialog-Option-Text-Indent>Note: Agent only checks against newsgroups 
+ that are on the server from which you are getting headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Agent 
+ uses the XRef field for this check, as mentioned above.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So 
+ even if a message was posted to several newsgroups, if not all those newsgroups 
+ are on the server you're using then this check may or may not work, depending 
+ on the value you use for this option and the number of crossposted newsgroups 
+ on the server.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="color: #010100;">Otherwise, if a message is posted to multiple 

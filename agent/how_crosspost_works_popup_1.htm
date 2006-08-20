@@ -38,7 +38,7 @@
 
 <body>
 
-<h1>Will this always work?</h1>
+<h1>Will crosspost detection always work?</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>It 
  is possible that some old servers don't include the <span style="font-weight: bold;">xref</span> 
@@ -48,6 +48,18 @@
  command instead of <span style="font-weight: bold;">xover</span> (on the 
  <a href="DLG_NEWSSERVERADVANCED.htm">News Server panel Advanced Settings 
  dialog</a>), then crosspost detection won't work.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you are using the option to detect messages posted to more than a specific 
+ number of newsgroups, this check may do what you expect. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Why? 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent only 
+ checks against newsgroups that are on the server from which you are getting 
+ headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Agent 
+ uses the XRef field for this check.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So 
+ even if a message was posted to several newsgroups, if not all those newsgroups 
+ are on the server you're using then this check may or may not work, depending 
+ on the value you use for this option and the number of crossposted newsgroups 
+ on the server.</p>
 
 </body>
 
