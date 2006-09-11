@@ -1,0 +1,96 @@
+Forte Agent 4.1
+
+Welcome.  This document contains important information about
+installing and upgrading to Agent 4.1.  Please read the section
+that applies to your type of installation.
+
+
+NEW FEATURES:
+
+Agent 4.1 is the latest version of Forte's newsreader and email
+client.  It contains bug fixes and minor updates to Agent 4.0.
+Please consult the Release Notes for more details.  (Select menu
+option Help |Release Notes.)  For information on known problems
+or issues with Agent 4.1, please consult our web site at
+www.forteinc.com/agent/support.php.
+
+
+UPGRADING TO AGENT 4.1 FROM AGENT 4.0
+
+Run the installation program, choose "I'm upgrading an existing
+copy of Agent" and follow the installation instructions.  You can
+install Agent 4.1 directly over your instance of Agent 4.0.  As with
+any upgrade, you should first back up your existing data.
+
+UPGRADING TO AGENT 4.1 FROM AGENT 3.x
+
+Run the installation program, choose "I'm upgrading an existing
+copy of Agent" and follow the installation instructions.  You can
+install Agent 4.1 directly over your instance of Agent 3.x.  As with
+any upgrade, you should first back up your existing data.
+
+For users upgrading from Agent 3.0 or Agent 3.1, Agent 4.1 will
+automatically create personas based on your Agent 3.0 or 3.1 folder
+properties.  For all users Agent will upgrade your address book.
+(The old address book will be left unchanged, but is not used in
+Agent 4.1.)
+
+If for some reason you want to revert to Agent 3.x you may
+do so, but after doing so you should check your settings for
+posting messages in the Options dialog and the Folder Properties
+dialogs. You should also review the settings for any pending
+messages in either the Drafts folder or the Outbox folder.  You
+will also lose access to new items such as property schemes.
+
+
+RUNNING AGENT 4.1 FOR THE FIRST TIME - NEW USER
+
+When you first run Agent, you can choose to use it in one of these
+ways:
+
+- You can purchase a registration key from Forte to enable all of
+  Agent's features.
+
+- You can try out all of Agent's features for 30 days free.  At the
+  end of the trial, you can either purchase a registration key, or
+  you can continue to read your messages in Agent, but online 
+  operations will be disabled.
+
+After you have selected how you want to run Agent, the program will
+prompt you for the information it needs to operate.  Once you have
+supplied the necessary setup information and Agent is operational,
+press F1 to display the online help.  You may want to start by
+reading the Getting Started topic. Simply click the link to
+"Getting Started - New Users" on the Introduction page.
+
+
+RUNNING AGENT 4.1 FOR THE FIRST TIME - AGENT 2.0 or AGENT 1.x USER
+
+If you are a user of Agent 2.0 or Agent 1.x then you have the same
+options as a new user, above.  However, if you decide to purchase a 
+registration key you may do so at our upgrade price.
+
+
+UPGRADING YOUR DATA - AGENT 2.0 and AGENT 1.x USERS
+
+Agent 4.1 is NOT backwards-compatible with version 2.0 or 1.x.
+We STRONGLY recommend that you back up your Agent data files before
+upgrading to Agent 4.1.  Make sure that you do the upgrade on a copy
+of your existing Agent files.
+
+Also, if you want to upgrade and merge multiple copies of Agent we
+urge you to read the help topic "Upgrading Multiple Instances."
+ 
+
+GETTING STARTED
+
+We have provided extensive documentation in the online help file.
+Please consult these topics:
+
+   - Getting Started - New Users or
+   - Getting Started - Upgrading from Agent 1.x or Agent 2.0
+   - Getting Started - Upgrading from Agent 3.x
+
+These topics are available from the Introduction page or at the top
+of the Table of Contents.  You can also click "Getting Started" from
+the help menu in Agent.

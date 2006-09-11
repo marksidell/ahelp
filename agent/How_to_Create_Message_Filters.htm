@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=948>
-<meta name=layout-width content=774>
+<meta name=layout-height content=1082>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -58,16 +58,17 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>How to Create Message Filters</h1>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>Note: 
- If you're creating an email filter see <a href="Introduction_to_Route_by_Identity.htm">Introduction 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100><span class=SeeAlsoCharacter>Note</span>: If you're creating 
+ an email filter see <a href="Introduction_to_Route_by_Identity.htm">Introduction 
  to Route by Identity</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  may not need to create a filter.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>You 
- can create </font><a href="javascript:BSSCPopup('gls_Filter.htm');"
-						id=A1>message filters</a><!--begin!kadov{{--><script 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>You can create </font><a href="javascript:BSSCPopup('gls_Filter.htm');"
+											id=A1>message filters</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
@@ -75,42 +76,32 @@ kadovFilePopupInit('A1');
  style="color: #010100;"
 	color=#010100> in several ways:</font></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;Select 
+<ul>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Select 
  a message, then use the New Watch Filter or New Kill Filter from the Tools 
- menu.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;Open 
+ menu.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Open 
  the Email Filters or Usenet Filters window and create a new filter or 
- a copy of an existing filter.</p>
+ a copy of an existing filter.</p></li>
+</ul>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>Usenet 
- and email message consist of the following components:</font></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Usenet and email message filters consist of the following 
+ components:</font></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font><font style="font-family: Helv;">&nbsp;</font>A 
+<ul>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>A 
  <a href="javascript:BSSCPopup('AN0O9QK.htm');"
 	id=A2>filter expression</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
 kadovFilePopupInit('A2');
-//--></script><!--}}end!kadov-->.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;One 
+//--></script><!--}}end!kadov-->.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>One 
  of the available <a href="javascript:BSSCPopup('Kill_actions_2.htm');"
 					id=A3>kill actions</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
@@ -120,111 +111,88 @@ kadovFilePopupInit('A3');
 		id=A4>watch actions</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
 kadovFilePopupInit('A4');
-//--></script><!--}}end!kadov-->.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;A 
+//--></script><!--}}end!kadov-->.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>A 
  priority between 0 (lowest) and 1000 (highest). Filters are evaluated 
  in priority order. If more than one filter matches a message, the highest 
- priority filter's action is performed.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;An 
+ priority filter's action is performed.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>An 
  optional expiration date, expressed in the number of days the filter should 
  be kept. <font style="color: #010100;"
 				color=#010100>Agent</font> automatically deletes expired 
  filters. This helps you keep the number of filters from getting out of 
- hand.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·</font>&nbsp;An 
+ hand.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>An 
  enabled/disabled flag. This allows you to temporarily disable a filter 
  without deleting it altogether. You can also use the Folder Properties 
- dialogs to temporarily disable all filters for selected folders.</p>
+ dialogs to temporarily disable all filters for selected folders.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Other 
+ options specific to email or Usenet filter usage.</p></li>
+</ul>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><span style="font-size: 11pt; font-weight: bold;"><font 
- style="color: #0000ff;"
-	color=#0000FF>How to create kill and watch filters</font></span></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-size: 11pt; font-weight: bold;"><font style="color: #0000ff;"
+													color=#0000FF>How to 
+ create kill and watch filters</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;">There are two general 
- procedures for creating message filters. You can determine the one that 
- best applies to what you are trying to accomplish.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>There 
+ are two general procedures for creating message filters. You can determine 
+ the one that best applies to what you are trying to accomplish.</p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>To create a filter based on a message:</font></span></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;">1.&nbsp;Select a message.</p>
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Select 
+ a message.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>From 
+ the Tools menu, open the New Watch Filter or New Kill Filter Dialog&quot;</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Complete 
+ the settings in the Add Filter dialog. The <span style="font-style: italic;">Match 
+ </span>entry box is already filled in, based on the currently selected 
+ message. For a description of the settings, see the online help for this 
+ dialog.</p></li>
+</ol>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;">2.&nbsp;From the Tools menu, open the 
- New Watch Filter or New Kill Filter Dialog&quot;</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;">3.&nbsp;Complete the settings in the 
- Add Filter dialog. The <span style="font-style: italic;">Match </span>entry 
- box is already filled in, based on the currently selected message. For 
- a description of the settings, see the online help for this dialog.</p>
-
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 3.00pt;
-			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>To create a filter from scratch:</font></span><span style="font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF> </font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 3.00pt;">If the filter is 
- going to be for a specific folder, make sure the folder is highlighted.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the filter is going to be for a specific folder, make sure the folder 
+ is highlighted.</p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;">1.&nbsp;Select <span style="font-weight: bold;">Email 
- Filters</span> or <span style="font-weight: bold;">Usenet Filters</span><span 
- style="font-style: italic;"> </span>from the <span style="font-weight: bold;">Tools</span><span 
- style="font-weight: bold;"> menu</span> to open the Email or Usenet Filters 
- window (depending on which type of filter you are creating).</p>
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Select 
+ <span style="font-weight: bold;">Email Filters</span> or <span style="font-weight: bold;">Usenet 
+ Filters</span><span style="font-style: italic;"> </span>from the <span 
+ style="font-weight: bold;">Tools</span><span style="font-weight: bold;"> 
+ menu</span> to open the Email or Usenet Filters window (depending on which 
+ type of filter you are creating).</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Open 
+ the Add Filter dialog using one of the following equivalent methods to 
+ display the Add Email Filter dialog:</p></li>
+</ol>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -17.50pt;">2.&nbsp;Open the Add Filter dialog 
- using one of the following equivalent methods to display the Add Email 
- Filter dialog:</p>
-
-<p style="margin-left: 117.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -98.50pt;"><span style="font-weight: bold;"><font 
- style="color: #0000ff;"
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><span style="font-weight: bold;"><font style="color: #0000ff;"
 	color=#0000FF>Toolbar button:&nbsp;</font></span><img src="..\image\MAKF.gif"
 															alt="image\MAKF.gif"
 															style="width: 18px;
 	height: 18px;
+	border-style: none;
 	border-style: none;"
 															width=18
 															height=18
@@ -234,67 +202,68 @@ kadovFilePopupInit('A4');
 													alt="image\MAWF.gif"
 													style="width: 18px;
 															height: 18px;
+															border-style: none;
 															border-style: none;"
 													width=18
 													height=18
 													border=0><font style="color: #010100;"
 	color=#010100> for watch filters</font></p>
 
-<p style="margin-left: 117.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -98.50pt;"><span style="font-weight: bold;"><font 
- style="color: #0000ff;"
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><span style="font-weight: bold;"><font style="color: #0000ff;"
 	color=#0000FF>Menu command:</font></span>&nbsp;<span style="font-style: italic;">New</span><span 
  style="font-style: italic;"> Kill Filter </span>or<span style="font-style: italic;"> 
  </span><span style="font-style: italic;">New</span><span style="font-style: italic;"> 
  Watch Filter</span><span style="font-style: italic;"> (Filter Menu)</span></p>
 
-<p style="margin-left: 117.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			text-indent: -98.50pt;"><span style="font-weight: bold;"><font 
- style="color: #0000ff;"
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><span style="font-weight: bold;"><font style="color: #0000ff;"
 	color=#0000FF>Keyboard shortcut:</font></span>&nbsp;Ctrl+K for kill 
  filters or Ctrl+W for watch filters</p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 9.00pt;
-			text-indent: -17.50pt;">3.&nbsp;Complete the settings in the 
- Add Filter dialog, as in the previous procedure. However, in this procedure, 
- the <span style="font-style: italic;">Match</span> field is blank, requiring 
- the user to enter a <a href="javascript:BSSCPopup('AN0O9QK.htm');"
-						id=A5>filter expression</a><!--begin!kadov{{--><script 
+<ol start=3
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Complete 
+ the settings in the Add Filter dialog, as in the previous procedure. However, 
+ in this procedure, the <span style="font-style: italic;">Match</span> 
+ field is blank, requiring the user to enter a <a href="javascript:BSSCPopup('AN0O9QK.htm');"
+													id=A5>filter expression</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A5');
 //--></script><!--}}end!kadov--> 
- that uses the valid syntax required.</p>
+ that uses the valid syntax required.</p></li>
+</ol>
 
-<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
-	color=#0000FF>See Also:</font></span></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>See Also:</font></span></p>
 
-<p style="margin-top: 6.00pt;"><a href="Using_Filters_to_Train_RBI.htm">Using 
- Filters to Train RBI</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Using_Filters_to_Train_RBI.htm">Using Filters to Train RBI</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Agent_s_Expression_Language.htm">Agent's 
- Expression Language</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Expression_Language.htm">Agent's Expression Language</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Characters_Used_in_Expressions.htm">Characters 
- Used in Expressions</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Regular_Expressions_Reference.htm">Regular 
- Expressions Reference</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Regular_Expressions_Reference.htm">Regular Expressions Reference</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Expression_Examples.htm">Expression 
- Examples</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Expression_Examples.htm">Expression Examples</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="How_to_Filter_Out_Spam.htm">How 
- to Filter Out Spam</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Filtering_Email_by_Account.htm">Filtering Email by Account</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="How_to_Create_View_Filters.htm">How 
- to Create View Filters</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Create_View_Filters.htm">How to Create View Filters</a></p>
 
 </body>
 

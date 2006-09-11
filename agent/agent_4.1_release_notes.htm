@@ -1,0 +1,209 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 4.1 Release Notes</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1170>
+<meta name=layout-width content=875>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>Agent 4.1 Release Notes</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 4.1 provides fixes to problems reported by users and adds minor functionality 
+ to Agent 4.0.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<!--(Table)=========================================================-->
+<!--begin!kadov{{--><div align=left><!--}}end!kadov-->
+<table x-use-null-cells
+		style="margin-left: 6.5px;
+				x-cell-content-align: Center;
+				float: alignleft;
+				border-spacing: 0px;
+				border-spacing: 0px;"
+		cellspacing=0>
+<col>
+
+<tr style="x-cell-content-align: center;"
+	valign=middle>
+<td style="padding-right: 10px;
+			padding-left: 10px;
+			border-left-style: Solid;
+			border-left-color: #000000;
+			border-top-color: #000000;
+			border-top-style: Solid;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;
+			border-left-width: 1px;
+			border-top-width: 1px;
+			border-bottom-width: 1px;
+			border-right-width: 1px;
+			background-color: #ebebeb;"
+	bgcolor=#EBEBEB>
+<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Upgrade Notes</span>: 
+ </p>
+<p class=Topic-Text-Indent>If you are upgrading from Agent 4.0, you may 
+ upgrade directly to Agent 4.1.</p>
+<p class=Topic-Text-Indent>If you are a new user, please see our <a href="CM_HELPGETTINGSTARTED.htm">Getting 
+ Started for New Users</a> section.</p>
+<p class=Topic-Text-Indent>If you are upgrading from Agent 2.0 or Agent 
+ 1.x, please see <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->our 
+ <a href="Getting_Started_with_Agent_3_0_Current_User.htm">Getting Started 
+ for Users Upgrading from Agent 2.0 or Agent 1.x</a> section. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that Agent 4.1 is <span style="font-weight: bold;">not</span> backwards 
+ compatible with Agent 2.0 or Agent 1.x. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Please 
+ make sure you <a href="Backup_Your_Data.htm">back up your data</a> before 
+ installing Agent 4.1.</p>
+<p class=Topic-Text-Indent>Agent 4.1 is backwards compatible with Agent 
+ 3.x. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
+ if you revert to Agent 3.x, data for several features (e.g. property schemes 
+ and the address book) will not be available in Agent 3.x.</p>
+<p class=topic-text-indent>&nbsp;</td></tr>
+</table>
+<!--begin!kadov{{--></div><!--}}end!kadov-->
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Problems Fixed</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed the following fatal program errors:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Converting 
+ HTML to plain text (e.g. for printing a message) when the character set 
+ was unknown would prompt the user to supply the character set, after which 
+ Agent would crash.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if a server closed a connection unexpectedly immediately after 
+ a task finished with the connection, when the connection was about to 
+ go idle to wait for the next task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
+ saw this most often if a server closed the connection immediately after 
+ Agent finished retrieving a message body.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if the Explain dialog for inbound messages displayed the text 
+ of a traditional filter that was longer than about 1000 characters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Some 
+ users have pretty amazing filters!)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>An 
+ internal error would occur in email retrieval tasks if Agent's data directory 
+ was mapped to a network drive using a UNC name of the form &quot;\\host\...&quot;. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The error 
+ was occurring when Agent tried to create the directory for storing email 
+ log files.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
+ some obscure cases deleting an entry from the address book would cause 
+ Agent to crash. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, create an address book with a single entry. Open a composition 
+ window and the Pick Address dialog. Select the only item in the list, 
+ then uncheck <span style="font-weight: bold;">Show excluded email addresses</span>. 
+ Now open the address book and delete the entry. Agent mayy crash, depending 
+ on the state of memory.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
+ address entries from a .csv file might crash if one or more of the data 
+ lines in the file did not contain all the information defined in the first 
+ line of the file.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ could crash if a server closed a connection unexpectedly after Agent had 
+ finished downloading data but was still processing the data.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if the user canceled a task while the task was running a function 
+ in a separate thread. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ now delays the cancel operation until all functions have completed.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would crash if there was an empty XML section at the very end of agent.ini 
+ and the last line did not end with a newline character.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ would fail to close TCP sockets if the server at the other end of the 
+ connection closed the socket before Agent did. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Amazingly, 
+ this bug has been in Agent from the very first release.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ error could happen if a connection to a news server timed out and the 
+ server closed the connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ could also happen if a server was very quick to close a connection after 
+ Agent signed off. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you ran Agent long enough, in theory the system could run out of sockets.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ some cases Agent downloaded the wrong sections if some multipart sections 
+ had already been retrieved.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ some cases high priority tasks would finish behind lower priority tasks. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This behavior 
+ was related to the way Agent throttles get-body tasks.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ an outbound distribution list a validation error appeared if there was 
+ a period or comma at the end of a line defining a list entry.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Review Recent Emails dialog was not always sorting by date correctly.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ would create the old address book file, personal.aab, if you sent an email 
+ message and the email address was incorrect or was unknown.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ error &quot;String too long&quot; occurred when receiving some email messages.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ made several minor updates to the help file.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features Added</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ added the keyboard accelerator Ctrl+Shift+J for Jump to URL. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 
+ versions prior to Agent 4 this accelerator was Ctrl+J, but that is now 
+ used for Move to Junk.)</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+</body>
+
+</html>

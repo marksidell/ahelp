@@ -1,81 +1,506 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Regular Expressions Reference</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Regular Expressions Reference</H1>
- <P style="margin-top:6.00pt;margin-bottom:9.00pt;"><font  color='#010100'>If you are an advanced user who understands what &quot;regular&quot; expressions are, you can use this highly specific UNIX based expression to create complex filters.  (If you are a novice, you should first see the topic </font><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A><font  color='#010100'> for background about expressions.)</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='red'>Note:</font></span><font  color='#010100'> </font><span style="font-weight:bold; "><font  color='#010100'>Use Regular Expressions Only When Necessary.</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Because of the extra computation required to evaluate regular expressions, we recommend that you use them only when necessary, especially in Usenet and email filters, where the time required to evaluate filters can significantly affect online performance.  If all you need to do is match words, then it is much faster to use Agent's simpler word-matching syntax.  For example, the following word-based filter:</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: this is a test</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>is much faster than this regular expression filter, which is roughly equivalent</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: { this is a test }</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>In general, you should find that you need to use regular expressions only if you need to:</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·</font></font><font  color='#010100'>&nbsp;match punctuation characters that are not normally treated as &quot;words&quot;.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:12.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·</font></font><font  color='#010100'>&nbsp;match text that appears inside of words.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>How to Include Regular Expressions in Filter Expressions</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Anywhere a sequence of words to be matched can appear in a filter expression, you can include a regular expression enclosed in </font><font  color='blue'>{..} </font><font  color='#010100'>(curly braces).  Here's an example of a regular expression, combined with a sequence of words to be matched, as well:</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'><font  face='Courier New'>subject: (this is a test and {[0-9]+})</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;"><font  color='#010100'>This example matches any subject containing the phrase &quot;this is a test&quot; AND a regular expression consisting of any sequence of one or more digits.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>Rules for Writing Regular Expressions</font></font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'><font  face='Helv'>The simplest regular expression is called an &quot;atom&quot;.  An atom can be any of the following:</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>Any character that doesn't otherwise have special meaning.  For example, the letter &quot;a&quot; is an atom that matches &quot;a&quot; or &quot;A&quot; in the field being tested.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>The </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>.</font></font></span><font  color='#010100'><font  face='Helv'> (dot) character.  A dot matches </font></font><span style="font-style:italic; "><font  color='#010100'><font  face='Helv'>any </font></font></span><font  color='#010100'><font  face='Helv'>character.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>The </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>^</font></font></span><font  color='#010100'><font  face='Helv'> (carat) character, which matches the beginning of the field being tested.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>The </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>$</font></font></span><font  color='#010100'><font  face='Helv'> (dollar sign) character, which matches the end of the field.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>The </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>\</font></font></span><font  color='#010100'><font  face='Helv'> (backslash) character, followed by any character.  You can use backslash to &quot;quote&quot; characters that otherwise have special meaning.  For example, to match the literal character &quot;</font></font><span style="font-weight:bold; "><font  color='#010100'><font  face='Helv'>.</font></font></span><font  color='#010100'><font  face='Helv'>&quot;, you would write </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>&quot;\.&quot;</font></font></span><font  color='#010100'><font  face='Helv'>.  Without the backslash, the &quot;</font></font><span style="font-weight:bold; "><font  color='#010100'><font  face='Helv'>.</font></font></span><font  color='#010100'><font  face='Helv'>&quot; would match any character, not just &quot;</font></font><span style="font-weight:bold; "><font  color='#010100'><font  face='Helv'>.</font></font></span><font  color='#010100'><font  face='Helv'>&quot;.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>Any more complex regular expression enclosed in parentheses </font></font><font  color='blue'><font  face='Helv'>(...)</font></font><font  color='#010100'><font  face='Helv'>.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font></font><font  color='#010100'><font  face='Helv'>A &quot;range&quot; of characters, enclosed in </font></font><font  color='blue'><font  face='Helv'>[...] </font></font><font  color='#010100'><font  face='Helv'>square brackets.  A range is defined according to the following rules:</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'>a.</font><font  color='#010100'><font  face='Helv'>&nbsp;A range may be a simple list of characters.  For example, the range </font></font><font  color='blue'><font  face='Helv'>[qwerty]</font></font><font  color='#010100'><font  face='Helv'> matches a single occurrence of any of the characters q, w, e, r, t, or y.</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Helv'>b.&nbsp;A range may be a character range, specified as x-z.  For example, the range </font></font><font  color='blue'><font  face='Helv'>[0-9]</font></font><font  color='#010100'><font  face='Helv'> matches a single occurrence of any character in the range 0 through 9.</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Helv'>c.&nbsp;More complex ranges may be built with the previous two rules.  For example, the range </font></font><font  color='blue'><font  face='Helv'>[a-z0-9]</font></font><font  color='#010100'><font  face='Helv'> matches any letter or digit.  (Remember that Agent's regular expressions are normally case-insensitive.  That's why you don't need to include A-Z in the range.)</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Helv'>d.&nbsp;If a range begins with a ^ character, it matches any character </font></font><span style="font-style:italic; "><font  color='#010100'><font  face='Helv'>not </font></font></span><font  color='#010100'><font  face='Helv'>in the specified range.  For example, the range </font></font><font  color='blue'><font  face='Helv'>[^a-z0-9]</font></font><font  color='#010100'><font  face='Helv'> matches any character that is </font></font><span style="font-style:italic; "><font  color='#010100'><font  face='Helv'>not</font></font></span><font  color='#010100'><font  face='Helv'> a letter or a digit.</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:12.00pt;text-indent:-17.50pt;"><font  color='#010100'><font  face='Helv'>e.&nbsp;To include the characters </font></font><font  color='blue'><font  face='Helv'>\</font></font><font  color='#010100'><font  face='Helv'>, </font></font><font  color='blue'><font  face='Helv'>^</font></font><font  color='#010100'><font  face='Helv'>,</font></font><font  color='blue'><font  face='Helv'> [</font></font><font  color='#010100'><font  face='Helv'>,</font></font><font  color='blue'><font  face='Helv'> ]</font></font><font  color='#010100'><font  face='Helv'> , or </font></font><font  color='blue'><font  face='Helv'>-</font></font><font  color='#010100'><font  face='Helv'> inside a range as literals, prefix them with a </font></font><font  color='blue'><font  face='Helv'>\</font></font><font  color='#010100'><font  face='Helv'> backslash.  For example, the range </font></font><font  color='blue'><font  face='Helv'>[^\^\]]</font></font><font  color='#010100'><font  face='Helv'> matches any character that is </font></font><span style="font-style:italic; "><font  color='#010100'><font  face='Helv'>not </font></font></span><font  color='blue'><font  face='Helv'>^</font></font><font  color='#010100'><font  face='Helv'> or </font></font><font  color='blue'><font  face='Helv'>]</font></font><font  color='#010100'><font  face='Helv'>.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'><font  face='Helv'>Controlling the Extent of an Atom's Match</font></font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'><font  face='Helv'>You can modify an atom by following it with special operators that control how much of the field the atom should match.  The special operators are:</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>*</font></font></span><font  color='#010100'><font  face='Helv'>&nbsp;This matches a sequence of zero or more matches of the atom.  For example, the expression {a*} matches zero or more occurrences of the letter a.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>+</font></font></span><font  color='#010100'><font  face='Helv'>&nbsp;This matches a sequence of one or more matches of the atom.  For example, the expression {[0-9]+} matches one or more digits.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>?</font></font></span><font  color='#010100'><font  face='Helv'>&nbsp;This matches zero or one occurrence of the atom.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='red'><font  face='Helv'>Note:</font></font></span><font  color='#010100'><font  face='Helv'> These operators apply the the entire preceeding sequence of characters.  (This behavior is different from other regular expression parsers with which you may be familiar.)  For example,</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'><font  face='Helv'>{abc*}</font></font><font  color='#010100'><font  face='Helv'> matches zero or more occurrences of the sequence &quot;abc&quot;.  Thus, it matches nothing, &quot;abc&quot;, &quot;abcabc&quot;, &quot;abcabcabc&quot;, etc.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'><font  face='Helv'>To apply an operator to a subset of the preceeding characters, enclose the desired subset in parentheses.  For example:</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;"><font  color='blue'><font  face='Helv'>{ab(c)*}</font></font><font  color='#010100'><font  face='Helv'> matches &quot;ab&quot; followed by zero or more occurrences of the letter &quot;c&quot;.  Thus, it matches &quot;ab&quot;, &quot;abc&quot;, &quot;abcc&quot;, &quot;abccc&quot;, etc.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>Concatenating Atoms</font></font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'><font  face='Helv'>You can concatenate atoms to form more complex sequences to be matched.  Some examples:</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-71.50pt;"><font  color='blue'><font  face='Helv'>{forte}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches the sequence consisting of &quot;f&quot;, followed by &quot;o&quot;, followed by &quot;r&quot;, followed by &quot;t&quot;, followed by &quot;e&quot;.</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-71.50pt;"><font  color='blue'><font  face='Helv'>{a?b}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches zero or one occurrences of the letter a, followed by one occurrence of the letter b.  Thus, it matches &quot;ab&quot; and &quot;b&quot;.</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-71.50pt;"><font  color='blue'><font  face='Helv'>{[0-9]+/[0-9]+}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches one or more digits, followed by a &quot;/&quot; character, followed by another sequence of one or more digits.</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-71.50pt;"><font  color='blue'><font  face='Helv'>{foo(bar)*}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches the sequence &quot;foo&quot;, followed by zero or more occurrences of the sequence &quot;bar&quot;.  Thus, it matches, &quot;foo&quot;, &quot;foobar&quot;, &quot;foobarbar&quot;, &quot;foobarbarbar&quot;, etc.</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:12.00pt;text-indent:-71.50pt;"><font  color='blue'><font  face='Helv'>{^foo.*bar}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches the sequence &quot;foo&quot;, followed a sequence of zero or more occurrences of </font></font><span style="font-style:italic; "><font  color='#010100'><font  face='Helv'>any </font></font></span><font  color='#010100'><font  face='Helv'>character, followed by the sequence &quot;bar&quot;.  In addition, the ^ requires that the match occur at the beginning of the field.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>Alternation</font></font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'><font  face='Helv'>You can specify alternative matches, by combining sequences of atoms with the </font></font><span style="font-weight:bold; "><font  color='blue'><font  face='Helv'>|</font></font></span><font  color='#010100'><font  face='Helv'> operator.  For example,</font></font></P>
- <P style="margin-left:45.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-44.50pt;"><font  color='blue'><font  face='Helv'>{a|b}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches either the letter &quot;a&quot; or the letter &quot;b&quot;.</font></font></P>
- <P style="margin-left:45.00pt;margin-top:6.00pt;margin-bottom:12.00pt;text-indent:-44.50pt;"><font  color='blue'><font  face='Helv'>{foo|bar}</font></font><font  color='#010100'><font  face='Helv'>&nbsp;matches either the sequence &quot;foo&quot; or the sequence &quot;bar&quot;.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>Filter Operators Applied to Regular Expressions</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>You can apply the filter operators </font><span style="font-weight:bold; "><font  color='blue'>=</font></span><font  color='#010100'> (match entire field) and % (case-sensitive) to regular expressions in the same way that you can use them with word phrases.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>= </font></span><span style="font-weight:bold; font-style:italic; "><font  color='#010100'>Exact Match Operator</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>If a regular expression is preceded by =, Agent must match the entire field.  For example, the following filter:</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: ={begin.*end}</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>matches any subject that starts with the characters &quot;begin&quot;, ends with the characters &quot;end&quot; and contains any characters in between.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>As with word phrases, when the </font><span style="font-weight:bold; "><font  color='blue'>=</font></span><font  color='#010100'> operator is applied to a subject field, Agent first removes any &quot;Re: &quot; prefixes before performing the match.  For example, the filter</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: ={testing}</font></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;"><font  color='#010100'>matches both &quot;testing&quot; and &quot;Re: testing&quot;.  But, it does </font><span style="font-style:italic; "><font  color='#010100'>not </font></span><font  color='#010100'>match &quot;more testing&quot;, since the </font><span style="font-weight:bold; "><font  color='blue'>=</font></span><font  color='#010100'> operator requires an exact match of the entire field.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>% </font></span><span style="font-weight:bold; font-style:italic; "><font  color='#010100'>Case Sensitive Operator</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The % operator causes the entire regular expression to be case-sensitive.  Otherwise, regular expressions in Agent filters are case-</font><span style="font-style:italic; "><font  color='#010100'>insensitive.  </font></span><font  color='#010100'>For example, the filter</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: %{[A-Z]+}</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>matches a subject containing a sequence of one or more CAPITAL LETTERS.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>But, the filter</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='blue'>subject: {[a-z]+}</font></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;"><font  color='#010100'>matches a subject containing a sequence of one or more letters, in any combination of lower-case or CAPITALS.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Create_Message_Filters.htm">How to Create Message Filters</A></P>
- <P style="margin-top:6.00pt;"><A href="Agent_s_Expression_Language.htm">Agent's Expression Language</A></P>
- <P style="margin-top:6.00pt;"><A href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</A></P>
- <P style="margin-top:6.00pt;"><A href="Expression_Examples.htm">Expression Examples</A></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</A></P>
- <P style="margin-top:6.00pt;"><A href="How_to_Create_View_Filters.htm">How to Create View Filters</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Regular Expressions Reference</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=2153>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+<!--(Scripts)=======================================================-->
+
+<script LANGUAGE=JavaScript
+		TITLE="BSSC Special Effects"
+		src="..\ehlpdhtm.js"></script>
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>Regular Expressions Reference</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>If you are an advanced user who understands what &quot;regular&quot; 
+ expressions are, you can use this highly specific UNIX based expression 
+ to create complex filters. (If you are a novice, you should first see 
+ the topic </font><a href="Agent_s_Expression_Language.htm">Agent's Expression 
+ Language</a><font style="color: #010100;"
+					color=#010100> for background about expressions.)</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Use Regular Expressions Only When Necessary.</font></span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Because of the extra computation required to evaluate 
+ regular expressions, we recommend that you use them only when necessary, 
+ especially in Usenet and email filters, where the time required to evaluate 
+ filters can significantly affect online performance. If all you need to 
+ do is match words, then it is much faster to use Agent's simpler word-matching 
+ syntax. For example, the following word-based filter:</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #0000ff;"
+	color=#0000FF>subject: this is a test</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>is much faster than this regular expression filter, which 
+ is roughly equivalent</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #0000ff;"
+	color=#0000FF>subject: { this is a test }</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>In general, you should find that you need to use regular 
+ expressions only if you need to:</font></p>
+
+<ul>
+	
+	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>match punctuation characters that are not normally treated 
+ as &quot;words&quot;.</font></p></li>
+	
+	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>match text that appears inside of words.</font></p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to Include 
+ Regular Expressions in Filter Expressions</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Anywhere a sequence of words to be matched can appear 
+ in a filter expression, you can include a regular expression enclosed 
+ in </font><font style="color: #0000ff;"
+				color=#0000FF>{..} </font><font style="color: #010100;"
+												color=#010100>(curly braces). 
+ Here's an example of a regular expression, combined with a sequence of 
+ words to be matched, as well:</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF><font style="font-family: 'Courier New';"
+															face="Courier New">subject: 
+ (this is a test and {[0-9]+})</font></font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>This example matches any subject containing the phrase 
+ &quot;this is a test&quot; AND a regular expression consisting of any 
+ sequence of one or more digits.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="font-family: Arial, sans-serif; color: #000000;">Rules for Writing 
+ Regular Expressions</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ simplest regular expression is called an &quot;atom&quot;. An atom can 
+ be any of the following:</p>
+
+<ul>
+	
+	<li style="color: #010100; font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Any 
+ character that doesn't otherwise have special meaning. For example, the 
+ letter &quot;a&quot; is an atom that matches &quot;a&quot; or &quot;A&quot; 
+ in the field being tested.</p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>The </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>.</font></span><font style="color: #010100;"
+										color=#010100> (dot) character. 
+ A dot matches <span style="font-style: italic;">any </span>character.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>The </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>^</font></span><font style="color: #010100;"
+										color=#010100> (carat) character, 
+ which matches the beginning of the field being tested.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>The </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>$</font></span><font style="color: #010100;"
+										color=#010100> (dollar sign) character, 
+ which matches the end of the field.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>The </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>\</font></span><font style="color: #010100;"
+										color=#010100> (backslash) character, 
+ followed by any character. You can use backslash to &quot;quote&quot; 
+ characters that otherwise have special meaning. For example, to match 
+ the literal character &quot;<span style="font-weight: bold;">.</span>&quot;, 
+ you would write </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>&quot;\.&quot;</font></span><font style="color: #010100;"
+													color=#010100>. Without 
+ the backslash, the &quot;<span style="font-weight: bold;">.</span>&quot; 
+ would match any character, not just &quot;<span style="font-weight: bold;">.</span>&quot;.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>Any more complex regular expression enclosed in parentheses 
+ </font><font style="color: #0000ff;"
+				color=#0000FF>(...)</font><font style="color: #010100;"
+												color=#010100>.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #010100;"
+	color=#010100>A &quot;range&quot; of characters, enclosed in </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>[...] </font><font style="color: #010100;"
+									color=#010100>square brackets. A range 
+ is defined according to the following rules:</font></p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 84px;"><font style="color: #010100;"
+									color=#010100>a.&nbsp;A range may be 
+ a simple list of characters. For example, the range </font><font style="color: #0000ff;"
+	color=#0000FF>[qwerty]</font><font style="color: #010100;"
+										color=#010100> matches a single 
+ occurrence of any of the characters q, w, e, r, t, or y.</font></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 84px;"><font style="color: #010100;"
+									color=#010100>b.&nbsp;A range may be 
+ a character range, specified as x-z. For example, the range </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>[0-9]</font><font style="color: #010100;"
+									color=#010100> matches a single occurrence 
+ of any character in the range 0 through 9.</font></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 84px;"><font style="color: #010100;"
+									color=#010100>c.&nbsp;More complex 
+ ranges may be built with the previous two rules. For example, the range 
+ </font><font style="color: #0000ff;"
+				color=#0000FF>[a-z0-9]</font><font style="color: #010100;"
+													color=#010100> matches 
+ any letter or digit. (Remember that Agent's regular expressions are normally 
+ case-insensitive. That's why you don't need to include A-Z in the range.)</font></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 84px;"><font style="color: #010100;"
+									color=#010100>d.&nbsp;If a range begins 
+ with a ^ character, it matches any character <span style="font-style: italic;">not 
+ </span>in the specified range. For example, the range </font><font style="color: #0000ff;"
+	color=#0000FF>[^a-z0-9]</font><font style="color: #010100;"
+										color=#010100> matches any character 
+ that is <span style="font-style: italic;">not</span> a letter or a digit.</font></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 84px;"><font style="color: #010100;"
+									color=#010100>e.&nbsp;To include the 
+ characters </font><font style="color: #0000ff;"
+						color=#0000FF>\</font><font style="color: #010100;"
+													color=#010100>, </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>^</font><font style="color: #010100;"
+								color=#010100>,</font><font style="color: #0000ff;"
+															color=#0000FF> 
+ [</font><font style="color: #010100;"
+				color=#010100>,</font><font style="color: #0000ff;"
+											color=#0000FF> ]</font><font 
+ style="color: #010100;"
+	color=#010100> , or </font><font style="color: #0000ff;"
+									color=#0000FF>-</font><font style="color: #010100;"
+	color=#010100> inside a range as literals, prefix them with a </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>\</font><font style="color: #010100;"
+								color=#010100> backslash. For example, 
+ the range </font><font style="color: #0000ff;"
+						color=#0000FF>[^\^\]]</font><font style="color: #010100;"
+															color=#010100> 
+ matches any character that is </font><span style="font-style: italic;"><font 
+ style="color: #010100;"
+	color=#010100>not </font></span><font style="color: #0000ff;"
+											color=#0000FF>^</font><font 
+ style="color: #010100;"
+	color=#010100> or </font><font style="color: #0000ff;"
+									color=#0000FF>]</font><font style="color: #010100;"
+	color=#010100>.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Controlling the 
+ Extent of an Atom's Match</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can modify an atom by following it with special operators that control 
+ how much of the field the atom should match. The special operators are:</p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF><span style="font-weight: bold;">*</span></font><font 
+ style="color: #010100;"
+	color=#010100>&nbsp;This matches a sequence of zero or more matches 
+ of the atom. For example, the expression {a*} matches zero or more occurrences 
+ of the letter a.</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF><span style="font-weight: bold;">+</span></font><font 
+ style="color: #010100;"
+	color=#010100>&nbsp;This matches a sequence of one or more matches 
+ of the atom. For example, the expression {[0-9]+} matches one or more 
+ digits.</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF><span style="font-weight: bold;">?</span></font><font 
+ style="color: #010100;"
+	color=#010100>&nbsp;This matches zero or one occurrence of the atom.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #ff0000;"
+	color=#FF0000><span style="font-weight: bold;">Note:</span></font><font 
+ style="color: #010100;"
+	color=#010100> These operators apply to the entire preceding sequence 
+ of characters. (This behavior is different from other regular expression 
+ parsers with which you may be familiar.) For example,</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>{abc*}</font><font 
+ style="color: #010100;"
+	color=#010100> matches zero or more occurrences of the sequence &quot;abc&quot;. 
+ Thus, it matches nothing, &quot;abc&quot;, &quot;abcabc&quot;, &quot;abcabcabc&quot;, 
+ etc.</font></p>
+
+<p class=Dialog-Option-Text-Indent>To apply an operator to a subset of 
+ the preceeding characters, enclose the desired subset in parentheses. 
+ For example:</p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>{ab(c)*}</font><font 
+ style="color: #010100;"
+	color=#010100> matches &quot;ab&quot; followed by zero or more occurrences 
+ of the letter &quot;c&quot;. Thus, it matches &quot;ab&quot;, &quot;abc&quot;, 
+ &quot;abcc&quot;, &quot;abccc&quot;, etc.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Concatenating 
+ Atoms</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can concatenate atoms to form more complex sequences to be matched. Some 
+ examples:</p>
+
+<ul>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #0000ff;"
+	color=#0000FF>{forte}</font><font style="color: #010100;"
+										color=#010100>&nbsp;matches the 
+ sequence consisting of &quot;f&quot;, followed by &quot;o&quot;, followed 
+ by &quot;r&quot;, followed by &quot;t&quot;, followed by &quot;e&quot;.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #0000ff;"
+	color=#0000FF>{a?b}</font><font style="color: #010100;"
+									color=#010100>&nbsp;matches zero or 
+ one occurrences of the letter a, followed by one occurrence of the letter 
+ b. Thus, it matches &quot;ab&quot; and &quot;b&quot;.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #0000ff;"
+	color=#0000FF>{[0-9]+/[0-9]+}</font><font style="color: #010100;"
+												color=#010100>&nbsp;matches 
+ one or more digits, followed by a &quot;/&quot; character, followed by 
+ another sequence of one or more digits.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #0000ff;"
+	color=#0000FF>{foo(bar)*}</font><font style="color: #010100;"
+											color=#010100>&nbsp;matches 
+ the sequence &quot;foo&quot;, followed by zero or more occurrences of 
+ the sequence &quot;bar&quot;. Thus, it matches, &quot;foo&quot;, &quot;foobar&quot;, 
+ &quot;foobarbar&quot;, &quot;foobarbarbar&quot;, etc.</font></p></li>
+	
+	<li style="font-family: Arial, sans-serif;"
+		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><font 
+ style="color: #0000ff;"
+	color=#0000FF>{^foo.*bar}</font><font style="color: #010100;"
+											color=#010100>&nbsp;matches 
+ the sequence &quot;foo&quot;, followed a sequence of zero or more occurrences 
+ of <span style="font-style: italic;">any </span>character, followed by 
+ the sequence &quot;bar&quot;. In addition, the ^ requires that the match 
+ occur at the beginning of the field.</font></p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Alternation</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>You can specify alternative matches, by combining sequences 
+ of atoms with the </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>|</font></span><font style="color: #010100;"
+										color=#010100> operator. For example,</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>{a|b}</font><font 
+ style="color: #010100;"
+	color=#010100>&nbsp;matches either the letter &quot;a&quot; or the 
+ letter &quot;b&quot;.</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>{foo|bar}</font><font 
+ style="color: #010100;"
+	color=#010100>&nbsp;matches either the sequence &quot;foo&quot; or 
+ the sequence &quot;bar&quot;.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Filter Operators 
+ Applied to Regular Expressions</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>You can apply the filter operators </font><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>=</font></span><font style="color: #010100;"
+										color=#010100> (match entire field) 
+ and % (case-sensitive) to regular expressions in the same way that you 
+ can use them with word phrases.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #010100;"
+									color=#010100>= </font></span><span 
+ style="font-weight: bold; font-style: italic;"><font style="color: #010100;"
+														color=#010100>Exact 
+ Match Operator</font></span></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>If a regular expression 
+ is preceded by =, Agent must match the entire field. For example, the 
+ following filter:</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>subject: ={begin.*end}</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>matches any subject 
+ that starts with the characters &quot;begin&quot;, ends with the characters 
+ &quot;end&quot; and contains any characters in between.</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>As with word phrases, 
+ when the </font><span style="font-weight: bold;"><font style="color: #0000ff;"
+														color=#0000FF>=</font></span><font 
+ style="color: #010100;"
+	color=#010100> operator is applied to a subject field, Agent first 
+ removes any &quot;Re: &quot; prefixes before performing the match. For 
+ example, the filter</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>subject: ={testing}</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>matches both &quot;testing&quot; 
+ and &quot;Re: testing&quot;. But, it does </font><span style="font-style: italic;"><font 
+ style="color: #010100;"
+	color=#010100>not </font></span><font style="color: #010100;"
+											color=#010100>match &quot;more 
+ testing&quot;, since the </font><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>=</font></span><font style="color: #010100;"
+										color=#010100> operator requires 
+ an exact match of the entire field.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #010100;"
+									color=#010100>% </font></span><span 
+ style="font-weight: bold; font-style: italic;"><font style="color: #010100;"
+														color=#010100>Case 
+ Sensitive Operator</font></span></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>The % operator causes 
+ the entire regular expression to be case-sensitive. Otherwise, regular 
+ expressions in Agent filters are case-</font><span style="font-style: italic;"><font 
+ style="color: #010100;"
+	color=#010100>insensitive. </font></span><font style="color: #010100;"
+													color=#010100>For example, 
+ the filter</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>subject: %{[A-Z]+}</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>matches a subject 
+ containing a sequence of one or more CAPITAL LETTERS.</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>But, the filter</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #0000ff;"
+										color=#0000FF>subject: {[a-z]+}</font></p>
+
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>matches a subject 
+ containing a sequence of one or more letters, in any combination of lower-case 
+ or CAPITALS.</font></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #0000ff;"
+	color=#0000FF><span class=SeeAlsoCharacter>See Also</span><span style="font-weight: bold;">:</span></font></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Create_Message_Filters.htm">How to Create Message Filters</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Expression_Language.htm">Agent's Expression Language</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Expression_Examples.htm">Expression Examples</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Create_View_Filters.htm">How to Create View Filters</a></p>
+
+</body>
+
+</html>

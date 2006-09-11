@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1866>
-<meta name=layout-width content=774>
+<meta name=layout-height content=1722>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -58,18 +58,20 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>Expression Examples</h1>
 
-<p style="margin-top: 6.00pt; margin-bottom: 8.00pt;">People create filters 
- for a variety of different reasons. What follows is a sampling of different 
- expressions you might want to refer to when creating your own filters.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>People 
+ create filters for a variety of different reasons. What follows is a sampling 
+ of different expressions you might want to refer to when creating your 
+ own filters.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 8.00pt;"><span style="font-weight: bold;"><font 
- style="color: #ff0000;"
-	color=#FF0000>Note:</font></span> To help you understand some of the 
- examples that use the more advanced regular expressions, the key parts 
- of the expression are indicated by a different color. Then below the example, 
- you can refer to the meaning of each part, according to its color.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #ff0000;"
+									color=#FF0000>Note:</font></span> To 
+ help you understand some of the examples that use the more advanced regular 
+ expressions, the key parts of the expression are indicated by a different 
+ color. Then below the example, you can refer to the meaning of each part, 
+ according to its color.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 4.00pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
 	color=#010100>To prevent &quot;spam&quot; from cluttering your </font></span><span 
  style="font-weight: bold;"><font style="color: #010100;"
@@ -77,9 +79,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  style="font-weight: bold;"><font style="color: #010100;"
 									color=#010100>:</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>&quot;Spam&quot;, 
- is the <!--kadov_tag{{<ignored>}}-->cyber-term<!--kadov_tag{{</ignored>}}--> 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>&quot;Spam&quot;, is the <!--kadov_tag{{<ignored>}}-->cyber-term<!--kadov_tag{{</ignored>}}--> 
  for unwanted messages of all sorts, from &quot;get-rich-quick&quot; schemes 
  to offensive or sensitive subjects. Spam infiltrates daily without your 
  permission, cluttering your </font><font style="color: #010100;"
@@ -89,7 +91,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  want their children exposed to certain types of material. Below are several 
  examples of expressions used to &quot;kill&quot; spam:</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 5.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
 	color=#010100>Example 1:</font></span><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -100,13 +103,14 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  add them to the expression. Note that in the example below, the vertical 
  bars are equivalent to the operator &quot;or&quot;.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
-															color=#010100>subject: 
- ($ | $$ | $$$* | $<!--kadov_tag{{<ignored>}}-->money*<!--kadov_tag{{</ignored>}}--> 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>subject: ($ | $$ | $$$* | $<!--kadov_tag{{<ignored>}}-->money*<!--kadov_tag{{</ignored>}}--> 
  | <!--kadov_tag{{<ignored>}}-->sex*<!--kadov_tag{{</ignored>}}--> | <!--kadov_tag{{<ignored>}}-->porn*|<!--kadov_tag{{</ignored>}}--> 
  <!--kadov_tag{{<ignored>}}-->xxx*<!--kadov_tag{{</ignored>}}-->)</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 5.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
 	color=#010100>Example 2:</font></span><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -115,43 +119,33 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  prevent Agent from retrieving message headers that start with odd characters 
  such as !, $, &lt;, -, etc. (usually spam)</font></font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 10.00pt;"><font style="color: #010100;"
-															color=#010100>subject: 
- ={</font><font style="color: #ff0000;"
-				color=#FF0000>^</font><font style="color: #0000ff;"
-											color=#0000FF>[^<!--kadov_tag{{<ignored>}}-->a-z<!--kadov_tag{{</ignored>}}-->&quot;].*</font><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>subject: ={</font><font style="color: #ff0000;"
+											color=#FF0000>^</font><font 
+ style="color: #0000ff;"
+	color=#0000FF>[^<!--kadov_tag{{<ignored>}}-->a-z<!--kadov_tag{{</ignored>}}-->&quot;].*</font><font 
  style="color: #010100;"
 	color=#010100>}</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 10.00pt;"><span style="font-weight: bold;"><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;">Note:</font></font></span><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;"> Regular expressions 
- in Agent are case-insensitive unless preceded by the % operator. So, this 
- will not filter out subjects that start with upper case letters, or those 
- that start with lower case letters, or those that start with a quotation 
- mark. Also, this filter </font></font><span style="font-style: italic;"><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;">will </font></font></span><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;">match subjects such 
- as &quot;[<!--kadov_tag{{<ignored>}}-->Q<!--kadov_tag{{</ignored>}}-->] 
+<p class=Dialog-Option-Text-Indent
+	style="color: #010100; font-family: Arial, sans-serif;"><span style="font-weight: bold;">Note:</span> 
+ Regular expressions in Agent are case-insensitive unless preceded by the 
+ % operator. So, this will not filter out subjects that start with upper 
+ case letters, or those that start with lower case letters, or those that 
+ start with a quotation mark. Also, this filter <span style="font-style: italic;">will 
+ </span>match subjects such as &quot;[<!--kadov_tag{{<ignored>}}-->Q<!--kadov_tag{{</ignored>}}-->] 
  How do I fix…&quot; and &quot;(fwd) Answers to…&quot;. So, you should 
- use it with caution.</font></font></p>
+ use it with caution.</p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 5.00pt;"><span style="font-size: 9pt; font-weight: bold;"><font 
+<p class=Dialog-Option-Text-Indent><span style="font-size: 9pt; font-weight: bold;"><font 
  style="color: #ff0000;"
 	color=#FF0000>Red part:</font></span><span style="font-size: 9pt;"><font 
  style="color: #ff0000;"
 	color=#FF0000> This &quot;^&quot; character says, &quot;Match if the 
  string is at the beginning of a line&quot;.</font></span></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 11.00pt;"><span style="font-size: 9pt; font-weight: bold;"><font 
+<p class=Dialog-Option-Text-Indent><span style="font-size: 9pt; font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>Blue part: </font></span><span style="font-size: 9pt;"><font 
  style="color: #0000ff;"
@@ -160,7 +154,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  read &quot;match any character that is *<!--kadov_tag{{<ignored>}}-->not*<!--kadov_tag{{</ignored>}}--> 
  any upper or lower case letter or quotation mark.</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
 	color=#010100>Example 3:</font></span><span style="font-weight: bold;"><font 
  style="color: #0000ff;"
@@ -175,79 +170,64 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  for the addresses in the To, Apparently-To, Cc, and <!--kadov_tag{{<ignored>}}-->Bcc<!--kadov_tag{{</ignored>}}--> 
  fields.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>not 
- any-recipient: (janedoe@server1.com or jdoe@server2.com)</font></p>
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>not any-recipient: 
+ (janedoe@server1.com or jdoe@server2.com)</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>This 
- will work for most spam. However, you may find that your own mail system 
- inserts an Apparently-To field to messages that are missing a To: or Cc: 
- field. The &quot;any-recipient&quot; filter matches the Apparently-To 
- field. If you'd prefer to have a filter that does not match that either, 
- try using the following expression:</font></p>
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>This will work for 
+ most spam. However, you may find that your own mail system inserts an 
+ Apparently-To field to messages that are missing a To: or Cc: field. The 
+ &quot;any-recipient&quot; filter matches the Apparently-To field. If you'd 
+ prefer to have a filter that does not match that either, try using the 
+ following expression:</font></p>
 
-<p style="margin-top: 6.00pt;"><font style="color: #010100;"
-									color=#010100>not any-recipient: (<!--kadov_tag{{<ignored>}}-->janedoe@abc.com<!--kadov_tag{{</ignored>}}--> 
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>not any-recipient: 
+ (<!--kadov_tag{{<ignored>}}-->janedoe@abc.com<!--kadov_tag{{</ignored>}}--> 
  or jdoe@xyz.com)</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 14.00pt;"><font style="color: #010100;"
-															color=#010100>and 
- not cc: (janedoe@abc.com or jdoe@xyz.com)</font></p>
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>and not cc: (janedoe@abc.com 
+ or jdoe@xyz.com)</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
 	color=#010100>To filter on a particular word:</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-family: Arial, sans-serif;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
-	color=#010100>Example 1:</font></span><span style="font-weight: bold;"><font 
+	color=#010100>Example 1:</span><span style="font-weight: bold;"> </span>To 
+ </font>match anything ending in &quot;teen&quot;, followed by a space 
+ or the end of the field, you can use the following expression:</p>
+
+<p class=Dialog-Option-Text-Indent>{teen( |$)}</p>
+
+<p class=Dialog-Option-Text-Indent>This will match <font style="color: #0000ff;"
+														color=#0000FF>seventeen</font>, 
+ or <font style="color: #0000ff;"
+			color=#0000FF>canteen</font><font style="color: #010100;"
+												color=#010100>,</font> 
+ or just <font style="color: #0000ff;"
+				color=#0000FF>teen</font>, but not <font style="color: #0000ff;"
+														color=#0000FF>teenager</font>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="font-family: Arial, sans-serif;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
-	color=#010100> </font></span><font style="color: #010100;"
-										color=#010100>To </font><font style="font-family: Helv;">match 
- anything ending in &quot;teen&quot;, followed by a space or the end of 
- the field, you can use the following expression:</font></p>
+	color=#010100>Example 2:</span><span style="font-weight: bold;"> </span>To 
+ </font>match teen anywhere in the subject, you can use the following expression:</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100><font 
- style="font-family: Helv;">{teen( |$)}</font></font></p>
+<p class=Dialog-Option-Text-Indent>{teen}</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="font-family: Helv;">This 
- will match </font><font style="color: #0000ff;"
-						color=#0000FF><font style="font-family: Helv;">seventeen</font></font><font 
- style="font-family: Helv;">, or </font><font style="color: #0000ff;"
-												color=#0000FF><font style="font-family: Helv;">canteen</font></font><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;">,</font></font><font 
- style="font-family: Helv;"> or just </font><font style="color: #0000ff;"
-													color=#0000FF><font 
- style="font-family: Helv;">teen</font></font><font style="font-family: Helv;">, 
- but not </font><font style="color: #0000ff;"
-						color=#0000FF><font style="font-family: Helv;">teenager</font></font><font 
- style="font-family: Helv;">.</font></p>
+<p class=Dialog-Option-Text-Indent>This will match <font style="color: #0000ff;"
+														color=#0000FF>teenager 
+ </font>or <font style="color: #0000ff;"
+				color=#0000FF>seventeen</font> or just <font style="color: #0000ff;"
+															color=#0000FF>teen</font>.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
- style="color: #010100;"
-	color=#010100>Example 2:</font></span><span style="font-weight: bold;"><font 
- style="color: #010100;"
-	color=#010100> </font></span><font style="color: #010100;"
-										color=#010100>To </font><font style="font-family: Helv;">match 
- teen anywhere in the subject, you can use the following expression:</font></p>
-
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100><font 
- style="font-family: Helv;">{teen}</font></font></p>
-
-<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="font-family: Helv;">This 
- will match </font><font style="color: #0000ff;"
-						color=#0000FF><font style="font-family: Helv;">teenager 
- </font></font><font style="font-family: Helv;">or </font><font style="color: #0000ff;"
-	color=#0000FF><font style="font-family: Helv;">seventeen</font></font><font 
- style="font-family: Helv;"> or just </font><font style="color: #0000ff;"
-													color=#0000FF><font 
- style="font-family: Helv;">teen</font></font><font style="font-family: Helv;">.</font></p>
-
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
 	color=#010100>To eliminate &quot;header-only&quot; files with little 
  or no body (especially useful in binary </font></span><span style="font-weight: bold;"><font 
@@ -256,27 +236,29 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  style="color: #010100;"
 	color=#010100>s):</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 10.00pt;"><font style="color: #0000ff;"
-															color=#0000FF>[1,2]</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #0000ff;"
+	color=#0000FF>[1,2]</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 10.00pt;"><font style="color: #010100;"
-															color=#010100>Note 
- that the lower range is 1, rather than 0. This is because some news servers 
- fail to add a line count to messages, causing all messages to have a count 
- of zero.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Note that the lower range is 1, rather than 0. This is 
+ because some news servers fail to add a line count to messages, causing 
+ all messages to have a count of zero.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;">To 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;">To 
  prevent retrieving headers that use ALL CAPS:</span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>Create 
- a filter that matches subjects with all caps. Use the filter to either 
- delete all matching messages or place them in a &quot;trash&quot; folder.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Create a filter that matches subjects with all caps. 
+ Use the filter to either delete all matching messages or place them in 
+ a &quot;trash&quot; folder.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>subject: 
- </font><span style="font-weight: bold;"><font style="color: #ff0000;"
-												color=#FF0000>=</font></span><font 
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>subject: </font><span 
+ style="font-weight: bold;"><font style="color: #ff0000;"
+									color=#FF0000>=</font></span><font 
  style="color: #010100;"
 	color=#010100>%{</font><font style="color: #0000ff;"
 								color=#0000FF>[^a-z]</font><span style="font-weight: bold;"><font 
@@ -284,9 +266,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	color=#008000>+</font></span><font style="color: #010100;"
 										color=#010100>}</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 10.00pt;"><span style="font-weight: bold;"><font 
- style="color: #010100;"
-	color=#010100><font style="font-family: Helv;">Note:</font></font></span><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #010100;"
+									color=#010100><font style="font-family: Helv;">Note:</font></font></span><font 
  style="color: #010100;"
 	color=#010100><font style="font-family: Helv;"> Regular expressions 
  in Agent are case-insensitive unless preceded by the % operator. The % 
@@ -294,9 +276,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  have upper case letters but no lower case letters, as well as those with 
  no letters at all.</font></font></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 5.00pt;"><span style="font-size: 9pt; font-weight: bold;"><font 
+<p class=Dialog-Option-Text-Indent><span style="font-size: 9pt; font-weight: bold;"><font 
  style="color: #ff0000;"
 	color=#FF0000>Red part:</font></span><span style="font-size: 9pt;"><font 
  style="color: #ff0000;"
@@ -304,60 +284,59 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  entire field&quot;. In other words, the field must consist entirely of 
  characters that are not lower-case letters.</font></span></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 5.00pt;"><span style="font-size: 9pt; font-weight: bold;"><font 
+<p class=Dialog-Option-Text-Indent><span style="font-size: 9pt; font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>Blue part: </font></span><span style="font-size: 9pt;"><font 
  style="color: #0000ff;"
 	color=#0000FF>This means &quot;match any character that is *not* a 
  lower case letter.&quot;</font></span></p>
 
-<p style="margin-left: 18.00pt;
-			margin-top: 6.00pt;
-			margin-bottom: 11.00pt;"><span style="font-size: 9pt; font-weight: bold;"><font 
+<p class=Dialog-Option-Text-Indent><span style="font-size: 9pt; font-weight: bold;"><font 
  style="color: #008000;"
 	color=#008000>Green part: </font></span><span style="font-size: 9pt;"><font 
  style="color: #008000;"
 	color=#008000>This means &quot;there must be one or more of the preceding 
  characters in the field.&quot;</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span style="font-weight: bold;"><font 
  style="color: #010100;"
 	color=#010100>To automatically file mail from people and mailing lists 
  you know about:</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span class=SeeAlsoCharacter>Note</span>: 
- With Agent 4.0 and greater you can (and should) use Agent's <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
-	id=a1>route by identity</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: With Agent 4.0 and greater you can 
+ (and should) use Agent's <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+							id=a1>route by identity</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
  (RBI) feature to file inbound mail from contacts, mailing lists and domains.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
 	color=#010100>Example 1:</span><span style="font-weight: bold;"> </span>You 
  might use the following expression to automatically </font>file known 
  mailing lists, company domains, addressed specifically to you.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>[&gt;Inbox] 
- To: jsmith AND Any-Sender: {</font><font style="color: #ff0000;"
-											color=#FF0000>@?</font><font 
- style="color: #010100;"
-	color=#010100>.</font><font style="color: #0000ff;"
-								color=#0000FF>+</font><span style="font-weight: bold;"><font 
- style="color: #008000;"
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>[&gt;Inbox] To: jsmith 
+ AND Any-Sender: {</font><font style="color: #ff0000;"
+								color=#FF0000>@?</font><font style="color: #010100;"
+															color=#010100>.</font><font 
+ style="color: #0000ff;"
+	color=#0000FF>+</font><span style="font-weight: bold;"><font style="color: #008000;"
 	color=#008000>\</font></span><font style="color: #010100;"
 										color=#010100>.</font><font style="color: #800080;"
 	color=#800080>no</font><font style="color: #010100;"
 								color=#010100>}</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 8.00pt;"><font style="color: #010100;"
-															color=#010100>Everything 
- else from the abroad or domestic not specifically addressed to you remains 
- in &gt;Unfiltered, which might be the default Inbox.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>Everything else from the abroad or domestic not specifically 
+ addressed to you remains in &gt;Unfiltered, which might be the default 
+ Inbox.</font></p>
 
 <p style="margin-left: 18.00pt;
 			margin-top: 6.00pt;
@@ -397,7 +376,8 @@ kadovFilePopupInit('a1');
  and if you lived in the United Kingdom, it would be &quot;.uk&quot;. Other 
  domains are .gov for government, edu for educational, and com for commercial.</font></span></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 5.00pt;"><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ "><font 
  style="color: #010100;"
 	color=#010100>Example 2:</font></span><span style="font-weight: bold;"><font 
  style="color: #010100;"
@@ -407,55 +387,51 @@ kadovFilePopupInit('a1');
  be routed to a Desktop Publishing folder, you might use the following 
  regular expression.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
-															color=#010100>[&gt;Desksystem] 
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>[&gt;Desksystem] 
  Subject: {desk.*sys}</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;"><font style="color: #010100;"
-															color=#010100>This 
- expression matches the string &quot;desk&quot; followed by any sequence 
- of other characters, followed by the string &quot;sys&quot;.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #010100;"
+	color=#010100>This expression matches the string &quot;desk&quot; followed 
+ by any sequence of other characters, followed by the string &quot;sys&quot;.</font></p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><span style="font-weight: bold;"><font 
- style="font-family: Helv;">To filter out multipart messages in non-binary 
- </font></span><span style="font-weight: bold;"><font style="font-family: Helv;">newsgroup</font></span><span 
- style="font-weight: bold;"><font style="font-family: Helv;">s</font></span><font 
- style="font-family: Helv;">:</font></p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="font-family: Arial, sans-serif;">To filter out multipart messages 
+ in non-binary newsgroups:</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="font-family: Helv;">This 
- means matching message headers that contain </font><font style="color: #0000ff;"
-															color=#0000FF><font 
- style="font-family: Helv;">(n/m).</font></font><font style="font-family: Helv;"> 
- Using the following expression:</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ means matching message headers that contain <font style="color: #0000ff;"
+													color=#0000FF>(n/m).</font> 
+ Using the following expression:</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100><font 
- style="font-family: Helv;">subject: </font></font>{<font style="font-family: Helv;">[[(][0-9]+/[0-9]+[])]}</font></p>
+<p class=Dialog-Option-Text-Indent><font style="color: #010100;"
+										color=#010100>subject: </font>{[[(][0-9]+/[0-9]+[])]}</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="font-family: Helv;">matches 
- subjects with </font><font style="color: #0000ff;"
-							color=#0000FF><font style="font-family: Helv;">(n/m)</font></font><font 
- style="font-family: Helv;"> or </font><font style="color: #0000ff;"
-											color=#0000FF><font style="font-family: Helv;">[n/m]</font></font><font 
- style="font-family: Helv;"> in the headers.</font></p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>matches 
+ subjects with <font style="color: #0000ff;"
+					color=#0000FF>(n/m)</font> or <font style="color: #0000ff;"
+														color=#0000FF>[n/m]</font> 
+ in the headers.</p>
 
-<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
-	color=#0000FF>See Also:</font></span></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="color: #0000ff;"
+	color=#0000FF><span class=SeeAlsoCharacter>See Also</span><span style="font-weight: bold;">:</span></font></p>
 
-<p style="margin-top: 6.00pt;"><a href="How_to_Create_Message_Filters.htm">How 
- to Create Message Filters</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Create_Message_Filters.htm">How to Create Message Filters</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Agent_s_Expression_Language.htm">Agent's 
- Expression Language</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Expression_Language.htm">Agent's Expression Language</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Characters_Used_in_Expressions.htm">Characters 
- Used in Expressions</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Characters_Used_in_Expressions.htm">Characters Used in Expressions</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="Regular_Expressions_Reference.htm">Regular 
- Expressions Reference</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Regular_Expressions_Reference.htm">Regular Expressions Reference</a></p>
 
-<p style="margin-top: 6.00pt;"><a href="How_to_Filter_Out_Spam.htm">How 
- to Filter Out Spam</a></p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Filter_Out_Spam.htm">How to Filter Out Spam</a></p>
 
 </body>
 

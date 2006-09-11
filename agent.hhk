@@ -1789,6 +1789,11 @@
       <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Filtering email by account">
+      <param name="Name" value="Filtering Email by Account">
+      <param name="Local" value="agent\Filtering_Email_by_Account.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Message Filters">
       <param name="Name" value="Add Email Filter dialog box">
       <param name="Local" value="agent\DLG_ADDMAILFILTER.htm">
@@ -1806,6 +1811,8 @@
       <param name="Local" value="agent\Using_Filters_to_Train_RBI.htm">
       <param name="Name" value="Filtering on the Newsgroups Field">
       <param name="Local" value="agent\Filtering_on_the_Newsgroups_Field.htm">
+      <param name="Name" value="Filtering Email by Account">
+      <param name="Local" value="agent\Filtering_Email_by_Account.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="On the newsgroups: field">
@@ -2325,6 +2332,8 @@
     <param name="Name" value="Inbound Email Accounts">
     <param name="Name" value="Multiple Inbound (POP) Email Accounts in Agent">
     <param name="Local" value="agent\Multiple_Email_Servers_in_Agent.htm">
+    <param name="Name" value="Filtering Email by Account">
+    <param name="Local" value="agent\Filtering_Email_by_Account.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Inbound Mailing Lists">
@@ -3559,7 +3568,7 @@
     <param name="Local" value="agent\Group_Directory_Display_Expressions.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="newsgoups: field">
+    <param name="Name" value="newsgroups: field">
     <param name="Name" value="Filtering on the Newsgroups Field">
     <param name="Local" value="agent\Filtering_on_the_Newsgroups_Field.htm">
   </object>
@@ -4217,6 +4226,8 @@
     <param name="Local" value="agent\Release_Notes_for_Agent_2_0.htm">
     <param name="Name" value="Agent 4.0 Release Notes">
     <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
+    <param name="Name" value="Agent 4.1 Release Notes">
+    <param name="Local" value="agent\Agent_4.1_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">
@@ -4838,7 +4849,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Startup Guide for Agent Email">
-    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Name" value="Agent 4 Email Startup Guide">
     <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
   </object>
   <li><object type="text/sitemap">
@@ -5358,7 +5369,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Views">
-    <param name="Name" value="Manage Views dialog box (Folder menu)">
+    <param name="Name" value="Manage Views dialog box (View menu)">
     <param name="Local" value="agent\DLG_MANAGEVIEWS.htm">
     <param name="Name" value="Options Dialog, Navigation and Menus">
     <param name="Local" value="agent\DLG_CONFIG_MENUNAV.htm">

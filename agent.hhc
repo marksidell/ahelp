@@ -51,7 +51,7 @@
       <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="Agent 4.0 Email Startup Guide">
+      <param name="Name" value="Agent 4 Email Startup Guide">
       <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
     </object>
     <li><object type="text/sitemap">
@@ -165,7 +165,7 @@
         <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Agent 4.0 Email Startup Guide">
+        <param name="Name" value="Agent 4 Email Startup Guide">
         <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
       </object>
       <li><object type="text/sitemap">

@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=53176>
+<meta name=layout-height content=53000>
 <meta name=layout-width content=870>
 
 
@@ -702,7 +702,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p class=Special-Word-Char-Char-Char
-	style="margin-top: 4.00pt; margin-bottom: 0.00pt;">Retryy=&lt;bool&gt;</p>
+	style="margin-top: 4.00pt; margin-bottom: 0.00pt;">Retry=&lt;bool&gt;</p>
 
 <p class=Ini-Text>When true, retry a task if a non-fatal error occurs.</p>
 
@@ -1078,14 +1078,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Ini-Text>The maximum number of indirection referrals allowed when 
  downloading HTML images. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  default is 10.</p>
-
-<p class=Ini-Head>&nbsp;</p>
-
-<p class=Ini-Head>MaxHttpImageSize=&lt;n&gt;</p>
-
-<p class=Ini-Text>The maximum size HTML image allowed to be downloaded. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The default 
- is 2 megabytes.</p>
 
 <p class=Ini-Head>&nbsp;</p>
 
@@ -3178,18 +3170,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  address without the domain part is not in the address book. Default is 
  true.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="color: #0000ff;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>ValidateNewsSubject=&lt;bool&gt;</font></p>
-
-<p style="margin-left: 14.40pt;">When true, Agent will prompt you when 
- you attempt to send a Usenet message without a subject. Default is true.</p>
-
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
-
-<p><font style="color: #0000ff;"
-		color=#0000FF>ValidateCharset=&lt;bool&gt;</font></p>
+<p style="color: #0000ff;">ValidateCharset=&lt;bool&gt;</p>
 
 <p style="margin-left: 14.40pt;">When true, Agent will validate the text 
  of outbound messages and warn you if the message contains characters that 
@@ -5312,7 +5295,7 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p><font style="color: #0000ff;"
-		color=#0000FF>DisplayStatusAlert=&lt;bool&gt;</font></p>
+		color=#0000FF>DisplayStartupAlert=&lt;bool&gt;</font></p>
 
 <p style="margin-left: 14.40pt;">When true, display the current status 
  alert message on program startup. Agent sets this parameter when a new 
@@ -5597,12 +5580,6 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
  than the folder the content filter would match, then the content filter 
  corpus is trained for the actual routing folder. </p>
 
-<p class=Ini-Text>Note: this parameter is currently being used by the content 
- filter, rather than the junk filter. It is not used by the junk filter 
- at all. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- the future, the content filter will use the [ContentFilter] TrainOnError 
- parameter and this parameter will be rendered obsolete.</p>
-
 <p class=Ini-Text>The default is true.</p>
 
 <p class=Ini-Head>&nbsp;</p>
@@ -5616,10 +5593,6 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
  build up the junk corpus.</p>
 
 <p class=Ini-Text>The default is true.</p>
-
-<p class=Ini-Text>Note: this parameter is also being used by the content 
- filter. In the future, the content filer will use the [ContentFilter] 
- TrainAlways parameter.</p>
 
 <p class=Ini-Head>&nbsp;</p>
 
