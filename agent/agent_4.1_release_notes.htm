@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1170>
+<meta name=layout-height content=1746>
 <meta name=layout-width content=875>
 
 
@@ -38,10 +38,29 @@
 
 <body>
 
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
 <h1>Agent 4.1 Release Notes</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- 4.1 provides fixes to problems reported by users and adds minor functionality 
+ 4.1 provides fixes to problems reported by users and adds additional functionality 
  to Agent 4.0.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
@@ -108,7 +127,10 @@
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Converting 
  HTML to plain text (e.g. for printing a message) when the character set 
  was unknown would prompt the user to supply the character set, after which 
- Agent would crash.</p></li>
+ Agent would crash. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
+ if a &lt;meta&gt; tag incorrectly included in the body of a message declared 
+ an unknown character set and the &quot;Unknown character set&quot; dialog 
+ was displayed during a Find Global operation, Agent would crash.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
  would crash if a server closed a connection unexpectedly immediately after 
@@ -135,7 +157,7 @@
  example, create an address book with a single entry. Open a composition 
  window and the Pick Address dialog. Select the only item in the list, 
  then uncheck <span style="font-weight: bold;">Show excluded email addresses</span>. 
- Now open the address book and delete the entry. Agent mayy crash, depending 
+ Now open the address book and delete the entry. Agent may crash, depending 
  on the state of memory.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
@@ -157,9 +179,11 @@
  and the last line did not end with a newline character.</p></li>
 </ul>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- would fail to close TCP sockets if the server at the other end of the 
- connection closed the socket before Agent did. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Amazingly, 
+<p class=Dialog-Option-Head-Indent>Tasks</p>
+
+<p class=Dialog-Option-Text-Indent>Agent would fail to close TCP sockets 
+ if the server at the other end of the connection closed the socket before 
+ Agent did. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Amazingly, 
  this bug has been in Agent from the very first release.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  error could happen if a connection to a news server timed out and the 
  server closed the connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
@@ -167,35 +191,99 @@
  Agent signed off. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you ran Agent long enough, in theory the system could run out of sockets.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- some cases Agent downloaded the wrong sections if some multipart sections 
- had already been retrieved.</p>
+<p class=Dialog-Option-Text-Indent>In some cases high priority tasks would 
+ finish behind lower priority tasks. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ behavior was related to the way Agent throttles get-body tasks.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- some cases high priority tasks would finish behind lower priority tasks. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This behavior 
- was related to the way Agent throttles get-body tasks.</p>
+<p class=Dialog-Option-Text-Indent>In some cases Agent downloaded the wrong 
+ sections if some multipart sections had already been retrieved.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- an outbound distribution list a validation error appeared if there was 
- a period or comma at the end of a line defining a list entry.</p>
+<p class=Dialog-Option-Head-Indent>Attachments</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- Review Recent Emails dialog was not always sorting by date correctly.</p>
+<p class=Dialog-Option-Text-Indent>If Agent had saved an attachment automatically 
+ and then removed it from the message body, and then you used the &quot;Save 
+ As&quot; command, the saved attachment would be removed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ the &quot;Save As&quot; command will be disabled if the attachment has 
+ been removed from the message.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- would create the old address book file, personal.aab, if you sent an email 
- message and the email address was incorrect or was unknown.</p>
+<p class=Dialog-Option-Text-Indent>If a message had an HTML body that did 
+ not end with a newline, and the message contained an attachment, if you 
+ viewed the message with HTML display turned off you would see the internal 
+ text used by Agent to represent an attachment icon, instead of the icon 
+ that should be displayed.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- error &quot;String too long&quot; occurred when receiving some email messages.</p>
+<p class=Dialog-Option-Head-Indent>Address Book / Contacts</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- made several minor updates to the help file.</p>
+<p class=Dialog-Option-Text-Indent>Agent would create the old address book 
+ file, personal.aab, if you sent an email message and the email address 
+ was incorrect or was unknown.</p>
+
+<p class=Dialog-Option-Text-Indent>If you modified one or more contact 
+ forms in the address book and closed Agent before saving your changes, 
+ Agent would close the forms without letting you save your changes.</p>
+
+<p class=Dialog-Option-Text-Indent>Mailing list names that contained a 
+ comma caused incorrect results in the Pick Address dialog and in the auto-complete 
+ entries in the composition window.</p>
+
+<p class=Dialog-Option-Text-Indent>In an outbound distribution list a validation 
+ error appeared if there was a period or comma at the end of a line defining 
+ a list entry.</p>
+
+<p class=Dialog-Option-Text-Indent>In the Address Book, if you scrolled 
+ down then clicked in the scroll bar to scroll up, the column headers would 
+ get overwritten with text from the list of contacts.</p>
+
+<p class=Dialog-Option-Text-Indent>In the address book, for cell phone 
+ entries, &quot;Mobile&quot; was being displayed as &quot;mobile&quot;.</p>
+
+<p class=Dialog-Option-Head-Indent>Email / Training</p>
+
+<p class=Dialog-Option-Text-Indent>The error &quot;String too long&quot; 
+ occurred when receiving some email messages.</p>
+
+<p class=Dialog-Option-Text-Indent><a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+										id=a1>RBI</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ would get confused routing messages to folders that began with leading 
+ spaces. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ now ignores leading spaces when comparing folder names.</p>
+
+<p class=Dialog-Option-Text-Indent>When you moved a thread that contained 
+ several messages from the same address, and told Agent you wanted to move 
+ the message only (not do any training), Agent would ask you what to do 
+ each time the address was encountered. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ it will remember what you specified and not ask you again during the move 
+ operation.</p>
+
+<p class=Dialog-Option-Text-Indent>Similar to the above item, the Message 
+ Training Wizard would not remember if it had already trained on an email 
+ address. This meant you would see the dialog asking you how you want to 
+ handle messages from that address each time the address was encountered.</p>
+
+<p class=Dialog-Option-Text-Indent>The Review Recent Emails dialog was 
+ not always sorting by date correctly.</p>
+
+<p class=Dialog-Option-Head-Indent>Online Help</p>
+
+<p class=Dialog-Option-Text-Indent>We made several minor updates to the 
+ help file.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features Added</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ made several internal changes to increase the rate at which Agent can 
+ receive and route email messages.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can <a href="Customizing_the_Display_of_the_Address_Book.htm">customize 
+ the display of the Address Book, Pick Address dialog and the Review Recent 
+ Emails report</a>, using <a href="Making_Changes_to_Agent.ini.htm">agent.ini</a>.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  added the keyboard accelerator Ctrl+Shift+J for Jump to URL. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 

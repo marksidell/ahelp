@@ -5,12 +5,12 @@ installing and upgrading to Agent 4.1.  Please read the section
 that applies to your type of installation.
 
 
-NEW FEATURES:
+WHAT'S NEW
 
 Agent 4.1 is the latest version of Forte's newsreader and email
 client.  It contains bug fixes and minor updates to Agent 4.0.
 Please consult the Release Notes for more details.  (Select menu
-option Help |Release Notes.)  For information on known problems
+option Help | Release Notes.)  For information on known problems
 or issues with Agent 4.1, please consult our web site at
 www.forteinc.com/agent/support.php.
 
@@ -21,6 +21,7 @@ Run the installation program, choose "I'm upgrading an existing
 copy of Agent" and follow the installation instructions.  You can
 install Agent 4.1 directly over your instance of Agent 4.0.  As with
 any upgrade, you should first back up your existing data.
+
 
 UPGRADING TO AGENT 4.1 FROM AGENT 3.x
 
@@ -41,6 +42,21 @@ posting messages in the Options dialog and the Folder Properties
 dialogs. You should also review the settings for any pending
 messages in either the Drafts folder or the Outbox folder.  You
 will also lose access to new items such as property schemes.
+
+
+UPGRADING TO AGENT 4.1 FROM AGENT 2.0 or AGENT 1.x
+
+Run the installation program, choose "I'm upgrading an existing
+copy of Agent" and follow the installation instructions.  You can
+install Agent 4.1 directly over your old instance of Agent, but we
+recommend that you make a separate copy first.  Agent 4.1 is NOT
+backwards-compatible with version 2.0 or 1.x.  We STRONGLY
+recommend that you back up your Agent data files before
+upgrading to Agent 4.1.  Make sure that you do the upgrade on a
+copy of your existing Agent files.
+
+Also, if you want to upgrade and merge multiple copies of Agent we
+urge you to read the help topic "Upgrading Multiple Instances."
 
 
 RUNNING AGENT 4.1 FOR THE FIRST TIME - NEW USER
@@ -70,17 +86,6 @@ If you are a user of Agent 2.0 or Agent 1.x then you have the same
 options as a new user, above.  However, if you decide to purchase a 
 registration key you may do so at our upgrade price.
 
-
-UPGRADING YOUR DATA - AGENT 2.0 and AGENT 1.x USERS
-
-Agent 4.1 is NOT backwards-compatible with version 2.0 or 1.x.
-We STRONGLY recommend that you back up your Agent data files before
-upgrading to Agent 4.1.  Make sure that you do the upgrade on a copy
-of your existing Agent files.
-
-Also, if you want to upgrade and merge multiple copies of Agent we
-urge you to read the help topic "Upgrading Multiple Instances."
- 
 
 GETTING STARTED
 

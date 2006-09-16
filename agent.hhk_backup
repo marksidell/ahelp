@@ -8,6 +8,8 @@
     <param name="Name" value=".INI file">
     <param name="Name" value="AGENT.INI">
     <param name="Local" value="agent\AGENT_INI.htm">
+    <param name="Name" value="Making Changes to Agent.ini">
+    <param name="Local" value="agent\Making_Changes_to_Agent.ini.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="8-bit encoding">
@@ -146,6 +148,11 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
+      <param name="Name" value="Customizing">
+      <param name="Name" value="Customizing the Display of the Address Book">
+      <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Menu Commands">
       <param name="Name" value="Address Book Menu Commands">
       <param name="Local" value="agent\Address_Book_Menu_Commands.htm">
@@ -240,6 +247,8 @@
     <param name="Name" value="AGENT.INI">
     <param name="Name" value="AGENT.INI">
     <param name="Local" value="agent\AGENT_INI.htm">
+    <param name="Name" value="Making Changes to Agent.ini">
+    <param name="Local" value="agent\Making_Changes_to_Agent.ini.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Alerting you about new mail">
@@ -898,6 +907,8 @@
       <param name="Local" value="agent\DLG_NEWBOOKMARK.htm">
       <param name="Name" value="Using Bookmarks">
       <param name="Local" value="agent\Using_Bookmarks.htm">
+      <param name="Name" value="Customizing the Display of the Address Book">
+      <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="desks">
@@ -976,6 +987,11 @@
     <param name="Name" value="Customizing menus">
     <param name="Name" value="Options Dialog, Folder Menu  panel">
     <param name="Local" value="agent\DLG_CONFIG_FOLDERMENUS.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Customizing the Address Book and Email Routing Report">
+    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Customizing toolbars">
@@ -1440,6 +1456,8 @@
       <param name="Name" value="Routing Report">
       <param name="Name" value="Review Recent Email Command (Tools Menu)">
       <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+      <param name="Name" value="Customizing the Display of the Address Book">
+      <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="sending">
@@ -3838,6 +3856,8 @@
     <param name="Name" value="Picking addresses">
     <param name="Name" value="Pick Address dialog box">
     <param name="Local" value="agent\DLG_ADRSBOOK.htm">
+    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Pictures">
@@ -4360,6 +4380,8 @@
     <param name="Name" value="Reviewing Recent Emails">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="ROT13">
@@ -4430,6 +4452,8 @@
     <param name="Name" value="Routing Report">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
@@ -4849,7 +4873,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Startup Guide for Agent Email">
-    <param name="Name" value="Agent 4.0 Startup Guide">
+    <param name="Name" value="Agent 4 Email Startup Guide">
     <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
   </object>
   <li><object type="text/sitemap">

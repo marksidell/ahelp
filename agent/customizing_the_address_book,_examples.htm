@@ -1,0 +1,280 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Customizing the Address Book, Examples</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1166>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Customizing the Address Book and Email Routing Report, Examples</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Here 
+ are examples of how you can <a href="Making_Changes_to_Agent.ini.htm">make 
+ changes to agent.ini</a> to customize the display of the Address Book, 
+ Pick Address dialog and Review Recent Emails routing report.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Example 1: Display 
+ the To: field and the Junk Probability in the Review Recent Emails report.</p>
+
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Open 
+ agent.ini and find the entry for the Review Recent Emails report. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Search 
+ for &quot;wxdialog-dlg_route_log-recent_email&quot;.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ see something like this:</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;">&lt;wxdialog-dlg_route_log-recent_email 
+ position=&quot;116,40&quot; size=&quot;1072,534&quot; showjunk=&quot;true&quot;&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;xpathlistctrl-routeloglistctrl&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;0&quot; property=&quot;datetime&quot; name=&quot;Date&quot; 
+ width=&quot;153&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;1&quot; property=&quot;hdrsubject&quot; name=&quot;Subject&quot; 
+ width=&quot;372&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;2&quot; property=&quot;hdrfrom&quot; name=&quot;Author&quot; 
+ width=&quot;179&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;3&quot; property=&quot;folder&quot; name=&quot;Folder&quot; 
+ width=&quot;173&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;4&quot; property=&quot;rule&quot; name=&quot;Rule&quot; width=&quot;136&quot; 
+ format=&quot;0&quot;/&gt;</p>
+
+<ol start=2
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Insert 
+ the following lines, in whatever position you want the column to appear.</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px; margin-bottom: 0pt;">&lt;column order=&quot;5&quot; 
+ property=&quot;hdrto&quot; name=&quot;To&quot; width=&quot;136&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px;">&lt;column order=&quot;6&quot; property=&quot;junkscore&quot; 
+ name=&quot;Junk&quot; width=&quot;136&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px;"><span class=SeeAlsoCharacter>Note</span>: 
+ You can use whatever values you want for order, name and width. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Just 
+ make sure you use the correct property name.</p>
+
+<ol start=3
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Save 
+ the file, close and then restart Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ new fields will be displayed in the report.</p></li>
+</ol>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Example 2: Display 
+ the contact's last name and first name, separated by a comma, in the address 
+ book.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: Agent uses the full name only, not 
+ first name and last name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ if you have imported these values from another email program you can display 
+ them in the address book.</p>
+
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Open 
+ agent.ini and find the entry for the Address Book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Search 
+ for &quot;wxframe-frame-agent_address_book&quot;.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ see something like this:</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;">&lt;wxframe-frame-agent_address_book 
+ position=&quot;193,86&quot; size=&quot;950,600&quot;&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;contactbrowser 
+ focus=&quot;list&quot;&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;find/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;xpathlistctrl-contactlistctrl&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;0&quot; property=&quot;type&quot; name=&quot;&quot; width=&quot;28&quot; 
+ format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;1&quot; property=&quot;=?=%fn%?=%fn%:=%email%?&quot; name=&quot;Name&quot; 
+ width=&quot;213&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;2&quot; property=&quot;folder&quot; name=&quot;Folder&quot; 
+ width=&quot;173&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;3&quot; property=&quot;email&quot; name=&quot;Email&quot; 
+ width=&quot;320&quot; format=&quot;0&quot;/&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;column 
+ order=&quot;4&quot; property=&quot;tel&quot; name=&quot;Mobile/Phone&quot; 
+ width=&quot;184&quot; format=&quot;0&quot;/&gt;</p>
+
+<ol start=2
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>If 
+ you imported the contact record from another email program you will see 
+ something like this for the contact in the file <a href="javascript:BSSCPopup('Contact_xml.htm');"
+													id=a1>contact.xml</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You don't 
+ do anything to this entry or this file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is here just so you can see the fields which you'll reference when displaying 
+ the first and last names.)</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;contact 
+ id=&quot;57e1743a-7b03-4f57-a7f7-04049c3e52ae&quot; mempersonauid=&quot;5&quot; 
+ mru=&quot;2006-09-12T15:59:04.468&quot;&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;fn&gt;John 
+ Doe&lt;/fn&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;n&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;given&gt;John&lt;/given&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;family&gt;Doe&lt;/family&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;/n&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;email 
+ mempersonaid=&quot;5&quot; mru=&quot;2006-06-27T22:01:17.46&quot;&gt;jdoe@someisp.com&lt;/email&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px; margin-bottom: 0pt;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;folder&gt;Friends&lt;/folder&gt;</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;/contact&gt;</p>
+
+<ol start=3
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Substitute 
+ the following into the property value for the line which displays the 
+ name (column order 1 above)</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px;">=?=%+family%?=%+family%, %+given%:=%fn%?</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 72px;">so that the line now looks like this:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 108px;">&lt;column order=&quot;1&quot; property=&quot;=?=%+family%?=%+family%, 
+ %+given%:=%fn%?&quot; name=&quot;Name&quot; width=&quot;213&quot; format=&quot;0&quot;/&gt;</p>
+
+<ol start=4
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Save 
+ the file, close and then restart Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ name display for any contact that has a &quot;given&quot; and &quot;family&quot; 
+ name will now be &quot;Family, Given&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ these values are not present, the full name, if present, will be displayed.</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+</body>
+
+</html>

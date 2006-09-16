@@ -1653,6 +1653,7 @@ P.Topic-Text-Numbered {
 	text-align: left;
 	font-family: Arial;
 	font-size: 10pt;
+	list-style: decimal;
 }
 
 /*=(Generated Code)=================================================*/
@@ -1663,6 +1664,7 @@ LI.kadov-P-CTopic-Text-Numbered {
 	text-align: left;
 	font-family: Arial;
 	font-size: 10pt;
+	list-style: decimal;
 }
 /*}}end!kadov=======================================================*/ 
 

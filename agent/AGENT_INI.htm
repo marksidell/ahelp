@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=53000>
+<meta name=layout-height content=53008>
 <meta name=layout-width content=870>
 
 
@@ -66,6 +66,11 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  is AGENT.INI and can be found in the data subdirectory of your Agent installation 
  directory. The default location is the directory c:\program files\agent\data, 
  but this may be different if you have customized your installation.</p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;">If you are going 
+ to make changes to this file, please read <a href="Making_Changes_to_Agent.ini.htm"
+												id=a3>Making Changes to 
+ Agent.ini</a> first.</p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 6.00pt;">In the descriptions 
  that follow:</p>
@@ -5576,11 +5581,7 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 
 <p class=Ini-Head>TrainOnError=&lt;bool&gt;</p>
 
-<p class=Ini-Text>If the folder determined by identity analysis is different 
- than the folder the content filter would match, then the content filter 
- corpus is trained for the actual routing folder. </p>
-
-<p class=Ini-Text>The default is true.</p>
+<p class=Ini-Text>Not currently used. See [ContentFilter] TrainOnError.</p>
 
 <p class=Ini-Head>&nbsp;</p>
 
@@ -5740,9 +5741,12 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 
 <p class=Ini-Head>TrainOnError=&lt;bool&gt;</p>
 
-<p class=Ini-Text>Not currently used. See [JunkFilter] TrainOnError. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- the future, this parameter will be used rather than the [JunkFilter] TrainOnError 
- parameter to control how the content filter handles misclassified messages.</p>
+<p class=Ini-Text>If TrainAlways (below) is false and the folder determined 
+ by identity analysis is different than the folder the content filter would 
+ match, then the content filter corpus is trained for the actual routing 
+ folder. </p>
+
+<p class=Ini-Text>The default is true.</p>
 
 <p class=Ini-Text>&nbsp;</p>
 
