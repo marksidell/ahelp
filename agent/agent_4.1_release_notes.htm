@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1746>
+<meta name=layout-height content=2106>
 <meta name=layout-width content=875>
 
 
@@ -160,6 +160,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Now open the address book and delete the entry. Agent may crash, depending 
  on the state of memory.</p></li>
 	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ the file specification on the Attachment Folders panel (Folder Properties 
+ dialog) was too long, Agent would crash.</p></li>
+	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
  address entries from a .csv file might crash if one or more of the data 
  lines in the file did not contain all the information defined in the first 
@@ -267,6 +271,44 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Indent>The Review Recent Emails dialog was 
  not always sorting by date correctly.</p>
 
+<p class=Dialog-Option-Head-Indent>Folder Properties / Property Schemes</p>
+
+<p class=Dialog-Option-Text-Indent>After editing default folder properties 
+ from the Manage Schemes dialog (using the <span style="font-weight: bold;">Edit 
+ Default Properties</span> button) it was possible to overwrite your edits 
+ when pressing <span style="font-weight: bold;">OK</span> and exiting the 
+ dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now, 
+ any changes you make to the default properties are saved immediately, 
+ without having to press <span style="font-weight: bold;">OK</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that this is for default property changes only. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ save changes to property schemes or individual folders you must press 
+ <span style="font-weight: bold;">OK</span> to exit the dialog.</p>
+
+<p class=Dialog-Option-Text-Indent>Agent was displaying default folder 
+ properties, not scheme properties, when you viewed individual folder properties 
+ for a folder to which a scheme had been defined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you might define a particular persona to a scheme, then assign 
+ that scheme to a folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ viewing the properties for that folder the persona displayed was that 
+ for default properties, not for the scheme properties. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ was a display problem only. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ was actually using the scheme's values, but was not displaying them.</p>
+
+<p class=Dialog-Option-Text-Indent>On the Attachment Folders panel (Folder 
+ Properties dialog) when you tried to create a non-existent folder, then 
+ decided not to (by answering &quot;No&quot; to the query to create a new 
+ folder) Agent would not close the dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ this point you had to go ahead and create the folder.</p>
+
+<p class=Dialog-Option-Text-Indent>The <a href="javascript:BSSCPopup('EQ0XZWC.htm');"
+											id=a2>Inbox folder</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ was created using the General Purpose property scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ new installations it will now be assigned the Email property scheme.</p>
+
 <p class=Dialog-Option-Head-Indent>Online Help</p>
 
 <p class=Dialog-Option-Text-Indent>We made several minor updates to the 
@@ -279,6 +321,18 @@ kadovFilePopupInit('a1');
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  made several internal changes to increase the rate at which Agent can 
  receive and route email messages.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Junk folder and Trash folder properties now are set to never download 
+ images in HTML messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ property setting is on the <a href="Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">HTML 
+ Messages panel on the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you're doing an upgrade installation and have set a value for this property 
+ specifically for the Junk folder or Trash folder, then Agent will not 
+ update this value, so that your specified behavior will be preserved. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For new 
+ installations and for upgrades where the you did not specify a new value, 
+ the value will be set to Never Download Images Automatically.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
  can <a href="Customizing_the_Display_of_the_Address_Book.htm">customize 
