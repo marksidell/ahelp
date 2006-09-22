@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2106>
+<meta name=layout-height content=2375>
 <meta name=layout-width content=875>
 
 
@@ -140,8 +140,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Agent finished retrieving a message body.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if the Explain dialog for inbound messages displayed the text 
- of a traditional filter that was longer than about 1000 characters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Some 
+ would crash if the <a href="filter_and_routing_explanation_dialog.htm">Filter 
+ and Routing Explanation dialog</a> displayed the text of a traditional 
+ filter that was longer than about 1000 characters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Some 
  users have pretty amazing filters!)</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>An 
@@ -161,8 +162,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  on the state of memory.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
- the file specification on the Attachment Folders panel (Folder Properties 
- dialog) was too long, Agent would crash.</p></li>
+ the file specification on the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+ Folders panel (Folder Properties dialog)</a> was too long, Agent would 
+ crash.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
  address entries from a .csv file might crash if one or more of the data 
@@ -188,9 +190,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Indent>Agent would fail to close TCP sockets 
  if the server at the other end of the connection closed the socket before 
  Agent did. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Amazingly, 
- this bug has been in Agent from the very first release.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- error could happen if a connection to a news server timed out and the 
- server closed the connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ this bug has been in Agent from the very first release many years ago.) 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The error 
+ could happen if a connection to a news server timed out and the server 
+ closed the connection. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
  could also happen if a server was very quick to close a connection after 
  Agent signed off. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you ran Agent long enough, in theory the system could run out of sockets.</p>
@@ -202,19 +205,34 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Indent>In some cases Agent downloaded the wrong 
  sections if some multipart sections had already been retrieved.</p>
 
+<p class=Dialog-Option-Text-Indent>On the <a href="DLG_RETRYADVANCEDSETTINGS.htm">Task 
+ Retry Interval Advanced Settings dialog</a>, the fixed interval setting 
+ was being changed to the exponential setting whenever the dialog was opened. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ had saved the setting for a fixed interval, then opened and closed this 
+ dialog, the setting would be changed and you would then have an exponential 
+ interval setting.</p>
+
 <p class=Dialog-Option-Head-Indent>Attachments</p>
 
 <p class=Dialog-Option-Text-Indent>If Agent had saved an attachment automatically 
- and then removed it from the message body, and then you used the &quot;Save 
- As&quot; command, the saved attachment would be removed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
- the &quot;Save As&quot; command will be disabled if the attachment has 
- been removed from the message.</p>
+ and then removed it from the message body, and then you used the <a href="DLG_SAVEFILEAS.htm">Save 
+ Messages As</a> command, the saved attachment would be removed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ the <span style="font-weight: bold;">Save Messages As</span> command will 
+ be disabled if the attachment has been removed from the message.</p>
 
 <p class=Dialog-Option-Text-Indent>If a message had an HTML body that did 
- not end with a newline, and the message contained an attachment, if you 
- viewed the message with HTML display turned off you would see the internal 
- text used by Agent to represent an attachment icon, instead of the icon 
- that should be displayed.</p>
+ not end with a newline character, and the message contained an attachment, 
+ if you viewed the message with <a href="Display_HTML_Messages_(View_Menu).htm">HTML 
+ display</a> turned off you would see the internal text used by Agent to 
+ represent an attachment icon rather than the icon itself.</p>
+
+<p class=Dialog-Option-Text-Indent>When viewing an HTML message, double-clicking 
+ an attachment did not open the <a href="DLG_MSGINDEX.htm">Message Index 
+ dialog</a> (default setting) or launch the attachment (if you enabled 
+ <span style="font-weight: bold;">Double-clicking launches attachments</span> 
+ on the <a href="DLG_GROUPPROP_RECEIVEFILE.htm">File Handling panel of 
+ the Properties for Selected Folders dialog</a>.)</p>
 
 <p class=Dialog-Option-Head-Indent>Address Book / Contacts</p>
 
@@ -227,18 +245,29 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Agent would close the forms without letting you save your changes.</p>
 
 <p class=Dialog-Option-Text-Indent>Mailing list names that contained a 
- comma caused incorrect results in the Pick Address dialog and in the auto-complete 
+ comma caused incorrect results in the <a href="DLG_ADRSBOOK.htm">Pick 
+ Address dialog</a> and in the <a href="javascript:BSSCPopup('gls_Auto-Fill.htm');"
+									id=a3>auto-fill</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
  entries in the composition window.</p>
 
 <p class=Dialog-Option-Text-Indent>In an outbound distribution list a validation 
  error appeared if there was a period or comma at the end of a line defining 
  a list entry.</p>
 
+<p class=Dialog-Option-Text-Indent>If you composed a message to an outbound 
+ email distribution list and the name of that list matched a contact in 
+ your database, then the email address for that contact was inserted when 
+ expanding addresses into the To, Cc, or Bcc fields.</p>
+
 <p class=Dialog-Option-Text-Indent>In the Address Book, if you scrolled 
  down then clicked in the scroll bar to scroll up, the column headers would 
  get overwritten with text from the list of contacts.</p>
 
-<p class=Dialog-Option-Text-Indent>In the address book, for cell phone 
+<p class=Dialog-Option-Text-Indent>In the Address Book, for cell phone 
  entries, &quot;Mobile&quot; was being displayed as &quot;mobile&quot;.</p>
 
 <p class=Dialog-Option-Head-Indent>Email / Training</p>
@@ -268,8 +297,8 @@ kadovFilePopupInit('a1');
  address. This meant you would see the dialog asking you how you want to 
  handle messages from that address each time the address was encountered.</p>
 
-<p class=Dialog-Option-Text-Indent>The Review Recent Emails dialog was 
- not always sorting by date correctly.</p>
+<p class=Dialog-Option-Text-Indent>The <a href="Review_Recent_Email_Window.htm">Review 
+ Recent Emails dialog</a> was not always sorting by date correctly.</p>
 
 <p class=Dialog-Option-Head-Indent>Folder Properties / Property Schemes</p>
 
@@ -287,18 +316,19 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Indent>Agent was displaying default folder 
  properties, not scheme properties, when you viewed individual folder properties 
  for a folder to which a scheme had been defined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, you might define a particular persona to a scheme, then assign 
+ example, you might define a particular persona in a scheme, then assign 
  that scheme to a folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
  viewing the properties for that folder the persona displayed was that 
  for default properties, not for the scheme properties. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  was a display problem only. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  was actually using the scheme's values, but was not displaying them.</p>
 
-<p class=Dialog-Option-Text-Indent>On the Attachment Folders panel (Folder 
- Properties dialog) when you tried to create a non-existent folder, then 
- decided not to (by answering &quot;No&quot; to the query to create a new 
- folder) Agent would not close the dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
- this point you had to go ahead and create the folder.</p>
+<p class=Dialog-Option-Text-Indent>On the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+ Folders panel (Folder Properties dialog)</a> when you tried to create 
+ a non-existent folder, then decided not to (by answering &quot;No&quot; 
+ to the query to create a new folder) Agent would not close the dialog. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At this 
+ point you had to go ahead and create the folder.</p>
 
 <p class=Dialog-Option-Text-Indent>The <a href="javascript:BSSCPopup('EQ0XZWC.htm');"
 											id=a2>Inbox folder</a><!--begin!kadov{{--><script 
@@ -308,6 +338,21 @@ kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
  was created using the General Purpose property scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  new installations it will now be assigned the Email property scheme.</p>
+
+<p class=Dialog-Option-Head-Indent>Other Fixes</p>
+
+<p class=Dialog-Option-Text-Indent>With HTML display turned on:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ wrong context menu was displayed when right-clicking an attachment's icon 
+ box.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It 
+ was often very difficult to launch the context menu for selected text 
+ in the Message pane.</p></li>
+</ul>
 
 <p class=Dialog-Option-Head-Indent>Online Help</p>
 
