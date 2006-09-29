@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2850>
+<meta name=layout-height content=2986>
 <meta name=layout-width content=875>
 
 
@@ -117,33 +117,128 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--begin!kadov{{--></div><!--}}end!kadov-->
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Problems Fixed</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features Added</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- fixed the following fatal program errors:</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ added the following features to Agent's <a href="DLG_GROUPDIR.htm">Newsgroup 
+ Directory</a>:</p>
 
 <ul>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Converting 
- HTML to plain text (e.g. for printing a message) when the character set 
- was unknown would prompt the user to supply the character set, after which 
- Agent would crash. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
- if a &lt;meta&gt; tag incorrectly included in the body of a message declared 
- an unknown character set and the &quot;Unknown character set&quot; dialog 
- was displayed during a Find Global operation, Agent would crash.</p></li>
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
+ you open the newsgroup directory the search expression is always blank. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In other 
+ words, the search expression is no longer remembered when you close the 
+ directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't like this behavior, you can<a href="Making_Changes_to_Agent.ini.htm"> 
+ change the agent.ini parameter</a> [GroupDir]SaveExpn to 1.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if a server closed a connection unexpectedly immediately after 
- a task finished with the connection, when the connection was about to 
- go idle to wait for the next task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
+ the directory is displaying search results, the count below the list of 
+ newsgroups changes to &quot;Search results: &lt;n&gt; newsgroups&quot;.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
+ Reset button has been renamed to Reset Results.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
+ you reset the results, the program clears the search expression.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>There 
+ is a new option, <span style="font-weight: bold;">Clear search history 
+ on program exit</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you check this box the search history is retained during your current 
+ Agent session but is cleared when you exit Agent.</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ made several internal changes to increase the rate at which Agent can 
+ receive and route email messages.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Junk folder and Trash folder properties now are set to never download 
+ images in HTML messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ property setting is on the <a href="Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">HTML 
+ Messages panel on the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you're doing an upgrade installation and have set a value for this property 
+ specifically for the Junk folder or Trash folder, then Agent will not 
+ update this value, so that your specified behavior will be preserved. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For new 
+ installations and for upgrades where the you did not specify a new value, 
+ the value will be set to Never Download Images Automatically.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can <a href="Customizing_the_Display_of_the_Address_Book.htm">customize 
+ the display of the Address Book, Pick Address dialog and the Review Recent 
+ Emails report</a>, using <a href="Making_Changes_to_Agent.ini.htm">agent.ini</a>.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ added the keyboard accelerator Ctrl+Shift+J for Jump to URL. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 
+ versions prior to Agent 4 this accelerator was Ctrl+J, but that is now 
+ used for Move to Junk.)</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>HTML 
+ images that are not downloaded with the message are shown with a much 
+ lighter shade of gray, make the message easier on the eyes.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Problems Fixed</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ would crash or become unresponsive under these conditions:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ a server closed a connection unexpectedly immediately after a task finished 
+ with the connection, when the connection was about to go idle to wait 
+ for the next task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
  saw this most often if a server closed the connection immediately after 
  Agent finished retrieving a message body.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if the <a href="filter_and_routing_explanation_dialog.htm">Filter 
- and Routing Explanation dialog</a> displayed the text of a traditional 
- filter that was longer than about 1000 characters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Some 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ the <a href="filter_and_routing_explanation_dialog.htm">Filter and Routing 
+ Explanation dialog</a> displayed the text of a traditional filter that 
+ was longer than about 1000 characters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Some 
  users have pretty amazing filters!)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ the file specification on the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+ Folders panel (Folder Properties dialog)</a> was too long.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
+ address entries from a .csv file if one or more of the data lines in the 
+ file did not contain all the information defined in the first line of 
+ the file.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ a server closed a connection unexpectedly after Agent had finished downloading 
+ data but was still processing the data.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ the user canceled a task while the task was running a function in a separate 
+ thread. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ now delays the cancel operation until all functions have completed.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ there was an empty XML section at the very end of agent.ini and the last 
+ line did not end with a newline character.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you tried to hide the All Folders desk and it was the only desk.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ auto-saving an attachment that had a .lnk extension.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would become unresponsive downloading images from certain HTML messages.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Converting 
+ HTML to plain text (e.g. for printing a message) when the character set 
+ was unknown and the &quot;Unknown character set&quot; dialog was displayed, 
+ or if a &lt;meta&gt; tag incorrectly included in the body of a message 
+ declared an unknown character set and the &quot;Unknown character set&quot; 
+ dialog was displayed during a Find Global operation.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>An 
  internal error would occur in email retrieval tasks if Agent's data directory 
@@ -160,39 +255,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  then uncheck <span style="font-weight: bold;">Show excluded email addresses</span>. 
  Now open the address book and delete the entry. Agent may crash, depending 
  on the state of memory.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
- the file specification on the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
- Folders panel (Folder Properties dialog)</a> was too long, Agent would 
- crash.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Importing 
- address entries from a .csv file might crash if one or more of the data 
- lines in the file did not contain all the information defined in the first 
- line of the file.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- could crash if a server closed a connection unexpectedly after Agent had 
- finished downloading data but was still processing the data.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if the user canceled a task while the task was running a function 
- in a separate thread. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- now delays the cancel operation until all functions have completed.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if there was an empty XML section at the very end of agent.ini 
- and the last line did not end with a newline character.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash if you tried to hide the All Folders desk and it was the only 
- desk.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would crash when auto-saving an attachment that had a .lnk extension.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- would become unresponsive downloading images from certain HTML messages.</p></li>
 </ul>
 
 <p class=Dialog-Option-Head-Indent>Tasks</p>
@@ -230,6 +292,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  it will post to servers that carry any of the groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If, 
  for some reason, you prefer the old behavior, we added the agent.ini option 
  [Groups]PostMustCarryAll, which defaults to 0 (false). </p>
+
+<p class=Dialog-Option-Text-Indent>A Usenet message posted using SSL on 
+ the Comcast/Giganews server pause, then eventually time out.</p>
 
 <p class=Dialog-Option-Head-Indent>Attachments</p>
 
@@ -370,6 +435,15 @@ kadovFilePopupInit('a2');
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It 
  was often very difficult to launch the context menu for selected text 
  in the Message pane.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>With 
+ focus in the Message pane, hitting Alt and releasing it would underline 
+ the menu items, but the menu items would not display when the proper letter 
+ was entered. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
+ example, hit and release Alt, then hit &quot;F&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ file menu should appear. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ 4.0 it was not being displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Holding 
+ down Alt and hitting &quot;F&quot; worked fine.)</p></li>
 </ul>
 
 <p class=Dialog-Option-Text-Indent>If an image download failed, switching 
@@ -377,7 +451,7 @@ kadovFilePopupInit('a2');
  display.</p>
 
 <p class=Dialog-Option-Text-Indent>Right-clicking a browser window did 
- not change the program focus to that window.</p>
+ not move the program focus to that window.</p>
 
 <p class=Dialog-Option-Text-Indent>In the Message pane with HTML viewing 
  enabled, if you used the right mouse button to drag-select some text and 
@@ -390,71 +464,17 @@ kadovFilePopupInit('a2');
  doing an SMTP TLS negotiation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Because 
  of this Agent could not log in to some SMTP servers.</p>
 
+<p class=Dialog-Option-Text-Indent>If a message header had a large number 
+ of characters Agent would not process the message correctly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
+ if a subject line contained a large number of characters, Agent would 
+ become very slow when viewing this message.</p>
+
 <p class=Dialog-Option-Head-Indent>Online Help</p>
 
 <p class=Dialog-Option-Text-Indent>We made several minor updates to the 
  help file.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Features Added</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- added the following features to Agent's <a href="DLG_GROUPDIR.htm">Newsgroup 
- Directory</a>:</p>
-
-<ul>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
- you open the newsgroup directory the search expression is always blank. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In other 
- words, the search expression is no longer remembered when you close the 
- directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you don't like this behavior, you can<a href="Making_Changes_to_Agent.ini.htm"> 
- change the agent.ini parameter</a> [GroupDir]SaveExpn to 1.</p></li>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
- the directory is displaying search results, the count below the list of 
- newsgroups changes to &quot;Search results: &lt;n&gt; newsgroups&quot;.</p></li>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
- Reset button has been renamed to Reset Results.</p></li>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
- you reset the results, the program clears the search expression.</p></li>
-	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>There 
- is a new option, <span style="font-weight: bold;">Clear search history 
- on program exit</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you check this box the search history is retained during your current 
- Agent session but is cleared when you exit Agent.</p></li>
-</ul>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- made several internal changes to increase the rate at which Agent can 
- receive and route email messages.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- Junk folder and Trash folder properties now are set to never download 
- images in HTML messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- property setting is on the <a href="Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">HTML 
- Messages panel on the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you're doing an upgrade installation and have set a value for this property 
- specifically for the Junk folder or Trash folder, then Agent will not 
- update this value, so that your specified behavior will be preserved. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For new 
- installations and for upgrades where the you did not specify a new value, 
- the value will be set to Never Download Images Automatically.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
- can <a href="Customizing_the_Display_of_the_Address_Book.htm">customize 
- the display of the Address Book, Pick Address dialog and the Review Recent 
- Emails report</a>, using <a href="Making_Changes_to_Agent.ini.htm">agent.ini</a>.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- added the keyboard accelerator Ctrl+Shift+J for Jump to URL. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 
- versions prior to Agent 4 this accelerator was Ctrl+J, but that is now 
- used for Move to Junk.)</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
