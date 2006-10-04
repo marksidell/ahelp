@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1539>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1412>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -295,16 +295,24 @@ kadovFilePopupInit('A4');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
  order to detect and automatically join multipart messages into a single 
- message Agent looks at both the section indicator (e.g. &quot;(23/28)&quot;) 
- and the filename in the subject line of the message. Checking for the 
- filename is optional checking this option is recommended, as it will help 
- assure that Agent does not identify a single message as an incomplete 
+ message Agent looks for the section indicator, e.g. (23/28), and, optionally, 
+ the filename in the subject line of the message. Checking for the filename 
+ will help assure that Agent does not identify a single message as an incomplete 
  multipart. For example, the subject may include a mathematical expression 
  (e.g. the fraction 2/3) which is not intended as a multipart indicator. 
- If you require a filename, the message will not be identified as a multipart, 
- since no filename would be present. If you uncheck this option and don’t 
- require a filename, Agent thinks the mathematical expression is a section 
- indicator.</p>
+ If you select this option and require a filename, the message will not 
+ be identified as a multipart, since no filename would be present. If you 
+ uncheck this option and don’t require a filename, Agent thinks the expression 
+ is a section indicator, in which case it will appear in the subject line 
+ as (*/3) rather than 2/3. Also, the incomplete message icon (<img src="../image/part.gif"
+	alt="image\part.gif"
+	style="width: 14px;
+			height: 14px;
+			border-style: none;"
+	width=14
+	height=14
+	border=0>) will be displayed. If this happens you can remove the icon 
+ simply by <a href="DLG_VIEWATTACHMENT.htm">joining</a> the message.</p>
 
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
 	color=#0000FF>See Also:</font></span></p>
