@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2986>
+<meta name=layout-height content=3402>
 <meta name=layout-width content=875>
 
 
@@ -135,7 +135,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>When 
  the directory is displaying search results, the count below the list of 
- newsgroups changes to &quot;Search results: &lt;n&gt; newsgroups&quot;.</p></li>
+ newsgroups changes to &quot;Search results: &lt;n&gt; newsgroups&quot; 
+ to make it clearer that you are viewing a filtered list of newsgroups..</p></li>
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
  Reset button has been renamed to Reset Results.</p></li>
@@ -150,13 +151,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Agent session but is cleared when you exit Agent.</p></li>
 </ul>
 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Find command now works when viewing HTML messages.</p>
+
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  made several internal changes to increase the rate at which Agent can 
  receive and route email messages.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  Junk folder and Trash folder properties now are set to never download 
- images in HTML messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ images automatically in HTML messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  property setting is on the <a href="Properties_for_Selected_Folders_Dialog_HTML_Messages_Panel.htm">HTML 
  Messages panel on the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you're doing an upgrade installation and have set a value for this property 
@@ -275,7 +279,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  behavior was related to the way Agent throttles get-body tasks.</p>
 
 <p class=Dialog-Option-Text-Indent>In some cases Agent downloaded the wrong 
- sections if some multipart sections had already been retrieved.</p>
+ sections if some sections of a multipart message had already been retrieved.</p>
 
 <p class=Dialog-Option-Text-Indent>On the <a href="DLG_RETRYADVANCEDSETTINGS.htm">Task 
  Retry Interval Advanced Settings dialog</a>, the fixed interval setting 
@@ -289,18 +293,25 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  was crossposted to several newsgroups, Agent would only post the reply 
  to servers in the news plan that carried <span style="font-style: italic;">all</span> 
  of the newsgroups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now, 
- it will post to servers that carry any of the groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If, 
+ it will post to servers that carry any of the groups. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Normally, 
+ a news server is supposed to accept and relay a message even if it doesn't 
+ carry all of the groups to which the message was posted.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If, 
  for some reason, you prefer the old behavior, we added the agent.ini option 
  [Groups]PostMustCarryAll, which defaults to 0 (false). </p>
 
-<p class=Dialog-Option-Text-Indent>A Usenet message posted using SSL on 
- the Comcast/Giganews server pause, then eventually time out.</p>
+<p class=Dialog-Option-Text-Indent>A bug in the SSL implementation of the 
+ Comcast news server caused it to fail to acknowledge messages posted by 
+ Agent and certain other news clients. We have added a workaround to Agent 
+ that avoids the bug.</p>
+
+<p class=Dialog-Option-Head-Indent>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Indent>Attachments</p>
 
 <p class=Dialog-Option-Text-Indent>If Agent had saved an attachment automatically 
  and then removed it from the message body, and then you used the <a href="DLG_SAVEFILEAS.htm">Save 
- Messages As</a> command, the saved attachment would be removed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ Messages As</a> command, Agent would attempt to save the now-missing attachment 
+ and end up deleting the previously-saved file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
  the <span style="font-weight: bold;">Save Messages As</span> command will 
  be disabled if the attachment has been removed from the message.</p>
 
@@ -316,6 +327,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  <span style="font-weight: bold;">Double-clicking launches attachments</span> 
  on the <a href="DLG_GROUPPROP_RECEIVEFILE.htm">File Handling panel of 
  the Properties for Selected Folders dialog</a>.)</p>
+
+<p class=Dialog-Option-Text-Indent>Manually saving an attachment would 
+ pause any message body retrieval tasks that were in process. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you had selected a number of messages and were saving their attachments 
+ this could cause the server connection to time out and the downloads to 
+ fail.</p>
 
 <p class=Dialog-Option-Head-Indent>Address Book / Contacts</p>
 
@@ -364,14 +381,14 @@ kadovFilePopupInit('a3');
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
- would get confused routing messages to folders that began with leading 
+ would get confused routing messages to folders beginning with leading 
  spaces. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  now ignores leading spaces when comparing folder names.</p>
 
-<p class=Dialog-Option-Text-Indent>When you moved a thread that contained 
- several messages from the same address, and told Agent you wanted to move 
- the message only (not do any training), Agent would ask you what to do 
- each time the address was encountered. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+<p class=Dialog-Option-Text-Indent>When you moved a group of messages that 
+ contained several messages from the same address, and told Agent you wanted 
+ to move the message only (not do any training), Agent would ask you what 
+ to do each time the address was encountered. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
  it will remember what you specified and not ask you again during the move 
  operation.</p>
 
@@ -396,31 +413,28 @@ kadovFilePopupInit('a1');
  save changes to property schemes or individual folders you must press 
  <span style="font-weight: bold;">OK</span> to exit the dialog.</p>
 
-<p class=Dialog-Option-Text-Indent>Agent was displaying default folder 
- properties, not scheme properties, when you viewed individual folder properties 
- for a folder to which a scheme had been defined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, you might define a particular persona in a scheme, then assign 
- that scheme to a folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- viewing the properties for that folder the persona displayed was that 
- for default properties, not for the scheme properties. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- was a display problem only. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- was actually using the scheme's values, but was not displaying them.</p>
+<p class=Dialog-Option-Text-Indent>If a folder used the default setting 
+ for a persona property, the &quot;[Default: &lt;persona&gt;]&quot; choice 
+ on the property panel would display the name of the current global default 
+ setting for that persona, not the setting for the scheme from which the 
+ folder inherited its settings. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ was a display problem only. &nbsp;Agent was actually using the scheme's 
+ values, but was not displaying them.</p>
 
 <p class=Dialog-Option-Text-Indent>On the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
  Folders panel (Folder Properties dialog)</a> when you tried to create 
  a non-existent folder, then decided not to (by answering &quot;No&quot; 
- to the query to create a new folder) Agent would not close the dialog. 
+ to the query to create a new folder) Agent would refuse to close the dialog. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At this 
  point you had to go ahead and create the folder.</p>
 
-<p class=Dialog-Option-Text-Indent>The <a href="javascript:BSSCPopup('EQ0XZWC.htm');"
-											id=a2>Inbox folder</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
+<p class=Dialog-Option-Text-Indent>For new installations the <a href="javascript:BSSCPopup('EQ0XZWC.htm');"
+	id=a2>Inbox folder</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
- was created using the General Purpose property scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- new installations it will now be assigned the Email property scheme.</p>
+ was created using the General Purpose property scheme. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ will now be assigned the Email property scheme.</p>
 
 <p class=Dialog-Option-Head-Indent>Other Fixes</p>
 
@@ -444,11 +458,35 @@ kadovFilePopupInit('a2');
  file menu should appear. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  4.0 it was not being displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Holding 
  down Alt and hitting &quot;F&quot; worked fine.)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you scrolled down in the Message pane, then clicked in the pane or hit 
+ &quot;X&quot; to mark the message read, the message would scroll back 
+ to the top.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ some HTML messages a vertical scrollbar was not displayed even though 
+ the messages were taller than the Message Body pane.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ would fail to display an icon for an attachment if the attachment was 
+ part of an alternative text section that was itself multipart/mixed.</p></li>
 </ul>
 
-<p class=Dialog-Option-Text-Indent>If an image download failed, switching 
- folders while retrying the download could result in incorrect message 
- display.</p>
+<p class=Dialog-Option-Text-Indent>If you moved a HTML message to an empty 
+ folder, then attempted to download images for that message and some of 
+ the images did not download, then when you switched to another folder 
+ and back to the original folder the message would be blank. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Adding 
+ another message to the folder would make the first message reappear.</p>
+
+<p class=Dialog-Option-Text-Indent>When you opened a new window within 
+ Agent, if there was a pause opening the window Agent would sometimes allow 
+ visual elements of applications hidden beneath itself to &quot;leak through.&quot;</p>
+
+<p class=Dialog-Option-Text-Indent>In some cases the wrong toolbar would 
+ be displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you switched to the Task Manager window, the main browser 
+ toolbar might still be displayed.</p>
 
 <p class=Dialog-Option-Text-Indent>Right-clicking a browser window did 
  not move the program focus to that window.</p>
@@ -457,7 +495,7 @@ kadovFilePopupInit('a2');
  enabled, if you used the right mouse button to drag-select some text and 
  then released the mouse, Agent displayed the normal Message pane context 
  menu. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
- should have displayed the context menu for selected text, the context 
+ should have displayed the context menu for selected text, which is the 
  menu you get if you right-click in a range of text that is already selected.</p>
 
 <p class=Dialog-Option-Text-Indent>Agent was not sending HELO again after 
@@ -467,7 +505,15 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Indent>If a message header had a large number 
  of characters Agent would not process the message correctly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
  if a subject line contained a large number of characters, Agent would 
- become very slow when viewing this message.</p>
+ become very slow when viewing the message.</p>
+
+<p class=Dialog-Option-Text-Indent>If you set the status bar font to any 
+ size greater than the default size of 8, the status bar would not grow 
+ to fit the taller text.</p>
+
+<p class=Dialog-Option-Text-Indent>On the Options dialog Confirmations 
+ panel, we changed &quot;Mark all messages in all newsgroups read or unread&quot; 
+ to &quot;Mark all messages in all folders read or unread.&quot;.</p>
 
 <p class=Dialog-Option-Head-Indent>Online Help</p>
 
