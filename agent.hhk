@@ -3610,11 +3610,15 @@
     <param name="Name" value="nfo files">
     <param name="Name" value="Viewing Text Attachments">
     <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+    <param name="Name" value="NFO File">
+    <param name="Local" value="agent\glossary_NFO_File.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="nzb files">
     <param name="Name" value="Viewing Text Attachments">
     <param name="Local" value="agent\Viewing_Text_Attachments.htm">
+    <param name="Name" value="NZB File">
+    <param name="Local" value="agent\glossary_NZB_File.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Offline">
@@ -4248,6 +4252,8 @@
     <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
     <param name="Name" value="Agent 4.1 Release Notes">
     <param name="Local" value="agent\Agent_4.1_Release_Notes.htm">
+    <param name="Name" value="Agent 4.2 Release Notes">
+    <param name="Local" value="agent\Agent_4.2_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">

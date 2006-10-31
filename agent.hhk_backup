@@ -149,7 +149,7 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Customizing">
-      <param name="Name" value="Customizing the Display of the Address Book">
+      <param name="Name" value="Customizing the Address Book and Email Routing Report">
       <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
     </object>
     <li><object type="text/sitemap">
@@ -990,7 +990,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Customizing the Address Book and Email Routing Report">
-    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Name" value="Customizing the Address Book and Email Routing Report">
     <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
@@ -1456,7 +1456,7 @@
       <param name="Name" value="Routing Report">
       <param name="Name" value="Review Recent Email Command (Tools Menu)">
       <param name="Local" value="agent\Review_Recent_Email_Command.htm">
-      <param name="Name" value="Customizing the Display of the Address Book">
+      <param name="Name" value="Customizing the Address Book and Email Routing Report">
       <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
     </object>
     <li><object type="text/sitemap">
@@ -3856,7 +3856,7 @@
     <param name="Name" value="Picking addresses">
     <param name="Name" value="Pick Address dialog box">
     <param name="Local" value="agent\DLG_ADRSBOOK.htm">
-    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Name" value="Customizing the Address Book and Email Routing Report">
     <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
@@ -4248,6 +4248,8 @@
     <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
     <param name="Name" value="Agent 4.1 Release Notes">
     <param name="Local" value="agent\Agent_4.1_Release_Notes.htm">
+    <param name="Name" value="Agent 4.2 Release Notes">
+    <param name="Local" value="agent\Agent_4.2_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">
@@ -4452,7 +4454,7 @@
     <param name="Name" value="Routing Report">
     <param name="Name" value="Review Recent Email Command (Tools Menu)">
     <param name="Local" value="agent\Review_Recent_Email_Command.htm">
-    <param name="Name" value="Customizing the Display of the Address Book">
+    <param name="Name" value="Customizing the Address Book and Email Routing Report">
     <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
   </object>
   <li><object type="text/sitemap">
