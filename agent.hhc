@@ -201,6 +201,10 @@
         <param name="Name" value="Finding Addresses">
         <param name="Local" value="agent\Finding_Addresses.htm">
       </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Custom Address Book Views">
+        <param name="Local" value="agent\Custom_Address_Book_Views.htm">
+      </object>
       </ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Organizing Data">
