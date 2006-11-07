@@ -1,0 +1,285 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Properties for Selected Folder Dialog, Importing NZB Files Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1436>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Properties for Selected Folder, Receiving Messages</h1>
+
+<p class=Panel-Name>Importing NZB Files Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">Use this dialog to define your settings for 
+ selected folder. This panel controls how Agent imports <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+															id=a1>NZB files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->. 
+ To set default options for all folders, use the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
+ NZB Files panel on the Default Properties for All Folders dialog</a>.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;"><span style="color: #010100;">Importing NZB 
+ Files </span></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where to Put 
+ Imported Headers (applies to all folders)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Specify 
+ here where Agent will store the message headers specified in the NZB file. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Head-Indent>Put headers in newsgroup folders designated 
+ by the NZB file</p>
+
+<p class=Dialog-Option-Text-Indent>When this option is checked, Agent puts 
+ the headers in the newsgroup folder specified in the NZB file, i.e. the 
+ group to which the NZB file says each header was posted. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the NZB file lists more than one group for a header, Agent puts the header 
+ in the folder for the first listed group for which a folder exists.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Automatically create folders</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">If no folder is associated with any group 
+ named by the file, and &quot;automatically create folders&quot; is checked, 
+ Agent creates a new folder for each new group. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the file lists multiple groups for a given header, Agent creates a folder 
+ for the first group named. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ creating new folders, Agent uses the same logic that it uses when creating 
+ folders from the Newsgroup Directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ particular, Agent will assign a scheme based on the newsgroup name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ assigns the new folders to the desk that currently has the focus in the 
+ topmost browser window.</p>
+
+<p class=Dialog-Option-Head-Indent>If no newsgroup is named, put headers 
+ in folder:</p>
+
+<p class=Dialog-Option-Text-Indent>If the &quot;Put headers...&quot; option 
+ (above) is unchecked, or if the NZB file doesn't list any groups for a 
+ header (which normally shouldn't happen), or if no folder is associated 
+ with any listed group and the &quot;create folders&quot; option is not 
+ checked, Agent puts the headers in the folder specified here. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can select a folder from the drop-down list or you can create a new folder 
+ (below). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ make this logic clearer, as you check and uncheck the various options, 
+ Agent changes the label for the folder control to try to describe when 
+ the default folder will be used.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">New Folder</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">Click this button to create a new folder 
+ in which to store the headers.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Retrieving Bodies 
+ for Imported Headers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Specify 
+ here how and when Agent should retrieve message bodies for the imported 
+ headers.</p>
+
+<p class=Dialog-Option-Head-Indent>Do not retrieve bodies</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will not 
+ retrieve any bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ headers will remain in the folder specified above, but you will need to 
+ take specific action later to retrieve the message bodies.</p>
+
+<p class=Dialog-Option-Head-Indent>Mark headers for later retrieval</p>
+
+<p class=Dialog-Option-Text-Indent>If you select this option Agent will 
+ mark each header for retrieval. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the marked message icon <img src="../image/mark.gif"
+										x-maintain-ratio=TRUE
+										style="border: none;
+												width: 14px;
+												height: 14px;
+												float: none;
+												border-style: none;
+												border-style: none;"
+										width=14
+										height=14
+										border=0> next to each file in 
+ the <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files Options 
+ dialog</a> when you are about to import headers.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ retrieve the message bodies, use the <a href="BLBW4VS.htm">Get Bodies 
+ for Marked Messages</a> on the <span style="font-weight: bold;">Action</span> 
+ menu.</p>
+
+<p class=Dialog-Option-Head-Indent>Get the bodies immediately, with normal 
+ priority</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will automatically 
+ retrieve message bodies, with normal priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the message retrieval icon <img src="../image/down.gif"
+											x-maintain-ratio=TRUE
+											style="border: none;
+													width: 14px;
+													height: 14px;
+													float: none;
+													border-style: none;
+													border-style: none;"
+											width=14
+											height=14
+											border=0> next to each file 
+ in the <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files 
+ Options dialog</a> when you are about to import headers.) See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details on how Agent assigns and uses task 
+ priorities.</p>
+
+<p class=Dialog-Option-Head-Indent>Get the bodies immediately, with top 
+ priority</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will automatically 
+ retrieve message bodies, with top priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the message retrieval icon <img src="../image/downred.gif"
+											x-maintain-ratio=TRUE
+											style="border: none;
+													width: 14px;
+													height: 14px;
+													float: none;
+													border-style: none;
+													border-style: none;"
+											width=14
+											height=14
+											border=0> next to each file 
+ in the <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files 
+ Options dialog</a> when you are about to import headers.) See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details on how Agent assigns and uses task 
+ priorities.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Only retrieve bodies for files with selected 
+ extensions</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">When you select this option Agent will mark 
+ or download only files with extensions specified in the <span style="font-weight: bold;">Extensions</span> 
+ box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ allows you to download, for example, content files only, without downloading 
+ descriptive files.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">To determine whether a given header has 
+ a filename with one of the listed extensions, Agent must search for the 
+ list of extensions in the header's subject field. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ perform the search, Agent takes each extension pattern in the list and 
+ composes a regular expression of the form:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">[^ \t]\.(&lt;extension&gt;)([ \t\&quot;']|$)</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">In the text above, the &quot;&lt;extension&gt;&quot; 
+ stands for one of the patterns from the list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ regular expression means &quot;search for a string consisting of a non-space 
+ character, followed by a dot, followed by the extension pattern, followed 
+ by any of: space, quote, or end-of-line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ meta-string used to format the regular expressions is defined by an agent.ini 
+ parameter.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Prompt for options 
+ before importing headers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ this option is checked, Agent first parses the NZB file(s) and then displays 
+ the <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files Options 
+ dialog</a> listing the headers that will be imported, together with controls 
+ for overriding the default options defined on this panel. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this option is unchecked, Agent parses the files and imports the headers 
+ in a single step.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Make Agent the 
+ default handler for NZB files</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ this option is checked, Agent sets up a Windows file association for the 
+ .nzb extension, so that double-clicking an .nzb file in Windows Explorer 
+ (or launching the file in any of the other standard ways) causes Windows 
+ to launch Agent and import the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Of 
+ course, launching an .nzb file attachment from within Agent uses the same 
+ Windows machinery.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Override other 
+ handlers automatically</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>As 
+ with the news and mailto URL types, Agent checks to see if it should be 
+ the .nzb file handler each time it starts. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ Agent detects that another program has made itself the handler, Agent 
+ displays a dialog asking if you want Agent to be the default handler. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ check this box then Agent will force itself to be the handler without 
+ displaying the dialog.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>See Also:</span></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Using_NZB_Files_in_Agent.htm">Using NZB Files in Agent</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Importing_NZB_Files.htm">Importing NZB Files</a></p>
+
+<p class=topic-intro-char-char-char-char-char-char-char-char-char-char-char-char>&nbsp;</p>
+
+</body>
+
+</html>

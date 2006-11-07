@@ -162,6 +162,13 @@
       <param name="Name" value="Address Book Upgrade">
       <param name="Local" value="agent\Address_Book_Upgrade.htm">
     </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Views">
+      <param name="Name" value="Custom Address Book Views">
+      <param name="Local" value="agent\Custom_Address_Book_Views.htm">
+      <param name="Name" value="Address Book window">
+      <param name="Local" value="agent\Address_Book_window.htm">
+    </object>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Address File Format">
@@ -1305,6 +1312,11 @@
     <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Displaying Folder Names">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Displaying Images">
     <param name="Name" value="Image Preview Window">
     <param name="Local" value="agent\Image_Preview_Window.htm">
@@ -1957,6 +1969,11 @@
       <param name="Name" value="Filing Messages In">
       <param name="Name" value="Filing Messages in Folders">
       <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Name Display">
+      <param name="Name" value="How Folder Names Are Displayed">
+      <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Removing from Desks">
@@ -3782,6 +3799,8 @@
     <param name="Local" value="agent\Navigating_in_Agent.htm">
     <param name="Name" value="Window Layout Dialog">
     <param name="Local" value="agent\DLG_BROWSERLAYOUT.htm">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -5423,6 +5442,13 @@
       <param name="Local" value="agent\DLG_MSGFILTERVIEW.htm">
       <param name="Name" value="Select View dialog box (View filters)">
       <param name="Local" value="agent\DLG_SELECTVIEW.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="in address book">
+      <param name="Name" value="Custom Address Book Views">
+      <param name="Local" value="agent\Custom_Address_Book_Views.htm">
+      <param name="Name" value="Address Book window">
+      <param name="Local" value="agent\Address_Book_window.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">

@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=733>
-<meta name=layout-width content=787>
+<meta name=layout-height content=725>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -61,14 +61,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Panel-Name>Folders Pane Panel</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- panel controls how unread message counts are displayed in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-	id=A3>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
+ panel controls how folder names and unread message counts are displayed 
+ in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+			id=A3>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('A3');
-//--></script><!--}}end!kadov-->.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Folder 
+ names are <a href="How_Are_Folder_Names_Displayed.htm">automatically shortened</a> 
+ to fit in the Folders pane. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ addition you can specify the following.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to display 
  the number of unread messages</p>
@@ -85,6 +87,7 @@ kadovFilePopupInit('A3');
 										alt="image\Folder_Pane_Unread_Right.gif"
 										style="width: 290px;
 												height: 58px;
+												border-style: none;
 												border-style: none;"
 										width=290
 										height=58
@@ -100,6 +103,7 @@ kadovFilePopupInit('A3');
 										alt="image\Folder_Pane_Unread_Left.gif"
 										style="width: 333px;
 												height: 55px;
+												border-style: none;
 												border-style: none;"
 										width=333
 										height=55
@@ -145,11 +149,11 @@ kadovFilePopupInit('a2');
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Changing 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Changing 
  the setting (hide or display) affects all open browser windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  is a global option, not specific to any browser window.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  you use a <a href="javascript:BSSCPopup('gls_Bookmark.htm');"
 				id=a4>bookmark</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
@@ -158,7 +162,7 @@ kadovFilePopupInit('a4');
  or some other command to jump to a folder that requires showing the All 
  Folders desk, Agent will automatically display the desk.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  All Folders desk will remain on the Single Desk flyout menu on the View 
  menu. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you select the All Folders desk from this menu, Agent will display it.</p></li>
@@ -167,6 +171,8 @@ kadovFilePopupInit('a4');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
  may also hide the All Folders desk using the <a href="Hide_Desk_(View_Menu).htm">Hide 
  All Folders Desk command on the View menu</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 </body>
 

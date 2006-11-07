@@ -1,0 +1,152 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Importing NZB Files</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=594>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Importing NZB Files</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ provides several ways for you to import <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+											id=a1>NZB files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->, 
+ allowing you to create message headers in the folder of you choice and 
+ automatically mark messages for later body retrieval, or retrieve message 
+ bodies immediately.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use the Import 
+ NZB Files command</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>On 
+ the <span style="font-weight: bold;">File</span> menu, select <span style="font-weight: bold;">Import 
+ and Export</span>, then select <span style="font-weight: bold;">Import 
+ NZB Files ...</span> to open the <a href="Import_NZB_Files_Dialog.htm">Import 
+ NZB Files dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Specify 
+ the file name and Agent will import the NZB file.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Launch an NZB 
+ File from Agent or from Windows Explorer</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you have downloaded an NZB file in Agent, simply launch the file to import 
+ the headers defined in the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ Windows Explorer use any standard Windows method (e.g. double-click or 
+ the Enter key) to open the file in Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ both cases you must have Agent configured to be the default handler for 
+ NZB files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default, Agent makes itself the handler for NZB files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
+ if this has been overridden, you can use the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
+ NZB Files panel on the Default Properties for All Folders dialog</a> to 
+ configure Agent as the default handler for NZB files.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Drag a file from 
+ Windows Explorer to Agent</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can drag one or more NZB files from Windows Explorer to Agent;s <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->, 
+ and drop the files onto an Agent folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you use this method, Agent temporarily overrides the folder property settings 
+ that control which folders should be the targets of the imported NZB headers, 
+ forcing the target folder to be the folder onto which the files were dropped. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ have Agent configured to display the <a href="Import_NZB_Files_Options_Dialog.htm">Import 
+ NZB Files Options dialog</a>, you can specify the folder at that point 
+ also.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Launch an NZB 
+ file specification as a URL</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can import an NZB file from within Agent by selecting and launching a 
+ pseudo-URL of the form &quot;nzbfile:&lt;filepath&gt;&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ doesn't include these &quot;nzbfile&quot; URLs on the URL Types dialog, 
+ nor does it auto-highlight them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ if you manually select one and select the launch URL command, Agent will 
+ import the file.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Importing multiple 
+ files at once</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you select multiple files in the <a href="Import_NZB_Files_Dialog.htm">Import 
+ NZB Files dialog</a> (above) or drag multiple files onto Agent's <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a3>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->, 
+ Agent obtains a complete list of the files to process, and can parse them 
+ all at once. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ if you launch multiple files simultaneously from Windows Explorer (or 
+ from an Agent message), Windows sends each file individually to Agent 
+ to be opened. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ queues up NZB file import requests, and processes then as it can. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ particular, if the options dialog is already displayed for one import, 
+ and Agent receives a new launch request, it will process the new file 
+ and append the resulting headers to the list of headers to be imported 
+ when you press the [Import] button on the dialog.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+</body>
+
+</html>

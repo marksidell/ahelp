@@ -1,0 +1,108 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How Folder Names Are Displayed</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=594>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>How Folder Names Are Displayed</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ automatically shortens folder names so they will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Since the 
+ rightmost text in the folder name is the most useful part of the name, 
+ Agent truncates the folder name starting at the left.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ example, the folder name alt.usenet.offline-reader.forte-agent would be 
+ shortened as follows as the width of the Folders pane is reduced:</p>
+
+<p class=Topic-Text-Indent>a.usenet.offline-reader.forte-agent</p>
+
+<p class=Topic-Text-Indent>a.u.offline-reader.forte-agent</p>
+
+<p class=Topic-Text-Indent>a.u.o.forte-agent</p>
+
+<p class=Topic-Text-Indent>a.u.o.forte-ag...</p>
+
+<p class=Topic-Text-Indent>a.u.o.fort...</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Hyphenated 
+ parts of a folder name are treated as a single part of the name, i.e. 
+ any text segment between dots is treated as a single word. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ a folder name contains any space characters, Agent assumes that it is 
+ not a newsgroup name, and does a simple ellipse truncation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ also does this for the desk names.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ a folder line includes the unread count or the folder UID (showuid=1 in 
+ <a href="javascript:BSSCPopup('D4C9XV6.htm');"
+	id=a1>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->) 
+ after the folder name, Agent reserves enough space for those two items, 
+ and then fits the folder name in the space that is left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ there isn't enough space to display the complete UID and unread count 
+ text, Agent omits those items and displays just the folder name, truncated 
+ as necessary.</p>
+
+</body>
+
+</html>

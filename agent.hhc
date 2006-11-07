@@ -279,6 +279,10 @@
         <param name="Name" value="Receiving Email at Two Sites">
         <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
       </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using NZB Files in Agent">
+        <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
+      </object>
       </ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Navigation and Display">
