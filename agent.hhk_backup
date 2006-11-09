@@ -2181,6 +2181,8 @@
     <param name="Local" value="agent\SHWXXH.htm">
     <param name="Name" value="How Does Agent Know What Headers Are New?">
     <param name="Local" value="agent\How_Does_Agent_Know_What_Headers_Are_New_.htm">
+    <param name="Name" value="Using NZB Files in Agent">
+    <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Help Tips">
@@ -2362,6 +2364,15 @@
       <param name="Name" value="Import Messages dialog box">
       <param name="Local" value="agent\DLG_IMPORTMESSAGES.htm">
     </object>
+    <ul>
+      <li><object type="text/sitemap">
+        <param name="Name" value="NZB Files">
+        <param name="Name" value="Importing NZB Files">
+        <param name="Local" value="agent\Importing_NZB_Files.htm">
+        <param name="Name" value="Using NZB Files in Agent">
+        <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
+      </object>
+      </ul>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Inbound Email Accounts">
@@ -3632,10 +3643,16 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="nzb files">
-    <param name="Name" value="Viewing Text Attachments">
-    <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     <param name="Name" value="NZB File">
     <param name="Local" value="agent\glossary_NZB_File.htm">
+    <param name="Name" value="Using NZB Files in Agent">
+    <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
+    <param name="Name" value="Default Properties for All Folders Dialog, Importing NZB Files Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Importing_NZB_Files_Panel.htm">
+    <param name="Name" value="Properties for Selected Folder Dialog, Importing NZB Files Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folder_Dialog,_Importing_NZB_Files_Panel.htm">
+    <param name="Name" value="Importing NZB Files">
+    <param name="Local" value="agent\Importing_NZB_Files.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Offline">
@@ -4400,6 +4417,8 @@
     <param name="Local" value="agent\DLG_GROUPPROP_XPOST.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Usenet Messages Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_RETRIEVE.htm">
+    <param name="Name" value="Using NZB Files in Agent">
+    <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reviewing Recent Emails">

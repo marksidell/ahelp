@@ -3635,14 +3635,14 @@
     <param name="Local" value="agent\glsNewsreader.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="nfo files">
+    <param name="Name" value="NFO files">
     <param name="Name" value="Viewing Text Attachments">
     <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     <param name="Name" value="NFO File">
     <param name="Local" value="agent\glossary_NFO_File.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="nzb files">
+    <param name="Name" value="NZB files">
     <param name="Name" value="NZB File">
     <param name="Local" value="agent\glossary_NZB_File.htm">
     <param name="Name" value="Using NZB Files in Agent">

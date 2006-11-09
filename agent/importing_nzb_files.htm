@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=594>
+<meta name=layout-height content=649>
 <meta name=layout-width content=870>
 
 
@@ -66,9 +66,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov-->, 
- allowing you to create message headers in the folder of you choice and 
- automatically mark messages for later body retrieval, or retrieve message 
- bodies immediately.</p>
+ allowing you to retrieve message headers in the folder of your choice 
+ and automatically retrieve message bodies immediately or mark messages 
+ for body retrieval at a later time.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use the Import 
  NZB Files command</p>
@@ -96,22 +96,34 @@ kadovFilePopupInit('a1');
  configure Agent as the default handler for NZB files.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Drag a file from 
- Windows Explorer to Agent</p>
+ Windows to Agent</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
- can drag one or more NZB files from Windows Explorer to Agent;s <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-	id=a2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
+ can drag one or more NZB files from Windows to Agent's <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+															id=a2>Folders 
+ pane</a><!--begin!kadov{{--><script type="text/javascript"
+									language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
-//--></script><!--}}end!kadov-->, 
+//--></script><!--}}end!kadov--> 
  and drop the files onto an Agent folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you use this method, Agent temporarily overrides the folder property settings 
+ you use this method Agent temporarily overrides the folder property settings 
  that control which folders should be the targets of the imported NZB headers, 
- forcing the target folder to be the folder onto which the files were dropped. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
- have Agent configured to display the <a href="Import_NZB_Files_Options_Dialog.htm">Import 
- NZB Files Options dialog</a>, you can specify the folder at that point 
- also.</p>
+ forcing the folder on which the files were dropped to become the target 
+ folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(The 
+ <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files Options 
+ dialog</a>, which is displayed as part of the import process, allows you 
+ to specify these settings also, so that you have full control over the 
+ properties used for each NZB file.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Copy a file from 
+ Windows and paste it into Agent</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can select a file or files in Windows, press Ctrl+C, switch to Agent, 
+ select a folder, and press Ctrl+V to import the copied files into the 
+ folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that if you do a cut (Ctrl+X) in Windows, Agent still does a copy (import), 
+ and does not delete the original file.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Launch an NZB 
  file specification as a URL</p>
@@ -139,11 +151,12 @@ kadovFilePopupInit('a3');
  if you launch multiple files simultaneously from Windows Explorer (or 
  from an Agent message), Windows sends each file individually to Agent 
  to be opened. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- queues up NZB file import requests, and processes then as it can. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ queues up NZB file import requests, and processes them as it can. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  particular, if the options dialog is already displayed for one import, 
  and Agent receives a new launch request, it will process the new file 
  and append the resulting headers to the list of headers to be imported 
- when you press the [Import] button on the dialog.</p>
+ when you press the <span style="font-weight: bold;">Import</span> button 
+ on the dialog.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 

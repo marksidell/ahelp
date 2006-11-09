@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1436>
+<meta name=layout-height content=1452>
 <meta name=layout-width content=870>
 
 
@@ -57,7 +57,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Properties for Selected Folder, Receiving Messages</h1>
+<h1>Properties for Selected Folders, Receiving Messages</h1>
 
 <p class=Panel-Name>Importing NZB Files Panel</p>
 
@@ -97,7 +97,7 @@ kadovFilePopupInit('a1');
 
 <p class=Dialog-Option-Text-Indent
 	style="margin-left: 88px;">If no folder is associated with any group 
- named by the file, and &quot;automatically create folders&quot; is checked, 
+ named by the file, and &quot;Automatically create folders&quot; is checked, 
  Agent creates a new folder for each new group. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  the file lists multiple groups for a given header, Agent creates a folder 
  for the first group named. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
@@ -126,7 +126,14 @@ kadovFilePopupInit('a1');
 
 <p class=Dialog-Option-Text-Indent
 	style="margin-left: 88px;">Click this button to create a new folder 
- in which to store the headers.</p>
+ in which to store the headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default this folder will use the binary newsgroup <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
+														id=a2>property 
+ scheme</a><!--begin!kadov{{--><script type="text/javascript"
+										language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->, 
+ but you can change this scheme assignment when you create the folder.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Retrieving Bodies 
  for Imported Headers</p>
@@ -160,7 +167,7 @@ kadovFilePopupInit('a1');
  the <a href="Import_NZB_Files_Options_Dialog.htm">Import NZB Files Options 
  dialog</a> when you are about to import headers.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
  retrieve the message bodies, use the <a href="BLBW4VS.htm">Get Bodies 
- for Marked Messages</a> on the <span style="font-weight: bold;">Action</span> 
+ for Marked Messages</a> command on the <span style="font-weight: bold;">Action</span> 
  menu.</p>
 
 <p class=Dialog-Option-Head-Indent>Get the bodies immediately, with normal 
@@ -253,9 +260,8 @@ kadovFilePopupInit('a1');
  this option is checked, Agent sets up a Windows file association for the 
  .nzb extension, so that double-clicking an .nzb file in Windows Explorer 
  (or launching the file in any of the other standard ways) causes Windows 
- to launch Agent and import the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Of 
- course, launching an .nzb file attachment from within Agent uses the same 
- Windows machinery.</p>
+ to launch Agent and import the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Launching 
+ an .nzb file attachment from within Agent works the same way.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Override other 
  handlers automatically</p>
