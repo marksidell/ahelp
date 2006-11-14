@@ -820,7 +820,18 @@
     <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
     <param name="Name" value="Adding People to the Address Book">
     <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+    <param name="Name" value="New Copy of Contact (Address Book Action Menu)">
+    <param name="Local" value="agent\New_Copy_of_Contact.htm">
   </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Merging">
+      <param name="Name" value="Merge Contacts Dialog">
+      <param name="Local" value="agent\Merge_Contacts_Dialog.htm">
+      <param name="Name" value="Merge Selected Contacts Command">
+      <param name="Local" value="agent\Merge_Selected_Contacts_Command.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="contact.xml">
     <param name="Name" value="Contact.xml">
@@ -1365,6 +1376,17 @@
     <param name="Local" value="agent\Drag_and_Drop_and_Clipboard_Operations.htm">
     <param name="Name" value="Filing Messages in Folders">
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Duplicate contact records">
+    <param name="Name" value="Duplicate Contact Records">
+    <param name="Local" value="agent\glossary_Duplicate_Contact_Records.htm">
+    <param name="Name" value="Duplicate Contacts Dialog (Check)">
+    <param name="Local" value="agent\Duplicate_Contacts_Dialog.htm">
+    <param name="Name" value="Duplicate Contacts Dialog (Synchronize)">
+    <param name="Local" value="agent\Duplicate_Contacts_Dialog_(Synchronize).htm">
+    <param name="Name" value="Detect Agent Contact Duplicates Command">
+    <param name="Local" value="agent\Detect_Agent_Duplicates_Command.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Editing filters">
@@ -2947,6 +2969,15 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Merge Contacts">
+    <param name="Name" value="Merge Contacts Dialog">
+    <param name="Local" value="agent\Merge_Contacts_Dialog.htm">
+    <param name="Name" value="Merge Selected Contacts Command">
+    <param name="Local" value="agent\Merge_Selected_Contacts_Command.htm">
+    <param name="Name" value="Merge Warning Dialog">
+    <param name="Local" value="agent\Merge_Warning_Dialog.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Message">
     <param name="Name" value="Change Language dialog box">
     <param name="Local" value="agent\DLG_MESSAGELOCALE.htm">
@@ -3635,14 +3666,14 @@
     <param name="Local" value="agent\glsNewsreader.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="nfo files">
+    <param name="Name" value="NFO files">
     <param name="Name" value="Viewing Text Attachments">
     <param name="Local" value="agent\Viewing_Text_Attachments.htm">
     <param name="Name" value="NFO File">
     <param name="Local" value="agent\glossary_NFO_File.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="nzb files">
+    <param name="Name" value="NZB files">
     <param name="Name" value="NZB File">
     <param name="Local" value="agent\glossary_NZB_File.htm">
     <param name="Name" value="Using NZB Files in Agent">
@@ -3786,6 +3817,24 @@
     <param name="Local" value="agent\Making_Sure_Messages_Were_Sent_Properly.htm">
     <param name="Name" value="Outbox Folder">
     <param name="Local" value="agent\Outbox_Folder.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Outlook">
+    <param name="Name" value="Detect Outlook Contact Duplicates Command">
+    <param name="Local" value="agent\Detect_Outlook_Contact_Duplicates_Command.htm">
+    <param name="Name" value="Outlook Contact Synchronization Options Dialog">
+    <param name="Local" value="agent\Outlook_Contact_Synchronization_Options_Dialog.htm">
+    <param name="Name" value="Synchronize with Outlook Command">
+    <param name="Local" value="agent\Synchronize_with_Outlook_Command.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Outlook Express">
+    <param name="Name" value="Detect Windows Address Book Duplicates Command">
+    <param name="Local" value="agent\Detect_Windows_Address_Book_Duplicates_Command.htm">
+    <param name="Name" value="Synchronize with Windows Address Book Command">
+    <param name="Local" value="agent\Synchronize_with_Windows_Address_Book_Command.htm">
+    <param name="Name" value="Windows Address Book Synchronization Options Dialog">
+    <param name="Local" value="agent\Windows_Address_Book_Synchronization_Options_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Overwrite behavior">
@@ -4977,6 +5026,32 @@
     <param name="Name" value="Message Body Icon Color Coding">
     <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
   </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Synchronization">
+    <param name="Name" value="Synchronize">
+    <param name="Local" value="agent\glossary_Synchronize.htm">
+    <param name="Name" value="View Synch Log Command (Address Book Tools Menu)">
+    <param name="Local" value="agent\View_Synch_Log_Command_(Address_Book_Tools_Menu).htm">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="With Microsoft Outlook">
+      <param name="Name" value="Synchronize with Outlook Command">
+      <param name="Local" value="agent\Synchronize_with_Outlook_Command.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="With Windows Address Book">
+      <param name="Name" value="Synchronize with Windows Address Book Command">
+      <param name="Local" value="agent\Synchronize_with_Windows_Address_Book_Command.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Log">
+      <param name="Name" value="View Synch Log Command (Address Book Tools Menu)">
+      <param name="Local" value="agent\View_Synch_Log_Command_(Address_Book_Tools_Menu).htm">
+      <param name="Name" value="Address Book Synchronization Log Window">
+      <param name="Local" value="agent\Address_Book_Synchronization_Log_Window.htm">
+    </object>
+    </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Syntax">
     <param name="Name" value="Agent's Expression Language">
