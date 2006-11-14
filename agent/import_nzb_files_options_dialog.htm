@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=942>
+<meta name=layout-height content=1657>
 <meta name=layout-width content=870>
 
 
@@ -167,6 +167,129 @@ kadovFilePopupInit('a1');
  dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you do, Agent will use these setting for the current import but will not 
  update the folder properties with the setting you use here.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Retrieving Bodies 
+ for Imported Headers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Specify 
+ here how and when Agent should retrieve message bodies for the imported 
+ headers.</p>
+
+<p class=Dialog-Option-Head-Indent>Override properties for target folders</p>
+
+<p class=Dialog-Option-Text-Indent>Check this box to enable the options 
+ below and to override properties defined on the <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
+ NZB Files panel of the Properties for Selected Folder dialog</a>.</p>
+
+<p class=Dialog-Option-Head-Indent>Do not retrieve bodies</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will not 
+ retrieve any bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ headers will remain in the folder specified above, but you will need to 
+ take specific action later to retrieve the message bodies.</p>
+
+<p class=Dialog-Option-Head-Indent>Mark headers for later retrieval</p>
+
+<p class=Dialog-Option-Text-Indent>If you select this option Agent will 
+ mark each header for retrieval. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the marked message icon <img src="../image/mark.gif"
+										x-maintain-ratio=TRUE
+										style="border: none;
+												width: 14px;
+												height: 14px;
+												float: none;
+												border-style: none;"
+										width=14
+										height=14
+										border=0> next to each file in 
+ the list of message headers above.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ retrieve the message bodies, use the <a href="BLBW4VS.htm">Get Bodies 
+ for Marked Messages</a> command on the <span style="font-weight: bold;">Action</span> 
+ menu.</p>
+
+<p class=Dialog-Option-Head-Indent>Get the bodies immediately, with normal 
+ priority</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will automatically 
+ retrieve message bodies, with normal priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the message retrieval icon <img src="../image/down.gif"
+											x-maintain-ratio=TRUE
+											style="border: none;
+													width: 14px;
+													height: 14px;
+													float: none;
+													border-style: none;"
+											width=14
+											height=14
+											border=0> next to each file 
+ in the list of message headers above.) See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details on how Agent assigns and uses task 
+ priorities.</p>
+
+<p class=Dialog-Option-Head-Indent>Get the bodies immediately, with top 
+ priority</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and Agent will automatically 
+ retrieve message bodies, with top priority. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
+ will see the message retrieval icon <img src="../image/downred.gif"
+											x-maintain-ratio=TRUE
+											style="border: none;
+													width: 14px;
+													height: 14px;
+													float: none;
+													border-style: none;"
+											width=14
+											height=14
+											border=0> next to each file 
+ in the list of message headers above.) See <a href="Task_Priorities_in_Agent.htm">Task 
+ Priorities in Agent</a> for details on how Agent assigns and uses task 
+ priorities.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 32px;">Don't retrieve bodies for files with selected 
+ extensions</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;">When you select this option Agent will mark 
+ or download only files that do not have the extensions specified in the 
+ <span style="font-weight: bold;">Extensions</span> box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ allows you to download, for example, content files only, without downloading 
+ descriptive files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default, files with these extensions will not be downloaded: par, par2, 
+ nzb, and vob.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;">To determine whether a given header has 
+ a filename with one of the listed extensions, Agent must search for the 
+ list of extensions in the header's subject field. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ perform the search, Agent takes each extension pattern in the list and 
+ composes a regular expression of the form:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;">[^ \t]\.(&lt;extension&gt;)([ \t\&quot;']|$)</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;">In the text above, the &quot;&lt;extension&gt;&quot; 
+ stands for one of the patterns from the list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ regular expression means &quot;search for a string consisting of a non-space 
+ character, followed by a dot, followed by the extension pattern, followed 
+ by any of: space, quote, or end-of-line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ meta-string used to format the regular expressions is defined by the agent.ini 
+ parameter [NZB]ExtensionRegex.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not display 
+ this dialog in the future.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you check this box Agent will no longer display this dialog when you import 
+ an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, Agent will ignore the override settings, above, and always 
+ use the <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">destination 
+ folder property settings</a> when importing an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ re-enable display of this dialog, use the <span style="font-weight: bold;">Prompt 
+ for options before importing headers </span>option on the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
+ NZB Files panel of the Default Properties for All Folders</a> or <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">Properties 
+ for Selected Folders dialog</a>.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>See Also:</span></p>

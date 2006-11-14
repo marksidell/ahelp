@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1620>
+<meta name=layout-height content=1636>
 <meta name=layout-width content=870>
 
 
@@ -213,15 +213,17 @@ kadovFilePopupInit('a2');
  priorities.</p>
 
 <p class=Dialog-Option-Head-Indent
-	style="margin-left: 72px;">Only retrieve bodies for files with selected 
+	style="margin-left: 72px;">Do not retrieve bodies for files with selected 
  extensions</p>
 
 <p class=Dialog-Option-Text-Indent
 	style="margin-left: 88px;">When you select this option Agent will mark 
- or download only files with extensions specified in the <span style="font-weight: bold;">Extensions</span> 
- box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ or download only files that do not have the extensions specified in the 
+ <span style="font-weight: bold;">Extensions</span> box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  allows you to download, for example, content files only, without downloading 
- descriptive files.</p>
+ descriptive files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default, files with these extensions will not be downloaded: par, par2, 
+ nzb, and vob.</p>
 
 <p class=Dialog-Option-Text-Indent
 	style="margin-left: 88px;">To determine whether a given header has 
@@ -239,8 +241,8 @@ kadovFilePopupInit('a2');
  regular expression means &quot;search for a string consisting of a non-space 
  character, followed by a dot, followed by the extension pattern, followed 
  by any of: space, quote, or end-of-line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- meta-string used to format the regular expressions is defined by an agent.ini 
- parameter.</p>
+ meta-string used to format the regular expressions is defined by the agent.ini 
+ parameter [NZB]ExtensionRegex.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Prompt for options 
  before importing headers</p>
@@ -251,7 +253,9 @@ kadovFilePopupInit('a2');
  dialog</a> listing the headers that will be imported, together with controls 
  for overriding the default options defined on this panel. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  this option is unchecked, Agent parses the files and imports the headers 
- in a single step.</p>
+ in a single step, using the values defined above (for all folders) unless 
+ overridden for <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">selected 
+ folders</a>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>List Agent as 
  a preferred application for opening NZB files</p>
