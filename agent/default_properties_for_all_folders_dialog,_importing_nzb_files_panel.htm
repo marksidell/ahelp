@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1492>
+<meta name=layout-height content=1620>
 <meta name=layout-width content=870>
 
 
@@ -253,34 +253,55 @@ kadovFilePopupInit('a2');
  this option is unchecked, Agent parses the files and imports the headers 
  in a single step.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Make Agent the 
- default handler for NZB files</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>List Agent as 
+ a preferred application for opening NZB files</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
- this option is checked, Agent sets up a Windows file association for the 
- .nzb extension, so that double-clicking an NZB file in Windows Explorer 
- (or launching the file in any of the other standard ways) causes Windows 
- to launch Agent and import the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Launching 
- an NZB file attachment from within Agent works the same way.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ Windows XP it is possible to have Agent be one of the preferred applications 
+ for opening NZB files, even if it is not the default applications (see 
+ the option below). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you check this box then Agent will appear in the <span style="font-weight: bold;">Open 
+ With...</span> flyout menu in Windows whenever you select an NZB file. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This way 
+ you designate another program as the default handler for NZB files but 
+ still easily use Agent to import the headers defined in an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Override other 
- handlers automatically</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ option is checked by default, and there is generally no reason to uncheck 
+ it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ if you run multiple copies of Agent you may want to designate only one 
+ copy as the preferred NZB handler. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, in all other copies you should uncheck this box.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>As 
- with the news and mailto URL types, Agent checks to see if it should be 
- the .nzb file handler each time it starts. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- Agent detects that another program has made itself the handler, Agent 
- displays a dialog asking if you want Agent to be the default handler. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
- check this box then Agent will force itself to be the handler without 
+<p class=Dialog-Option-Head-Indent>Make Agent the default application for 
+ opening NZB files</p>
+
+<p class=Dialog-Option-Text-Indent>When this option is checked, Agent sets 
+ up a Windows file association for the .nzb extension, so that double-clicking 
+ an .nzb file in Windows Explorer (or launching the file in any of the 
+ other standard ways) causes Windows to launch Agent and import the file. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Launching 
+ an .nzb file attachment from within Agent works the same way.</p>
+
+<p class=Dialog-Option-Text-Indent>This option is checked by default. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ the very first time you run a copy of Agent, it checks to see if another 
+ program is already the default application for opening NZB files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ another program is the default, Agent unchecks the option, so as not to 
+ override the other program. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise, 
+ Agent leaves the option checked and sets itself up as the default.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Override other applications automatically</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">As with the news and mailto URL types, Agent 
+ checks to see if it should be the .nzb file handler each time it starts. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If Agent 
+ detects that another program has made itself the handler, Agent displays 
+ the <a href="NZB_Override_Query_Dialog.htm">NZB Override Query dialog</a> 
+ asking if you want Agent to be the default handler. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you check this box then Agent will force itself to be the handler without 
  displaying the dialog.</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not display 
- this dialog in the future (Always import headers with these options.)</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box and Agent will import headers from NZB files directly, not displaying 
- this dialog but using the options most recently defined on this dialog.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>See Also:</span></p>
