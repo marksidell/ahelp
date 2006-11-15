@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1660>
+<meta name=layout-height content=1716>
 <meta name=layout-width content=870>
 
 
@@ -106,6 +106,17 @@ kadovFilePopupInit('a1');
  particular, Agent will assign a scheme based on the newsgroup name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  assigns the new folders to the desk that currently has the focus in the 
  topmost browser window.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;"><span class=SeeAlsoCharacter>Note</span>: 
+ Whenever Agent creates a folder for downloading headers from an NZB file 
+ it unchecks the <span style="font-weight: bold;">Enable newsgroup retrieval 
+ and posting option</span> on the <a href="DLG_GROUPPROP_NEWSPLAN.htm">News 
+ Access plan panel</a> for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ disables normal <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->header 
+ retrieval for the folder, so that when you get headers for your other 
+ folders Agent will not initiate a full download of headers for this new 
+ folder.</p>
 
 <p class=Dialog-Option-Head-Indent>If no newsgroup is named, put headers 
  in folder:</p>
@@ -241,7 +252,12 @@ kadovFilePopupInit('a2');
  regular expression means &quot;search for a string consisting of a non-space 
  character, followed by a dot, followed by the extension pattern, followed 
  by any of: space, quote, or end-of-line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- meta-string used to format the regular expressions is defined by the agent.ini 
+ meta-string used to format the regular expressions is defined by the <a 
+ href="javascript:BSSCPopup('QMQ3TK.htm');"
+	id=a3>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
  parameter [NZB]ExtensionRegex.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Prompt for options 

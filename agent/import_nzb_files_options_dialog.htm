@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1657>
+<meta name=layout-height content=1894>
 <meta name=layout-width content=870>
 
 
@@ -64,12 +64,40 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  to specify where Agent will import headers specified in an NZB file and 
  to define how and when Agent will retrieve message bodies.</p>
 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: You can resize this dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, to see more message headers, make the dialog taller.</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Headers</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
  box displays a list of the message headers that will be imported. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- list is sorted in the order the headers appeared in the NZB files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- total number of headers is shown in the upper right-hand corner.</p>
+ list is sorted in the order the headers appeared in the NZB files.</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ total number of headers is shown in the above the list of headers on the 
+ left-hand side.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ total size of all files when downloaded is displayed in the right-hand 
+ side, above the list of headers,, with the size of all PAR and PAR2 files 
+ listed in parentheses. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can use this information to decide just which files to download, <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you probably don't need all PAR files, and if the total size 
+ of all PAR files is significant you may want to download only a few of 
+ these files later, and only if you need them. <!--kadov_tag{{<spaces>}}-->&nbsp;<span 
+ class=SeeAlsoCharacter><!--kadov_tag{{</spaces>}}-->Note</span>: Use the 
+ <a href="javascript:BSSCPopup('QMQ3TK.htm');"
+	id=a2>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ parameter [NZB]ParExtensions to list the extensions for files to be included 
+ in this total. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ default value is ParExtensions=par par2.</p></li>
+</ul>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
  each message header the following information is displayed, left to right.</p>
@@ -94,10 +122,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Both 
  the body-action and folder columns update dynamically to reflect changes 
- you make to the various dialog options.</p>
+ you make to the various dialog options below.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where to Put 
- Imported Headers</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where to Import 
+ Headers</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Specify 
  here where Agent will store the message headers specified in the NZB file.</p>
@@ -126,8 +154,19 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  assigns the new folders to the desk that currently has the focus in the 
  topmost browser window.</p>
 
-<p class=Dialog-Option-Head-Indent>If no newsgroup is named, put headers 
- in folder:</p>
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;"><span class=SeeAlsoCharacter>Note</span>: 
+ Whenever Agent creates a folder for downloading headers from an NZB file 
+ it unchecks the <span style="font-weight: bold;">Enable newsgroup retrieval 
+ and posting option</span> on the <a href="DLG_GROUPPROP_NEWSPLAN.htm">News 
+ Access plan panel</a> for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ disables normal <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->header 
+ retrieval for the folder, so that when you get headers for your other 
+ folders Agent will not initiate a full download of headers for this new 
+ folder.</p>
+
+<p class=Dialog-Option-Head-Indent>If a folder does not exist or no newsgroup 
+ is named, put headers in folder:</p>
 
 <p class=Dialog-Option-Text-Indent>If the &quot;Put headers...&quot; option 
  (above) is unchecked, or if the NZB file doesn't list any groups for a 
@@ -159,10 +198,9 @@ kadovFilePopupInit('a1');
  those defined on the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
  NZB Files panel of the Default Properties for All Folder dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
  if you drag an NZB file from Windows and drop it onto an Agent folder, 
- then <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- unchecks the <span style="font-weight: bold;">Put headers in newsgroup 
- folders</span> option (above) and sets the default folder to the folder 
- onto which the files were dropped. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ then Agent unchecks the <span style="font-weight: bold;">Put headers in 
+ newsgroup folders</span> option (above) and sets the default folder to 
+ the folder onto which the files were dropped. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  a drag-and-drop operation, you can still change these settings on this 
  dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you do, Agent will use these setting for the current import but will not 
@@ -198,6 +236,7 @@ kadovFilePopupInit('a1');
 												width: 14px;
 												height: 14px;
 												float: none;
+												border-style: none;
 												border-style: none;"
 										width=14
 										height=14
@@ -218,6 +257,7 @@ kadovFilePopupInit('a1');
 													width: 14px;
 													height: 14px;
 													float: none;
+													border-style: none;
 													border-style: none;"
 											width=14
 											height=14
@@ -237,6 +277,7 @@ kadovFilePopupInit('a1');
 													width: 14px;
 													height: 14px;
 													float: none;
+													border-style: none;
 													border-style: none;"
 											width=14
 											height=14
@@ -246,7 +287,7 @@ kadovFilePopupInit('a1');
  priorities.</p>
 
 <p class=Dialog-Option-Head-Indent
-	style="margin-left: 32px;">Don't retrieve bodies for files with selected 
+	style="margin-left: 32px;">Do not retrieve bodies for files with selected 
  extensions</p>
 
 <p class=Dialog-Option-Text-Indent
@@ -274,11 +315,17 @@ kadovFilePopupInit('a1');
  regular expression means &quot;search for a string consisting of a non-space 
  character, followed by a dot, followed by the extension pattern, followed 
  by any of: space, quote, or end-of-line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- meta-string used to format the regular expressions is defined by the agent.ini 
+ meta-string used to format the regular expressions is defined by the <a 
+ href="javascript:BSSCPopup('QMQ3TK.htm');"
+	id=a3>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov--> 
  parameter [NZB]ExtensionRegex.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do not display 
- this dialog in the future.</p>
+ this dialog in the future. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Always 
+ import headers with the options specified by folder properties.)</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  you check this box Agent will no longer display this dialog when you import 
@@ -290,6 +337,14 @@ kadovFilePopupInit('a1');
  for options before importing headers </span>option on the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
  NZB Files panel of the Default Properties for All Folders</a> or <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">Properties 
  for Selected Folders dialog</a>.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter
+	style="color: #000000; font-weight: normal;">W</span>hen you have the 
+ settings you want (above), click the <span style="font-weight: bold;">Import</span> 
+ button at the bottom of the dialog to import the message headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Click 
+ <span style="font-weight: bold;">Cancel</span> to close the dialog without 
+ importing headers.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>See Also:</span></p>

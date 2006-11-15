@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1307>
+<meta name=layout-height content=1355>
 <meta name=layout-width content=870>
 
 
@@ -236,12 +236,20 @@ kadovFilePopupInit('a2');
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  the file contains no valid header information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Typically 
- this happens when you try to import a file that is not an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- this case the error, &quot;The NZB file(s) contain no message header information.&quot; 
- is displayed.</p></li>
+ this happens when you try to import a file that is not an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Agent 
+ tests the file by reading the first 10 lines of the file and checking 
+ for a line that contains a tag of the form &lt;nzb ...&gt;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ any of the first 10 lines contain such a tag, Agent assumes that it is 
+ a valid NZB file.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the file is not valid, the error &quot;File &lt;filename&gt; does not 
+ appear to be an NZB file.&quot; is displayed.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
- the file is larger than 20MB then Agent will skip the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the amount of virtual memory on your computer is less than three times 
+ the size of the file you are importing then Agent will skip the file. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Generally 
+ you should not run into this problem, as the NZB file would have to be 
+ very large.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you are importing multiple files, Agent will give you the option to continue 
  importing files after skipping a file that is too large.</p></li>
 </ul>
