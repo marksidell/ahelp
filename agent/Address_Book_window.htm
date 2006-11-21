@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1375>
+<meta name=layout-height content=1487>
 <meta name=layout-width content=870>
 
 
@@ -117,20 +117,38 @@ kadovFilePopupInit('a1');
 
 <ul>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Exclude 
- <a href="javascript:BSSCPopup('glossary_Routing_Contacts.htm');"
-	id=a4>routing contacts</a><!--begin!kadov{{--><script type="text/javascript"
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>All 
+ address book entries</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Contacts 
+ (non-routing contacts, no domains or inbound/outbound lists)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
+ href="javascript:BSSCPopup('glossary_Routing_Contacts.htm');"
+	id=a6>Routing contacts</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--></p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
+ href="javascript:BSSCPopup('CHV4VUP.htm');"
+	id=a4>Domain contacts</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
 kadovFilePopupInit('a4');
-//--></script><!--}}end!kadov--> 
- (also called route-only contacts), so you can see only your &quot;real&quot; 
- contacts.</p></li>
+//--></script><!--}}end!kadov--></p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Display 
- contacts imported from Microsoft Outlook.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
+ href="javascript:BSSCPopup('Glossary%2c_Inbound_Mailing_List.htm');"
+	id=a5>Inbound mailing lists</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--></p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Display 
- contacts imported from the Windows Address Book (Microsoft Outlook Express)</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
+ href="How_to_Create_a_Group_Mailing_List.htm">Outbound distribution lists</a></p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Contacts 
+ with junk detection enabled</p></li>
 </ul>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
@@ -221,8 +239,9 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Head-Indent>Name</p>
 
 <p class=Dialog-Option-Text-Indent>The full name of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you have not specified a full name then the email address of the contact 
- will be displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+ you have not specified a full name then Agent will display the Organization, 
+ if it is defined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ not Agent displays the email address of the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
 <p class=Dialog-Option-Head-Indent>Folder</p>
 
