@@ -8,7 +8,7 @@
 
 <head>
 
-<title>New Domain Dialog</title>
+<title>New Routing Address Dialog</title>
 
 <!--(Meta)==========================================================-->
 
@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=842>
-<meta name=layout-width content=774>
+<meta name=layout-height content=883>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -57,86 +57,95 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>New Domain Dialog (Address Book)</h1>
+<h1>New Routing Address Dialog (Address Book)</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- dialog appears when you select New Domain... from the Address Book Action 
- menu or when you double-click a domain record in your address book.</p>
+ dialog appears when you select <span style="font-weight: bold;">New Routing 
+ Address...</span> from the Address Book Action menu or when you double-click 
+ a <a href="javascript:BSSCPopup('glossary_Routing_Address.htm');"
+		id=a9>routing address</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a9');
+//--></script><!--}}end!kadov--> 
+ record in your address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ this dialog to create a routing address entry in your address book.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this dialog to create an entry in your address book that will be used 
- to file incoming messages using Agent's <a href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
-											id=a2>route by domain</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>A 
+ common use of a routing address takes advantage of Agent's <a href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
+	id=a2>route by domain</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
  feature. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, say you do online shopping at fortebooks.com. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  may receive email from a number of addresses, e.g. sales@fortebooks.com, 
  support@fortebooks.com, news@updates.fortebooks.com. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- don't want a separate entry for each of these addresses. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->And 
- you don't know if you'll receive email from other addresses at fortebooks.com. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->What you 
- want to do is establish a single domain contact (in this case fortebooks.com) 
- so that Agent will always route email from this domain to the folder you 
- specify.</p>
+ don't want a separate entry for each of these addresses, and you don't 
+ know if you'll receive email from other addresses at fortebooks.com. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->What 
+ you want to do is establish a single routing address contact (in this 
+ case fortebooks.com) so that Agent will always route email from this domain 
+ to the folder you specify.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>After 
- you define the domain, the entry in your address book will be shown with 
- the domain icon <img src="../image/domain.gif"
-						x-maintain-ratio=TRUE
-						style="border: none;
-								width: 14px;
-								height: 14px;
-								float: none;
-								border-style: none;
-								border-style: none;"
-						width=14
-						height=14
-						border=0> .</p>
+ you define the routing address, the entry in your address book will be 
+ shown with the domain icon <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--><img 
+ src="../image/domain.gif"
+	x-maintain-ratio=TRUE
+	style="border: none;
+			width: 14px;
+			height: 14px;
+			float: none;
+			border-style: none;
+			border-style: none;"
+	width=14
+	height=14
+	border=0> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->if 
+ you have used a domain-only address (e.g. forteinc.com) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->or 
+ the route-by-identity icon <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--><img 
+ src="../image/routecontact.gif"
+	x-maintain-ratio=TRUE
+	style="border: none;
+			width: 14px;
+			height: 14px;
+			float: none;
+			border-style: none;
+			border-style: none;"
+	width=14
+	height=14
+	border=0> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->if 
+ you have used a full email address (e.g. books@forteinc.com).</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Name</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
  a name for the contact record in you address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Usually 
- you'll want this to be similar to (or identical to) the domain address. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This field 
- is optional. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you leave it blank, the domain name (below) will be used as the name.</p>
+ you'll want this to be similar to the routing address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ field is optional. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you leave it blank, the routing address will be used as the name.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Domain</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Routing address</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
- the domain portion of the email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- is the part of the email address following &quot;@&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, in the address &quot;support@forteinc.com&quot;, &quot;forteinc.com&quot; 
- is the domain.</p>
-
-<p class=Dialog-Option-Head-Indent>Detect junk messages sent by this domain</p>
-
-<p class=Dialog-Option-Text-Indent>Check this box to allow Agent to scan 
- any email from this domain and determine if the email is junk (spam). 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For domains 
- that you trust, leave this box unchecked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you're not sure, check the box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent's 
- <a href="javascript:BSSCPopup('Glossary%2c_Bayesian_Filtering.htm');"
-	id=a5>Bayesian filtering</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
-kadovFilePopupInit('a5');
-//--></script><!--}}end!kadov--> 
- will determine if the message should be moved to the <a href="javascript:BSSCPopup('gls_Junk_Folder.htm');"
-														id=a4>Junk folder.</a><!--begin!kadov{{--><script 
+ the email address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can enter a full email address or just the <a href="javascript:BSSCPopup('CHV4VUP.htm');"
+												id=a4>domain</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a4');
-//--></script><!--}}end!kadov--></p>
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In the 
+ latter case you incoming email will be routed using Agent's <a href="javascript:BSSCPopup('gls_Route_by_Domain.htm');"
+	id=a5>route-by-domain</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ feature.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Folders</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
  the name of the folder to which Agent will route email messages received 
- from the domain. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ from the address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
  you type the name of the folder Agent will assist you using the <a href="javascript:BSSCPopup('gls_Auto-Fill.htm');"
 	id=a1>auto-fill</a><!--begin!kadov{{--><script type="text/javascript"
 													language=JavaScript1.2><!--
@@ -144,9 +153,9 @@ kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
  feature. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  field is optional. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you leave it blank no folder will be assigned to this domain and messages 
- will route using Agent's <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
-							id=a3>route by identity</a><!--begin!kadov{{--><script 
+ you leave it blank no folder will be assigned to this routing address 
+ and messages will route using Agent's <a href="javascript:BSSCPopup('gls_Route_by_Identity.htm');"
+											id=a3>route by identity</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a3');
@@ -157,15 +166,15 @@ kadovFilePopupInit('a3');
 
 <p class=Dialog-Option-Text-Indent>Click this button to open the <a href="Folder_Helper_Dialog.htm">Folder 
  Helper dialog</a>, which will assist you in finding the folder to which 
- you'll assign this domain contact.</p>
+ you'll assign this routing address.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Detect junk messages 
- sent by this domain</p>
+ sent by this routing address</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box to allow Agent to scan any email from this domain and determine 
- if the email is junk (spam). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- domains that you trust, leave this box unchecked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this box to allow Agent to scan any email from this routing address and 
+ determine if the email is junk (spam). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ addresses that you trust, leave this box unchecked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you're not sure, check the box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent's 
  <a href="javascript:BSSCPopup('Glossary%2c_Bayesian_Filtering.htm');"
 	id=a6>Bayesian filtering</a><!--begin!kadov{{--><script type="text/javascript"
@@ -179,8 +188,8 @@ kadovFilePopupInit('a6');
 kadovFilePopupInit('a7');
 //--></script><!--}}end!kadov--></p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Allow image downloads 
- for messages sent from this domain</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Automatically 
+ download HTML images for messages sent from this address</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
  this box to have Agent automatically download images in <a href="javascript:BSSCPopup('gls_HTML.htm');"
@@ -189,21 +198,38 @@ kadovFilePopupInit('a7');
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a8');
 //--></script><!--}}end!kadov--> 
- messages sent from this domain. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Downloading 
+ messages sent from this address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Downloading 
  images in HTML messages presents possible security and privacy risks to 
  you. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Only 
- check this box if you're sure that messages sent from this domain can 
+ check this box if you're sure that messages sent from this address can 
  always be trusted. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you don't check this box than you will need to tell Agent to download 
- the images while you are reading an HTML message from this domain.</p>
+ the images while you are reading an HTML message from this routing address.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Convert to Contact...</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Click 
+ this button to change this routing address record to a contact record 
+ in you address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you click this button Agent opens the New Contact dialog with information 
+ from your routing address record filled in. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Complete 
+ the New Contact dialog and hit OK to save the information as a contact, 
+ replacing the routing address record. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ assumes that you will never send email to a routing address, so the address 
+ is not displayed when you type in an address in the composition window 
+ or use the Pick Address dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Converting 
+ a routing address to a contact enables Agent to use the address whenever 
+ you are composing and sending a message.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Notes</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
- any text here that is useful for you related to this domain you're creating. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
- you may put a brief not of explanation to yourself as to why you want 
- to use route by domain for this domain.</p>
+ any text here that is useful for you related to this routing address you're 
+ creating. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you may put a brief note of explanation to yourself as to why 
+ you want to use this address as a routing address and not a contact record.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
