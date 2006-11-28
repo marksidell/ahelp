@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1894>
+<meta name=layout-height content=1910>
 <meta name=layout-width content=870>
 
 
@@ -137,7 +137,10 @@ kadovFilePopupInit('a2');
  the headers in the newsgroup folder specified in the NZB file, i.e. the 
  group to which the NZB file says each header was posted. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  the NZB file lists more than one group for a header, Agent puts the header 
- in the folder for the first listed group for which a folder exists.</p>
+ in the folder for the first listed group for which a folder exists. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(For 
+ example, if the NZB file lists alt.group1 and alt.group2, and you have 
+ a folder for alt.group2 but not alt.group1, then Agent will put the header 
+ in the folder for alt.group2.)</p>
 
 <p class=Dialog-Option-Head-Indent
 	style="margin-left: 72px;">Automatically create folders</p>
@@ -203,8 +206,8 @@ kadovFilePopupInit('a1');
  the folder onto which the files were dropped. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  a drag-and-drop operation, you can still change these settings on this 
  dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you do, Agent will use these setting for the current import but will not 
- update the folder properties with the setting you use here.</p>
+ you do, Agent will use these settings for the current import but will 
+ not update the folder properties with the settings you use here.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Retrieving Bodies 
  for Imported Headers</p>

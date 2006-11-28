@@ -929,14 +929,19 @@
       <param name="Local" value="agent\Customizing_the_Display_of_the_Address_Book.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="desks">
+      <param name="Name" value="Contacts">
+      <param name="Name" value="Adding People to the Address Book">
+      <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Desks">
       <param name="Name" value="New Desk dialog box">
       <param name="Local" value="agent\DLG_NEWDESK.htm">
       <param name="Name" value="Working With Desks">
       <param name="Local" value="agent\Working_With_Desks.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="filters">
+      <param name="Name" value="Filters">
       <param name="Name" value="Add Email Filter dialog box">
       <param name="Local" value="agent\DLG_ADDMAILFILTER.htm">
       <param name="Name" value="Add Usenet Filter dialog box">
@@ -947,12 +952,12 @@
       <param name="Local" value="agent\How_to_Filter_Out_Spam.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="folders">
+      <param name="Name" value="Folders">
       <param name="Name" value="New Folder dialog (Folder Menu)">
       <param name="Local" value="agent\DLG_NEWFOLDER.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="messages">
+      <param name="Name" value="Messages">
       <param name="Name" value="Compose Email Message window">
       <param name="Local" value="agent\DLG_MSGWINMAIL.htm">
       <param name="Name" value="Compose Usenet Message window">
@@ -973,7 +978,7 @@
       <param name="Local" value="agent\DLG_CONFIG_MESSAGES.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="views">
+      <param name="Name" value="Vviews">
       <param name="Name" value="How to Create View Filters">
       <param name="Local" value="agent\How_to_Create_View_Filters.htm">
     </object>
@@ -1710,6 +1715,11 @@
       <param name="Name" value="Save Messages As dialog box">
       <param name="Local" value="agent\DLG_SAVEFILEAS.htm">
     </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="NZB files">
+      <param name="Name" value="Export NZB File Dialog">
+      <param name="Local" value="agent\Export_NZB_File_Dialog.htm">
+    </object>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Expressions">
@@ -2273,6 +2283,11 @@
       <param name="Name" value="Printing">
       <param name="Name" value="Viewing HTML Messages in Agent">
       <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Sending">
+      <param name="Name" value="Sending an HTML email message">
+      <param name="Local" value="agent\Sending_an_HTML_email_message.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Settings">
@@ -3684,6 +3699,8 @@
     <param name="Local" value="agent\Properties_for_Selected_Folder_Dialog,_Importing_NZB_Files_Panel.htm">
     <param name="Name" value="Importing NZB Files">
     <param name="Local" value="agent\Importing_NZB_Files.htm">
+    <param name="Name" value="Export NZB File Dialog">
+    <param name="Local" value="agent\Export_NZB_File_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Offline">
@@ -4725,6 +4742,8 @@
     <param name="Local" value="agent\SMTP_Authentication_dialog_box.htm">
     <param name="Name" value="Glossary, Memorization">
     <param name="Local" value="agent\gls_Memorization.htm">
+    <param name="Name" value="Sending An HTML Email Message">
+    <param name="Local" value="agent\Sending_an_HTML_email_message.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Sending email with MAPI">
