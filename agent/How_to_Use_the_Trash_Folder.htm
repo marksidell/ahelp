@@ -20,13 +20,13 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=497>
-<meta name=layout-width content=774>
+<meta name=layout-height content=602>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
 
-<link rel=StyleSheet href="..\agent.css">
+<link rel="StyleSheet" href="..\agent.css">
 
 
 <!--(Scripts)=======================================================-->
@@ -44,56 +44,85 @@
 
 <h1>How to Use the Trash Folder</h1>
 
-<p style="margin-top: 6.00pt;">The trash folder is Agent's repository for 
- deleted messages. With the trash folder, it easy to recover messages that 
- you deleted by accident. When you delete <!--kadov_tag{{<ignored>}}-->message(s<!--kadov_tag{{</ignored>}}-->) 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ trash folder is Agent's repository for deleted messages. With the trash 
+ folder, it easy to recover messages that you deleted by accident. When 
+ you delete <!--kadov_tag{{<ignored>}}-->message(s<!--kadov_tag{{</ignored>}}-->) 
  from other folders, Agent moves the messages to the trash folder instead 
  of permanently deleting them.</p>
 
-<p style="margin-top: 6.00pt;">You can identify the trash folder in the 
- Folders pane by its trashcan icon.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can identify the trash folder in the Folders pane by its trashcan icon 
+ <img src="../image/trash.gif"
+		x-maintain-ratio=TRUE
+		style="border: none;
+				width: 14px;
+				height: 14px;
+				float: none;
+				border-style: none;"
+		width=14
+		height=14
+		border=0>.</p>
 
-<p style="margin-top: 6.00pt;">To delete messages to the trash folder, 
- select the <!--kadov_tag{{<ignored>}}-->message(s<!--kadov_tag{{</ignored>}}-->) 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Deleting Messages</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ delete messages to the trash folder, select the <!--kadov_tag{{<ignored>}}-->message(s<!--kadov_tag{{</ignored>}}-->) 
  to be deleted and use menu option Message | Delete or press the DELETE 
  key on your keyboard.</p>
 
-<p style="margin-top: 6.00pt;">To <span style="font-style: italic;">permanently</span> 
- delete messages instead of moving them to the trash folder, hold down 
- the SHIFT key while selecting menu option Message | Delete or pressing 
- the DELETE key.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ <span style="font-style: italic;">permanently</span> delete messages instead 
+ of moving them to the trash folder, hold down the SHIFT key while selecting 
+ menu option Message | Delete or pressing the DELETE key.</p>
 
-<p style="margin-top: 6.00pt;">To undelete messages that you just deleted, 
- select menu option Edit | Undo or press Ctrl+Z. This will move the messages 
- back to the folder from which they were deleted. Agent can undo up to 
- the ten most recent message delete, move, or copy operations.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>: Actually the Shift key works as a 
+ toggle for deleting messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ described below you can specify which message types are deleted to the 
+ trash folder. For those message types not deleted to the trash folder, 
+ using Del will permanently delete a message of that type. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, if you use Shift+Del, the message will be deleted to the Trash 
+ folder.</p>
 
-<p style="margin-top: 6.00pt;">You can also undelete messages by viewing 
- the contents of the trash folder, selecting the messages to undelete, 
- and using menu option Message | Restore From Trash. This method works 
- with any messages in the trash folder, no matter how long ago they were 
- deleted.</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Undeleting Messages</p>
 
-<p style="margin-top: 6.00pt;">In the trash folder, you can sort the messages 
- by the date they were deleted, in addition to the other standard sorts. 
- To select the date deleted sort, use menu option Folder | Sort Messages 
- by | Date Deleted. You can also click the header of the Date column in 
- the message list pane to toggle between the normal Date sort and Date 
- Deleted.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ undelete messages that you just deleted, select menu option Edit | Undo 
+ or press Ctrl+Z. This will move the messages back to the folder from which 
+ they were deleted. Agent can undo up to the ten most recent message delete, 
+ move, or copy operations.</p>
 
-<p style="margin-top: 6.00pt;">To configure the operation of the trash 
- folder, use the <a href="DLG_CONFIG_TRASH.htm">Trash Folder panel of the 
- Options dialog</a>. On this dialog, you can choose which kinds of messages 
- should be saved in the trash folder when they are deleted. For example, 
- to save space you may choose not to save Usenet messages (especially Usenet 
- message which have bodies) in the trash folder.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can also undelete messages by viewing the contents of the trash folder, 
+ selecting the messages to undelete, and using menu option Message | Restore 
+ From Trash. This method works with any messages in the trash folder, no 
+ matter how long ago they were deleted.</p>
 
-<p style="margin-top: 6.00pt;">To select whether or not you are prompted 
- for confirmation when you delete messages to the trash folder, use the 
- <a href="DLG_CONFIG_CONFIRMATION.htm">Confirmations panel of the Options 
- dialog</a>. For example, you may want to turn off confirmations for messages 
- deleted to the trash folder, but keep them on for operations that permanently 
- delete messages.</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Sorting</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ the trash folder, you can sort the messages by the date they were deleted, 
+ in addition to the other standard sorts. To select the date deleted sort, 
+ use menu option Folder | Sort Messages by | Date Deleted. You can also 
+ click the header of the Date column in the message list pane to toggle 
+ between the normal Date sort and Date Deleted.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Configuration</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ configure the operation of the trash folder, use the <a href="DLG_CONFIG_TRASH.htm">Trash 
+ Folder panel of the Options dialog</a>. On this dialog, you can choose 
+ which kinds of messages should be saved in the trash folder when they 
+ are deleted. For example, to save space you may choose not to save Usenet 
+ messages (especially Usenet message which have bodies) in the trash folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
+ select whether or not you are prompted for confirmation when you delete 
+ messages to the trash folder, use the <a href="DLG_CONFIG_CONFIRMATION.htm">Confirmations 
+ panel of the Options dialog</a>. For example, you may want to turn off 
+ confirmations for messages deleted to the trash folder, but keep them 
+ on for operations that permanently delete messages.</p>
 
 </body>
 

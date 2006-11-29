@@ -1117,6 +1117,8 @@
     <param name="Local" value="agent\Delete_Saved_Attachments_command__File_menu_.htm">
     <param name="Name" value="Rescind Usenet Post command (Post menu)">
     <param name="Local" value="agent\Cancel_Usenet_Message_command__Post_menu_.htm">
+    <param name="Name" value="How to Use the Trash Folder">
+    <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Deleting">
@@ -1164,6 +1166,8 @@
       <param name="Local" value="agent\DLG_GROUPPROP_PURGEWHEN.htm">
       <param name="Name" value="Repairing Database Folders">
       <param name="Local" value="agent\Repairing_Database_Folders.htm">
+      <param name="Name" value="How to Use the Trash Folder">
+      <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="servers">
@@ -3232,6 +3236,15 @@
       <param name="Local" value="agent\DLG_CONFIG_SPELLING.htm">
       <param name="Name" value="Using Personas in Agent">
       <param name="Local" value="agent\Using_Personas_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="deleting">
+      <param name="Name" value="Delete command (Message menu)">
+      <param name="Local" value="agent\Delete_command__Message_menu_.htm">
+      <param name="Name" value="How to Use the Trash Folder">
+      <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
+      <param name="Name" value="Options Dialog, Confirmations Panel">
+      <param name="Local" value="agent\DLG_CONFIG_CONFIRMATION.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="display options">

@@ -2286,7 +2286,7 @@
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Sending">
-      <param name="Name" value="Sending an HTML email message">
+      <param name="Name" value="Sending An HTML Email Message">
       <param name="Local" value="agent\Sending_an_HTML_email_message.htm">
     </object>
     <li><object type="text/sitemap">
