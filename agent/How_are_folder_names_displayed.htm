@@ -60,14 +60,15 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <h1>How Folder Names Are Displayed</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- automatically shortens folder names so they will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-	id=a2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
+ uses smart abbreviation to automatically shorten folder names so they 
+ will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+					id=a2>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov-->. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Since the 
  rightmost text in the folder name is the most useful part of the name, 
- Agent truncates the folder name starting at the left.</p>
+ Agent shortens the folder name starting at the left.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
  example, the folder name alt.usenet.offline-reader.forte-agent would be 
@@ -100,7 +101,7 @@ kadovFilePopupInit('a1');
  after the folder name, Agent reserves enough space for those two items, 
  and then fits the folder name in the space that is left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  there isn't enough space to display the complete UID and unread count 
- text, Agent omits those items and displays just the folder name, truncated 
+ text, Agent omits those items and displays just the folder name, shortened 
  as necessary.</p>
 
 </body>

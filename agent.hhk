@@ -17,6 +17,11 @@
     <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Abbreviating folder names">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -1979,6 +1984,11 @@
     <param name="Local" value="agent\DLG_NEWFOLDER.htm">
   </object>
   <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Abbreviating folder names">
+      <param name="Name" value="How Folder Names Are Displayed">
+      <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Assigning to Contacts">
       <param name="Name" value="Folder Helper Dialog">
@@ -4853,6 +4863,11 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Shortening folder names">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Show all header fields">
     <param name="Name" value="Show All Header Fields Command (View Menu)">
     <param name="Local" value="agent\H7NNBX.htm">
@@ -4901,6 +4916,11 @@
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
     <param name="Name" value="Pressing (M)ark or (I)gnore causes Agent to jump around">
     <param name="Local" value="agent\Pressing__M_ark_or__I_gnore_causes_Agent_to_jump_around.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Smart abbreviation">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">
