@@ -17,6 +17,11 @@
     <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Abbreviating folder names">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -531,6 +536,13 @@
     <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
     <param name="Name" value="Why Can't I View the End of Some Messages?">
     <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Body">
@@ -1808,6 +1820,8 @@
     <param name="Local" value="agent\How_to_Send_an_Attachment.htm">
     <param name="Name" value="How to Send Email">
     <param name="Local" value="agent\How_to_Send_Email.htm">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="File Format">
@@ -1979,6 +1993,11 @@
     <param name="Local" value="agent\DLG_NEWFOLDER.htm">
   </object>
   <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Abbreviating folder names">
+      <param name="Name" value="How Folder Names Are Displayed">
+      <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Assigning to Contacts">
       <param name="Name" value="Folder Helper Dialog">
@@ -4853,6 +4872,11 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Shortening folder names">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Show all header fields">
     <param name="Name" value="Show All Header Fields Command (View Menu)">
     <param name="Local" value="agent\H7NNBX.htm">
@@ -4901,6 +4925,11 @@
     <param name="Local" value="agent\DLG_CONFIG_NAVIGATION.htm">
     <param name="Name" value="Pressing (M)ark or (I)gnore causes Agent to jump around">
     <param name="Local" value="agent\Pressing__M_ark_or__I_gnore_causes_Agent_to_jump_around.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Smart abbreviation">
+    <param name="Name" value="How Folder Names Are Displayed">
+    <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">

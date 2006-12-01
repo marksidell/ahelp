@@ -536,6 +536,13 @@
     <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
     <param name="Name" value="Why Can't I View the End of Some Messages?">
     <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Body">
@@ -829,6 +836,15 @@
     <param name="Local" value="agent\New_Copy_of_Contact.htm">
   </object>
   <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Creating">
+      <param name="Name" value="Adding People to the Address Book">
+      <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+      <param name="Name" value="New Contact Dialog (Address Book)">
+      <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
+      <param name="Name" value="New Copy of Contact (Address Book Action Menu)">
+      <param name="Local" value="agent\New_Copy_of_Contact.htm">
+    </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Merging">
       <param name="Name" value="Merge Contacts Dialog">
@@ -1813,6 +1829,8 @@
     <param name="Local" value="agent\How_to_Send_an_Attachment.htm">
     <param name="Name" value="How to Send Email">
     <param name="Local" value="agent\How_to_Send_Email.htm">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="File Format">
