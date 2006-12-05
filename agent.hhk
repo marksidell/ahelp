@@ -392,16 +392,6 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="problems viewing">
-      <param name="Name" value="Why Can't I View the End of Some Messages?">
-      <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="retrieving">
-      <param name="Name" value="Agent failed to decode a binary file">
-      <param name="Local" value="agent\Agent_failed_to_decode_a_binary_file.htm">
-    </object>
-    <li><object type="text/sitemap">
       <param name="Name" value="handling">
       <param name="Name" value="Default Properties for All Folders Dialog, Attachment Folders Panel">
       <param name="Local" value="agent\DLG_DEFGROUPPROP_ATTACHDIR.htm">
@@ -409,6 +399,8 @@
       <param name="Local" value="agent\How_to_Save_and_Launch_Attachments.htm">
       <param name="Name" value="Properties for Selected Folders Dialog, Attachments Folders Panel">
       <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
+      <param name="Name" value="Binaries in Agent">
+      <param name="Local" value="agent\Binaries_in_Agent.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="launching">
@@ -426,6 +418,13 @@
       <param name="Name" value="overview">
       <param name="Name" value="All About Attachments">
       <param name="Local" value="agent\All_About_Attachments.htm">
+      <param name="Name" value="Binaries in Agent">
+      <param name="Local" value="agent\Binaries_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="problems viewing">
+      <param name="Name" value="Why Can't I View the End of Some Messages?">
+      <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="retrieving">
@@ -443,6 +442,10 @@
       <param name="Local" value="agent\DLG_GROUPPROP_ATTACHDIR.htm">
       <param name="Name" value="Properties for Selected Folders Dialog, File Handling Panel">
       <param name="Local" value="agent\DLG_GROUPPROP_RECEIVEFILE.htm">
+      <param name="Name" value="Binaries in Agent">
+      <param name="Local" value="agent\Binaries_in_Agent.htm">
+      <param name="Name" value="Agent failed to decode a binary file">
+      <param name="Local" value="agent\Agent_failed_to_decode_a_binary_file.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Saving">
@@ -2252,6 +2255,8 @@
     <param name="Name" value="Help Tips">
     <param name="Name" value="Help Tips">
     <param name="Local" value="agent\gls_help_tips.htm">
+    <param name="Name" value="Re-enable all help tips (Help Menu)">
+    <param name="Local" value="agent\Turn_on_all_help_tips.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Helper (Folder Helper Dialog)">
@@ -4526,6 +4531,8 @@
     <param name="Local" value="agent\DLG_GROUPPROP_RETRIEVE.htm">
     <param name="Name" value="Using NZB Files in Agent">
     <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
+    <param name="Name" value="Binaries in Agent">
+    <param name="Local" value="agent\Binaries_in_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reviewing Recent Emails">

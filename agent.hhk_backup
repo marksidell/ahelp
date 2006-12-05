@@ -837,6 +837,15 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
+      <param name="Name" value="Creating">
+      <param name="Name" value="Adding People to the Address Book">
+      <param name="Local" value="agent\Adding_People_to_the_Address_Book.htm">
+      <param name="Name" value="New Contact Dialog (Address Book)">
+      <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
+      <param name="Name" value="New Copy of Contact (Address Book Action Menu)">
+      <param name="Local" value="agent\New_Copy_of_Contact.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Merging">
       <param name="Name" value="Merge Contacts Dialog">
       <param name="Local" value="agent\Merge_Contacts_Dialog.htm">
