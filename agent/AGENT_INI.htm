@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=53168>
+<meta name=layout-height content=54339>
 <meta name=layout-width content=870>
 
 
@@ -169,8 +169,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p><a href="AGENT_INI.htm#GY8ET1"><font style="font-family: 'Courier New';"
 										face="Courier New">[MIMETypes]</font></a></p>
 
-<p><a href="AGENT_INI.htm#A9M290Y"><font style="font-family: 'Courier New';"
-										face="Courier New">[Misc]</font></a></p>
+<p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#A9M290Y">[Misc]</a></p>
+
+<p style="font-family: 'Courier New';"><a href="#NZB">[NZB]</a></p>
 
 <p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#AGMWGLG">[Online]</a></p>
 
@@ -3353,6 +3354,33 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  in outbound email messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  default is true.</p>
 
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>PickerShowExcluded=1</p>
+
+<p class=Ini-Text>If true, show excluded addresses in the Pick Address 
+ dialog.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>PickerShowRoutes=1</p>
+
+<p class=Ini-Text>If true, show routing addresses in the Pick Address dialog.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>AutoCompleteShowRoutes=0</p>
+
+<p class=Ini-Text>If true, show routing addresses in the auto-complete 
+ drop-down list in the composition window.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>AutoCompleteShowExcluded=0</p>
+
+<p class=Ini-Text>If true, show excluded addresses in the auto-complete 
+ drop-down list in the composition window.</p>
+
 <p>&nbsp;</p>
 
 <p><a name=EWDPD4></a><span style="font-size: 12pt; font-weight: bold;"><font 
@@ -4272,6 +4300,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Ini-Text>The number of days to keep the routing log files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  default is 30.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>LogFast=1</p>
+
+<p class=Ini-Text>If true, use the new (with Agent 4.2) method for logging 
+ email messages.</p>
 
 <p class=Ini-Text>&nbsp;</p>
 
@@ -6901,6 +6936,107 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 
 <p class=Ini-Text
 	style="margin-left: 36px;">Notes=X-Mailer: ^[Ll]otus [Nn]otes</p>
+
+<p class=Ini-Text
+	style="margin-left: 36px;">&nbsp;</p>
+
+<h1><a name=NZB></a>[NZB]</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ section lists parameters which affect importing and exporting of <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+	id=a4>NZB files</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->These parameters 
+ affect settings on the <!--kadov_tag{{<spaces>}}-->&nbsp;<a href="Import_NZB_Files_Options_Dialog.htm"><!--kadov_tag{{</spaces>}}-->Import 
+ NZB Files Options dialog</a> and the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
+ NZB Files panel on the Default Properties for All Folders dialog</a> and 
+ the <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">Properties 
+ for Selected Folders dialog</a>.</p>
+
+<p class=Ini-Head>UseNewsgroup=1</p>
+
+<p class=Ini-Text>If true, use the newsgroup folder designated by the NZB 
+ file to store the imported headers.</p>
+
+<p class=Ini-Head>CreateFolder=0</p>
+
+<p class=Ini-Text>If true, automatically create the folder specified above.</p>
+
+<p class=Ini-Head>DefaultFolderUid=35</p>
+
+<p class=Ini-Text>The UID of the default folder that will be used to store 
+ headers imported using an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ folder appears in the <span style="font-weight: bold;">Put all headers 
+ in folder</span> box on the Import NZB Files Options dialog.</p>
+
+<p class=Ini-Head>PromptForOptions=1</p>
+
+<p class=Ini-Text>If true Agent will always display the Import NZB Files 
+ Options dialog when importing headers from an NZB file.</p>
+
+<p class=Ini-Head>OverrideProperties=0</p>
+
+<p class=Ini-Text>If true, override the properties defined in the Importing 
+ NZB Files panel in the Folder Properties dialog.</p>
+
+<p class=Ini-Head>RetrieveMode=0</p>
+
+<p class=Ini-Text>Specifies how Agent should retrieve bodes after importing 
+ headers from an NZB file.</p>
+
+<p class=Ini-Text>0 = Do not retrieve bodies</p>
+
+<p class=Ini-Text>1 = Mark headers for later retrieval</p>
+
+<p class=Ini-Text>2 = Get bodies immediately, with normal priority</p>
+
+<p class=Ini-Text>3 = Get bodies immediately, with top priority</p>
+
+<p class=Ini-Head>FilterByExtension=0</p>
+
+<p class=Ini-Text>If true, use the regular expression below to filter out 
+ file types which will not be downloaded.</p>
+
+<p class=Ini-Head>Extensions=p[0-9][0-9] vol[0-9]+\+[0-9]+\.par2 nzb vob</p>
+
+<p class=Ini-Text>The regular expression defining the file types that will 
+ not automatically be downloaded when importing an NZB file.</p>
+
+<p class=Ini-Head>FileHandler=0</p>
+
+<p class=Ini-Text>If true, list Agent as a preferred application for handling 
+ NZB files in Windows.</p>
+
+<p class=Ini-Head>DefFileHandler=1</p>
+
+<p class=Ini-Text>If true, set Agent to be the default application to handle 
+ NZB files.</p>
+
+<p class=Ini-Head>ForceAgentHandler=0</p>
+
+<p class=Ini-Text>If true, override other applications automatically, making 
+ Agent the default handler for NZB files.</p>
+
+<p class=Ini-Head>ExtensionRegex=[^ \t]\.(%.32s)([ \t\&quot;\']|$)</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>ParExtensions=p[0-9][0-9] vol[0-9]+\+[0-9]+\.par2</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>ExportAppend=0</p>
+
+<p class=Ini-Text>If true, if the NZB export file already existis, append 
+ additional NZB file data to the end of the file.</p>
+
+<p class=Ini-Head>ExportCopyToClipboard=1</p>
+
+<p class=Ini-Text>If true, put a reference to the exported NZB file on 
+ the clipboard, where it can be used by applications which recognize such 
+ a reference.</p>
 
 </body>
 
