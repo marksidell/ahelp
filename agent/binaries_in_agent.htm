@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1785>
+<meta name=layout-height content=2000>
 <meta name=layout-width content=870>
 
 
@@ -101,7 +101,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  text messages this is straightforward, as a text message is transmitted 
  as-is. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
  transmission of binary data is more complicated, and depends on the type 
- and size of the data to be posted and retrieved. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->An 
+ and size of the data to be posted and retrieved. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>An 
  excellent overview of how binary data is posted to Usenet can be found 
  at <span style="font-weight: bold;">www.slyck.com/ng.php</span>.</p>
 
@@ -153,7 +155,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  your <a href="DLG_GROUPPROP_PURGE.htm">purging options</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  particular, make sure that the option <span style="font-weight: bold;">Always 
  get complete list of server's available messages</span> is <span style="font-weight: bold;">not</span> 
- checked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ checked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also, 
  you may want to adjust your options so that the folder stays a reasonable 
  size, i.e. have Agent remove headers that are older than, say, 20 days.</p></li>
 </ul>
@@ -244,17 +246,17 @@ kadovFilePopupInit('a2');
  while waiting for other downloads to complete.</p>
 
 <p class=Dialog-Option-Text-Indent><a href="Task_Priorities_in_Agent.htm">Manage 
- task priorities</a>: Use Agent's built-in priority mechanism and Agent's 
- <a href="Task_Manager_Window.htm">Task Manager window</a> to manage the 
- order in which download tasks are completed.</p>
+ task priorities</a>: Use Agent's <a href="Task_Priorities_in_Agent.htm">built-in 
+ priority mechanism</a> and Agent's <a href="Task_Manager_Window.htm">Task 
+ Manager window</a> to manage the order in which download tasks are completed.</p>
 
 <p class=Dialog-Option-Head-Indent>Save Attachments</p>
 
 <p class=Dialog-Option-Text-Indent>For binary files you should set Agent 
- to save attachments automatically and then delete them from Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Do 
- this using the <a href="Properties_for_Selected_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
- Attachments panel of the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- easiest way to do this is to assign the Binary Newsgroups <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
+ to save attachments automatically and then delete them from Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can do this using the <a href="Properties_for_Selected_Folders_Dialog%2c_Saving_Attachments_Panel.htm">Saving 
+ Attachments panel of the Properties for Selected Folders dialog</a>, but 
+ the easiest way to do this is to assign the Binary Newsgroups <a href="javascript:BSSCPopup('gls_Property_Schemes.htm');"
 	id=a3>property scheme</a><!--begin!kadov{{--><script type="text/javascript"
 														language=JavaScript1.2><!--
 kadovFilePopupInit('a3');
@@ -265,9 +267,9 @@ kadovFilePopupInit('a3');
  Properties for Selected Folders dialog</a> to assign a scheme to a folder.</p>
 
 <p class=Dialog-Option-Text-Indent><span class=SeeAlsoCharacter>Note</span>: 
- For folders containing the word &quot;binary&quot; or &quot;binaries&quot; 
- in the folder name, Agent automatically assigns the Binary Newsgroups 
- property scheme.</p>
+ For folders containing the word &quot;binaries&quot; in the folder name, 
+ Agent automatically assigns the Binary Newsgroups property scheme when 
+ the folder is created.</p>
 
 <p class=Dialog-Option-Text-Indent>If you want to customize where Agent 
  saves binary attachments, use the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
@@ -290,15 +292,53 @@ kadovFilePopupInit('a4');
  example, if you have downloaded a video file (e.g. a .avi file) then an 
  application like Windows Medial Player will be launched to play the video.</p>
 
-<p class=Dialog-Option-Text-Indent>Some files will require further processing 
- before you can access the desired binary information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, many binary files are posted in a compressed format called RAR 
- files and you will need an application called WinRAR to decompress these 
- files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- any of these files were damaged in transmission you can use PAR2 files 
- and an application called QuickPar to repair them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <span style="font-weight: bold;">www.slyck.com/ng.php</span> for more 
- details on how to use RAR and PAR2 files.</p>
+<p class=Dialog-Option-Text-Indent>Some files require further processing 
+ before you can access the desired binary information:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Many 
+ binary files are posted in a compressed format using <a href="javascript:BSSCPopup('glossary_RAR_Files.htm');"
+														id=a5>RAR files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ and you will need an application called WinRAR to decompress these files 
+ and retrieve the original file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Once 
+ WinRAR is installed, save all RAR attachments to the same directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then 
+ launch the primary file for the series of RAR files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(This 
+ will have the file extension &quot;.rar&quot;.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
+</ul>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ any of the RAR files were damaged in transmission you can use <a href="javascript:BSSCPopup('glossary_PAR%2c_PAR2_Files.htm');"
+	id=a6>PAR or PAR2 files</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ and an application called QuickPar to repair them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Make 
+ sure all the RAR files and a sufficient number of PAR2 files are saved 
+ in the same directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Launch 
+ any of the PAR2 files and QuickPar will run, automatically repairing the 
+ RAR files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ QuickPAR has completed the repair, then launch the RAR series as described 
+ just above.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Some 
+ binary files are split before posting using the program HJ-Split. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->These 
+ files will have extensions like &quot;.001&quot;, &quot;.002&quot;, etc. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Save the 
+ files to your attachment directory, then run HJ-Split from Windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ will reassemble the parts into the original binary file, which you can 
+ then run from Windows.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent>See <span style="font-weight: bold;">www.slyck.com/ng.php</span> 
+ for more details on how to use RAR, PAR2 <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->and 
+ split files.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
