@@ -420,6 +420,8 @@
       <param name="Local" value="agent\All_About_Attachments.htm">
       <param name="Name" value="Binaries in Agent">
       <param name="Local" value="agent\Binaries_in_Agent.htm">
+      <param name="Name" value="How is Binary Data Posted to Usenet?">
+      <param name="Local" value="agent\How_is_Binary_Data_Posted_to_Usenet_.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="problems viewing">
@@ -541,11 +543,15 @@
     <param name="Local" value="agent\Why_Can_t_I_View_the_End_of_Some_Messages_.htm">
     <param name="Name" value="Binaries in Agent">
     <param name="Local" value="agent\Binaries_in_Agent.htm">
+    <param name="Name" value="How is Binary Data Posted to Usenet?">
+    <param name="Local" value="agent\How_is_Binary_Data_Posted_to_Usenet_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Binaries in Agent">
     <param name="Name" value="Binaries in Agent">
     <param name="Local" value="agent\Binaries_in_Agent.htm">
+    <param name="Name" value="How is Binary Data Posted to Usenet?">
+    <param name="Local" value="agent\How_is_Binary_Data_Posted_to_Usenet_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Body">
