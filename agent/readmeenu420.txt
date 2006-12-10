@@ -1,40 +1,47 @@
-Forte Agent 4.2
-
-Welcome.  This document contains important information about
-installing and upgrading to Agent 4.2.  Please read the section
-that applies to your type of installation.
-
-
-WHAT'S NEW
-
 Agent 4.2 is the latest version of Forte's newsreader and email
-client.  It contains bug fixes and minor updates to Agent 4.1.
-Please consult the Release Notes for more details.  (Select menu
-option Help | Release Notes.)  For information on known problems
-or issues with Agent 4.2, please consult our web site at
-www.forteinc.com/agent/support.php.
+client.  This release includes:
+
+   * Import and export of NZB files
+   * Address book views and merging of contact records
+   * Increased data capacity in folders
+   * Display of long files names
+   * Support for Windows Vista
+   * A new installation program
+
+
+After you install Agent, please consult the Release Notes in the
+online help for more details.  Select menu option Help | Release
+Notes, Or see the Release Notes on our web site at:
+
+    http://www.forteinc.com/release/index.php
+
+
+INSTALLING AGENT
+
+Begin by pressing the Next button...
+
+When prompted, select the location where you want Agent installed.  We
+recommend that you use the default location unless you are an advanced
+user. If there is already a copy of Agent in that location it will be
+upgraded.  If not, then a new instance of Agent will be installed.
 
 
 UPGRADING TO AGENT 4.2 FROM AGENT 4.0 or Agent 4.1
 
-Run the installation program, choose "I'm upgrading an existing
-copy of Agent" and follow the installation instructions.  You can
-install Agent 4.2 directly over your instance of Agent 4.x.  As with
-any upgrade, you should first back up your existing data.
+You can install Agent 4.2 directly over your instance of Agent
+4.x.  As with any upgrade, you should first back up your
+existing data.
 
-Note: Your Agent 4.2 address book is not backwards compatible with
-Agent 4.1 or Agent 4.0.  You must save a version of your address
-book (file contact.xml in Agent's data directory) before upgrading
-if you think you will want to revert to an earlier version of 
-Agent 4.x.
+Note: You may revert to Agent 4.0 or 4.1.  However, domain
+contacts in your Agent 4.2 address book will appear as contact
+records, not domains, when you revert.
 
 
 UPGRADING TO AGENT 4.2 FROM AGENT 3.x
 
-Run the installation program, choose "I'm upgrading an existing
-copy of Agent" and follow the installation instructions.  You can
-install Agent 4.2 directly over your instance of Agent 3.x.  As with
-any upgrade, you should first back up your existing data.
+You can install Agent 4.2 directly over your instance of Agent
+3.x.  As with any upgrade, you should first back up your
+existing data.
 
 For users upgrading from Agent 3.0 or Agent 3.1, Agent 4.2 will
 automatically create personas based on your Agent 3.0 or 3.1 folder
@@ -52,14 +59,12 @@ will also lose access to new items such as property schemes.
 
 UPGRADING TO AGENT 4.2 FROM AGENT 2.0 or AGENT 1.x
 
-Run the installation program, choose "I'm upgrading an existing
-copy of Agent" and follow the installation instructions.  You can
-install Agent 4.2 directly over your old instance of Agent, but we
-recommend that you make a separate copy first.  Agent 4.2 is NOT
-backwards-compatible with version 2.0 or 1.x.  We STRONGLY
-recommend that you back up your Agent data files before
-upgrading to Agent 4.2.  Make sure that you do the upgrade on a
-copy of your existing Agent files.
+You can install Agent 4.2 directly over your old instance of
+Agent, but we recommend that you make a separate copy first.
+Agent 4.2 is NOT backwards-compatible with version 2.0 or 1.x.
+We STRONGLY recommend that you back up your Agent data files
+before upgrading to Agent 4.2.  Make sure that you do the
+upgrade on a copy of your existing Agent files.
 
 Also, if you want to upgrade and merge multiple copies of Agent we
 urge you to read the help topic "Upgrading Multiple Instances."
