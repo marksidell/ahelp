@@ -2503,6 +2503,13 @@
     <param name="Local" value="agent\DLG_INSERTFILE.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Installing Agent">
+    <param name="Name" value="Installing Agent">
+    <param name="Local" value="agent\Installing_Agent.htm">
+    <param name="Name" value="How to Uninstall Agent">
+    <param name="Local" value="agent\How_to_Uninstall_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Intellimouse navigation">
     <param name="Name" value="Intellimouse Navigation">
     <param name="Local" value="agent\Intellimouse_Navigation.htm">

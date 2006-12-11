@@ -15,14 +15,14 @@
 <meta name="template" content="Panel Template.htt">
 <meta http-equiv=content-type content="text/html; charset=windows-1252">
 <meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
-<meta name="build tags" content=4_2>
+<meta name="build tags" content="4_2">
 <meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
 <meta name=generator-major-version content=0.1>
 <meta name=generator-minor-version content=1>
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2604>
+<meta name=layout-height content=2788>
 <meta name=layout-width content=875>
 
 
@@ -140,22 +140,68 @@ kadovFilePopupInit('a12');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  you've gotten to this point then you probably realized that Agent 4.2 
- uses a new installation program, with these features:</p>
+ uses a new installation program. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ what's new:</p>
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Automatic 
- detection of a new installation vs. an upgrade installation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- no longer have specify this when installing a new version of Agent.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ installer no longer asks if you are doing an upgrade or a new install. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->After you 
+ choose the target folder, the installer checks to see if the folder contains 
+ a copy of <a href="javascript:BSSCPopup('A3UCP5D.htm');"
+				id=a13>agent.exe</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a13');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If it does, 
+ the installer assumes you are doing an upgrade. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Only 
+ in that case does it ask if you want to backup existing files that are 
+ being upgraded. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ installer chooses the initial settings for the target folder as follows:</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
- installer remembers all settings from the previous installation so you 
- don't have to remember these settings each time you install Agent.</p></li>
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you use an options file (see <a href="Installing_Agent.htm">Installing 
+ Agent</a>), it uses the folder specified there.</p></li>
+	</ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>A 
- single panel for creating a Start Menu entry for the current user or all 
- users) and a desktop shortcut.</p></li>
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Otherwise, 
+ if you had previously run the installer, it uses the folder you previously 
+ specified</p></li>
+	</ul>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Otherwise, 
+ it checks the Windows registry to try to determine where the most-recent-run 
+ instance of Agent was installed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Usually, 
+ this is the copy of Agent that you ran most recently.</p></li>
+	</ul>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Otherwise, 
+ it defaults to the &quot;Agent&quot; subfolder of the standard Program 
+ Files folder.</p></li>
+	</ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ installer now displays the readme.txt file in the second panel, so that 
+ you can read it before actually installing Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ panel now has a button (<span style="font-weight: bold;">View this readme 
+ file in Notepad</span>) so you can read the file in a more comfortable 
+ setting, and to print it if you prefer to read it in your easy chair.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ new installer handles all initializations required by Windows Vista.</p></li>
 </ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
+ <a href="Installing_Agent.htm">Installing Agent</a> for details.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
