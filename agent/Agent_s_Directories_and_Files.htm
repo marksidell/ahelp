@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1382>
+<meta name=layout-height content=1241>
 <meta name=layout-width content=870>
 
 
@@ -67,29 +67,38 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  you first install and run Agent, the following directories are created:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- style="font-weight: bold;">Program</span><span style="font-weight: bold;"> 
- Directory</span><span style="font-weight: bold;"> – </span>This directory 
- contains the program (<a href="javascript:BSSCPopup('A3UCP5D.htm');"
-							id=A1>AGENT.EXE</a><!--begin!kadov{{--><script 
- type="text/javascript"
+ style="font-weight: bold;">Program Directory – </span>This directory contains 
+ the program (<a href="javascript:BSSCPopup('A3UCP5D.htm');"
+				id=A1>AGENT.EXE</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov-->,) 
- resource, Help and other read-only files used by Agent. By default this 
- directory is &quot;c:\Program Files\agent&quot;, with the following sub-directories.</p>
+ resource, Help and other read-only files used by Agent. You specify this 
+ directory when first <a href="Installing_Agent.htm">installing Agent</a>.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Data</span><span 
- style="font-weight: bold;"> Directory</span><span style="font-weight: bold;"> 
- </span>- This is where Agent stores its database and configuration files. 
- By default the Data directory is a sub-directory of the working directory, 
- but, as explained below, it can be located anywhere you like.</p>
+	style="margin-left: 36.00pt;"><span style="font-weight: bold;"><span 
+ style="font-weight: bold;">B</span>ackup Directory – </span>When you upgrade 
+ Agent, the installation program will create this directory and copy into 
+ it the program files that are replaced by the upgrade. These files are 
+ safe to delete one you’re comfortable that the upgrade has been successful. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
+ want to revert to the previous version, see <a href="How_to_Restore_A_Previous_Version_of_Agent.htm">How 
+ to Restore a Previous Version of Agent</a>.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;">You should not delete any files in this 
- directory. If the files become large you can control their size using 
- Agent’s <a href="About_Usenet_Message_Purging.htm">purge</a> and <a href="Compacting_Agent_s_Database_Files.htm">compact</a> 
- facilities.</p>
+	style="margin-left: 36.00pt;">Note: Only Agent system files are copied, 
+ not your data files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ back up your data files see <a href="Backup_Your_Data.htm">Back Up Your 
+ Data</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">Data Directory </span>- This is where Agent 
+ stores its database and configuration files. <!--kadov_tag{{<spaces>}}-->&nbsp;<span 
+ style="margin-left: 36.00pt;"><!--kadov_tag{{</spaces>}}-->You should 
+ not delete any files in this directory. If the files become large you 
+ can control their size using Agent’s <a href="About_Usenet_Message_Purging.htm">purge</a> 
+ and <a href="Compacting_Agent_s_Database_Files.htm">compact</a> facilities.</span></p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Log 
@@ -101,59 +110,22 @@ kadovFilePopupInit('A1');
  <a href="How_Agent_Logs_Routing_Information.htm">How Agent Logs Routing 
  Information</a> for details of how Agent logs inbound email data.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt; x-condition: Obsolete;"><span style="font-weight: bold;">All_COD 
- Directory </span>– This directory contains the master copies of files 
- for used to display different <a href="Configuring_International_Fonts.htm"
-									style="x-condition: Obsolete;">character 
- sets</a>.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;"><span style="font-weight: bold;">Backup 
- Directory – </span>When you upgrade Agent, the installation program will 
- create this directory and copy into it the program files that are replaced 
- by the upgrade. These files are safe to delete one you’re comfortable 
- that the upgrade has been successful. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you want to revert to the previous version, see <a href="How_to_Restore_A_Previous_Version_of_Agent.htm">How 
- to Restore a Previous Version of Agent</a>.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;">Note: Only Agent system files are copied, 
- not your data files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
- back up your data files see <a href="Backup_Your_Data.htm">Back Up Your 
- Data</a>.</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Customizing Agent’s 
  Directories</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">Data Directory</span> - You can specify the 
- location of Agent’s data directory in two ways:</p>
-
-<ul>
-	
-	<li style="font-size: 10pt;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>By 
- <a href="Using_a_Command_Line_Parameter.htm">defining a start-in directory</a></p></li>
-	
-	<li style="font-size: 10pt;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>By 
- <a href="JFI90FJ.htm">modifying the AGENT.INI file</a></p></li>
-</ul>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
- <a href="RHB0ZR.htm">How Agent Determines the Data Directory</a> if you 
- want the details of how Agent figures out where the Data directory is.</p>
+ location of Agent’s data directory in these ways. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="RHB0ZR.htm">How Agent Determines the Data Folder</a> for a full 
+ description of how you can specify where the Data directory is located.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- style="font-weight: bold;">Shared </span><span style="font-weight: bold;">Directory 
- –</span> You can use this directory to store Agent’s read-only files. 
- The Shared directory is specified in <a href="AGENT_INI.htm#EWDPD4">AGENT.INI's 
- [Directories] section</a>. If a shared directory is not specified, Agent 
- will use the <a href="javascript:BSSCPopup('W5JLFH.htm');"
-				id=A2>working directory</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
+ style="font-weight: bold;">Shared Directory –</span> You can use this 
+ directory to store Agent’s read-only files. The Shared directory is specified 
+ in <a href="AGENT_INI.htm#EWDPD4">AGENT.INI's [Directories] section</a>. 
+ If a shared directory is not specified, Agent will use the <a href="javascript:BSSCPopup('W5JLFH.htm');"
+	id=A2>program directory</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
 kadovFilePopupInit('A2');
 //--></script><!--}}end!kadov-->. 
  A shared directory is useful if you have several people using Agent at 

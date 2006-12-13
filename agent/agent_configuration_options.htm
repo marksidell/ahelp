@@ -1,0 +1,229 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent Configuration Options</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1476>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Agent Configuration Options</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ allows a great deal of flexibility in setup and configuration. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can run multiple instances of Agent for the same user or for different 
+ users. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can easily move Agent to another computer or upgrade to a new version 
+ of Windows.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to configure 
+ multiple copies of Agent for the same user</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>There 
+ are any number of reasons why you might want to run more than one copy 
+ of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example you might want to work with text groups in one instance and binary 
+ newsgroups in another instance. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case you only need one copy of agent.exe (the actual Agent program) 
+ but for each instance you need a separate <a href="javascript:BSSCPopup('glossary_Data_Directory.htm');"
+												id=a2>data directory</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ or folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->There 
+ are several ways to do this, but here's what we recommend:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ a folder that will be your data folder for the new instance you're creating. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This should 
+ not be in your Program Files folder in Windows, as any upgrade to Windows 
+ Vista would require that you move this folder in the future. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ this example, let's say you have created the folder c:\agent\binaries.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Locate 
+ your copy of agent.exe. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you have never used Agent you'll need to install it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ to set up multiple instances we'll assume you already have a copy of agent.exe 
+ installed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ this example, say it's in the folder c:\Agent.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>(Optional) 
+ Copy the contents of an existing data folder into this new folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you do this, you are, in essence, cloning a current instance of Agent.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ a new shortcut to agent.exe, and in the &quot;Target&quot; line add the 
+ name of the folder you just created. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
+ will look something like this:</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="margin-left: 152px;"><img src="../image/Multiple Instance Shortcut.gif"
+									x-maintain-ratio=TRUE
+									style="border: none;
+											width: 351px;
+											height: 329px;
+											float: none;
+											border-style: none;
+											border-style: none;"
+									width=351
+									height=329
+									border=0></p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="margin-left: 72px;">&nbsp;</p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="margin-left: 72px;">Note that if you have spaces in the filename 
+ you must enclose the entire pathname in quotes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(E.g. 
+ &quot;c:\agent\my new data folder&quot;.)</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Always 
+ run your new instance of Agent from this shortcut, so Agent will always 
+ know which Data directory to use.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to configure 
+ Agent to let multiple users run the program</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Suppose 
+ you and your spouse use the same computer, with separate Windows logins. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You also 
+ both want to use Agent but have different requirements, so you each want 
+ to have your own Agent data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ handles this case automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ each user (e.g. you and your spouse):</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Log 
+ in to Windows as the user for whom you will be configuring Agent</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ a folder that will be Agent's data folder for this user. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case make sure you create this folder in a user-specific area. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
+ recommend that for Windows NT/XP this be <span style="font-weight: bold;">c:\Documents 
+ and Settings\&lt;user&gt;\Application Data\Forte\Agent</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ Vista, use <span style="font-weight: bold;">c:\Users\&lt;user&gt;\AppData\Roaming\Forte\Agent</span>.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you have current Agent data that you want to continue using, copy the 
+ contents of your existing data folder into the folder you just created.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to move Agent's 
+ data folder to the new recommended location</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
+ <a href="How_to_Move_the_Data_Folder.htm">How to move the Data folder</a>.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to upgrade 
+ to Vista, assuming Agent is already installed on your computer</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Make 
+ sure you're starting from Agent 4.2.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Install 
+ Windows Vista.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you moved your data folder (or had Agent do it) then there is nothing 
+ more for you to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you did not move your data folder in Agent 4.2, then the first time you 
+ run Agent in Windows Vista you'll be prompted to move your data folder. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You can 
+ let Agent do it at this time, or you can move the folder manually.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to move Agent 
+ to another computer (especially if you just bought a new Vista computer)</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Before 
+ moving your Agent data to your new computer, run Agent's installation 
+ program. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can install agent.exe anywhere you like.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ the folder <span style="font-weight: bold;">c:\Users\&lt;user&gt;\AppData\Roaming\Forte\Agent</span> 
+ where &lt;user&gt; is your user account. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(As 
+ above, you might have multiple users on your new computer.)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span>Copy 
+ the data from your current Agent data folder into this new folder.</span></p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="font-weight: normal;"><span class=SeeAlsoCharacter>See Also</span>:</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="Agent_s_Directories_and_Files.htm">Agent's Directories and Files</a></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="RHB0ZR.htm">How Agent Determines the Data Folder</a></p>
+
+</body>
+
+</html>

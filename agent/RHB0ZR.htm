@@ -1,31 +1,367 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>How Agent Determines the Data Directory</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>How Agent Determines the Data Directory</H1>
- <P style="margin-top:6.00pt;margin-bottom:10.00pt;"><font  color='#010100'>Below is the </font><font  color='#010100'>process </font><font  color='#010100'>used to determine the Data directory in which your database files and custom dictionaries will be stored.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>To determine the Data directory:</font></span></P>
- <P style="margin-top:6.00pt;"><font  color='#010100'><font  face='Courier New'>On startup, look in the </font></font><A href="javascript:BSSCPopup('W5JLFH.htm');"><font  face='Courier New'>working directory</font></A><font  color='#010100'><font  face='Courier New'> for AGENT.INI.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:5.00pt;"><font  color='blue'><font  face='Courier New'>If</font></font><font  color='#010100'><font  face='Courier New'> it finds AGENT.INI in the working directory </font></font><font  color='blue'><font  face='Courier New'>then</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>If</font></font><font  color='#010100'><font  face='Courier New'> AGENT.INI contains a valid &quot;Home=&quot; value </font></font><font  color='blue'><font  face='Courier New'>then</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:4.00pt;text-indent:0.50pt;"><font  color='#010100'><font  face='Courier New'>Use that directory.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>Else</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Use the working directory for the data files.</font></font></P>
- <P style="margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>Else</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Look for a subdirectory called &quot;Data&quot; off the working directory.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>If</font></font><font  color='#010100'><font  face='Courier New'> the Data subdirectory exists </font></font><font  color='blue'><font  face='Courier New'>then</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>If</font></font><font  color='#010100'><font  face='Courier New'> AGENT.INI exists in the Data subdirectory </font></font><font  color='blue'><font  face='Courier New'>then</font></font></P>
- <P style="margin-left:54.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>If</font></font><font  color='#010100'><font  face='Courier New'> AGENT.INI contains a valid &quot;Home=&quot; value </font></font><font  color='blue'><font  face='Courier New'>then</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Use that directory.</font></font></P>
- <P style="margin-left:54.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>Else</font></font></P>
- <P style="margin-left:72.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Use the Data subdirectory for the data files.</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>Else</font></font></P>
- <P style="margin-left:54.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Use the Data subdirectory for the data files.</font></font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='blue'><font  face='Courier New'>Else</font></font></P>
- <P style="margin-left:36.00pt;margin-top:6.00pt;margin-bottom:4.00pt;"><font  color='#010100'><font  face='Courier New'>Use the working directory for the data files.</font></font></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How Agent Determines the Data Folder</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1305>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>How Agent Determines the Data Folder</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you start Agent, it goes through the following steps to determine the 
+ location of the data folder (or data directory):</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ first method is used by Agent for handling URLs and <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+														id=a1>NZB files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent stores 
+ in the Windows Registry the location of the copy of agent.exe and of the 
+ data folder to be used for handling each URL and file type it supports. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This allows 
+ you to configure separate copies of Agent to handle each type. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Normally, 
+ Agent handles all of this behind the scenes and you don't have to worry 
+ about any of this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ you can specify all this detail if you like.</p>
+
+<ol>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 24px; text-indent: 0px;">If 
+ Agent's command line contains the option &quot;-home:&lt;pathkey&gt;&quot;, 
+ Agent checks the Windows registry key HKCU\Software\Forte\Agent\Paths 
+ for a parameter named &lt;pathkey&gt;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the parameter is defined, it specifies either the full path to the data 
+ folder or to <a href="javascript:BSSCPopup('D4C9XV6.htm');"
+				id=a2>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov--> 
+ itself. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the value is undefined, Agent proceeds to the next test. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the parameter points to a file, Agent assumes that the file is agent.ini. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If the 
+ parameter points to a folder, Agent opens agent.ini in the specified folder. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If agent.ini 
+ does not exist, Agent creates it, as if for a new installation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the value points to an invalid folder, Agent reports an error and exits.</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ next method is normally used when you want to open a copy of Agent in 
+ a non-standard location, as for example when you run multiple copies of 
+ Agent.</p>
+
+<ol start=2
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 24px; text-indent: 0px;">If 
+ the command line contains a simple argument, Agent assumes the argument 
+ points to the data folder or to agent.ini itself. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the argument points to a folder, Agent opens agent.ini in the specified 
+ folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ agent.ini does not exist, Agent creates it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the value points to an invalid folder or file, Agent reports and error 
+ or exists.</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ next method is provided for users who have configured multiple copies 
+ of Agent by designating different folders in the shortcut <span style="font-weight: bold;">Start 
+ In</span> parameter. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Prior 
+ to Agent 4.2 we suggested using this method, but it only works if agent.ini 
+ already exists in the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ using method 2, above, where you specify the path to the folder, is preferred.</p>
+
+<ol start=3
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 24px; text-indent: 0px;">Agent 
+ tests whether the current folder or a Data subfolder of the current folder 
+ contains agent.ini. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ Agent finds agent.ini in either folder, Agent uses that folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ neither folder contains agent.ini, Agent proceeds to the next test.</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ the next test, Agent checks for agent.ini in the standard location.</p>
+
+<ol start=4
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 24px; text-indent: 0px;">Agent 
+ tests whether agent.ini exists in the &quot;Forte\Agent&quot; subfolder 
+ of the standard application data folder for the current user. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ Vista, the application data folder is normally:</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 88px;">c:\Users\&lt;user&gt;\Roaming...</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 60px;">For pre-Vista Windows, the application data 
+ folder is normally:</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 88px;">c:\Documents and Settings\&lt;user&gt;\Application 
+ Data</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ next method is provided for backward compatibility with existing copies 
+ of Agent.</p>
+
+<ol start=5
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 24px; text-indent: 0px;">Agent 
+ tests if the folder containing agent.exe or a Data subdirectory thereof 
+ contains agent.ini. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ Agent finds agent.ini in either folder, Agent uses that data folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ neither folder contains agent.ini, Agent proceeds to the next test.</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ final method is the one Agent usually ends up using.</p>
+
+<ol start=6
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="margin-left: 20px; text-indent: 4px;">Agent 
+ opens agent.ini in the &quot;Forte\Agent&quot; subfolder of the standard 
+ application data folder for the current user, as described in step 4, 
+ above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ agent.ini does not exist, Agent assumes that it is running for the first 
+ time and creates it.</p></li>
+</ol>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p style="margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			font-weight: bold;
+			color: #0000ff;
+			x-condition: Obsolete;">To determine the Data directory:</p>
+
+<p style="margin-top: 6.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #010100;"
+												color=#010100>On startup, 
+ look in the </font><a href="javascript:BSSCPopup('W5JLFH.htm');"
+						id=A3
+						style="x-condition: Obsolete;">working directory</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> for AGENT.INI.</font></p>
+
+<p style="margin-top: 6.00pt;
+			margin-bottom: 5.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #0000ff;"
+												color=#0000FF>If</font><font 
+ style="color: #010100;"
+	color=#010100> it finds AGENT.INI in the working directory </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>then</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #0000ff;"
+												color=#0000FF>If</font><font 
+ style="color: #010100;"
+	color=#010100> AGENT.INI contains a valid &quot;Home=&quot; value </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>then</font></p>
+
+<p style="margin-left: 36.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			text-indent: 0.50pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Use that directory.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;
+			font-family: 'Courier New';">Else</p>
+
+<p style="margin-left: 36.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Use the working directory for 
+ the data files.</p>
+
+<p style="margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;
+			font-family: 'Courier New';">Else</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Look for a subdirectory called 
+ &quot;Data&quot; off the working directory.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #0000ff;"
+												color=#0000FF>If</font><font 
+ style="color: #010100;"
+	color=#010100> the Data subdirectory exists </font><font style="color: #0000ff;"
+															color=#0000FF>then</font></p>
+
+<p style="margin-left: 36.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #0000ff;"
+												color=#0000FF>If</font><font 
+ style="color: #010100;"
+	color=#010100> AGENT.INI exists in the Data subdirectory </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>then</font></p>
+
+<p style="margin-left: 54.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			font-family: 'Courier New';"><font style="color: #0000ff;"
+												color=#0000FF>If</font><font 
+ style="color: #010100;"
+	color=#010100> AGENT.INI contains a valid &quot;Home=&quot; value </font><font 
+ style="color: #0000ff;"
+	color=#0000FF>then</font></p>
+
+<p style="margin-left: 72.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Use that directory.</p>
+
+<p style="margin-left: 54.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;
+			font-family: 'Courier New';">Else</p>
+
+<p style="margin-left: 72.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Use the Data subdirectory for 
+ the data files.</p>
+
+<p style="margin-left: 36.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;
+			font-family: 'Courier New';">Else</p>
+
+<p style="margin-left: 54.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #010100;
+			font-family: 'Courier New';">Use the Data subdirectory for 
+ the data files.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;
+			font-family: 'Courier New';">Else</p>
+
+<p style="margin-left: 36.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 4.00pt;
+			color: #010100;
+			font-family: 'Courier New';
+			x-condition: Obsolete;">Use the working directory for the data 
+ files.</p>
+
+</body>
+
+</html>

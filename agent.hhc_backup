@@ -279,6 +279,10 @@
         <param name="Name" value="Receiving Email at Two Sites">
         <param name="Local" value="agent\Receiving_Email_at_Two_Sites.htm">
       </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Using NZB Files in Agent">
+        <param name="Local" value="agent\Using_NZB_Files_in_Agent.htm">
+      </object>
       </ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Navigation and Display">
@@ -483,7 +487,7 @@
     <ul>
       <li><object type="text/sitemap">
         <param name="Name" value="How to Configure Agent for Multiple Users">
-        <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+        <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
       </object>
       <li><object type="text/sitemap">
         <param name="Name" value="Configuring Agent as the default Web Browser Service">
@@ -560,7 +564,7 @@
       </object>
       <li><object type="text/sitemap">
         <param name="Name" value="Can I configure Agent for multiple users?">
-        <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+        <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
       </object>
       <li><object type="text/sitemap">
         <param name="Name" value="Can I configure Agent as the default web browser service">

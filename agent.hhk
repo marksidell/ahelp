@@ -17,9 +17,11 @@
     <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Abbreviating folder names">
+    <param name="Name" value="Abbreviating folder names and message subjects">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="Options Dialog, Message List Pane Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -765,14 +767,16 @@
     <param name="Local" value="agent\DLG_CONFIG_MESSAGES.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Configuring Agent as the default web browser service">
+    <param name="Name" value="Configuring Agent as the default email and news program">
     <param name="Name" value="Configuring Agent as the Default Web Browser Service">
     <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Configuring Agent for multiple users and servers">
-    <param name="Name" value="How to configure Agent for multiple users">
-    <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+    <param name="Name" value="Running Multiple Copies of Agent">
+    <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
+    <param name="Name" value="Agent Configuration Options">
+    <param name="Local" value="agent\Agent_Configuration_Options.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Configuring Junk Detection and Route by Identity">
@@ -1085,6 +1089,17 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Data Folder (or Data Directory)">
+    <param name="Name" value="How to Move the Data Folder">
+    <param name="Local" value="agent\How_to_Move_the_Data_Folder.htm">
+    <param name="Name" value="Move Agent Data Folder Dialog">
+    <param name="Local" value="agent\Move_Agent_Data_Directory_Dialog.htm">
+    <param name="Name" value="Agent's Directories and Files">
+    <param name="Local" value="agent\Agent_s_Directories_and_Files.htm">
+    <param name="Name" value="How Agent Determines the Data Folder">
+    <param name="Local" value="agent\RHB0ZR.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Database compaction">
     <param name="Name" value="Compacting Agent's Folders">
     <param name="Local" value="agent\Compacting_Agent_s_Database_Files.htm">
@@ -1127,9 +1142,11 @@
     <param name="Local" value="agent\DLG_DEFGROUPPROP_PURGEWHEN.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Default web browser service">
-    <param name="Name" value="Configuring Agent as the Default Web Browser Service">
+    <param name="Name" value="Default email and news program">
+    <param name="Name" value="Configuring Agent as the Default Email and News Program">
     <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
+    <param name="Name" value="Options Dialog, Default Program Settings Panel">
+    <param name="Local" value="agent\Options_Dialog,_Default_Program_Settings_Panel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Delete commands">
@@ -2510,6 +2527,15 @@
     <param name="Local" value="agent\How_to_Uninstall_Agent.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Instance">
+    <param name="Name" value="Agent Configuration Options">
+    <param name="Local" value="agent\Agent_Configuration_Options.htm">
+    <param name="Name" value="How to configure Agent for multiple users">
+    <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+    <param name="Name" value="Running Multiple Copies of Agent">
+    <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Intellimouse navigation">
     <param name="Name" value="Intellimouse Navigation">
     <param name="Local" value="agent\Intellimouse_Navigation.htm">
@@ -3574,13 +3600,17 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Multi-user configuration">
-    <param name="Name" value="How to configure Agent for multiple users">
-    <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+    <param name="Name" value="Running Multiple Copies of Agent">
+    <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
+    <param name="Name" value="Agent Configuration Options">
+    <param name="Local" value="agent\Agent_Configuration_Options.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Multiple copies">
-    <param name="Name" value="Can I run multiple copies of Agent?">
+    <param name="Name" value="Running Multiple Copies of Agent">
     <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
+    <param name="Name" value="Agent Configuration Options">
+    <param name="Local" value="agent\Agent_Configuration_Options.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Multiple Instance Upgrade to Agent 3">
@@ -4628,8 +4658,8 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running Agent with multiple users">
-    <param name="Name" value="How to configure Agent for multiple users">
-    <param name="Local" value="agent\How_to_configure_Agent_for_multiple_users.htm">
+    <param name="Name" value="Running Multiple Copies of Agent">
+    <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Running multiple copies of Agent">
@@ -4959,6 +4989,8 @@
     <param name="Name" value="Smart abbreviation">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="Options Dialog, Message List Pane Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">
@@ -5635,6 +5667,13 @@
       <param name="Local" value="agent\Address_Book_window.htm">
     </object>
     </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Vista">
+    <param name="Name" value="Agent and Windows Vista">
+    <param name="Local" value="agent\Agent_and_Windows_Vista.htm">
+    <param name="Name" value="Installing Agent">
+    <param name="Local" value="agent\Installing_Agent.htm">
+  </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Virtual Server">
     <param name="Name" value="Glossary, Virtual Server">

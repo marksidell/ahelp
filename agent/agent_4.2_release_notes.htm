@@ -22,7 +22,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2788>
+<meta name=layout-height content=3575>
 <meta name=layout-width content=875>
 
 
@@ -191,13 +191,18 @@ kadovFilePopupInit('a13');
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  installer now displays the readme.txt file in the second panel, so that 
- you can read it before actually installing Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ you can read it before actually installing Agent.<span style="x-condition: WIP;"> 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;</span><!--kadov_tag{{</spaces>}}-->This 
  panel now has a button (<span style="font-weight: bold;">View this readme 
  file in Notepad</span>) so you can read the file in a more comfortable 
  setting, and to print it if you prefer to read it in your easy chair.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  new installer handles all initializations required by Windows Vista.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ installer registers version and support information for Agent, which you 
+ can view on the Windows Add/Remove Programs dialog.</p></li>
 </ul>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
@@ -209,10 +214,100 @@ kadovFilePopupInit('a13');
  Vista</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- 4.2 follows all the guidelines of Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(More 
- details to come.)</p>
+ 4.2 follows the guidelines laid out for Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ are the details.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Head-Indent>Location of Agent's Data Folder</p>
+
+<p class=Dialog-Option-Text-Indent>The Program Files directory in Windows 
+ is considered write-only by Vista and can only be updated by sanctioned 
+ installation programs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that Agent may no longer store its <a href="javascript:BSSCPopup('glossary_Data_Directory.htm');"
+											id=a15>Data directory</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a15');
+//--></script><!--}}end!kadov--> 
+ there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ what this means:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ new installations Agent will now store the data directory in a user-specific 
+ location. For Windows NT/XP this will be &quot;c:\Documents and Settings\&lt;user 
+ name&gt;\Application Data\Forte\Agent&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ Vista this will be &quot;c:\Users\&lt;user name&gt;\Roaming\Forte\Agent&quot;. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This change 
+ will make it easier for people who share a computer to run separate copies 
+ of Agent, since Agent will automatically create a separate Data folder 
+ per user.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ upgrade installations, if you have Agent installed in the Program Files 
+ folder in Windows or some other non-user-specific location, Agent will 
+ offer to move your data directory to a new location that is compatible 
+ with Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you ever upgrade to Vista Agent will already be configured correctly. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<span class=SeeAlsoCharacter><!--kadov_tag{{</spaces>}}-->Note</span>: 
+ If you are not running Windows Vista you do <span style="font-weight: bold;">not</span> 
+ have to move your data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Simply 
+ tell Agent <span style="font-weight: bold;">No</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you upgrade to Vista, Agent will ask you at that time if you want to move 
+ your data directory.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ initially released Windows Vista will allow programs to run that have 
+ not yet been converted to Vista and which still store read/write data 
+ in the Program Files directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that it is possible to run older versions of Agent in Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ Microsoft claims that at some point in the future Windows will stop allowing 
+ for this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ 4.2 will set itself up so you don't have to worry about this.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you run multiple instances of Agent on the same computer you should be 
+ able to upgrade without problems. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ please check <a href="Agent_Configuration_Options.htm">Agent Configuration 
+ Options</a> to make sure all your instances are upgraded to Agent 4.2 
+ correctly.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Indent>Defining Agent as the default program 
+ for email, news and NZB files.</p>
+
+<p class=Dialog-Option-Text-Indent>Previous versions of Agent referred 
+ to the &quot;Default web client for email&quot;, which is how Internet 
+ Explorer described default programs on its Internet Options dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ Windows XP introduced the concept of a &quot;default email program&quot;; 
+ which appears at the top of the Windows Start Menu and is the program 
+ that handles mailto: URLs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ has been carried forward into Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Accordingly, 
+ we have made the following changes:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>We 
+ reworded the text on <a href="DLG_SETUPPANEL_MAILTOURLS.htm">Agent's setup 
+ dialog</a>.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ 4.2 has a new <a href="Options_Dialog%2c_Default_Program_Settings_Panel.htm">Default 
+ Program Settings panel</a> on the <span style="font-weight: bold;">Options</span> 
+ dialog where you set Agent to be the default program for email, Usenet 
+ news, and <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+				id=a14>NZB files</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a14');
+//--></script><!--}}end!kadov--> 
+ (also new in Agent 4.2). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Some 
+ of these options are new, and the rest have been moved to this new panel 
+ from the <a href="DLG_CONFIG_URLS.htm">URLs panel</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that Agent no longer supports Netscape 4.x and older so these options 
+ have been removed.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Support for NZB 
  Files</p>
@@ -306,6 +401,65 @@ kadovFilePopupInit('a3');
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Smart Abbreviation 
+ of Long Usenet Subjects and Long Folder Names</p>
+
+<p class=Dialog-Option-Head-Indent>Message List Pane</p>
+
+<p class=Dialog-Option-Text-Indent>Many Usenet subjects are so long that 
+ you cannot view them completely in the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+											id=a16>Message List pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a16');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 4.2 
+ introduces <span style="font-style: italic;">smart abbreviation</span>, 
+ a way of detecting the key components of the subject and showing you the 
+ most important parts in the space allowed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
+ the space available for the Subject shrinks both the beginning and the 
+ end will still be displayed, with the center of the subject replaced by 
+ an ellipsis (...), but critical items like the file extension and series/section 
+ tags always displayed..</p>
+
+<p class=Dialog-Option-Text-Indent>To enable smart abbreviation of long 
+ subject names, check the <span style="font-weight: bold;">Abbreviate long 
+ Usenet message subjects </span>box on the <a href="DLG_CONFIG_MSGLIST.htm">Message 
+ List panel of the Options dialog</a>.</p>
+
+<p class=Dialog-Option-Head-Indent>Folders Pane</p>
+
+<p class=Dialog-Option-Text-Indent>Agent now also uses smart abbreviation 
+ to automatically shrink folder names so they will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a7>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent shortens 
+ the folder name from the left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, for the folder/newsgroup name alt.usenet.offline-reader.forte-agent, 
+ as the Folder pane narrows, the name will be shortened as follows:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">a.usenet.offline-reader.forte-agent</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">a.u.offline-reader.forte-agent</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">a.u.o.forte-agent</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">a.u.o.forte-ag...</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;">a.u.o.fort...</p>
+
+<p class=Dialog-Option-Text-Indent>See <a href="How_Are_Folder_Names_Displayed.htm">How 
+ Folder Names Are Displayed</a> for details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Address Book 
  Features</p>
 
@@ -353,7 +507,7 @@ kadovFilePopupInit('a6');
  of interest to you. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  provides these built-in views:</p>
 
-<ul>
+<ol>
 	
 	<ul>
 		
@@ -392,7 +546,7 @@ kadovFilePopupInit('a5');
  with <a href="Configuring_Junk_Detection_and_Route_by_Identity.htm">junk 
  detection enabled</a></p></li>
 	</ul>
-</ul>
+</ol>
 
 <p class=Dialog-Option-Text-Indent>You can also create <a href="Custom_Address_Book_Views.htm">custom 
  address book views</a>.</p>
@@ -408,17 +562,8 @@ kadovFilePopupInit('a5');
 
 <p class=Dialog-Option-Head-Indent>Merging Address Book Contacts</p>
 
-<p class=Dialog-Option-Text-Indent>Agent <span style="x-condition: Email;">detects 
- </span><a href="javascript:BSSCPopup('glossary_Duplicate_Contact_Records.htm');"
-			id=a7
-			style="x-condition: Email;">duplicate records</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a7');
-//--></script><!--}}end!kadov--><span 
- style="x-condition: Email;"> in the address book and </span>allows you 
- to <a href="Merge_Selected_Contacts_Command.htm">merge contact records</a> 
- into a single record.</p>
+<p class=Dialog-Option-Text-Indent>Agent allows you to <a href="Merge_Selected_Contacts_Command.htm">merge 
+ contact records</a> into a single record.</p>
 
 <p class=Dialog-Option-Head-Indent>New Copy of Contact Command</p>
 
@@ -431,36 +576,10 @@ kadovFilePopupInit('a7');
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- now uses smart abbreviation, automatically shrinking folder names so they 
- will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-					id=a9>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a9');
-//--></script><!--}}end!kadov-->. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent shortens 
- the folder name from the left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, for the folder/newsgroup name alt.usenet.offline-reader.forte-agent, 
- as the Folder pane narrows, the name will be shortened as follows:</p>
-
-<p class=Dialog-Option-Text-Indent>a.usenet.offline-reader.forte-agent</p>
-
-<p class=Dialog-Option-Text-Indent>a.u.offline-reader.forte-agent</p>
-
-<p class=Dialog-Option-Text-Indent>a.u.o.forte-agent</p>
-
-<p class=Dialog-Option-Text-Indent>a.u.o.forte-ag...</p>
-
-<p class=Dialog-Option-Text-Indent>a.u.o.fort...</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>See 
- <a href="How_Are_Folder_Names_Displayed.htm">How Folder Names Are Displayed</a> 
- for details.</p>
-
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  increased the speed with which Agent retrieves email messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
- also increased the speed with which the Review Recent Email commands is 
- displayed.</p>
+ also increased the speed with which the <a href="Review_Recent_Email_Window.htm">Review 
+ Recent Email window</a> is displayed.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
@@ -519,11 +638,18 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Indent>We fixed a typo on the <span style="font-weight: bold;">When 
  to Mark Read</span> panel in the Default Properties for All Folders dialog.</p>
 
-<p class=Dialog-Option-Text-Indent>&nbsp;</p>
+<p class=Dialog-Option-Text-Indent>The background color in some HTML messages 
+ was not correct, with the side effect that it was possible that some text 
+ could not be seen. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ was due to the fact that Agent was not recognizing the bgcolor attribute 
+ in the &lt;body&gt; tag.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Indent>Related to the above, the background 
+ color was being applied to message headers in addition to the actual message 
+ itself.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Indent>Large fonts were not correctly displayed 
+ in the RBI Folder Training wizard.</p>
 
 <p class=topic-intro-char-char-char-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
