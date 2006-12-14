@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=611>
+<meta name=layout-height content=809>
 <meta name=layout-width content=870>
 
 
@@ -51,8 +51,17 @@
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Locate your data 
  folder</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- most cases the data folder will be in one of these locations:</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ easiest way to find your data folder is to select a folder, select <span 
+ style="font-weight: bold;">Properties</span> from the <span style="font-weight: bold;">Folder</span> 
+ menu and look at the <a href="DLG_GROUPPROP_NAMEICON.htm">Name and Scheme 
+ panel</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ the bottom of this panel you will see the location of the database files 
+ for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->That 
+ location is your data folder.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can also determine the location of the data folder using these guideline:</p>
 
 <ul>
 	
@@ -71,8 +80,8 @@
  old versions of Agent your data folder will be the folder containing agent.exe.</p></li>
 </ul>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Find 
- this location and make a note of it.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Once 
+ you fine the location of the data folder, make a note of it.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Back up your 
  data</p>
@@ -87,20 +96,24 @@
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Move the data 
  folder to a new location</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Do 
- the following:</p>
+<p class=Dialog-Option-Head-Indent>If you are using a &quot;pre-Vista&quot; 
+ version of Windows:</p>
 
 <ul>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
- Windows Explorer, move to c:\documents and settings\&lt;user name&gt;\application 
- data.</p></li>
+ Windows Explorer, move to c:\Documents and Settings\&lt;user name&gt;\Application 
+ Data.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
- the sub-folder Forte, then under Forte create the sub-folder Agent.</p></li>
+ the sub-folder Forte, so the path is now c:\Documents and Settings\&lt;user 
+ name&gt;\Application Data\Forte.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Move 
- the contents of your current data folder to the new Agent folder.</p></li>
+ the Data folder from its current location to the new location you've just 
+ created. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ end up with your data in the folder c:\Documents and Settings\&lt;user 
+ name&gt;\Application Data\Forte\Data.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Update 
  your Agent shortcut to indicate the new &quot;Start In&quot; folder.</p></li>
@@ -108,13 +121,30 @@
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Run 
  Agent and make sure the data has been moved correctly and the shortcut 
  points to the proper location.</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
- you're sure everything is running smoothly and correctly you can delete 
- the original data folder.</p></li>
 </ul>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Head-Indent>If you are using Windows Vista:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>In 
+ Windows Explorer, move to c:\Users\&lt;user name&gt;\Roaming</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ the sub-folder Forte, so the path is now c:\Users\&lt;user name&gt;\Roaming\Forte.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Move 
+ the Data folder from its current location to the new location you've just 
+ created. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ end up with your data in the folder c:\Users\&lt;user name&gt;\Roaming\Forte\Data.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Update 
+ your Agent shortcut to indicate the new &quot;Start In&quot; folder.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Run 
+ Agent and make sure the data has been moved correctly and the shortcut 
+ points to the proper location.</p></li>
+</ul>
 
 </body>
 

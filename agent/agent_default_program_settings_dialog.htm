@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=689>
+<meta name=layout-height content=851>
 <meta name=layout-width content=870>
 
 
@@ -60,34 +60,55 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <h1>Agent Default Program Settings Dialog</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this dialog to define which applications for which Agent will be the default 
- application. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ this dialog to determine the items for which this instance of Agent will 
+ be the default application. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  panel appears when you open this instance of Agent and another application 
  has made itself the default application for email, Usenet or <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
 	id=a2>NZB files</a><!--begin!kadov{{--><script type="text/javascript"
 													language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
-//--></script><!--}}end!kadov-->.</p>
+//--></script><!--}}end!kadov-->, 
+ overriding the default assignment for this instance.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Each 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>There 
+ are two indicators on this dialog, check boxes and highlighted (red) text.</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>An 
  option is checked if this copy of Agent was previously configured to be 
  the default program for the given item <span style="font-style: italic;">and</span> 
- if this copy of Agent is still configured to be the default. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, if you configure Agent to be the MAILTO URL handler, and then 
- you go to another program and configure that program to be the handler, 
- when you return to this instance of Agent this dialog will appear, showing 
- that Agent <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->is 
- no longer the handler.</p>
+ Agent detects this setting when it is opening.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>An 
+ option is red if another program has declared itself to be the default 
+ application for this option.</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ example, if you configure this instance of Agent to be the MAILTO URL 
+ handler, and then you go to another program and configure that program 
+ to be the handler, when you re-open this instance of Agent this dialog 
+ will appear, with the MAILTO URL box checked (showing Agent had previously 
+ been configured as the default), and the text highlighted in red (showing 
+ that another program is now the registered default for MAILTO URLs.).</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ any items for which you want this instance of Agent to be the default 
+ program. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Press 
+ <span style="font-weight: bold;">OK</span> and this setting will be registered 
+ with Windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Press 
+ cancel and all existing default program assignments will remain in place.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>Vista Note</span>: In Windows Vista it is not possible 
  for a program to remove itself as the default for an item. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Rather, 
  the only way to remove a program as a default is to designate some other 
  program as the default. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
- if your running Windows Vista, all of the items on this panel that are 
- already checked are also disabled, so that you cannot uncheck them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- result is that in Vista you can add default selections but not remove 
- them.</p>
+ if you are running Windows Vista, all of the items on this panel that 
+ are already checked are also disabled, so that you cannot uncheck them. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The result 
+ is that in Vista you can add default selections but not remove them.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email Defaults</p>
 
@@ -100,8 +121,9 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Head-Indent>Handle MAILTO email address URLs</p>
 
 <p class=Dialog-Option-Text-Indent>When this box is checked, whenever you 
- select a MAILTO link in your web browser Agent will be launched with the 
- composition window open and the selected address in the To: field.</p>
+ select a MAILTO link in your web browser or other application Agent will 
+ be launched with the composition window open and the selected address 
+ in the To: field.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usenet News Defaults</p>
 
@@ -132,7 +154,7 @@ kadovFilePopupInit('a2');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  this box is checked then whatever boxes you check above will be checked 
- when you return to this instacne of Agent.</p>
+ when you return to this instance of Agent.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 

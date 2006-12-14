@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1159>
+<meta name=layout-height content=1111>
 <meta name=layout-width content=870>
 
 
@@ -33,7 +33,7 @@
 
 <!--(Style Sheet)===================================================-->
 
-<style type="text/css">
+<style>
 <!--
 
 body {
@@ -110,14 +110,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 </ul>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- means that how a binary file is posted to Usenet depends on how large 
+ means that the way a binary file is posted to Usenet depends on how large 
  the file is. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Small 
  files are posted as simple attachments. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Larger 
  files must be split before posting, then reassembled when retrieved. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Very 
  large files require pre-processing by special application programs before 
  being posted to Usenet, then must be post-processed after they are retrieved.</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Small, single-section 
  binary files</p>
@@ -125,13 +123,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  simplest type of binary data is something like a small photograph or picture. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A posting 
- program such as Agent takes this file and <a href="javascript:BSSCPopup('BNH_J1A.htm');"
-												id=a1>encodes</a><!--begin!kadov{{--><script 
+ program such as Agent <a href="javascript:BSSCPopup('BNH_J1A.htm');"
+							id=a1>encodes</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
- it, that is converts it to text, and sends it as an attachment. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->On 
+ the file (converts it to text), and posts it as an attachment. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->On 
  the receiving end, Agent <a href="javascript:BSSCPopup('GJ3FG5.htm');"
 							id=a2>decodes</a><!--begin!kadov{{--><script 
  type="text/javascript"
@@ -185,8 +183,6 @@ kadovFilePopupInit('a4');
 //--></script><!--}}end!kadov-->, 
  which Agent has decoded.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Multi-section 
  binary files</p>
 
@@ -217,12 +213,10 @@ kadovFilePopupInit('a4');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Notice 
  the &quot;[*/5]&quot; entry in the header shown above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- means that the picture was sent in two sections, which Agent automatically 
+ means that the picture was sent in five sections, which Agent automatically 
  joined. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->With 
  the sections joined, this message can be treated as a single message, 
- where you can see the picture or the raw message, as described here.</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+ where you can see the picture or the raw message, as described above.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Very large binary 
  files</p>
@@ -235,10 +229,10 @@ kadovFilePopupInit('a4');
  only is this unwieldy, but there is a good chance one or more errors in 
  the process may occur, which could make all the data posted unusable. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To work 
- with large files, Usenet posters use an application called WinRAR to create 
- <a href="javascript:BSSCPopup('glossary_RAR_Files.htm');"
-	id=a7>RAR files</a><!--begin!kadov{{--><script type="text/javascript"
-													language=JavaScript1.2><!--
+ with very large files, Usenet posters use a splitting program such as 
+ WinRAR to create <a href="javascript:BSSCPopup('glossary_RAR_Files.htm');"
+					id=a7>RAR files</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a7');
 //--></script><!--}}end!kadov-->, 
  and they also post associated <a href="javascript:BSSCPopup('glossary_PAR%2c_PAR2_Files.htm');"
@@ -308,7 +302,10 @@ kadovFilePopupInit('a10');
  for additional information and for ease in finding and downloading all 
  the parts of the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
  <a href="Viewing_Text_Attachments.htm">Viewing Text Attachments</a> for 
- information on reading NFO files directly in Agent.</p>
+ information on reading NFO files directly in Agent, and <a href="Using_NZB_Files_in_Agent.htm">Using 
+ NZB Files in Agent</a> for instruction on how to use NZB files.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="border-left-width: 1px;
