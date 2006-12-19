@@ -60,7 +60,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
  you start Agent, it goes through the following steps to determine the 
- location of the data folder (or data directory):</p>
+ location of the data folder/directory:</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
  first method is used by Agent for handling URLs and <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
@@ -103,8 +103,7 @@ kadovFilePopupInit('a2');
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  next method is normally used when you want to open a copy of Agent in 
- a non-standard location, as for example when you run multiple copies of 
- Agent.</p>
+ a non-standard location, e.g. when you run multiple copies of Agent.</p>
 
 <ol start=2
 	style="list-style: decimal;"
@@ -117,8 +116,8 @@ kadovFilePopupInit('a2');
  the argument points to a folder, Agent opens agent.ini in the specified 
  folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  agent.ini does not exist, Agent creates it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the value points to an invalid folder or file, Agent reports and error 
- or exists.</p></li>
+ the value points to an invalid folder or file, Agent reports an error 
+ and exits.</p></li>
 </ol>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
@@ -142,7 +141,7 @@ kadovFilePopupInit('a2');
 </ol>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
- the next test, Agent checks for agent.ini in the standard location.</p>
+ this next test, Agent checks for agent.ini in the standard location.</p>
 
 <ol start=4
 	style="list-style: decimal;"

@@ -4,7 +4,7 @@ client.  This release includes:
    * Import and export of NZB files
    * Address book views and merging of contact records
    * Increased data capacity in folders
-   * Display of long files names
+   * Smart abbreviation of long file and folder names
    * Support for Windows Vista
    * A new installation program
 
@@ -32,10 +32,16 @@ You can install Agent 4.2 directly over your instance of Agent
 4.x.  As with any upgrade, you should first back up your
 existing data.
 
-Note: You may revert to Agent 4.0 or 4.1.  However, domain
-contacts in your Agent 4.2 address book will appear as contact
-records, not domains, when you revert.
+Note: You may revert to Agent 4.0 or 4.1.  However, note these two
+issues:
 
+   Multipart messages downloaded in Agent 4.2 are incompatible with
+   previous versions of Agent.  If you revert to an earlier version
+   you will need to download these headers again.
+
+   Domain contacts in your Agent 4.2 address book (which are routing
+   addresses) will  appear as contact records, not domains, when you
+   revert.
 
 UPGRADING TO AGENT 4.2 FROM AGENT 3.x
 
@@ -75,13 +81,13 @@ RUNNING AGENT 4.2 FOR THE FIRST TIME - NEW USER
 When you first run Agent, you can choose to use it in one of these
 ways:
 
-- You can purchase a registration key from Forte to enable all of
-  Agent's features.
+   You can purchase a registration key from Forte to enable all of
+   Agent's features.
 
-- You can try out all of Agent's features for 30 days free.  At the
-  end of the trial, you can either purchase a registration key, or
-  you can continue to read your messages in Agent, but online 
-  operations will be disabled.
+   You can try out all of Agent's features for 30 days free.  At the
+   end of the trial, you can either purchase a registration key, or
+   you can continue to read your messages in Agent, but online 
+   operations will be disabled.
 
 After you have selected how you want to run Agent, the program will
 prompt you for the information it needs to operate.  Once you have
@@ -103,9 +109,9 @@ GETTING STARTED
 We have provided extensive documentation in the online help file.
 Please consult these topics:
 
-   - Getting Started - New Users or
-   - Getting Started - Upgrading from Agent 1.x or Agent 2.0
-   - Getting Started - Upgrading from Agent 3.x
+   Getting Started - New Users or
+   Getting Started - Upgrading from Agent 1.x or Agent 2.0
+   Getting Started - Upgrading from Agent 3.x
 
 These topics are available from the Introduction page or at the top
 of the Table of Contents.  You can also click "Getting Started" from

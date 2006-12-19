@@ -1,0 +1,154 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 4.2 Release Notes, Problems Fixed</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=657>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Agent 4.2 Release Notes, Other Features and Problems Fixed</h1>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ increased the speed with which Agent retrieves email messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
+ also increased the speed with which the <a href="Review_Recent_Email_Window.htm">Review 
+ Recent Email window</a> is displayed.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Problems Fixed</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ improved the speed with which the <a href="Review_Recent_Email_Window.htm">Review 
+ Recent Email window</a> opens. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Users 
+ with a large number of email messages should notice a significant speed 
+ improvement when opening this window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
+ also added an <span style="font-weight: bold;">Explain</span> button to 
+ this dialog, which opens the <a href="filter_and_routing_explanation_dialog.htm">Filter 
+ and Routing Explanation Dialog</a>, which explains how Agent routed the 
+ selected message..</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Text 
+ larger than the default size (8 points) would not fit correctly in the 
+ status bar.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ trying to create an attachment or temporary folder without the proper 
+ permissions, Agent would display the following message: <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&quot;Agent 
+ could not create the temporary folder .\nnCheck that the name is valid.&quot;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ the %&lt;field&gt;% symbols in <a href="Composing_an_Introduction_String.htm">introduction 
+ strings</a>, Agent required that the &lt;field&gt; be a standard field 
+ name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
+ Agent allows any field name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the specified field is not present in the original message, Agent inserts 
+ a blank string in its place, as it always has.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Junk 
+ detection was not working for <a href="javascript:BSSCPopup('Glossary%2c_Inbound_Mailing_List.htm');"
+									id=a1>inbound mailing lists</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ the composition window, pressing F8 (Check Addresses) removed the context 
+ specification from an email address, so that when the message was sent 
+ Agent would report that the address was ambiguous.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ some cases Agent was not properly quoting the To: field when using the 
+ replacement text for an outbound distribution list.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ picking a folder for a contact in the address book, if you entered a non-existent 
+ folder then told Agent you didn't want to create this folder, Agent did 
+ not return to the contact form, but rather forced you to cancel out of 
+ the Pick Folder dialog.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ would give a cryptic error message if you attempted to start Agent from 
+ the command line and used an invalid command line switch.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed a typo on the <span style="font-weight: bold;">When to Mark Read</span> 
+ panel in the Default Properties for All Folders dialog.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ background color in some HTML messages was not correct, with the side 
+ effect that it was possible that some text could not be seen. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ was due to the fact that Agent was not recognizing the bgcolor attribute 
+ in the &lt;body&gt; tag.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Related 
+ to the above, the background color was being applied to message headers 
+ in addition to the actual message itself.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Large 
+ fonts were not correctly displayed in the RBI Folder Training wizard.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the sections of a multipart contained references to other messages, Agent 
+ did not properly encode the references if you split the multipart into 
+ the individual messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ caused the sections to fail to thread correctly.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+</body>
+
+</html>

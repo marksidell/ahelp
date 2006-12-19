@@ -1,0 +1,162 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 4.2 Release Notes, Vista</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=643>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Agent 4.2 Release Notes, Windows Vista</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ 4.2 follows the guidelines laid out for Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ are the details.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Location of Agent's 
+ Data Folder</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Program Files directory in Windows is considered write-only by Vista and 
+ can only be updated by sanctioned installation programs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that Agent may no longer store its <a href="javascript:BSSCPopup('glossary_Data_Directory.htm');"
+											id=a15>Data directory</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a15');
+//--></script><!--}}end!kadov--> 
+ there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ what this means:</p>
+
+<ul>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ new installations Agent will now store the data directory in a user-specific 
+ location. For Windows NT/XP this will be &quot;c:\Documents and Settings\&lt;user 
+ name&gt;\Application Data\Forte\Agent&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ Vista this will be &quot;c:\Users\&lt;user name&gt;\Roaming\Forte\Agent&quot;. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This change 
+ will make it easier for people who share a computer to run separate copies 
+ of Agent, since Agent will automatically create a separate Data folder 
+ per user.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
+ upgrade installations, if you have Agent installed in the Program Files 
+ folder in Windows or some other non-user-specific location, Agent will 
+ offer to move your data directory to a new location that is compatible 
+ with Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you ever upgrade to Vista Agent will already be configured correctly. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<span class=SeeAlsoCharacter><!--kadov_tag{{</spaces>}}-->Note</span>: 
+ If you are not running Windows Vista you do <span style="font-weight: bold;">not</span> 
+ have to move your data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Simply 
+ tell Agent <span style="font-weight: bold;">No</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you upgrade to Vista, Agent will ask you at that time if you want to move 
+ your data directory.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
+ initially released Windows Vista will allow programs to run that have 
+ not yet been converted to Vista and which still store read/write data 
+ in the Program Files directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that it is possible to run older versions of Agent in Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ Microsoft claims that at some point in the future Windows will stop allowing 
+ for this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ 4.2 will set itself up so you don't have to worry about this.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+ you run multiple instances of Agent on the same computer you should be 
+ able to upgrade without problems. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ please check <a href="Agent_Configuration_Options.htm">Agent Configuration 
+ Options</a> to make sure all your instances are upgraded to Agent 4.2 
+ correctly.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Defining Agent 
+ as the default program for email, news and NZB files.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Previous 
+ versions of Agent referred to the &quot;Default web client for email&quot;, 
+ which is how Internet Explorer described default programs on its Internet 
+ Options dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But 
+ Windows XP introduced the concept of a &quot;default email program&quot;; 
+ which appears at the top of the Windows Start Menu and is the program 
+ that handles mailto: URLs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ has been carried forward into Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Accordingly, 
+ we have made the following changes:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>We 
+ reworded the text on <a href="DLG_SETUPPANEL_MAILTOURLS.htm">Agent's setup 
+ dialog</a>.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ 4.2 has a new <a href="Options_Dialog%2c_Default_Program_Settings_Panel.htm">Default 
+ Program Settings panel</a> on the <span style="font-weight: bold;">Options</span> 
+ dialog where you set Agent to be the default program for email, Usenet 
+ news, and <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+				id=a14>NZB files</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a14');
+//--></script><!--}}end!kadov--> 
+ (also new in Agent 4.2). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Some 
+ of these options are new, and the rest have been moved to this new panel 
+ from the <a href="DLG_CONFIG_URLS.htm">URLs panel</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
+ that Agent no longer supports Netscape 4.x and older so these options 
+ have been removed.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+</body>
+
+</html>
