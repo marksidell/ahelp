@@ -17,9 +17,11 @@
     <param name="Local" value="agent\DLG_CONFIG_LOCALES.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Abbreviating folder names">
+    <param name="Name" value="Abbreviating folder names and message subjects">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="Options Dialog, Message List Pane Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -4987,6 +4989,8 @@
     <param name="Name" value="Smart abbreviation">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="Options Dialog, Message List Pane Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">

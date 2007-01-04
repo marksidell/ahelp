@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Options Dialog, Trash Folder Panel</title>
+<title>Options Dialog, Trash and Junk Folders Panel</title>
 
 <!--(Meta)==========================================================-->
 
@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=777>
+<meta name=layout-height content=1193>
 <meta name=layout-width content=870>
 
 
@@ -44,19 +44,22 @@
 
 <h1>Options Dialog</h1>
 
-<p class=Panel-Name>Trash Folder Panel</p>
+<p class=Panel-Name>Trash and Junk Folder Panel</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this panel to configure Agent's trash folder. When you manually delete 
- a message, it is moved to the trash folder, where it remains until the 
- trash folder is emptied or messages in the trash folder are purged.</p>
+ this panel to configure Agent's Trash and Junk folders. When you manually 
+ delete a message, it is moved to the trash folder, where it remains until 
+ the trash folder is emptied or messages in the trash folder are purged. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Similarly, 
+ when you move a message to the junk folder it remains until the junk folder 
+ is emptied or messages in the junk folder are purged.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- trash folder is a permanent folder in Agent. It appears as part of the 
- All Folders desk and cannot be deleted.</p>
+ trash and folders are permanent folders in Agent. They appears as part 
+ of the All Folders desk and cannot be deleted.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Use the trash 
- folder to save messages deleted from:</p>
+ folder to save these types of deleted messages:</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
  which kinds of messages should be moved to the trash folder when you delete 
@@ -111,43 +114,93 @@
  this box to assure that any message moved to the trash fold, unread or 
  not, will be marked read in the trash folder.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Emptying the 
- Trash</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="color: #010100;"><span style="color: #010100;">When Closing 
+ Agent</span></p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>These 
- options control when and how the trash folder is emptied.</p>
+ options control when and how the trash and junk folders are emptied when 
+ you close Agent.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 18.00pt;">Ask before purging folders, emptying 
- the trash, or compacting folders</p>
+<p class=Dialog-Option-Head-Indent>Empty the trash folder</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 30.25pt;">Select this option to have Agent prompt 
- you for confirmation before emptying the trash when you close the program. 
- This option also controls whether Agent will prompt for confirmation before 
- purging newsgroups and compacting folders.</p>
+<p class=Dialog-Option-Text-Indent-Char-Char><span>Check this box to have 
+ Agent empty the trash folder when you close Agent.</span></p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 18.00pt;">Empty the trash when closing Agent</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 30.25pt;">Select this option to have Agent automatically 
- empty the trash folder each time you close the program.</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 18.00pt;">Do not remove messages put in the trash 
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Do not remove messages put in the trash 
  less than [ ] days ago</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 30.25pt;">Select this option to have Agent retain 
- recently deleted messages when you empty the trash. Messages deleted to 
- the trash folder less than the specified number of days ago are not deleted 
- when you empty the trash.</p>
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Select this option to have Agent retain 
+ recently deleted messages. Messages deleted to the trash folder less than 
+ the specified number of days ago will not be removed.</p>
+
+<p class=Dialog-Option-Head-Indent><span style="color: #010100;">Empty 
+ the junk folder</span></p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span>Check this box to have 
+ Agent empty the junk folder when you close Agent.</span></p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Do not remove messages put in the trash 
+ less than [ ] days ago</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Select this option to have Agent retain 
+ recently deleted messages. Messages deleted to the Junk folder less than 
+ the specified number of days ago will not be removed.</p>
+
+<p class=Dialog-Option-Head-Indent>Ask before purging folders, emptying 
+ the trash, or compacting folders</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char>Select this option to have 
+ Agent prompt you for confirmation before emptying the trash or junk folders 
+ when you close the program. This option also controls whether Agent will 
+ prompt for confirmation before purging and compacting folders.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>When Manually 
+ Emptying the Trash</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>These 
+ options control when and how the trash and junk folders are emptied when 
+ you select the <a href="Empty_Trash_command_Folder_menu_.htm">Empty Trash 
+ and Junk command on the File menu</a>.</p>
+
+<p class=Dialog-Option-Head-Indent>Empty the trash folder</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span>Check this box to have 
+ Agent empty the trash folder when you select the command..</span></p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Do not remove messages put in the trash 
+ less than [ ] days ago</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Select this option to have Agent retain 
+ recently deleted messages. Messages deleted to the trash folder less than 
+ the specified number of days ago will not be removed.</p>
+
+<p class=Dialog-Option-Head-Indent><span style="color: #010100;">Empty 
+ the junk folder</span></p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span>Check this box to have 
+ Agent empty the junk folder when you select the command.</span></p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Do not remove messages put in the trash 
+ less than [ ] days ago</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Select this option to have Agent retain 
+ recently deleted messages. Messages deleted to the Junk folder less than 
+ the specified number of days ago will not be removed.</p>
 
 <p class=SeeAlso-Char-Char-Char>See Also:</p>
 
-<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><a href="How_to_Use_the_Trash_Folder.htm">How 
- to Use the Trash Folder</a> </p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="How_to_Use_the_Trash_Folder.htm">How to Use the Trash Folder</a> 
+ </p>
 
 </body>
 

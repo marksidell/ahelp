@@ -2657,6 +2657,8 @@
       <param name="Name" value="Folder">
       <param name="Name" value="Junk Folder">
       <param name="Local" value="agent\gls_Junk_Folder.htm">
+      <param name="Name" value="Options Dialog, Trash and Junk Folders Panel">
+      <param name="Local" value="agent\DLG_CONFIG_TRASH.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Moving To">
@@ -5323,7 +5325,7 @@
     <param name="Local" value="agent\DLG_EMPTYTRASH.htm">
     <param name="Name" value="How to Use the Trash Folder">
     <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
-    <param name="Name" value="Options Dialog, Trash Folder Panel">
+    <param name="Name" value="Options Dialog, Trash and Junk Folders Panel">
     <param name="Local" value="agent\DLG_CONFIG_TRASH.htm">
   </object>
   <li><object type="text/sitemap">

@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1137>
+<meta name=layout-height content=1291>
 <meta name=layout-width content=870>
 
 
@@ -70,13 +70,40 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov-->.</p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Each 
- option is checked if this copy of Agent was previously configured to be 
- the default program for the given item <span style="font-style: italic;">and</span> 
- if this copy of Agent is still configured to be the default. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Each option is checked if this copy 
+ of Agent was previously configured to be the default program for the given 
+ item <span style="font-style: italic;">and</span> if this copy of Agent 
+ is still configured to be the default. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, if you configure Agent to be the mailto: URL handler, and then 
  you go to another program and configure that program to be the handler, 
  when you open this panel, Agent will show that it is no longer the handler.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you select this panel, Agent compares its default program settings with 
+ the settings currently in the Windows registry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ another program has grabbed one of the settings, then one of two things 
+ will happen:</p>
+
+<ul>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ you have Agent configured to automatically reestablish its default settings 
+ (i.e. you have checked the <span style="font-weight: bold;">Automatically 
+ reestablish these default settings when starting Agent</span> box at the 
+ bottom of this dialog), Agent will update the registry and retake control. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ you have not checked the <span style="font-weight: bold;">Automatically 
+ reestablish these default settings when starting Agent </span>box at the 
+ bottom of this dialog, then <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will open the <a href="Agent_Default_Program_Settings_Dialog.htm">Default 
+ Program Settings dialog</a>, allowing you to tell Agent what the correct 
+ settings should be. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you close that dialog, the settings on this options panel will be updated 
+ to agree with your selections and with the registry.</p></li>
+</ul>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>Vista Note</span>: In Windows Vista it is not possible 

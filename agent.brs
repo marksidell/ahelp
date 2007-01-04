@@ -177,14 +177,14 @@ Sending Email Mini Tutorial|agent\Sending_Email_Mini_Tutorial.htm
 Receiving Email Mini Tutorial|agent\Receiving_Email_Mini_Tutorial.htm
 Canceling Retrieval Mini Tutorial|agent\Canceling_Retrieval_Mini_Tutorial.htm
 Install Trash Folder dialog box|agent\DLG_INSTALLTRASH.htm
-Options Dialog, Trash Folder Panel|agent\DLG_CONFIG_TRASH.htm
+Options Dialog, Trash and Junk Folders Panel | agent\DLG_CONFIG_TRASH.htm
 Launch Attachment Confirmation dialog box|agent\DLG_LAUNCHEXEQUERY.htm
 Manage Launch Confirmations dialog|agent\DLG_MANAGESAFETYPES.htm
 Add Safe Type dialog box|agent\DLG_ADDSAFETYPE.htm
 Delete Folder Command (Folder Menu)|agent\DLG_DELETEFOLDERQUERY.htm
 Empty Trash Confirmation dialog box|agent\DLG_EMPTYTRASH.htm
 How to Use the Trash Folder|agent\How_to_Use_the_Trash_Folder.htm
-Empty Trash Folder command (Folder menu)|agent\Empty_Trash_command_Folder_menu_.htm
+Empty Trash and Junk command (File menu) | agent\Empty_Trash_command_Folder_menu_.htm
 Newsgroup|agent\glsNewsgroup.htm
 Newsreader|agent\glsNewsreader.htm
 MIME format|agent\glsMIMEformat.htm
