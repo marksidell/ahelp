@@ -79,20 +79,20 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
  something goes wrong, it is possible for the IDX and DAT files to become 
- out of synch. When this happens these kinds of things can happen:</p>
+ out of sync. When this happens these kinds of things can happen:</p>
 
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  IDX entries can end up referring to non-existent messages in the DAT file.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Messages 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Messages 
  in the DAT can end up having no IDX entries, thereby becoming lost</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It 
  is possible for the blocks in the DAT file to become cross-referenced 
  so that multiple messages end up sharing the same blocks.</p></li>
 </ul>
@@ -119,13 +119,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
 														style="margin-left: 42.00pt;">Scan 
  all IDX file entries and identify those entries that reference valid messages. 
  Agent will keep the valid entries and delete all others.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
 														style="margin-left: 42.00pt;">Scan 
  the DAT file to locate any other messages that were not identified in 
  the first step and that have not been marked deleted. If Agent finds any 
@@ -231,7 +231,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
  assumes that a message is an outbound message if it contains certain internal 
  fields that only appear in outbound messages. For messages created with 
  version 3.0 or higher, Agent is able to determine unambiguously whether 
@@ -241,12 +241,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  sent if the message contains a To field.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  a message contains none of the special outbound fields, Agent assumes 
  that it is an inbound message.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  an inbound message contains no body, Agent assumes that it is a Usenet 
  message, since only Usenet messages are allowed to be bodyless. Otherwise, 
  if the message contains a To, Cc, Bcc, or Apparently-To field, Agent assumes 
@@ -296,17 +296,17 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  message's date. Therefore, Agent sets the date to the current date/time 
  when the message is restored.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  number of lines in the message. Instead, Agent always sets the number 
  of lines to 100.</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  identity of the first message referenced by a reply or follow-up. If the 
  message contains more than one reference, the wizard pretends that the 
  second reference is really the first reference; otherwise, the wizard 
