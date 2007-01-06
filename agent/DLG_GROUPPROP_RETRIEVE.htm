@@ -1,34 +1,274 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Properties for Selected Folders Dialog, Usenet Messages Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ｸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Properties for Selected Folders Dialog, Usenet Properties</H1>
- <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><span style="font-weight:bold; "><font  color='blue'>Usenet</font></span><span style="font-weight:bold; "><font  color='blue'> Messages Panel</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>Use this dialog to define settings for the selected </font><font  color='#010100'>newsgroup</font><font  color='#010100'>.  </font><span style="font-weight:bold; "><font  color='blue'>TIP:</font></span><font  color='#010100'>  If you highlight several </font><font  color='#010100'>folder</font><font  color='#010100'>s before opening this </font><font  color='#010100'>dialog</font><font  color='#010100'>, you will be changing the settings for all the selected </font><font  color='#010100'>folder</font><font  color='#010100'>s at once.</font></P>
- <P style="margin-top:6.00pt;margin-bottom:3.00pt;"><font  color='#010100'>This </font><font  color='#010100'>panel</font><font  color='#010100'> controls how and what Agent retrieves from the news server.  Note:  The options View Empty </font><font  color='#010100'>Folder</font><font  color='#010100'> </font><font  color='#010100'>Action and Maximum headers to sample apply to all </font><font  color='#010100'>folder</font><font  color='#010100'>s.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Override default settings</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to use the settings defined on this </font><font  color='#010100'>panel</font><font  color='#010100'> instead of those defined in the </font><A href="DLG_DEFGROUPPROP_RETRIEVE.htm">Default Properties for All Folders Usenet Messages panel.</A></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Retrieve bodies for all new messages</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box to have Agent automatically retrieve the </font><A href="javascript:BSSCPopup('AGUWSIJ.htm');">bodies</A><font  color='#010100'> for all new Usenet messages at the same time it retrieves the </font><A href="javascript:BSSCPopup('BZBGZ0D.htm');">headers.</A><font  color='#010100'>  This option is handy if you know you'll always want to read all of the messages in a particular </font><font  color='#010100'>folder</font><font  color='#010100'>.  Of course, it takes a lot longer to retrieve the bodies, so you probably don't want to select this option for all </font><font  color='#010100'>folder</font><font  color='#010100'>s.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Do not retrieve messages longer than...</font></span></P>
- <P style="margin-left:30.25pt;margin-top:6.00pt;"><font  color='#010100'>Check this box and enter a value to limit the size of bodies that are automatically retrieved by the option above.  For example, you may want to read most of the messages in a particular </font><font  color='#010100'>group</font><font  color='#010100'>, but not necessarily download the </font><font  color='#010100'>group</font><font  color='#010100'>'s FAQ every time it is posted.  If you know the FAQ is usually over 200 lines long, limit the maximum size to 200 lines.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Limit number of headers retrieved per session to...</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Check this box and enter a value to limit the number of headers retrieved each time you retrieve </font><span style="font-style:italic; "><font  color='#010100'>new</font></span><font  color='#010100'> headers for the </font><font  color='#010100'>folder</font><font  color='#010100'>.  For example, if you limit the number to 100 headers, Agent will retrieve no more than the 100 most-recent messages.  This option is handy if you want to catch up with a busy </font><font  color='#010100'>folder</font><font  color='#010100'>, and know you can't possibly read all the messages posted since you last checked.  Note that the maximum number of headers Agent will retrieve for any </font><font  color='#010100'>folder</font><font  color='#010100'> is 8 million.  </font><font  color='#010100'>Also note that this setting only affects commands that get </font><span style="font-style:italic; "><font  color='#010100'>new</font></span><font  color='#010100'> headers.  </font><font  color='#010100'>For more information on these commands, see </font><A href="Action_Menu_Commands.htm">Action Menu Commands Explained</A></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>Do not keep unavailable messages</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>When this box is checked, if you attempt to retrieve the body for an unavailable message and Agent marks the message with the unavailable icon </font><IMG src="..\image\lost.gif" border=0 height=14 width=14 alt="image\lost.gif"><font  color='#010100'>, Agent will also clear any Keep flag </font><IMG src="..\image\keep.gif" border=0 height=14 width=14 alt="image\keep.gif"><font  color='#010100'> for the message.</font></P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Viewing Unretrieved Messages When Offline</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select the action you want Agent to perform when you are offline and attempt to view a Usenet message for which you do not have the body.  This setting affects double-clicking and pressing Enter on messages, as well as the View Next Unread Message and View Next Unread Message in Thread actions on the Navigate menu.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>ｷ<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Go online and retrieve the message body </span>- When this option is selected Agent will retrieve the message body after first establishing an online connection.  If you generally use Agent as an online newsreader, this is the option you値l want to select.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>ｷ<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Mark the message for later retrieval</span> - When this option is selected, <font  color='#010100'>Agent</font> will mark the message for retrieval but will not go online to retrieve the message<font  color='#010100'>.  You must later </font><A href="BLBW4VS.htm">Get Marked Messages</A><font  color='#010100'> to retrieve the message body.  If you generally use Agent as an offline newsreader, then this is the option you値l want to select.</font></P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><font  face='Symbol'>ｷ<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><span style="font-weight:bold; ">Do nothing </span>- When this option is selected, <font  color='#010100'>Agent</font> will not automatically retrieve or automatically mark messages for retrieval.  In this case, you must manually<font  color='#010100'> retrieve the message, using </font><A href="DRX9_KL.htm">Get Selected Message Bodies</A><font  color='#010100'>, or manually mark the message for later retrieval.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='#010100'>View Empty </font></span><span style="font-weight:bold; "><font  color='#010100'>Newsgroup</font></span><span style="font-weight:bold; "><font  color='#010100'> Action</font></span></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;"><font  color='#010100'>Select the </font><A href="javascript:BSSCPopup('GF0874.htm');">action</A><font  color='#010100'> you want Agent to take when you double-click or press Enter on an empty </font><font  color='#010100'>newsgroup</font><font  color='#010100'> folder.</font></P>
- <P style="margin-top:6.00pt;"><span style="font-weight:bold; "><font  color='blue'>See Also:</font></span></P>
- <P style="margin-top:6.00pt;"><A href="DLG_SAMPLEGROUP.htm">Sample Headers from Selected Folders</A></P>
- <P style="margin-top:6.00pt;"><A href="Action_Menu_Commands.htm">Action Menu Commands Explained</A></P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Properties for Selected Folders Dialog, Usenet Messages Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ｸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=898>
+<meta name=layout-width content=870>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Properties for Selected Folders Dialog, Usenet Properties</h1>
+
+<p style="margin-top: 6.00pt; margin-bottom: 3.00pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Usenet</font></span><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF> Messages Panel</font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 3.00pt;"><font style="color: #010100;"
+															color=#010100>Use 
+ this dialog to define settings for the selected </font><font style="color: #010100;"
+	color=#010100>newsgroup</font><font style="color: #010100;"
+										color=#010100>. </font><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>TIP:</font></span><font style="color: #010100;"
+											color=#010100> If you highlight 
+ several </font><font style="color: #010100;"
+						color=#010100>folder</font><font style="color: #010100;"
+														color=#010100>s 
+ before opening this </font><font style="color: #010100;"
+									color=#010100>dialog</font><font style="color: #010100;"
+	color=#010100>, you will be changing the settings for all the selected 
+ </font><font style="color: #010100;"
+				color=#010100>folder</font><font style="color: #010100;"
+												color=#010100>s at once.</font></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 3.00pt;"><font style="color: #010100;"
+															color=#010100>This 
+ </font><font style="color: #010100;"
+				color=#010100>panel</font><font style="color: #010100;"
+												color=#010100> controls 
+ how and what Agent retrieves from the news server. Note: The options View 
+ Empty </font><font style="color: #010100;"
+					color=#010100>Folder</font><font style="color: #010100;"
+													color=#010100> </font><font 
+ style="color: #010100;"
+	color=#010100>Action and Maximum headers to sample apply to all </font><font 
+ style="color: #010100;"
+	color=#010100>folder</font><font style="color: #010100;"
+									color=#010100>s.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Override default settings</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box to use the settings defined on this </font><font style="color: #010100;"
+															color=#010100>panel</font><font 
+ style="color: #010100;"
+	color=#010100> instead of those defined in the </font><a href="DLG_DEFGROUPPROP_RETRIEVE.htm">Default 
+ Properties for All Folders Usenet Messages panel.</a></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Retrieve bodies for all new messages</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box to have Agent automatically retrieve the </font><a href="javascript:BSSCPopup('AGUWSIJ.htm');"
+															id=A1>bodies</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> for all new Usenet messages at the same time it retrieves 
+ the </font><a href="javascript:BSSCPopup('BZBGZ0D.htm');"
+				id=A2>headers.</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> This option is handy if you know you'll always want 
+ to read all of the messages in a particular </font><font style="color: #010100;"
+															color=#010100>folder</font><font 
+ style="color: #010100;"
+	color=#010100>. Of course, it takes a lot longer to retrieve the bodies, 
+ so you probably don't want to select this option for all </font><font 
+ style="color: #010100;"
+	color=#010100>folder</font><font style="color: #010100;"
+									color=#010100>s.</font></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Do not retrieve messages longer than...</font></span></p>
+
+<p style="margin-left: 30.25pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box and enter a value to limit the size of bodies that are automatically 
+ retrieved by the option above. For example, you may want to read most 
+ of the messages in a particular </font><font style="color: #010100;"
+												color=#010100>group</font><font 
+ style="color: #010100;"
+	color=#010100>, but not necessarily download the </font><font style="color: #010100;"
+	color=#010100>group</font><font style="color: #010100;"
+									color=#010100>'s FAQ every time it 
+ is posted. If you know the FAQ is usually over 200 lines long, limit the 
+ maximum size to 200 lines.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Limit number of headers retrieved per session to...</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Check 
+ this box and enter a value to limit the number of headers retrieved each 
+ time you retrieve <span style="font-style: italic;">new</span> headers 
+ for the folder. For example, if you limit the number to 100 headers, Agent 
+ will retrieve no more than the 100 most-recent messages. This option is 
+ handy if you want to catch up with a busy folder, and know you can't possibly 
+ read all the messages posted since you last checked. Note that the maximum 
+ number of headers Agent will retrieve for any folder is 16 million. Also 
+ note that this setting only affects commands that get <span style="font-style: italic;">new</span> 
+ headers. For more information on these commands, see </font><a href="Action_Menu_Commands.htm">Action 
+ Menu Commands Explained</a></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>Do not keep unavailable messages</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>When 
+ this box is checked, if you attempt to retrieve the body for an unavailable 
+ message and Agent marks the message with the unavailable icon </font><img 
+ src="..\image\lost.gif"
+	alt="image\lost.gif"
+	style="width: 14px;
+			height: 14px;
+			border-style: none;"
+	width=14
+	height=14
+	border=0><font style="color: #010100;"
+					color=#010100>, Agent will also clear any Keep flag 
+ </font><img src="..\image\keep.gif"
+			alt="image\keep.gif"
+			style="width: 14px;
+					height: 14px;
+					border-style: none;"
+			width=14
+			height=14
+			border=0><font style="color: #010100;"
+							color=#010100> for the message.</font></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Viewing Unretrieved 
+ Messages When Offline</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ the action you want Agent to perform when you are offline and attempt 
+ to view a Usenet message for which you do not have the body. This setting 
+ affects double-clicking and pressing Enter on messages, as well as the 
+ View Next Unread Message and View Next Unread Message in Thread actions 
+ on the Navigate menu.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>ｷ<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Go online and retrieve the message body </span>- 
+ When this option is selected Agent will retrieve the message body after 
+ first establishing an online connection. If you generally use Agent as 
+ an online newsreader, this is the option you値l want to select.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>ｷ<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Mark the message for later retrieval</span> 
+ - When this option is selected, <font style="color: #010100;"
+										color=#010100>Agent</font> will 
+ mark the message for retrieval but will not go online to retrieve the 
+ message<font style="color: #010100;"
+				color=#010100>. You must later </font><a href="BLBW4VS.htm">Get 
+ Marked Messages</a><font style="color: #010100;"
+							color=#010100> to retrieve the message body. 
+ If you generally use Agent as an offline newsreader, then this is the 
+ option you値l want to select.</font></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
+ style="font-family: Symbol;"
+	face=Symbol>ｷ<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><span 
+ style="font-weight: bold;">Do nothing </span>- When this option is selected, 
+ <font style="color: #010100;"
+		color=#010100>Agent</font> will not automatically retrieve or automatically 
+ mark messages for retrieval. In this case, you must manually<font style="color: #010100;"
+	color=#010100> retrieve the message, using </font><a href="DRX9_KL.htm">Get 
+ Selected Message Bodies</a><font style="color: #010100;"
+									color=#010100>, or manually mark the 
+ message for later retrieval.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
+	color=#010100>View Empty </font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100>Newsgroup</font></span><span style="font-weight: bold;"><font 
+ style="color: #010100;"
+	color=#010100> Action</font></span></p>
+
+<p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
+															color=#010100>Select 
+ the </font><a href="javascript:BSSCPopup('GF0874.htm');"
+				id=A3>action</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov--><font 
+ style="color: #010100;"
+	color=#010100> you want Agent to take when you double-click or press 
+ Enter on an empty </font><font style="color: #010100;"
+								color=#010100>newsgroup</font><font style="color: #010100;"
+	color=#010100> folder.</font></p>
+
+<p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #0000ff;"
+	color=#0000FF>See Also:</font></span></p>
+
+<p style="margin-top: 6.00pt;"><a href="DLG_SAMPLEGROUP.htm">Sample Headers 
+ from Selected Folders</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Action_Menu_Commands.htm">Action 
+ Menu Commands Explained</a></p>
+
+</body>
+
+</html>

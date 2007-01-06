@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=633>
+<meta name=layout-height content=766>
 <meta name=layout-width content=870>
 
 
@@ -42,7 +42,10 @@
 <!--(Generated Code)================================================-->
 <!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
 <!--begin!kadov{{===================================================-->
-<script type="text/javascript" language="JavaScript1.2" src="..\ehlpdhtm.js" x-save-method="compute-relative"></script>
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
 <script type="text/javascript"
 		language=JavaScript1.2>
 <!-- 
@@ -56,31 +59,41 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>Choose Address for Reply Dialog</h1>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- dialog appears when you are replying to a message that was sent to you 
- using an address that matches the <a href="javascript:BSSCPopup('CHV4VUP.htm');" id="a1">domain portion</a><!--begin!kadov{{--><script 
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Many 
+ people who own their own domain names routinely create email addresses 
+ on-the-fly (using the domain name) when they need to provide an address 
+ to some contact such as an e-commerce web site. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you own the domain &quot;me.com&quot;, you might use the email 
+ address &quot;somestore@me.com&quot; when setting up an account at the 
+ Somestore web site. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ way, when you receive an email addressed to &quot;somestore@me.com&quot;, 
+ you know that it came from Somestore.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ you receive an email addressed to one of these ad hoc email addresses, 
+ you will usually want to send replies from the same address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->One 
+ way to do this is to try to remember to edit the From: address each time 
+ you compose a reply. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Alternatively, 
+ you can create a persona for each ad hoc address you create. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Both 
+ methods, however, are tedious and error prone. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ this reason, Agent provides a built-in mechanism that tries to determine 
+ when you are replying to a message addressed to an ad hoc address, and 
+ offers to automatically use that address for the reply. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Specifically, 
+ here's how it works:</p>
+
+<p class=Topic-Text-Indent>If Agent is unable to find any persona to use 
+ for a reply, it examines the To:, Cc:, and Bcc: addresses in the original 
+ message, and compares the <a href="javascript:BSSCPopup('CHV4VUP.htm');"
+								id=a1>domain part</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
- (but not the full address) of an email address used by one of your personas. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Since the 
- address is similar to but not exactly the same as one of your persona 
- addresses Agent allows you to confirm that you want to use this address 
- when replying.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- class=SeeAlsoCharacter>Example</span>: Say you want to order something 
- online from somestore.com, but you don't want to use one of your permanent 
- email addresses. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You 
- may want to do this, for example, so that advertising from this online 
- store is not sent to one of your persona addresses.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- this case you order using an ad hoc email address using a domain used 
- by one or more of your personas, e.g. order1@mydomain.com. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you receive an email confirmation from the online store you may want to 
- reply to the confirmation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you start the reply this dialog will appear, confirming that you want 
- to use this ad hoc address when replying.</p>
+ (only) of the addresses to the domain parts of all of your persona addresses. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If any 
+ of the domains match, Agent assumes that the matching address is an ad 
+ hoc address you have created for one of your own domains, and offers (using 
+ this dialog) to use that address in the reply.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Do you want to 
  reply with the same address?</p>
@@ -93,14 +106,14 @@ kadovFilePopupInit('a1');
 
 <p class=Dialog-Option-Text-Indent-Char-Char>Select the persona to use 
  when replying. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- values (but not the From: address) for this persona will be used in your 
- reply message.</p>
+ values for this persona, except for the From: address, will be used in 
+ your reply message.</p>
 
 <p class=Dialog-Option-Head-Indent>New Persona</p>
 
 <p class=Dialog-Option-Text-Indent-Char-Char>Click this button to open 
- the <a href="DLG_ADDPERSONA.htm">Add Persona dialog</a>, where you 
- can create a new persona that uses this address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Agent 
+ the <a href="DLG_ADDPERSONA.htm">Add Persona dialog</a>, where you can 
+ create a new persona that uses this address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Agent 
  will automatically fill in this address for you.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  is recommended if you think that you will use the address in the future.</p>
 
@@ -110,7 +123,7 @@ kadovFilePopupInit('a1');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
  one of these options to tell Agent what to do if you reply to a message 
  and Agent detects that the reply address you're using meets the conditions 
- of the initial paragraph, above.</p>
+ described above.</p>
 
 <p class=Dialog-Option-Head-Indent>Display this query again</p>
 
@@ -128,6 +141,13 @@ kadovFilePopupInit('a1');
  open a composition window with information filled in using the default 
  global persona or the persona defined for the specific folder which contains 
  the message to which you are replying.</p>
+
+<p class=Dialog-Option-Head-Indent>Advanced Settings...</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char>Click this button to open 
+ the <a href="Ad_Hoc_Address_Advanced_Settings_Dialog.htm">Ad Hoc Address 
+ Advanced Settings dialog</a>, where you can refine how Agent detects an 
+ ad hoc address.</p>
 
 <p class=Dialog-Option-Head-Indent>&nbsp;</p>
 

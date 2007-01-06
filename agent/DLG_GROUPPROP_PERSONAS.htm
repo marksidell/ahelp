@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1259>
-<meta name=layout-width content=774>
+<meta name=layout-height content=1328>
+<meta name=layout-width content=870>
 
 
 <!--(Links)=========================================================-->
@@ -158,32 +158,19 @@ kadovFilePopupInit('A2');
  persona for email messages and enable the following checkbox:</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-left: 30.25pt;">Use memorized personas in address book 
- to choose the persona</p>
+	style="margin-left: 30.25pt;">Use contact persona assignments to help 
+ choose the persona</p>
 
 <p class=Dialog-Option-Text-Indent
-	style="margin-left: 60px;">When you send an email message to someone 
- Agent will remember the persona that was used when sending that message. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If you 
- check this box then the next time you send a message to this person Agent 
- will use this memorized persona. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+	style="margin-left: 60px;">You can associate a persona with each contact 
+ in your address book. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you check this box then any time you send a message to a contact, Agent 
+ will use the persona associated with the contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you do not check this box then Agent will use the persona type for email 
  for the current folder, which may be the default persona or a persona 
  set specifically for this folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  general you'll want to check this box, so that you always communicate 
- with this person in the same way.</p>
-
-<p class=Dialog-Option-Text-Indent
-	style="margin-left: 60px;"><span class=SeeAlsoCharacter>Note</span>: 
- When Agent memorizes the persona it associates it with the email address 
- used for that contact, not with the contact name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- way, if you communicate with this contact differently depending on the 
- email address used, Agent will remember and use the appropriate persona. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You can 
- set the persona for each email address directly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
- do this, open the contact record in the address book, select the email 
- address and set the persona for that address using the <a href="Email_Helper_Dialog_(Contact_Form).htm">Edit 
- Email Property dialog</a>.</p>
+ with this contact in the same way.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 30.25pt;">Replies should use the persona on the 
@@ -198,22 +185,21 @@ kadovFilePopupInit('A2');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 42.50pt;">If this box is not checked, when you're 
  composing the reply message Agent will use the email persona specified 
- in the <a href="DLG_DEFGROUPPROP_PERSONAS.htm">Personas panel on the Default 
- Properties for All Folders dialog</a> unless overridden for this folder 
- in the <span style="font-weight: bold;">Email Messages</span><span> field 
- above.</span></p>
+ above (<span style="font-weight: bold;">Email Messages</span>) unless 
+ this is overridden for the current folder using the <a href="DLG_GROUPPROP_PERSONAS.htm">Personas 
+ panel on the Properties for Selected Folders dialog</a>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 42.50pt;">If personas share an address, choose 
  the default persona</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 54.75pt;">This option is only available if you 
+	style="margin-left: 52.75pt;">This option is only available if you 
  have checked the <span style="font-weight: bold;">Replies should use the 
  persona on the original message</span> box.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 54.75pt;">If a single address is shared by more 
+	style="margin-left: 52.75pt;">If a single address is shared by more 
  than one persona, then each time you reply to a message sent to this address 
  the <a href="DLG_AMBIGUOUSREPLYPERSONA.htm">Choose Persona for Reply dialog</a> 
  will appear. This can be annoying. If you check this box and the default 
@@ -221,6 +207,45 @@ kadovFilePopupInit('A2');
  persona will be used. (It can actually be a bit more complicated that 
  this, but in most cases this will be true. See <a href="How_does_Agent_determine_the_reply_persona_.htm">How 
  does Agent determine the reply persona?</a>)</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 60px;">If the message was sent to an ad hoc address:</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 72px;">Select what you want Agent to do when you 
+ are replying to an email which was sent by a contact to an ad hoc address 
+ you have created specifically for communicating with this contact. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Your 
+ choices are:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;"><span 
+ style="font-weight: bold;">Display this query again</span>: Agent will 
+ display the <a href="Choose_Address_for_Reply_Dialog.htm">Choose Address 
+ for Reply dialog</a>, where you can tell Agent what address to use.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;"><span 
+ style="font-weight: bold;">Always reply with the identified address</span>: 
+ Agent will open a composition window with the address inserted in the 
+ From: field.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-left: 60px;"><span 
+ style="font-weight: bold;">Reply with my normal persona</span>: Agent 
+ will open a composition window with information filled in using the default 
+ global persona or the persona defined for the specific folder which contains 
+ the message to which you are replying.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 84px;">Advanced Settings...</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 108px;">Click this button to open the <a href="Ad_Hoc_Address_Advanced_Settings_Dialog.htm">Ad 
+ Hoc Address Advanced Settings dialog</a>, where you can refine how Agent 
+ detects an ad hoc address.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usenet Personas</p>
 

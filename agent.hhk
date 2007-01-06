@@ -22,6 +22,12 @@
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     <param name="Name" value="Options Dialog, Message List Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
+    <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
+    <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
+    <param name="Name" value="Agent 4.2 Release Notes, Smart Abbreviation">
+    <param name="Local" value="agent\Agent_4.2_Release_Notes,_Smart_Abbreviation.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -60,6 +66,15 @@
     <param name="Name" value="Acronyms">
     <param name="Name" value="Common Internet Acronyms">
     <param name="Local" value="agent\Common_Internet_Acronyms.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Ad Hoc Address">
+    <param name="Name" value="Ad Hoc Address">
+    <param name="Local" value="agent\gls_Ad_Hoc_Address.htm">
+    <param name="Name" value="Ad Hoc Address Advanced Settings Dialog">
+    <param name="Local" value="agent\Ad_Hoc_Address_Advanced_Settings_Dialog.htm">
+    <param name="Name" value="Choose Address for Reply Dialog">
+    <param name="Local" value="agent\Choose_Address_for_Reply_Dialog.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Adding">
@@ -189,11 +204,6 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="picking">
-      <param name="Name" value="Pick Address dialog box">
-      <param name="Local" value="agent\DLG_ADRSBOOK.htm">
-    </object>
-    <li><object type="text/sitemap">
       <param name="Name" value="adding new">
       <param name="Name" value="New Contact Dialog (Address Book)">
       <param name="Local" value="agent\New_Contact_Dialog_(Address_Book).htm">
@@ -204,6 +214,15 @@
       <param name="Local" value="agent\Add_URL_to_Addresses.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="ad hoc">
+      <param name="Name" value="Ad Hoc Address">
+      <param name="Local" value="agent\gls_Ad_Hoc_Address.htm">
+      <param name="Name" value="Ad Hoc Address Advanced Settings Dialog">
+      <param name="Local" value="agent\Ad_Hoc_Address_Advanced_Settings_Dialog.htm">
+      <param name="Name" value="Choose Address for Reply Dialog">
+      <param name="Local" value="agent\Choose_Address_for_Reply_Dialog.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="exporting">
       <param name="Name" value="Export Addresses dialog box">
       <param name="Local" value="agent\DLG_EXPORTADDRESSES.htm">
@@ -212,6 +231,11 @@
       <param name="Name" value="importing">
       <param name="Name" value="Importing Addresses">
       <param name="Local" value="agent\Importing_Addresses.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="picking">
+      <param name="Name" value="Pick Address dialog box">
+      <param name="Local" value="agent\DLG_ADRSBOOK.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="renaming">
@@ -1379,9 +1403,11 @@
     <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Displaying Folder Names">
+    <param name="Name" value="Displaying Folder Names and Usenet Subjects">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Displaying Images">
@@ -1857,6 +1883,8 @@
     <param name="Local" value="agent\How_to_Send_Email.htm">
     <param name="Name" value="Binaries in Agent">
     <param name="Local" value="agent\Binaries_in_Agent.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="File Format">
@@ -4518,6 +4546,10 @@
     <param name="Local" value="agent\DO5K7ZB.htm">
     <param name="Name" value="Reply via Email Command (Post Menu)">
     <param name="Local" value="agent\Reply_via_Email_Command__Post_Menu_.htm">
+    <param name="Name" value="Choose Address for Reply Dialog">
+    <param name="Local" value="agent\Choose_Address_for_Reply_Dialog.htm">
+    <param name="Name" value="Choose Persona for Reply dialog">
+    <param name="Local" value="agent\DLG_AMBIGUOUSREPLYPERSONA.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reply to All Command">
@@ -4993,6 +5025,10 @@
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     <param name="Name" value="Options Dialog, Message List Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
+    <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
+    <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">

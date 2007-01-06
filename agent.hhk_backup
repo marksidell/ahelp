@@ -22,6 +22,12 @@
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     <param name="Name" value="Options Dialog, Message List Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
+    <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
+    <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
+    <param name="Name" value="Agent 4.2 Release Notes, Smart Abbreviation">
+    <param name="Local" value="agent\Agent_4.2_Release_Notes,_Smart_Abbreviation.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -1379,9 +1385,11 @@
     <param name="Local" value="agent\Options_Dialog,_Message_Body_Images_Panel.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Displaying Folder Names">
+    <param name="Name" value="Displaying Folder Names and Usenet Subjects">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Displaying Images">
@@ -1857,6 +1865,8 @@
     <param name="Local" value="agent\How_to_Send_Email.htm">
     <param name="Name" value="Binaries in Agent">
     <param name="Local" value="agent\Binaries_in_Agent.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="File Format">
@@ -2657,6 +2667,8 @@
       <param name="Name" value="Folder">
       <param name="Name" value="Junk Folder">
       <param name="Local" value="agent\gls_Junk_Folder.htm">
+      <param name="Name" value="Options Dialog, Trash and Junk Folders Panel">
+      <param name="Local" value="agent\DLG_CONFIG_TRASH.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Moving To">
@@ -4991,6 +5003,10 @@
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     <param name="Name" value="Options Dialog, Message List Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
+    <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
+    <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">
@@ -5323,7 +5339,7 @@
     <param name="Local" value="agent\DLG_EMPTYTRASH.htm">
     <param name="Name" value="How to Use the Trash Folder">
     <param name="Local" value="agent\How_to_Use_the_Trash_Folder.htm">
-    <param name="Name" value="Options Dialog, Trash Folder Panel">
+    <param name="Name" value="Options Dialog, Trash and Junk Folders Panel">
     <param name="Local" value="agent\DLG_CONFIG_TRASH.htm">
   </object>
   <li><object type="text/sitemap">
