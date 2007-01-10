@@ -75,23 +75,23 @@ kadovFilePopupInit('a2');
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note the 
  following specifics about the file Agent creates:</p>
 
-<ol>
+<ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
  creates one NZB entry per message selected. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Entries 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Entries 
  for joined multipart messages include information about the individual 
  message sections. Agent does not attempt to find and join sections for 
  multipart messages that are not already joined. </p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
  lists non-multipart messages as entries with a single section. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
  does not attempt to find and join sections for multipart messages that 
  are not already joined.</p></li>
-</ol>
+</ul>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><font style="color: #010100;"
 	color=#010100><span style="color: #010100;">Save</span><span> in</span></font></p>
@@ -106,7 +106,9 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
  the name of the NZB file to export. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  initializes this field with the subject of the first selected message, 
- converted as necessary to form a valid Windows file name.</p>
+ but does not include the filename extension and any filler text or section 
+ tags that appear after it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ also removes all quote characters from the name.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><font style="color: #010100;"
 	color=#010100><span style="color: #010100;">Save as</span><span> type</span></font></p>

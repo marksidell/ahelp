@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=731>
+<meta name=layout-height content=763>
 <meta name=layout-width content=870>
 
 
@@ -79,21 +79,21 @@ kadovFilePopupInit('a1');
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
  matches each address against the <span style="font-weight: bold;">Regular 
  Expression</span> specified on this dialog.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  the address matches the expression, Agent then searches all of your personas 
  (in alphabetical order) for a persona address that also matches the expression.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  a matching persona address is found, Agent extracts the text corresponding 
  to the specified <span style="font-weight: bold;">Subexpression</span> 
  of the regular expression from both the address being tested and the persona 
  address</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  the two subexpressions are identical, Agent uses the address in the reply, 
  together with the other settings (e.g. signature) from the matching persona.</p></li>
 </ul>
@@ -138,29 +138,35 @@ kadovFilePopupInit('a1');
 
 <ul>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Choose 
+	<li class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Choose 
  a standard pattern that you'll always use for the left-hand side of your 
  ad hoc addresses. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, always use the pattern &quot;shop-&lt;store&gt;@mydomain.com&quot;, 
  where &lt;store&gt; is the name of a store that you fill in whenever you 
  create an ad hoc address. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you create an address at the Somestore web site, you might use the address 
- &quot;shop-somestore@mydomain.com&quot;.</p></li>
+ you create an address at the Amazon.com web site, you might use the address 
+ &quot;shop-Amazon@mydomain.com&quot;.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Set 
+	<li class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Set 
  the ad hoc regular expression to &quot;(^shop-).+@mydomain.com$&quot;. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This tells 
  Agent only to match addresses using your standard pattern.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Create 
+	<li class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Create 
  a &quot;shopping&quot; persona with the email address &quot;shop-@mydomain.com&quot;. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(And make 
  sure that no other persona has an address that begins with &quot;shop-&quot;.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Now, 
+	<li class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Now, 
  whenever you reply to a message addressed to one of your shopping ad hoc 
  addresses, Agent will reply with the ad hoc address and will use your 
  shopping persona for the reply.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>You 
+ may want to create an inbound email filter so that all messages from various 
+ shopping sites will route to the same folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ this case, you can use the same regular expression ( &quot;(^shop-).+@mydomain.com$&quot;) 
+ as your filter expression.</p></li>
 </ul>
 
 </body>

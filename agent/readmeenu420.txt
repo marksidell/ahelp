@@ -27,7 +27,7 @@ You can install Agent 4.2 directly over your instance of Agent 4.x.  As with any
 Note: You may revert to Agent 4.0 or 4.1.  However, note these two issues:
 
    Multipart messages downloaded in Agent 4.2 are incompatible with previous versions
-   of Agent.  If you revert to an earlier version    you will need to download these headers
+   of Agent.  If you revert to an earlier version you will need to download these headers
    again.
 
    Domain contacts in your Agent 4.2 address book (which are routing addresses) will
@@ -36,7 +36,7 @@ Note: You may revert to Agent 4.0 or 4.1.  However, note these two issues:
 
 UPGRADING TO AGENT 4.2 FROM AGENT 3.x
 
-You can install Agent 4.2 directly over your instance of Agent 3.x.  As with any upgrade,  you should first back up your existing data.
+You can install Agent 4.2 directly over your instance of Agent 3.x.  As with any upgrade, you should first back up your existing data.
 
 For users upgrading from Agent 3.0 or Agent 3.1, Agent 4.2 will automatically create personas based on your Agent 3.0 or 3.1 folder properties.  For all users Agent will upgrade your address book.  (The old address book will be left unchanged, but is not used in Agent 4.2.)
 
@@ -54,11 +54,11 @@ RUNNING AGENT 4.2 FOR THE FIRST TIME - NEW USER
 
 When you first run Agent, you can choose to use it in one of these ways:
 
-   You can purchase a registration key from Forte to enable all of   Agent's features.
+   You can purchase a registration key from Forte to enable all of Agent's features.
 
-   You can try out all of Agent's features for 30 days free.  At the   end of the trial, you
+   You can try out all of Agent's features for 30 days free.  At the end of the trial, you
    can either purchase a registration key, or you can continue to read your messages
-   in Agent, but online  operations will be disabled.
+   in Agent, but online operations will be disabled.
 
 After you have selected how you want to run Agent, the program will prompt you for the information it needs to operate.  Once you have supplied the necessary setup information and Agent is operational, press F1 to display the online help.  You may want to start by reading the Getting Started topic. Simply click the link to "Getting Started - New Users" on the Introduction page.
 
