@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=683>
+<meta name=layout-height content=739>
 <meta name=layout-width content=870>
 
 
@@ -91,7 +91,11 @@ kadovFilePopupInit('a2');
  does not abbreviate text postings, whether they are in a text group or 
  a binary group. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 
  this case Agent displays the name truncated on the right, as it has always 
- done.)</p>
+ done.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ to be sure Agent always abbreviates correctly, this option can be controlled 
+ using Agent's folder properties, so that you may use this option for some 
+ folders and turn it off for others. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(See 
+ below.)</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where are abbreviated 
  file names displayed?</p>
@@ -115,16 +119,22 @@ kadovFilePopupInit('a9');
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>To 
- enable smart abbreviation of long subject names, check the <span style="font-weight: bold;">Abbreviate 
- long Usenet message subjects </span>box on the <a href="DLG_CONFIG_MSGLIST.htm">Message 
- List Pane panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ may enable or disable this feature globally using the <a href="Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">Abbreviate 
+ Usenet Subjects command on the View menu</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this command is not selected then settings on the Properties dialog (below) 
+ will be ignored.</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>To 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
+ may specify use of this command for all folders, using the <a href="Default_Properties_for_All_Folders_Dialog%2c_Display_Options_Panel.htm">Display 
+ Options panel on the Default Properties for All Folders dialog</a>, or 
+ for selected folder using the <a href="Properties_for_Selected_Folders_Dialog%2c_Display_Options_Panel.htm">Display 
+ Options panel on the Properties for Selected Folders dialog</a>.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>To 
  control the display of the attachment file name, use the <span style="font-weight: bold;">Shrink 
- the file name to no fewer than &lt;n&gt; characters </span>on this same 
- <a href="DLG_CONFIG_MSGLIST.htm">Message List Pane panel of the Options 
- dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Often 
+ the file name to no fewer than &lt;n&gt; characters </span>on the Display 
+ Options panel mentioned above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Often 
  you may consider the attachment file name to be the most important piece 
  of information in the subject, so Agent gives you specific control over 
  how the file name is displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
@@ -144,25 +154,25 @@ kadovFilePopupInit('a3');
 
 <ul>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Subject</span>: description: the text that 
  starts the subject</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Sequence</span>: all text inside square brackets, 
  e.g. [073/188]</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">File name</span>: the attachment file name</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Sections</span>: all text within parenthese, 
  e.g. (*/79)</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Filler</span>: all text between the above items</p></li>
 	
-	<li class=kadov-P-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Trailer</span>: additional text after the above 
  items</p></li>
 </ul>
