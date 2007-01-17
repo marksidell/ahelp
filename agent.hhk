@@ -2076,6 +2076,15 @@
       <param name="Local" value="agent\Compacting_Agent_s_Database_Files.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Configuring for RBI and Junk Detection">
+      <param name="Name" value="Configuring Junk Detection and Route by Identity">
+      <param name="Local" value="agent\Configuring_Junk_Detection_and_Route_by_Identity.htm">
+      <param name="Name" value="Options Dialog, Junk and Routing Panel">
+      <param name="Local" value="agent\Options_Dialog_Junk_and_Routing_Panel.htm">
+      <param name="Name" value="Posting Messages, Memorization Panel">
+      <param name="Local" value="agent\Posting_Messages,_Memorization_Panel.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Creating">
       <param name="Name" value="New Folder dialog (Folder Menu)">
       <param name="Local" value="agent\DLG_NEWFOLDER.htm">

@@ -10,17 +10,17 @@ Agent 4.2 is the latest version of Forte's newsreader and email client.  This re
 
 After you install Agent, please consult the Release Notes in the online help for more details.  Select menu option Help | Release Notes, or see the Release Notes on our web site at:
 
-    http://www.forteinc.com/release/index.php
+    http://www.forteinc.com/release/
 
 
 INSTALLING AGENT
 
 Begin by pressing the Next button...
 
-When prompted, select the location where you want Agent installed.  We recommend that you use the default location unless you are an advanced user. If there is already a copy of Agent in that location it will be upgraded.  If not, then a new instance of Agent will be installed.
+When prompted, select the location where you want Agent installed.  We recommend that you use the default location unless you are an advanced user.  If there is already a copy of Agent in that location it will be upgraded.  If not, then a new instance of Agent will be installed.
 
 
-UPGRADING TO AGENT 4.2 FROM AGENT 4.0 or Agent 4.1
+UPGRADING TO AGENT 4.2 FROM AGENT 4.0 OR AGENT 4.1
 
 You can install Agent 4.2 directly over your instance of Agent 4.x.  As with any upgrade, you should first back up your existing data.
 
@@ -63,14 +63,14 @@ When you first run Agent, you can choose to use it in one of these ways:
 After you have selected how you want to run Agent, the program will prompt you for the information it needs to operate.  Once you have supplied the necessary setup information and Agent is operational, press F1 to display the online help.  You may want to start by reading the Getting Started topic. Simply click the link to "Getting Started - New Users" on the Introduction page.
 
 
-RUNNING AGENT 4.2 FOR THE FIRST TIME - AGENT 2.0 or AGENT 1.x USER
+RUNNING AGENT 4.2 FOR THE FIRST TIME - AGENT 2.0 OR AGENT 1.x USER
 
 If you are a user of Agent 2.0 or Agent 1.x then you have the same options for using Agent as described above for new users.  However, if you decide to purchase a registration key you may do so at our upgrade price.
 
 
 GETTING STARTED
 
-We have provided extensive documentation in the online help file. Please consult these topics:
+We have provided extensive documentation in the online help file.  Please consult these topics:
 
    Getting Started - New Users
    Getting Started - Upgrading from Agent 1.x or Agent 2.0

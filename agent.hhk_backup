@@ -20,14 +20,16 @@
     <param name="Name" value="Abbreviating folder names and message subjects">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
-    <param name="Name" value="Options Dialog, Message List Pane Panel">
-    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
     <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
     <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
     <param name="Name" value="Agent 4.2 Release Notes, Smart Abbreviation">
     <param name="Local" value="agent\Agent_4.2_Release_Notes,_Smart_Abbreviation.htm">
     <param name="Name" value="How Long Usenet Subjects Are Displayed">
     <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
+    <param name="Name" value="Default Properties for All Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Display_Options_Panel.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Display_Options_Panel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
@@ -5023,12 +5025,14 @@
     <param name="Name" value="Smart abbreviation">
     <param name="Name" value="How Folder Names Are Displayed">
     <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
-    <param name="Name" value="Options Dialog, Message List Pane Panel">
-    <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
     <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
     <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
     <param name="Name" value="How Long Usenet Subjects Are Displayed">
     <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
+    <param name="Name" value="Default Properties for All Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Display_Options_Panel.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Display_Options_Panel.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="SMTP">
@@ -5139,6 +5143,19 @@
     <param name="Local" value="agent\Progress_Indicator.htm">
     <param name="Name" value="Tasks in Agent">
     <param name="Local" value="agent\Tasks_in_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Subject name display">
+    <param name="Name" value="Default Properties for All Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Display_Options_Panel.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Display Options Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Display_Options_Panel.htm">
+    <param name="Name" value="How Long Usenet Subjects Are Displayed">
+    <param name="Local" value="agent\How_Long_Usenet_Subjects_Are_Displayed.htm">
+    <param name="Name" value="Abbreviate Usenet Subjects Command (View Menu)">
+    <param name="Local" value="agent\Abbreviate_Usenet_Subjects_Command_(View_Menu).htm">
+    <param name="Name" value="Smart Abbreviation">
+    <param name="Local" value="agent\gls_Smart_Abbreviation.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Subscribing">
