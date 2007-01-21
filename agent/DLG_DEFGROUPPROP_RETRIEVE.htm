@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=778>
+<meta name=layout-height content=826>
 <meta name=layout-width content=870>
 
 
@@ -126,17 +126,31 @@ kadovFilePopupInit('A2');
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
 	color=#010100>Limit number of headers retrieved per session to...</font></span></p>
 
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			color: #010100;">Check this box and enter a value to limit 
+ the number of headers retrieved each time you retrieve <span style="font-style: italic;">new</span> 
+ headers for the folder. For example, if you limit the number to 100 headers, 
+ Agent will retrieve no more than the 100 most-recent messages. This option 
+ is handy if you want to catch up with a busy group, and know you can't 
+ possibly read all the messages posted since you last checked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			color: #010100;"><span class=SeeAlsoCharacter>Note</span>: 
+ This number can be as high as 1 billion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Setting 
+ this value to a number greater than 16 million (the maximum number of 
+ headers Agent can store in any folder) allows for joining of multipart 
+ messages, which reduces the number of actual headers stored in the folder. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If the 
+ limit is reached Agent keeps the first 16 million headers and discards 
+ the more recent headers.</p>
+
 <p style="margin-left: 18.00pt; margin-top: 6.00pt;"><font style="color: #010100;"
-															color=#010100>Check 
- this box and enter a value to limit the number of headers retrieved each 
- time you retrieve <span style="font-style: italic;">new</span> headers 
- for the folder. For example, if you limit the number to 100 headers, Agent 
- will retrieve no more than the 100 most-recent messages. This option is 
- handy if you want to catch up with a busy group, and know you can't possibly 
- read all the messages posted since you last checked. Note that the maximum 
- number of headers Agent will retrieve for any group is 16 million. Also 
- note that this setting only affects commands that get <span style="font-style: italic;">new</span> 
- headers. For more information on these commands, see </font><a href="Action_Menu_Commands.htm">Action 
+															color=#010100><span 
+ style="color: #010100;">T</span>his setting only affects commands that 
+ get <span style="font-style: italic;">new</span> headers. For more information 
+ on these commands, see </font><a href="Action_Menu_Commands.htm">Action 
  Menu Commands Explained</a></p>
 
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
@@ -150,6 +164,7 @@ kadovFilePopupInit('A2');
 	alt="image\lost.gif"
 	style="width: 14px;
 			height: 14px;
+			border-style: none;
 			border-style: none;"
 	width=14
 	height=14
@@ -159,6 +174,7 @@ kadovFilePopupInit('A2');
 			alt="image\keep.gif"
 			style="width: 14px;
 					height: 14px;
+					border-style: none;
 					border-style: none;"
 			width=14
 			height=14

@@ -87,6 +87,19 @@ kadovFilePopupInit('a17');
  messages as before. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Together 
  with the dat file size increase described above, this means that a folder 
  can hold from 6 to 8 times as many multipart messages.</p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>So 
+ that Agent will always attempt to download all headers in a group we increased 
+ the limit on the number of headers that Agent will attempt to retrieve 
+ to 1 billion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means you can set values on the Usenet Messages panel of the Default Properties 
+ for All Folders dialog and the Properties for Selected Folders dialog 
+ to as high as 1 billion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ allows Agent to attempt to retrieve more headers than the 16 million limit,to 
+ allow for joining of multipart messages to reduce the number of actual 
+ headers, whose limit is 16 million. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the limit is reached Agent keeps the first 16 million headers and discards 
+ the more recent headers.</p></li>
 </ul>
 
 </body>

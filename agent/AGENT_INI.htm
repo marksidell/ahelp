@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=54446>
+<meta name=layout-height content=56611>
 <meta name=layout-width content=870>
 
 
@@ -99,9 +99,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p><a href="AGENT_INI.htm#Alerts"><font style="font-family: 'Courier New';"
 										face="Courier New">[Alerts]</font></a></p>
 
-<p><a href="AGENT_INI.htm#Repair"><font style="font-family: 'Courier New';"
-										face="Courier New">[Repair]</font></a></p>
-
 <p><a href="AGENT_INI.htm#ZW1UVS"><font style="font-family: 'Courier New';"
 										face="Courier New">[Attachment]</font></a></p>
 
@@ -115,8 +112,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="font-family: 'Courier New';"><a href="#ContentFilter">[ContentFilter]</a></p>
 
-<p><a href="AGENT_INI.htm#A4RY_OY"><font style="font-family: 'Courier New';"
-										face="Courier New">[Debugging]</font></a></p>
+<p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#A4RY_OY">[Debugging]</a></p>
+
+<p style="font-family: 'Courier New';"><a href="#DefaultsIni">[Defaults]</a></p>
 
 <p><a href="AGENT_INI.htm#EWDPD4"><font style="font-family: 'Courier New';"
 										face="Courier New">[Directories]</font></a></p>
@@ -147,6 +145,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="font-family: 'Courier New';"><a href="#Images">[Images]</a></p>
 
+<p style="font-family: 'Courier New';"><a href="#JunkIni">[Junk]</a></p>
+
 <p style="font-family: 'Courier New';"><a href="#JunkFilter">[JunkFilter]</a></p>
 
 <p style="font-family: 'Courier New';"><a href="#JunkStats">[JunkStats]</a></p>
@@ -171,7 +171,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#A9M290Y">[Misc]</a></p>
 
-<p style="font-family: 'Courier New';"><a href="#NZB">[NZB]</a></p>
+<p style="font-family: 'Courier New';"><a href="#NZB1Ini">[NZB]</a></p>
 
 <p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#AGMWGLG">[Online]</a></p>
 
@@ -186,6 +186,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#BKOE9BK">[Purging]</a></p>
 
 <p style="font-family: 'Courier New';"><a href="#RBI">[RBI]</a></p>
+
+<p><a href="AGENT_INI.htm#Repair"><font style="font-family: 'Courier New';"
+										face="Courier New">[Repair]</font></a></p>
 
 <p style="font-family: 'Courier New';"><a href="AGENT_INI.htm#SafeTypes">[SafeTypes]</a></p>
 
@@ -396,6 +399,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Ini-Head>NewEmail=&lt;uid&gt;</p>
 
 <p class=Ini-Text>The UID for the scheme to be used when creating new email 
+ folders.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>NewNzb=&lt;uid&gt;</p>
+
+<p class=Ini-Text>The UID for the scheme to be used when creating new NZB 
  folders.</p>
 
 <p class=Ini-Head>&nbsp;</p>
@@ -1382,6 +1392,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Ini-Text>The last sort selected on the Manage Folder Properties 
  dialog.</p>
 
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>ImportNzbFilesPosition=&lt;WINDOWPLACEMENT&gt;</p>
+
+<p class=Ini-Text>The position of the Import NZB Files dialog.</p>
+
 <p>&nbsp;</p>
 
 <p style="color: #0000ff;">Title=&lt;title text&gt;</p>
@@ -1944,6 +1960,21 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  parameter is provided for legacy users who prefer the old functionality. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->There is 
  no corresponding setting in the UI.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>ShrinkUsenetSubjects=&lt;bool&gt;</p>
+
+<p class=Ini-Text>The state of the View | Abbreviate Usenet Subjects menu 
+ option.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>MinSubjectFilenameWidth=&lt;n&gt;</p>
+
+<p class=Ini-Text>The minimum width allowed for the filename when shrinking 
+ message subjects. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is 23.</p>
 
 <p class=Ini-Text>&nbsp;</p>
 
@@ -3499,6 +3530,22 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
 
+<p class=Ini-Head>ImportNZB=&lt;directory&gt;</p>
+
+<p class=Ini-Text>The most-recent directory selected in the Import NZB 
+ Files dialog. See Attachments, above, for a description of the parameter 
+ fields.</p>
+
+<p class=Ini-Head><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Ini-Head>ExportNZB=&lt;directory&gt;</p>
+
+<p class=Ini-Text>The most-recent directory selected in the Export NZB 
+ File dialog. See Attachments, above, for a description of the parameter 
+ fields.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
 <p class=Ini-Head>TempRoot=&lt;n&gt;</p>
 
 <p class=Ini-Text>The root directory used for saving temporary files:</p>
@@ -3825,6 +3872,20 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p style="margin-left: 14.40pt;">When true, Agent will confirm address 
  book deletions</p>
 
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>ConvertRouteToContact=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, Agent will confirm the command to convert 
+ route addresses to contacts.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ConvertContactToRoute=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, Agent will confirm the command to convert 
+ contact addresses to routes.</p>
+
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p><font style="color: #0000ff;"
@@ -3864,16 +3925,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p style="margin-left: 14.40pt;">This parameter controls the default button 
  in confirmation dialogs. When false, the default is No; when true, the 
  default is Yes. Default setting is false.</p>
-
-<p style="margin-left: 14.40pt;">&nbsp;</p>
-
-<p class=Ini-Head>ConvertRouteToContact=&lt;bool&gt;</p>
-
-<p class=Ini-Head>ConvertContactToRoute=&lt;bool&gt;</p>
-
-<p style="margin-left: 14.40pt;">When true Agent will as for confirmation 
- before converting a routing address to a contact or a contact to a routing 
- address.</p>
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
 
@@ -4315,7 +4366,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Ini-Head>&nbsp;</p>
 
-<p class=Ini-Head>LogFast=1</p>
+<p class=Ini-Head>LogFast=&lt;bool&gt;</p>
 
 <p class=Ini-Text>If true, use the new (with Agent 4.2) method for logging 
  email messages.</p>
@@ -4894,8 +4945,6 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 		class=kadov-p><p style="margin-bottom: 0;">All folders (the default)</p></li>
 </ol>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
-
 <p><font style="color: #0000ff;"
 		color=#0000FF>SearchServer=&lt;bool&gt;</font></p>
 
@@ -4921,33 +4970,39 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>WebEmailClient=&lt;bool&gt;</font></p>
+<p style="x-condition: Obsolete; color: #0000ff;">WebEmailClient=&lt;bool&gt;</p>
 
-<p style="margin-left: 14.40pt;">When true, Agent makes itself the default 
- for handling mailto email URLs. Default is false.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">When true, Agent 
+ makes itself the default for handling mailto email URLs. Default is false.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: Obsolete;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>WebNewsClient=&lt;bool&gt;</font></p>
+<p style="x-condition: Obsolete; color: #0000ff;">WebNewsClient=&lt;bool&gt;</p>
 
-<p style="margin-left: 14.40pt;">When true, Agent makes itself the default 
- for handling news URLs. Default is true.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">When true, Agent 
+ makes itself the default for handling news URLs. Default is true.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: Obsolete;">&nbsp;</p>
 
-<p style="margin-right: 90.00pt;"><font style="color: #0000ff;"
-										color=#0000FF>ForceAgentClient=&lt;bool&gt;</font></p>
-
-<p class=Block-Text><font style="font-family: Arial;"
-							face=Arial>When true, each time Agent starts, 
- it will check to see if another program has forced itself to be the default 
- web news or email client, replacing Agent as the default. If a program 
- has, Agent will force itself to be the client again. Default is true.</font></p>
+<p style="margin-right: 90.00pt;
+			x-condition: Obsolete;
+			color: #0000ff;">ForceAgentClient=&lt;bool&gt;</p>
 
 <p class=Block-Text
-	style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+	style="x-condition: Obsolete; font-family: Arial;">When true, each 
+ time Agent starts, it will check to see if another program has forced 
+ itself to be the default web news or email client, replacing Agent as 
+ the default. If a program has, Agent will force itself to be the client 
+ again. Default is true.</p>
+
+<p class=Block-Text
+	style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: Obsolete;">&nbsp;</p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>FoldersCmd=&quot;explorer /e,/root,&quot;%1/&quot;&quot;</font></p>
@@ -4982,47 +5037,48 @@ kadovFilePopupInit('A2');
  have to make any changes to Agent to cause Netscape to only load one copy 
  of itself. Default is true.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="x-condition: Obsolete; color: #0000ff;">UseRegisterProtocol32=&lt;bool&gt;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>UseRegisterProtocol32=&lt;bool&gt;</font></p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">When true, This 
+ parameter causes Agent to use the DDE WWW_RegisterProtocol message to 
+ inform other programs that is available as a client for news and email 
+ URLs. The setting is controlled by the &quot;Support Netscape 4.x and 
+ older&quot; checkbox on the<font style="color: #010100;"
+									color=#010100> </font><a href="DLG_CONFIG_URLS.htm"
+															style="x-condition: Obsolete;">URLs 
+ panel of the Options dialog</a>.</p>
 
-<p style="margin-left: 14.40pt;">When true, This parameter causes Agent 
- to use the DDE WWW_RegisterProtocol message to inform other programs that 
- is available as a client for news and email URLs. The setting is controlled 
- by the &quot;Support Netscape 4.x and older&quot; checkbox on the<font 
- style="color: #010100;"
-	color=#010100> </font><a href="DLG_CONFIG_URLS.htm">URLs panel of the 
- Options dialog</a>.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">This was the method 
+ used by early versions of the Netscape browser to determine what client 
+ program should handle various types of URLs. This method has been replaced 
+ by Windows Registry settings.</p>
 
-<p style="margin-left: 14.40pt;">This was the method used by early versions 
- of the Netscape browser to determine what client program should handle 
- various types of URLs. This method has been replaced by Windows Registry 
- settings.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">By default, Agent 
+ no longer uses the WWW_RegisterlProtocol method in Windows 95 and later. 
+ We found that often another program would fail to respond to the DDE message 
+ sent by Agent, thereby causing Agent to freeze. If necessary to support 
+ older versions of Netscape, you can re-enable it.</p>
 
-<p style="margin-left: 14.40pt;">By default, Agent no longer uses the WWW_RegisterlProtocol 
- method in Windows 95 and later. We found that often another program would 
- fail to respond to the DDE message sent by Agent, thereby causing Agent 
- to freeze. If necessary to support older versions of Netscape, you can 
- re-enable it.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">Default is false.</p>
 
-<p style="margin-left: 14.40pt;">Default is false.</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: Obsolete;">&nbsp;</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
-
-<p><font style="color: #0000ff;"
-		color=#0000FF>DdeServers32=&quot;netscape,mosaic&quot;</font><br>
+<p style="x-condition: Obsolete;"><font style="color: #0000ff;"
+										color=#0000FF>DdeServers32=&quot;netscape,mosaic&quot;</font><br>
 The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol 
  messages. The names should be separated by commas.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: Obsolete;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>DdeRegisterDelay=5000</font></p>
+<p style="x-condition: Obsolete; color: #0000ff;">DdeRegisterDelay=5000</p>
 
-<p style="margin-left: 14.40pt;">The delay between the time any DDE server 
- announces its presence and Agent tries to register itself as a client, 
- in milliseconds.</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">The delay between 
+ the time any DDE server announces its presence and Agent tries to register 
+ itself as a client, in milliseconds.</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
@@ -5237,6 +5293,74 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
  each time you close the program. Default is false.</p>
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>ManualEmpty=&lt;bool&gt;</p>
+
+<p class=Ini-Text>The most recent empty trash selection on the manual Empty 
+ Trash and Junk dialog.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>ManualKeepMsgs=&lt;bool&gt;</p>
+
+<p class=Ini-Text>The most recent keep messages selection for the trash 
+ folder on the manual Empty Trash and Junk dialog.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>ManualDaysToKeepMsgs=30</p>
+
+<p class=Ini-Text>The most recent days to keep messages selection for the 
+ trash folder on the manual Empty Trash and Junk dialog.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<h1><a name=JunkIni></a>[Junk]</h1>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>EmptyOnExit=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, Agent empties the junk folder each time you 
+ close the program. Default is false.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>KeepMsgs=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, the empty junk on exit operation does not 
+ remove recently-deleted messages. Default is true.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>DaysToKeepMsgs=30</p>
+
+<p class=Ini-Text>When KeepMsgs is true, this parameter controls which 
+ messages are retained by the empty junk on exit operation. Messages deleted 
+ to the junk folder less than &lt;n&gt; days ago are retained.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ManualEmpty=&lt;bool&gt;</p>
+
+<p class=Ini-Text>The most recent empty junk selection on the manual Empty 
+ Trash and Junk dialog.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ManualKeepMsgs=&lt;bool&gt;</p>
+
+<p class=Ini-Text>The most recent keep messages selection for the junk 
+ folder on the manual Empty Trash and Junk dialog.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ManualDaysToKeepMsgs=30</p>
+
+<p class=Ini-Text>The most recent days to keep messages selection for the 
+ junk folder on the manual Empty Trash and Junk dialog.</p>
+
+<p>&nbsp;</p>
 
 <p><a name=GroupDir></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
@@ -5693,6 +5817,14 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
  the junk corpus is pruned until the time limit can be satisfied.</p>
 
 <p class=Ini-Text>The default is 3000.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>Verbose=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, in the Explain window the list of words (and 
+ their probabilities) that determined the junk probability for the message 
+ will be displayed.</p>
 
 <h1>&nbsp;</h1>
 
@@ -6162,6 +6294,153 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 
 <p class=Ini-Text>&nbsp;</p>
 
+<h1><a name=NZB1Ini></a>[NZB]</h1>
+
+<p>The following parameters record settings from the Import NZB Files Options 
+ dialog:</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>UseNewsgroup=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, put headers in newsgroup folders named by 
+ the NZB file.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>CreateFolder=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, automatically create folders.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>DefaultFolderUid=&lt;uid&gt;</p>
+
+<p class=Ini-Text>The UID for the default NZB folder.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>PromptForOptions=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, display the Import NZB Files dialog.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>OverrideProperties=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, override property settings for the target 
+ folders.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>RetrieveMode=&lt;n&gt;</p>
+
+<p class=Ini-Text>How to retrieve bodies for the imported headers.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>FilterByExtension=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, do not retrieve bodies for files with selected 
+ extensions.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>Extensions=&lt;string&gt;</p>
+
+<p class=Ini-Text>The list of extensions to be filtered.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>ExtensionRegex=&lt;string&gt;</p>
+
+<p class=Ini-Text>The regular expression to be used to locate filename 
+ extensions in the NZB subject line.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>ParExtensions=&lt;string&gt;</p>
+
+<p class=Ini-Text>A regular expression used to locate PAR extensions in 
+ the NZB subject line, for displaying the total number of bytes used by 
+ PAR files listed in the NZB file.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ExportAppend=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, append exported NZB data to existing files.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>ExportCopyToClipboard=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, copy a reference to exported NZB files to 
+ the clipboard.</p>
+
+<p>&nbsp;</p>
+
+<h1><a name=DefaultsIni></a>[Defaults]</h1>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>MailtoURL=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default handler for mailto 
+ URLs.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>NewsURL=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default handler for news URLs.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>NntpURL=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default handler for NNTP URLs.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>NZBFileURL=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default handler for NZB files.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>NZBFilePreferred=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, list Agent as a preferred handler for NZB 
+ files.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>MailStartMenu=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default email application on 
+ the Windows Start menu.</p>
+
+<p>&nbsp;</p>
+
+<p class=Ini-Head>NewsStartMenu=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, make Agent the default Usenet news application. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This option 
+ is for backward compatibility with old versions of Internet Explorer, 
+ and has no real effect.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ForceDefault=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, on program startup force Agent to reestablish 
+ itself as the default handler for the various URLs and file types listed 
+ above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ false, ask the user what to do.</p>
+
+<p>&nbsp;</p>
+
 <p><a name=A9M290Y></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>[Misc]</font></span></p>
@@ -6259,6 +6538,24 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 <p style="margin-left: 14.40pt;">The index of the parenthesized sub-expression 
  to extract from the ServerRenamePattern. The index 0 matches the entire 
  expression. Indices 1 through N match individual parenthesized sub-expressions.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>DoMoveDataQuery=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, offer to move Agent's data directory to its 
+ new default location (for non-Vista versions of Windows). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is true.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>DoMoveDataQueryVista=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, offer to move Agent's data directory to its 
+ new default location (for Vista). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is true.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
@@ -6515,6 +6812,36 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 <p class=Ini-Head>EnableHtmlPageDialog=&lt;bool&gt;</p>
 
 <p class=Ini-Text>This parameter is not used.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>LimitFolderSize=&lt;uid&gt;,&lt;maxmsgs&gt;,&lt;maxregions&gt;,…</p>
+
+<p class=Ini-Text>Limit the size of the specified folders, where:</p>
+
+<p class=Ini-Text
+	style="margin-left: 59px;">&lt;uid&gt; is the 8-digit hex UID of a 
+ folder</p>
+
+<p class=Ini-Text
+	style="margin-left: 59px;">&lt;maxmsgs&gt; is the maximum number of 
+ messages to be allowed for move, copy, and get headers operations. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
+ value of 0 specifies the default maximum size, which is slightly less 
+ than 16 MB.</p>
+
+<p class=Ini-Text
+	style="margin-left: 59px;">&lt;maxregions&gt; is the maximum number 
+ of regions allowed in the dat file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
+ value of 0 specifies the default maximum of 4088 regions. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
+ region can hold up to 4095 512-byte blocks, or slightly less than 2 MB 
+ bytes.</p>
+
+<p class=Ini-Text
+	style="margin-left: 59px;">You can specify limits for multiple folders 
+ by repeating the triplet of parameters.</p>
+
+<p class=Ini-Text
+	style="margin-left: 59px;">&nbsp;</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
@@ -6952,103 +7279,8 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 <p class=Ini-Text
 	style="margin-left: 36px;">&nbsp;</p>
 
-<h1><a name=NZB></a>[NZB]</h1>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- section lists parameters which affect importing and exporting of <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
-	id=a4>NZB files</a><!--begin!kadov{{--><script type="text/javascript"
-													language=JavaScript1.2><!--
-kadovFilePopupInit('a4');
-//--></script><!--}}end!kadov-->. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->These parameters 
- affect settings on the <!--kadov_tag{{<spaces>}}-->&nbsp;<a href="Import_NZB_Files_Options_Dialog.htm"><!--kadov_tag{{</spaces>}}-->Import 
- NZB Files Options dialog</a> and the <a href="Default_Properties_for_All_Folders_Dialog%2c_Importing_NZB_Files_Panel.htm">Importing 
- NZB Files panel on the Default Properties for All Folders dialog</a> and 
- the <a href="Properties_for_Selected_Folder_Dialog%2c_Importing_NZB_Files_Panel.htm">Properties 
- for Selected Folders dialog</a>.</p>
-
-<p class=Ini-Head>UseNewsgroup=1</p>
-
-<p class=Ini-Text>If true, use the newsgroup folder designated by the NZB 
- file to store the imported headers.</p>
-
-<p class=Ini-Head>CreateFolder=0</p>
-
-<p class=Ini-Text>If true, automatically create the folder specified above.</p>
-
-<p class=Ini-Head>DefaultFolderUid=35</p>
-
-<p class=Ini-Text>The UID of the default folder that will be used to store 
- headers imported using an NZB file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- folder appears in the <span style="font-weight: bold;">Put all headers 
- in folder</span> box on the Import NZB Files Options dialog.</p>
-
-<p class=Ini-Head>PromptForOptions=1</p>
-
-<p class=Ini-Text>If true Agent will always display the Import NZB Files 
- Options dialog when importing headers from an NZB file.</p>
-
-<p class=Ini-Head>OverrideProperties=0</p>
-
-<p class=Ini-Text>If true, override the properties defined in the Importing 
- NZB Files panel in the Folder Properties dialog.</p>
-
-<p class=Ini-Head>RetrieveMode=0</p>
-
-<p class=Ini-Text>Specifies how Agent should retrieve bodes after importing 
- headers from an NZB file.</p>
-
-<p class=Ini-Text>0 = Do not retrieve bodies</p>
-
-<p class=Ini-Text>1 = Mark headers for later retrieval</p>
-
-<p class=Ini-Text>2 = Get bodies immediately, with normal priority</p>
-
-<p class=Ini-Text>3 = Get bodies immediately, with top priority</p>
-
-<p class=Ini-Head>FilterByExtension=0</p>
-
-<p class=Ini-Text>If true, use the regular expression below to filter out 
- file types which will not be downloaded.</p>
-
-<p class=Ini-Head>Extensions=p[0-9][0-9] vol[0-9]+\+[0-9]+\.par2 nzb vob</p>
-
-<p class=Ini-Text>The regular expression defining the file types that will 
- not automatically be downloaded when importing an NZB file.</p>
-
-<p class=Ini-Head>FileHandler=0</p>
-
-<p class=Ini-Text>If true, list Agent as a preferred application for handling 
- NZB files in Windows.</p>
-
-<p class=Ini-Head>DefFileHandler=1</p>
-
-<p class=Ini-Text>If true, set Agent to be the default application to handle 
- NZB files.</p>
-
-<p class=Ini-Head>ForceAgentHandler=0</p>
-
-<p class=Ini-Text>If true, override other applications automatically, making 
- Agent the default handler for NZB files.</p>
-
-<p class=Ini-Head>ExtensionRegex=[^ \t]\.(%.32s)([ \t\&quot;\']|$)</p>
-
-<p class=Ini-Text>&nbsp;</p>
-
-<p class=Ini-Head>ParExtensions=p[0-9][0-9] vol[0-9]+\+[0-9]+\.par2</p>
-
-<p class=Ini-Text>&nbsp;</p>
-
-<p class=Ini-Head>ExportAppend=0</p>
-
-<p class=Ini-Text>If true, if the NZB export file already existis, append 
- additional NZB file data to the end of the file.</p>
-
-<p class=Ini-Head>ExportCopyToClipboard=1</p>
-
-<p class=Ini-Text>If true, put a reference to the exported NZB file on 
- the clipboard, where it can be used by applications which recognize such 
- a reference.</p>
+<p class=Ini-Text
+	style="margin-left: 36px;">&nbsp;</p>
 
 </body>
 

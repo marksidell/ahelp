@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=841>
+<meta name=layout-height content=969>
 <meta name=layout-width content=870>
 
 
@@ -182,7 +182,33 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  fixed a memory leak that occurred when viewing certain HTML messages.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ some cases when you pasted values into the property grid of an address 
+ book contact the value would not be refreshed, so you couldn't see the 
+ update.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed a bug where ignored messages without bodies were always purged when 
+ doing a manual purge or when purging on exit, despite purge settings. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In particular, 
+ Agent was purging ignored subthreads.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ improved the way Agent handles multiple entries in <a href="javascript:BSSCPopup('QMQ3TK.htm');"
+														id=a3>agent.ini</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When reading 
+ the file, if the same parameter appears multiple times, Agent will always 
+ use the last value in the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is how Agent has always worked. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ writing the file, if the file contains multiple copies of a parameter, 
+ then Agent replaces the first copy of the parameter with the value of 
+ the last copy, or with the new value if Agent has changed it since reading 
+ the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ has the effect of removing duplicate copies of parameters.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 

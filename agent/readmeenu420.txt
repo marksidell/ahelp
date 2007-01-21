@@ -3,7 +3,7 @@ Agent 4.2 is the latest version of Forte's newsreader and email client.  This re
    * Import and export of NZB files
    * Address book views and merging of contact records
    * Increased data capacity in folders
-   * Smart abbreviation of long file and folder names
+   * Smart abbreviation of long folder names and subject lines
    * Support for Windows Vista
    * A new installation program
 
@@ -43,7 +43,7 @@ For users upgrading from Agent 3.0 or Agent 3.1, Agent 4.2 will automatically cr
 If for some reason you want to revert to Agent 3.x you may do so, but after doing so you should check your settings for posting messages in the Options dialog and the Folder Properties dialogs. You should also review the settings for any pending messages in either the Drafts folder or the Outbox folder.  You will also lose access to new items such as property schemes.
 
 
-UPGRADING TO AGENT 4.2 FROM AGENT 2.0 or AGENT 1.x
+UPGRADING TO AGENT 4.2 FROM AGENT 2.0 OR AGENT 1.x
 
 You can install Agent 4.2 directly over your old instance of Agent, but we recommend that you make a separate copy first.  Agent 4.2 is NOT backwards-compatible with version 2.0 or 1.x.  We STRONGLY recommend that you back up your Agent data files before upgrading to Agent 4.2.  Make sure that you do the upgrade on a copy of your existing Agent files.
 
