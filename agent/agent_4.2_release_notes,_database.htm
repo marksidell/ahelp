@@ -78,7 +78,7 @@ kadovFilePopupInit('a17');
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>The 
  maximum number of messages that can be retrieved and saved in a folder 
- is now 16 million</p></li>
+ is now 16 million.</p></li>
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Agent 
  now stores the header information for multipart messages in a compressed 
@@ -88,18 +88,18 @@ kadovFilePopupInit('a17');
  with the dat file size increase described above, this means that a folder 
  can hold from 6 to 8 times as many multipart messages.</p></li>
 	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>So 
- that Agent will always attempt to download all headers in a group we increased 
- the limit on the number of headers that Agent will attempt to retrieve 
- to 1 billion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- means you can set values on the Usenet Messages panel of the Default Properties 
- for All Folders dialog and the Properties for Selected Folders dialog 
- to as high as 1 billion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- allows Agent to attempt to retrieve more headers than the 16 million limit,to 
- allow for joining of multipart messages to reduce the number of actual 
- headers, whose limit is 16 million. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the limit is reached Agent keeps the first 16 million headers and discards 
- the more recent headers.</p></li>
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>We've 
+ increased to 1 billion (1,000,000,000) the limit on the number of headers 
+ Agent can attempt to retrieve. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can enter this number in the <a href="EJG65X.htm">Sample Recent Headers 
+ dialog</a> and the <a href="DLG_DEFGROUPPROP_RETRIEVE.htm">Usenet Messages 
+ panel of the Default Properties for All Folders</a> and <a href="DLG_GROUPPROP_RETRIEVE.htm">Properties 
+ for Selected Folders</a> dialogs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ allows Agent to retrieve more headers than the 16 million limit (see above), 
+ then join headers and apply any kill filters to bring the total down to 
+ what Agent can handle. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the number of headers is still greater than 16 million Agent will keep 
+ the 16 million oldest messages.</p></li>
 </ul>
 
 </body>

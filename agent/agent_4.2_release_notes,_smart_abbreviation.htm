@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=739>
+<meta name=layout-height content=763>
 <meta name=layout-width content=870>
 
 
@@ -119,13 +119,14 @@ kadovFilePopupInit('a9');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
  now also uses <span style="font-style: italic;">smart abbreviation</span> 
- to automatically shrink folder names so they will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-	id=a7>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
+ to automatically shrink folder names that contain newsgroup names so they 
+ will fit in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+					id=a7>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a7');
 //--></script><!--}}end!kadov-->. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent shortens 
- the folder name from the left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ the newsgroup portion of the folder name from the left. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, for the folder/newsgroup name alt.usenet.offline-reader.forte-agent, 
  as the Folder pane narrows, the name will be shortened as follows:</p>
 
@@ -135,9 +136,11 @@ kadovFilePopupInit('a7');
 
 <p class=Dialog-Option-Text-Indent-Char-Char>a.u.o.forte-agent</p>
 
-<p class=Dialog-Option-Text-Indent-Char-Char>a.u.o.forte-ag...</p>
+<p class=Dialog-Option-Text-Indent-Char-Char>auo.forte-agent</p>
 
-<p class=Dialog-Option-Text-Indent-Char-Char>a.u.o.fort...</p>
+<p class=Dialog-Option-Text-Indent-Char-Char>auo.forte-ag...</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char>auo.fort...</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>Note</span>: If you do not want to abbreviate folder 

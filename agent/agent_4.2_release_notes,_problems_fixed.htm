@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=969>
+<meta name=layout-height content=985>
 <meta name=layout-width content=870>
 
 
@@ -63,7 +63,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
  junk folder now behaves like the trash folder when closing Agent and when 
- manually purging messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Set 
+ you manually empty the trash. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Set 
  options on the <a href="DLG_CONFIG_TRASH.htm">Trash and Junk Folders panel 
  on the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
  part of this, we updated the context menus for the Trash folder and the 
@@ -85,9 +85,14 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Recent Email window</a> is displayed.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- added checks to ensure the integrity of agent.ini. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Most 
- of this work is internal to Agent and you won't see anything different. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
+ added checks to ensure the integrity of the file <a href="javascript:BSSCPopup('QMQ3TK.htm');"
+													id=a4>agent.ini</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov-->. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Most of 
+ this work is internal to Agent and you won't see anything different. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However 
  you will see that a backup file, agentini.bak, is created each time agent.ini 
  is updated.</p>
 
@@ -179,8 +184,8 @@ kadovFilePopupInit('a2');
  the individual messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  caused the sections to fail to thread correctly.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- fixed a memory leak that occurred when viewing certain HTML messages.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ would freeze on some messages when switching from HTML to text view.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
  some cases when you pasted values into the property grid of an address 
@@ -210,7 +215,11 @@ kadovFilePopupInit('a3');
  the file. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  has the effect of removing duplicate copies of parameters.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed a problem that prevented Agent from running on certain older versions 
+ of Windows 95/98. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ system would report that symbol ShGetSpecialFolderPathA was not defined 
+ and would refuse to run Agent.</p>
 
 </body>
 
