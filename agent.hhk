@@ -2255,7 +2255,7 @@
     <param name="Name" value="Getting Started with Agent 4 (Upgrade from Agent 2)">
     <param name="Local" value="agent\Getting_Started_with_Agent_3_0_Current_User.htm">
     <param name="Name" value="Getting Started with Agent 4 (Upgrade from Agent 3)">
-    <param name="Local" value="agent\Getting_Started_with_Agent_4.htm">
+    <param name="Local" value="agent\Getting_Started_with_Agent_5.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Getting Started with Agent Email">
@@ -4486,6 +4486,8 @@
     <param name="Local" value="agent\Agent_4.1_Release_Notes.htm">
     <param name="Name" value="Agent 4.2 Release Notes">
     <param name="Local" value="agent\Agent_4.2_Release_Notes.htm">
+    <param name="Name" value="Agent 5.0 Release Notes">
+    <param name="Local" value="agent\Agent_5.0_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">

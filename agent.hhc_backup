@@ -490,7 +490,7 @@
         <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Configuring Agent as the default Web Browser Service">
+        <param name="Name" value="Configuring Agent as the default email and news program.">
         <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
       </object>
       <li><object type="text/sitemap">
@@ -567,7 +567,7 @@
         <param name="Local" value="agent\Can_I_run_multiple_copies_of_Agent_.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Can I configure Agent as the default web browser service">
+        <param name="Name" value="Can I configure Agent as the default email and news program?">
         <param name="Local" value="agent\Configuring_Agent_as_the_Default_Web_Browser_Service__Internet_Explorer_.htm">
       </object>
       <li><object type="text/sitemap">

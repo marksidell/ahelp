@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Upgrading to Agent 4 From Previous Versions of Agent</title>
+<title>Upgrading to Agent 5 From Previous Versions of Agent</title>
 
 <!--(Meta)==========================================================-->
 
@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1251>
+<meta name=layout-height content=1275>
 <meta name=layout-width content=870>
 
 
@@ -56,12 +56,17 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Upgrading to Agent 4 From Previous Versions of Agent</h1>
+<h1>Upgrading to Agent 5 From Previous Versions of Agent</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;">If you're using Agent 4.x: </span><span>Upgrade 
+ directly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->All 
+ data is compatible between Agent 5.0 and Agent 4.2.</span></p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">If you’re using Agent 3.3</span>: Your Agent 
- address book will be converted to 4 format. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Your 
- old address book will be untouched, but cannot be used in Agent 4.</p>
+ address book will be converted to Agent 5 format. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Your 
+ old address book will be untouched, but cannot be used in Agent 5.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">If you’re using Agent 3.0 or Agent 3.1</span>: 
@@ -73,11 +78,11 @@ kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov--> 
  feature. See the <a href="Agent_3_2_Release_Notes.htm">Agent 3.2 Release 
  Notes</a> for details. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Also 
- your address book will be converted to Agent 4 format, as described above.</p>
+ your address book will be converted to Agent 5 format, as described above.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;">If you’re using Agent 2.0 or Agent 1.x</span>:, 
- When you install and run Agent 4 your existing Agent data will be upgraded 
+ When you install and run Agent 5 your existing Agent data will be upgraded 
  as described below, after which your user identity data will be upgraded 
  to take advantage of the new personas feature (see the <a href="Agent_3_2_Release_Notes.htm">Agent 
  3.2 Release Notes</a>.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Finally 
@@ -146,7 +151,7 @@ kadovFilePopupInit('A4');
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Special Folders</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- 4 has done away with the Outbox, and creates special folders for posting 
+ 5 has done away with the Outbox, and creates special folders for posting 
  Usenet messages and sending and receiving email messages. These folders 
  will be created:</p>
 
@@ -214,13 +219,13 @@ kadovFilePopupInit('A4');
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A5');
 //--></script><!--}}end!kadov-->. 
- When upgrading to Agent 4 from a previous version of Agent, the special 
+ When upgrading to Agent 5 from a previous version of Agent, the special 
  folders listed above will be created for you if they do not already exist 
  in your version of Agent. However if the designated folders already exist, 
- Agent 4 will assign them the corresponding special functionality. (For 
+ Agent 5 will assign them the corresponding special functionality. (For 
  example, if you use Agent 2.0 to receive email, you have a folder that 
  functions as your Inbox. Agent will recognize this and make that folder 
- your Inbox in Agent 4.) The Outbox folder will be created and any messages 
+ your Inbox in Agent 5.) The Outbox folder will be created and any messages 
  that you might have had in the Outbox in earlier versions of Agent will 
  be moved to the Outbox folder.</p>
 
@@ -232,7 +237,7 @@ kadovFilePopupInit('A5');
  then Agent appends a number to the new folder name (e.g. &quot;Sent (1)&quot;).</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Also, 
- in Agent 4 the trash folder (<img src="..\image\trash.gif"
+ in Agent 5 the trash folder (<img src="..\image\trash.gif"
 									alt="image\trash.gif"
 									style="width: 14px;
 											height: 14px;
@@ -241,10 +246,10 @@ kadovFilePopupInit('A5');
 									width=14
 									height=14
 									border=0>) is a permanent folder. If 
- you used the trash folder in Agent 2.0, it will be present in Agent 4 
+ you used the trash folder in Agent 2.0, it will be present in Agent 5 
  with the same contents (messages you had deleted in Agent 2.0 but had 
  not yet been removed from your trash folder). If you did not use the trash 
- folder in Agent 2.0, it will be created for you in Agent 4.</p>
+ folder in Agent 2.0, it will be created for you in Agent 5.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Servers and Newsgroups</p>
 
@@ -262,7 +267,7 @@ kadovFilePopupInit('A5');
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Personas</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- 4 includes <a href="javascript:BSSCPopup('gls_Persona.htm');"
+ 5 includes <a href="javascript:BSSCPopup('gls_Persona.htm');"
 				id=A6>personas</a><!--begin!kadov{{--><script type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A6');
@@ -291,10 +296,10 @@ kadovFilePopupInit('A7');
 									language=JavaScript1.2><!--
 kadovFilePopupInit('A8');
 //--></script><!--}}end!kadov--> 
- settings. In Agent 4 there are several folder types, including each of 
+ settings. In Agent 5 there are several folder types, including each of 
  the special folders mentioned above. Each can have its own message view 
  settings. When you upgrade Agent uses the current Agent 2.0 settings to 
- initialize the Agent 4 per-type settings, as follows:</p>
+ initialize the Agent 5 per-type settings, as follows:</p>
 
 <ul>
 	

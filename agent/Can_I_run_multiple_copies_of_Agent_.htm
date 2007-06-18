@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=721>
+<meta name=layout-height content=1251>
 <meta name=layout-width content=870>
 
 
@@ -56,55 +56,128 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Running Multiple Copies of Agent?</h1>
+<h1>Running Multiple Copies of Agent</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
 	color=#010100>I</font>t is possible to run Agent with multiple data 
- folders on the same computer. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
- is even possible to run multiple versions of <a href="javascript:BSSCPopup('A3UCP5D.htm');"
-												id=a1>agent.exe</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov-->. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here are 
- recommendations for setting things up.</p>
+ folders on the same computer. &nbsp;This allows you to have, say, one 
+ copy of Agent for news and one for email. &nbsp;Or you might have one 
+ copy for text data and another for binary data. &nbsp;It's up to you.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Follow 
+ these steps:</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>If 
+ you haven't already done so, install or upgrade a single copy of agent.exe. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The remaining 
+ steps assume that you already have one copy of Agent up and running.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>For 
+ each additional copy of Agent that you want to run, use Windows Explorer 
+ to create a new data folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ can create this folder anywhere you wish, and can give it any name you 
+ like.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>Create 
+ a Windows shortcut that points to agent.exe and the new data folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ easiest way to create a new shortcut is to make a copy of your current 
+ Agent shortcut. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then, 
+ open the new shortcut for editing (right-click on the shortcut and select 
+ <span style="font-weight: bold;">Properties</span>), and add the path 
+ to the new data folder on the shortcut's <span style="font-weight: bold;">Target</span> 
+ line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, assume that the Target for the shortcut you copied is:</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 128px;">&quot;c:\Program Files\Agent\agent.exe&quot;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 72px;">Change the Target to this:</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 128px;">&quot;c:\Program Files\Agent\agent.exe&quot; 
+ &quot;c:\My Other Agent Data Folder&quot;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ the new shortcut to launch Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ first time you do this, Agent will initialize the contents of the new 
+ data folder, and will prompt you for new setup information for that copy 
+ of the program.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Note</span>:</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>It 
+ is not necessary to install multiple copies of agent.exe in order to use 
+ Agent with multiple data folders.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char>You 
+ do not have to do anything special to allow multiple users (with different 
+ logins) to run separate copies of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ automatically creates a separate data folder for each user the first time 
+ they run the program.</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Below 
+ are additional details about running multiple copies of Agent.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>The &quot;old&quot; 
  method</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Prior 
  to Agent 4.2 we recommended configuring multiple copies of Agent by specifying 
- different &quot;Start In&quot; folders for the shortcuts you set up to 
+ different &quot;Start In&quot; folders in the shortcuts you set up to 
  run the various copies of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- problem with this method is that it only works if a copy of agent.ini 
- already exists in the specified folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ problem with this method is that it only works if a copy of <a href="javascript:BSSCPopup('QMQ3TK.htm');"
+	id=a1>agent.ini</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ already exists in the specified directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
  if you want to use this method, you must be sure to copy the contents 
- of an existing Agent data folder to the new folder you want to use.</p>
+ of an existing Agent data directory to the new directory you want to use. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But we 
+ recommend you use the method detailed above.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>The preferred 
- method</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- preferred method for specifying a different data folder is to include 
- the full path to the folder in the command line used to launch Agent (which 
- is specified by the <span style="font-weight: bold;">Target</span> setting 
- on the shortcut properties dialog). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you use this method, Agent will create agent.ini the first time you run 
- the program with the new folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- the folder path contains spaces, you must enclose it in quotes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example:</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">The preferred method</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;">&quot;c:\Program Files\Agent\agent.exe&quot; 
- &quot;c:\My Other Agent Data Folder&quot;</p>
+	style="x-condition: Obsolete;">The preferred method for specifying 
+ a different data directory is to include the full path to the data directory 
+ in the command line used to launch Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you create a shortcut for the new copy of Agent, use the <span style="font-weight: bold;">Target</span> 
+ line in the shortcut to specify the location of agent.exe followed by 
+ the location of the data directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this is a brand new instance of Agent, when you use this method, Agent 
+ will create agent.ini the first time you run the program with the new 
+ directory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the folder path contains spaces, you must enclose it in quotes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example,</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Of 
- course, if users with separate accounts want to run Agent on the same 
- computer, nothing special is required. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
- that Agent stores the data folder in a user-specific location, each user 
- gets his or her own copy of Agent automatically.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px; x-condition: Obsolete;">&quot;c:\Program 
+ Files\Agent\agent.exe&quot; &quot;c:\My Other Agent Data Folder&quot;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">will run the copy of agent.exe found 
+ in the Program Files directory, and will use &quot;c:\My Other Agent Data 
+ Folder&quot; as the data directory.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">If users with separate accounts want 
+ to run Agent on the same computer, nothing special is required. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ new installations Agent stores the data folder in a user-specific location, 
+ assuring that each user gets his or her own copy of Agent automatically.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How Agent uses 
+ the Windows registry</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
  tries to make minimal use of the Windows registry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
@@ -131,11 +204,15 @@ kadovFilePopupInit('a1');
  mailto: URLs, while another copy handles news URLs and NZB files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  manages all of this automatically.</p>
 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Multiple copies 
+ of agent.exe</p>
+
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
  necessary, you can run separate versions of agent.exe on the same computer. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The easiest 
- way to do this is to use Agent's installer to install the program into 
- different folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We don't 
+ recommend this but it is possible. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ easiest way to do this is to use Agent's installer to install the program 
+ into different folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  Windows Vista, there is always one &quot;official&quot; copy of Agent, 
  which is the copy you last installed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
  you launch a URL or open an NZB file, Windows always launches this official 
@@ -151,6 +228,8 @@ kadovFilePopupInit('a1');
  sure that it is registered as the handler for the desired items. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Use 
  the <a href="Options_Dialog%2c_Default_Program_Settings_Panel.htm">Default 
  Program Settings panel on the Options dialog</a> to do this.)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p style="margin-top: 6.00pt;
 			margin-bottom: 6.00pt;

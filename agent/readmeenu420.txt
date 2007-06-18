@@ -19,6 +19,8 @@ Begin by pressing the Next button...
 
 When prompted, select the location where you want Agent installed.  We recommend that you use the default location unless you are an advanced user.  If there is already a copy of Agent in that location it will be upgraded.  If not, then a new instance of Agent will be installed.
 
+If you are upgrading, and have moved Agent since you last installed it, be sure to select the folder where file AGENT.EXE currently resides.
+
 
 UPGRADING TO AGENT 4.2 FROM AGENT 4.0 OR AGENT 4.1
 
