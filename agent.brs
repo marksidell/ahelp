@@ -196,7 +196,7 @@ Index command (Help Menu)|agent\Index_command_Help_Menu_.htm
 Agent Support on the Web|agent\Agent_Support_on_the_Web.htm
 Post Support Question via Email|agent\Post_Support_Question_via_Email.htm
 About yEnc|agent\About_yEnc.htm
-Support Question (Post menu)|agent\Support_Question_Post_menu_.htm
+Support Question (Help menu) | agent\Support_Question_Post_menu_.htm
 Welcome to Forté Agent dialog box|agent\DLG_TRIALINTRO.htm
 Forté Agent Trial dialog box|agent\DLG_TRIALNAG.htm
 Trial Status dialog box|agent\DLG_TRIALHELP.htm

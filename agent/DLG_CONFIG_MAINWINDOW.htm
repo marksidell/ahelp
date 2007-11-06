@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=689>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1094>
+<meta name=layout-width content=1013>
 
 
 <!--(Links)=========================================================-->
@@ -80,7 +80,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A1');
 //--></script><!--}}end!kadov--> 
- directly below the menubar.</p>
+ directly below the menu bar.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 18.00pt;">Size of buttons</p>
@@ -92,6 +92,21 @@ kadovFilePopupInit('A1');
  the buttons. Size changes are effective in increments of 5%. For example, 
  any percent from 101% to 105% will cause the buttons to expand by 5%, 
  to 105% percent of nominal size.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Show Window Tabs</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to display <a href="javascript:BSSCPopup('gls_tabs.htm');"
+						id=a5>tabs</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ for Agent's open windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this box is unchecked then you can, of course, open multiple windows, 
+ but you will need to use F6 or <!--kadov_tag{{<ignored>}}-->Ctrl+Tab<!--kadov_tag{{</ignored>}}--> 
+ to move among windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="Tabs_for_Open_Windows.htm">Tabs for Open Windows</a> for more 
+ details.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Show Status Bar</p>
 
@@ -118,13 +133,6 @@ kadovFilePopupInit('A2');
  all cases, the description will appear for 5 seconds, after which the 
  Status Bar will revert to whatever was previously displayed.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Reposition on 
- last message when restarting program</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
- this box to have Agent reposition itself on the message that was selected 
- at the time you last closed Agent.</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Browser Scroll 
  Margins</p>
 
@@ -149,7 +157,91 @@ kadovFilePopupInit('A4');
  currently uses only the English (American) user interface that is built 
  into AGENT.EXE.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to Open Windows 
+ on Startup</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ one of these two options to tell Agent how to open various windows (browser, 
+ Task Manager, etc.) when starting.</p>
+
+<p class=Dialog-Option-Head-Indent>Restore all windows from last session</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char>Select this option and when 
+ Agent opens all windows which were open when you last closed Agent will 
+ be restored. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ are some specifics about particular types of windows:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="javascript:BSSCPopup('Log_Window_1.htm');"
+	id=a7>Task Log</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ window always opens empty. In other words, Agent does not store log entries 
+ when it closes..</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="Task_Manager_Window.htm">Task Manager window</a> remembers the 
+ previously selected item for the Completed Task and Error panes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ Active Task pane always opens empty.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="Email_Filters_Window.htm">Email Filter</a> and <a href="YR8G82.htm">Usenet 
+ Filter</a> windows remember the last selected item.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="javascript:BSSCPopup('gls_Composition_Window.htm');"
+	id=a8>Composition window</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ is restored only if you saved (as a draft) the message you were composing 
+ previously. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ other words, if you open a brand-new composition window, and do nothing 
+ or choose not to save your edits when you close Agent, the window will 
+ not get restored.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Indent>Open a single browser window</p>
+
+<p class=Dialog-Option-Text-Indent>Select this option and when Agent opens 
+ only a single <a href="javascript:BSSCPopup('R7VDLK.htm');"
+					id=a6>browser window</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ will be opened, no matter how many windows were opened when you last closed 
+ Agent.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px;">Reposition on last message</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Check this box and the browser window will 
+ be positioned on the message that was selected when you last closed Agent.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Remember default 
+ window positions</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to tell Agent to remember the most recent position and size of 
+ each type of window (browser, filters, task log, task manager, and composition 
+ window), for opening new windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you open a new window of a given type, Agent will position the window 
+ as the last instance of that window was positioned. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you always like your composition windows positioned at a particular 
+ spot on the screen, Agent will always place them there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ records each window type's position and size whenever you close a window 
+ of that type. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this option is not checked, Agent works as before, in which it positions 
+ new windows in default locations, as determined by Windows.</p>
+
+&nbsp;
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
 </body>
 

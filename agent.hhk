@@ -4553,16 +4553,16 @@
     <param name="Name" value="Replies">
     <param name="Name" value="Posting Messages, Introductions Panel">
     <param name="Local" value="agent\DLG_CONFIG_INTROS.htm">
-    <param name="Name" value="Reply to All Command (Post Menu)">
-    <param name="Local" value="agent\Reply_to_All_Command__Post_Menu_.htm">
     <param name="Name" value="Reply to Message Command (Action Menu)">
     <param name="Local" value="agent\DO5K7ZB.htm">
-    <param name="Name" value="Reply via Email Command (Post Menu)">
-    <param name="Local" value="agent\Reply_via_Email_Command__Post_Menu_.htm">
     <param name="Name" value="Choose Address for Reply Dialog">
     <param name="Local" value="agent\Choose_Address_for_Reply_Dialog.htm">
     <param name="Name" value="Choose Persona for Reply dialog">
     <param name="Local" value="agent\DLG_AMBIGUOUSREPLYPERSONA.htm">
+    <param name="Name" value="Reply to All Command (Action Menu)">
+    <param name="Local" value="agent\Reply_to_All_Command__Post_Menu_.htm">
+    <param name="Name" value="Reply via Email Command (Action Menu)">
+    <param name="Local" value="agent\Reply_via_Email_Command__Post_Menu_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Reply to All Command">
@@ -4583,7 +4583,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Rescind a Usenet Post">
-    <param name="Name" value="Rescind Usenet Post command (Post menu)">
+    <param name="Name" value="Rescind Usenet Post command (Action menu)">
     <param name="Local" value="agent\Cancel_Usenet_Message_command__Post_menu_.htm">
   </object>
   <li><object type="text/sitemap">
@@ -5193,8 +5193,8 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Support Question (Post menu)">
-    <param name="Name" value="Support Question (Post menu)">
+    <param name="Name" value="Support Question (Help menu)">
+    <param name="Name" value="Support Question (Help menu)">
     <param name="Local" value="agent\Support_Question_Post_menu_.htm">
   </object>
   <li><object type="text/sitemap">
@@ -5260,6 +5260,11 @@
       <param name="Local" value="agent\Regular_Expressions_Reference.htm">
     </object>
     </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Tabbed Windows">
+    <param name="Name" value="Tabs for Open Windows">
+    <param name="Local" value="agent\Tabs_for_Open_Windows.htm">
+  </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Task Manager Window">
     <param name="Name" value="Task Manager (Menu Command)">
@@ -5828,6 +5833,11 @@
       <param name="Name" value="Navigating in Agent">
       <param name="Local" value="agent\Navigating_in_Agent.htm">
     </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Tabs">
+      <param name="Name" value="Tabs for Open Windows">
+      <param name="Local" value="agent\Tabs_for_Open_Windows.htm">
+    </object>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Windows codepage">
@@ -5851,11 +5861,6 @@
     <param name="Local" value="agent\Using_MIME_Quoted_Printable.htm">
     <param name="Name" value="Word Wrap Command (View Menu)">
     <param name="Local" value="agent\Q3JRIP.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Working directory">
-    <param name="Name" value="Agent forgets settings or loses all its data">
-    <param name="Local" value="agent\Agent_forgets_settings_or_loses_all_its_data.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Working With Desks">
