@@ -142,7 +142,7 @@ News Server Mini Tutorial Step 4|agent\News_Server_Mini_Tutorial_Step_4.htm
 News Server Mini Tutorial Step 5|agent\News_Server_Mini_Tutorial_Step_5.htm
 News Server Mini Tutorial Step 6|agent\News_Server_Mini_Tutorial_Step_6.htm
 News Server Mini Tutorial Step 7|agent\News_Server_Mini_Tutorial_Step_7.htm
-Newgroups Directory Mini Tutorial Step 1|agent\Newsgroups_Directory_Mini_Tutorial_Step_1.htm
+Newsgroups Directory Mini Tutorial Step 1 | agent\Newsgroups_Directory_Mini_Tutorial_Step_1.htm
 Newsgroups Directory Mini Tutorial Step 2|agent\Newsgroups_Directory_Mini_Tutorial_Step_2.htm
 Newsgroups Directory Mini Tutorial Step 3|agent\Newsgroups_Directory_Mini_Tutorial_Step_3.htm
 Newsgroups Directory Mini Tutorial Step 4|agent\Newsgroups_Directory_Mini_Tutorial_Step_4.htm
