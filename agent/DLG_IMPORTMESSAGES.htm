@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=625>
-<meta name=layout-width content=787>
+<meta name=layout-height content=729>
+<meta name=layout-width content=774>
 
 
 <!--(Links)=========================================================-->
@@ -129,9 +129,24 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 															color=#010100>Check 
  this box and Agent will file imported messages in the folders specified 
  by the messages' X-Folder field, overriding the other settings on this 
- </font><font style="color: #010100;"
-				color=#010100>dialog</font><font style="color: #010100;"
-												color=#010100>.</font></p>
+ dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ field can contain a full <a href="javascript:BSSCPopup('gls_Folder_Path_Name.htm');"
+							id=a3>folder path name</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a3');
+//--></script><!--}}end!kadov-->, 
+ or it can contain a single part of the full path name. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, you could use &quot;\foo\bar\zed&quot; or simply &quot;zed&quot;. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If the 
+ single part of the name matches multiple folders (e.g. there is also a 
+ &quot;foo\rab\zed&quot;) then Agent will make an arbitrary choice. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ a full path name specifies a non-existent folder, Agent will create the 
+ folder automatically, but only if its parent folders already exist. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, to create folder &quot;\foo\bar\zed&quot;, the folder &quot;\foo\bar&quot; 
+ must already exist. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you specify a single name and that folder does not exist, Agent will create 
+ a top-level folder with that name.</font></p>
 
 <p style="margin-top: 6.00pt;"><span style="font-weight: bold;"><font style="color: #010100;"
 	color=#010100>Automatically create folders</font></span></p>
@@ -168,6 +183,9 @@ kadovFilePopupInit('a2');
 
 <p style="margin-top: 6.00pt;"><a href="DLG_SAVEFILEAS.htm">Save Messages 
  As dialog</a></p>
+
+<p style="margin-top: 6.00pt;"><a href="Using_Nested_Folders.htm">Using 
+ Nested Folders</a></p>
 
 </body>
 
