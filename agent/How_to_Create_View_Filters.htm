@@ -1,43 +1,391 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>How to Create View Filters</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>How to Create View Filters</H1>
- <P style="margin-top:6.00pt;margin-bottom:11.00pt;"><font  color='#010100'>On the </font><A href="DLG_MANAGEVIEWS.htm">Manage Views dialog</A><font  color='#010100'>, you can create your own filters by entering Boolean expressions to control what is viewed.  Boolean expressions are word-based conditions that consist of two parts: </font><font  color='blue'>operands</font><font  color='#010100'> and </font><font  color='blue'>operators</font><font  color='#010100'>.  Agent tests for these conditions when determining the messages to be displayed in a specified view.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:3.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Expression operands</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The expression operands are conditions that can be tested.  They are:</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Read (as in messages that have been read)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Body (as in message body)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Watch (as in watch a thread)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Ignore (as in ignore a thread)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Keep (as in prevent a message from being purged)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Mark (as in mark a message for later retrieval)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:11.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>Incomplete (as in multipart messages with missing parts)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:3.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Expression operators</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>The expression operators that affect how the conditions are tested are listed below, in order of priority.  You can enter either the word or the symbol associated with the operand, as follows:</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  color='#010100'>not</font> (or <span style="font-weight:bold; "><font  color='blue'>!</font></span>)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font><font  color='#010100'>thread</font> (or <span style="font-weight:bold; "><font  color='blue'>+</font></span>)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>and (or <span style="font-weight:bold; "><font  color='blue'>&amp;</font></span>)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>or (or <span style="font-weight:bold; "><font  color='blue'>|</font></span>)</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:12.00pt;text-indent:-17.50pt;"><font  face='Symbol'>·<span style="font-size:8pt; font-family='Times New Roman';">&nbsp;&nbsp;&nbsp;</span></font>[low,high]</P>
- <P style="margin-top:6.00pt;margin-bottom:11.00pt;">The &quot;not&quot;, &quot;and&quot;, and &quot;or&quot; operators correspond to the standard Boolean operations.  The &quot;thread&quot; operator specifies that if the condition that follows is true, the complete thread containing the message that matched the condition should be displayed.  Also, &quot;[low,high]&quot; allows you to specify a range of lines in messages (e.g., [50,*] specifies messages that are 50 lines or more).</P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:3.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Examples of simple expressions</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;"><font  color='#010100'>Below are a few common examples:</font></P>
- <P style="margin-left:198.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-197.50pt;"><span style="font-weight:bold; ">Expression&nbsp;What Agent will do...</span></P>
- <P style="margin-left:198.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-197.50pt;">not read and not ignore and body&nbsp;Display all unread message bodies.</P>
- <P style="margin-left:198.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-197.50pt;">not read and not ignore and not incomplete&nbsp;Display all unread messages that are complete.</P>
- <P style="margin-left:198.00pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-197.50pt;">!read &amp; !ignore | keep&nbsp;Display all messages that are unread or kept.</P>
- <P style="margin-top:6.00pt;margin-bottom:11.00pt;"><font  color='#010100'>Note:  When you include a &quot;not read&quot; expression, you should almost always include &quot;not ignore&quot;, too.  That's because the ignore flag masks whether individual messages are still read or unread, and causes all messages in the thread, even those that are still individually marked unread, to be displayed as read.</font></P>
- <P style="margin-left:18.00pt;margin-top:6.00pt;margin-bottom:3.00pt;text-indent:-17.50pt;"><span style="font-weight:bold; "><font  color='blue'>Examples of advanced expressions</font></span></P>
- <P style="margin-top:6.00pt;margin-bottom:12.00pt;">You can also create advanced compound expressions, using more than one phrase.  To establish precedence, you can surround one of the phrases with parentheses <font  color='blue'>(...)</font>.  This changes the order in which Agent will evaluate the phrase.  Below are a few examples of compound expressions that use different operands and operators to create unique views:</P>
- <P style="margin-left:229.50pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-229.00pt;"><span style="font-weight:bold; ">Expression&nbsp;What Agent will do...</span></P>
- <P style="margin-left:229.50pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-229.00pt;">not read or thread (not read and watch)&nbsp;Display all unread messages.  Also, for all unread messages in watched threads, display the complete thread.</P>
- <P style="margin-left:229.50pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-229.00pt;">(thread (watch and keep)) &amp; (not read and body)&nbsp;Display only unread bodies in threads containing your own posts, if you also have created a Usenet filter to globally watch and keep any message where the author is you.</P>
- <P style="margin-left:229.50pt;margin-top:6.00pt;margin-bottom:6.00pt;text-indent:-229.00pt;">!ignore &amp; !read &amp; !incomplete &amp; [50,*]&nbsp;Display all messages that are not ignored, that are unread, that are not incomplete, and that are a minimum of 50 lines.</P>
- <P style="margin-top:6.00pt;margin-bottom:6.00pt;">Note: When you switch from a simple to advanced filter on the Manage Views dialog, Agent displays the Boolean expression that is equivalent to the simple filter that was defined.  When you switch back, Agent attempts to display the simple filter that is equivalent to the Boolean expression.  But, since expressions can define filters that cannot be defined in the simple way, the resulting simple filter may not be an exact match.</P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How to Create View Filters</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1136>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+<!--(Scripts)=======================================================-->
+
+<script LANGUAGE=JavaScript
+		TITLE="BSSC Special Effects"
+		src="..\ehlpdhtm.js"></script>
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>How to Create View Filters</h1>
+
+<p style="margin-top: 6.00pt; margin-bottom: 11.00pt;"><font style="color: #010100;"
+															color=#010100>On 
+ the </font><a href="DLG_MANAGEVIEWS.htm">Manage Views dialog</a><font 
+ style="color: #010100;"
+	color=#010100>, you can create your own filters by entering Boolean 
+ expressions to control what is viewed. Boolean expressions are word-based 
+ conditions that consist of two parts: </font><font style="color: #0000ff;"
+													color=#0000FF>operands</font><font 
+ style="color: #010100;"
+	color=#010100> and </font><font style="color: #0000ff;"
+									color=#0000FF>operators</font><font 
+ style="color: #010100;"
+	color=#010100>. Agent tests for these conditions when determining the 
+ messages to be displayed in a specified view.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 3.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Expression operands</font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>The 
+ expression operands are conditions that can be tested. They are:</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Read 
+ (as in messages that have been read)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Body 
+ (as in message body)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Watch 
+ (as in watch a thread)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Ignore 
+ (as in ignore a thread)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Keep 
+ (as in prevent a message from being purged)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Mark 
+ (as in mark a message for later retrieval)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 11.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>Incomplete 
+ (as in multipart messages with missing parts)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 3.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Expression operators</font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
+															color=#010100>The 
+ expression operators that affect how the conditions are tested are listed 
+ below, in order of priority. You can enter either the word or the symbol 
+ associated with the operand, as follows:</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><font 
+ style="color: #010100;"
+	color=#010100>not</font> (or <span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>!</font></span>)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font><font 
+ style="color: #010100;"
+	color=#010100>thread</font> (or <span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>+</font></span>)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>and 
+ (or <span style="font-weight: bold;"><font style="color: #0000ff;"
+											color=#0000FF>&amp;</font></span>)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>or 
+ (or <span style="font-weight: bold;"><font style="color: #0000ff;"
+											color=#0000FF>|</font></span>)</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 12.00pt;
+			text-indent: -17.50pt;"><font style="font-family: Symbol;"
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>[low,high]</p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 11.00pt;">The &quot;not&quot;, 
+ &quot;and&quot;, and &quot;or&quot; operators correspond to the standard 
+ Boolean operations. The &quot;thread&quot; operator specifies that if 
+ the condition that follows is true, the complete thread containing the 
+ message that matched the condition should be displayed. Also, &quot;[low,high]&quot; 
+ allows you to specify a range of lines in messages (e.g., [50,*] specifies 
+ messages that are 50 lines or more).</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 3.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Examples of simple expressions</font></span></p>
+
+<p style="margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			color: #010100;">Below are a few common examples:</p>
+
+<!--(Table)=========================================================-->
+<table x-use-null-cells
+		style="x-cell-content-align: top;
+				width: 100%;
+				border-spacing: 0;
+				border-spacing: 0px;"
+		cellspacing=0
+		width=100%>
+<col style="width: 50%;">
+<col style="width: 50%;">
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 50%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-top-style: Solid;
+			border-top-color: #000000;
+			border-top-width: 1px;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p style="font-weight: bold;">Expression</td>
+<td style="width: 50%;
+			border-top-style: Solid;
+			border-top-color: #000000;
+			border-top-width: 1px;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p style="margin-left: 198.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -197.50pt;"><span style="font-weight: bold;">&nbsp;What 
+ Agent will do...</span></td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 50%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>not read and not ignore and body&nbsp;</td>
+<td style="width: 50%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>Display all unread message bodies</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 50%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>not read and not ignore and not incomplete&nbsp;</td>
+<td style="width: 50%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>Display all unread messages that are complete.</td></tr>
+
+<tr style="x-cell-content-align: top;"
+	valign=top>
+<td style="width: 50%;
+			border-left-width: 1px;
+			border-left-color: #000000;
+			border-left-style: Solid;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>!read &amp; !ignore | keep&nbsp;</td>
+<td style="width: 50%;
+			border-right-width: 1px;
+			border-right-color: #000000;
+			border-right-style: Solid;
+			border-bottom-style: Solid;
+			border-bottom-color: #000000;
+			border-bottom-width: 1px;
+			padding-right: 10px;
+			padding-left: 10px;"
+	width=50%>
+<p>Display all messages that are unread or kept.</td></tr>
+</table>
+
+<p style="margin-top: 6.00pt; margin-bottom: 11.00pt;"><font style="color: #010100;"
+															color=#010100>Note: 
+ When you include a &quot;not read&quot; expression, you should almost 
+ always include &quot;not ignore&quot;, too. That's because the ignore 
+ flag masks whether individual messages are still read or unread, and causes 
+ all messages in the thread, even those that are still individually marked 
+ unread, to be displayed as read.</font></p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
+			margin-bottom: 3.00pt;
+			text-indent: -17.50pt;"><span style="font-weight: bold;"><font 
+ style="color: #0000ff;"
+	color=#0000FF>Examples of advanced expressions</font></span></p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 12.00pt;">You can also create 
+ advanced compound expressions, using more than one phrase. To establish 
+ precedence, you can surround one of the phrases with parentheses <font 
+ style="color: #0000ff;"
+	color=#0000FF>(...)</font>. This changes the order in which Agent will 
+ evaluate the phrase. Below are a few examples of compound expressions 
+ that use different operands and operators to create unique views:</p>
+
+<p style="margin-left: 229.50pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -229.00pt;"><span style="font-weight: bold;">Expression&nbsp;What 
+ Agent will do...</span></p>
+
+<p style="margin-left: 229.50pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -229.00pt;">not read or thread (not read and watch)&nbsp;Display 
+ all unread messages. Also, for all unread messages in watched threads, 
+ display the complete thread.</p>
+
+<p style="margin-left: 229.50pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -229.00pt;">(thread (watch and keep)) &amp; (not 
+ read and body)&nbsp;Display only unread bodies in threads containing your 
+ own posts, if you also have created a Usenet filter to globally watch 
+ and keep any message where the author is you.</p>
+
+<p style="margin-left: 229.50pt;
+			margin-top: 6.00pt;
+			margin-bottom: 6.00pt;
+			text-indent: -229.00pt;">!ignore &amp; !read &amp; !incomplete 
+ &amp; [50,*]&nbsp;Display all messages that are not ignored, that are 
+ unread, that are not incomplete, and that are a minimum of 50 lines.</p>
+
+<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;">Note: When you switch 
+ from a simple to advanced filter on the Manage Views dialog, Agent displays 
+ the Boolean expression that is equivalent to the simple filter that was 
+ defined. When you switch back, Agent attempts to display the simple filter 
+ that is equivalent to the Boolean expression. But, since expressions can 
+ define filters that cannot be defined in the simple way, the resulting 
+ simple filter may not be an exact match.</p>
+
+</body>
+
+</html>

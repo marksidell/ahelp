@@ -15,14 +15,14 @@
 <meta name="template" content="Panel Template.htt">
 <meta http-equiv=content-type content="text/html; charset=windows-1252">
 <meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
-<meta name="build tags" content="agent_5_0">
+<meta name="build tags" content=agent_5_0>
 <meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
 <meta name=generator-major-version content=0.1>
 <meta name=generator-minor-version content=1>
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1093>
+<meta name=layout-height content=1187>
 <meta name=layout-width content=779>
 
 
@@ -91,20 +91,24 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 			border-right-width: 1px;
 			background-color: #ebebeb;"
 	bgcolor=#EBEBEB>
-<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Note</span>: These 
- Release Notes are aimed towards users who are upgrading from Agent 4.x.</p>
+<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important:</span> 
+ <span style="font-weight: bold;">Agent 5.0 is </span><span style="font-weight: bold; x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ ">not</span><span 
+ style="font-weight: bold;"> backwards compatible with previous versions 
+ of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ implement nested folders we have changed some internal representations 
+ for folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Please 
+ make sure that you <a href="Backup_Your_Data.htm"
+						style="font-weight: bold;">back up your data</a> 
+ before proceeding.</span></p>
 <p class=Topic-Text-Indent>If you are a new user or upgrading from Agent 
  1.x/2.0 , please see our <a href="CM_HELPGETTINGSTARTED.htm">Getting Started 
- for New Users</a> section. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Note 
- that Agent 5.0 is <span style="font-weight: bold;">not</span> backwards 
- compatible with Agent 2.0 or Agent 1.x. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Please 
- make sure that you <a href="Backup_Your_Data.htm">back up your data</a> 
- before installing Agent 5.0</p>
+ for New Users</a> section.</p>
 <p class=Topic-Text-Indent>If you're upgrading from Agent 3.x, our <a href="Getting_Started_with_Agent_5.htm">Getting 
  Started for 3.x Users</a> section will help you catch up with what you 
  missed in Agent 4.x.</p>
 <p class=Topic-Text-Indent>If you're upgrading from Agent 4.x, read on.</p>
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</td></tr>
+<p class=Topic-Text-Indent
+	style="margin-top: 0pt;">&nbsp;</td></tr>
 </table>
 <!--begin!kadov{{--></div><!--}}end!kadov-->
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Upgrading your 
@@ -118,125 +122,106 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter
-	style="color: #000000; font-weight: normal;">Here are some of the features 
- you'll find in A</span>gent 5.0:</p>
+	style="color: #000000; font-weight: normal;">A</span>gent 5.0 includes 
+ these features:</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-top: 10.5pt;">Tabbed Windows</p>
+
+<ul style="list-style: disc;"
+	type=disc>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Each 
+ open window in Agent displays a tab so you can easily navigate among various 
+ tasks in Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ tabs to display open browser windows, the Task Manager, Composition Window, 
+ Usenet Filters window and Email Filters window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Tabs 
+ are labeled for easy navigation.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 88px;"><img src="../image/tabs.gif"
+									x-maintain-ratio=TRUE
+									style="border: none;
+											width: 631px;
+											height: 24px;
+											float: none;
+											border-style: none;
+											border-style: none;"
+									width=631
+									height=24
+									border=0></p>
 
 <ul>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Tabbed Windows</span>: Agent's <a href="Agent_s_Three_Pane_User_Interface.htm">three-pane 
- interface</a> has a new look. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
- <a href="javascript:BSSCPopup('gls_tabs.htm');"
-	id=a1>tabs</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov--> 
- to move easily among your open Agent browser, composition, Task Manager 
- and filter windows. See <a href="Tabs_for_Open_Windows.htm">Tabs for Open 
- Windows</a> for details.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Use 
+ your mouse or your keyboard to move among windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, to view your Inbox you could click the &quot;Inbox&quot; tab, 
+ above, or enter Ctrl+3.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Nested Folders</span>: Organize your <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-	id=a2>Folders Pane</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Tabs 
+ makes it much easier to use Agent's multiple browser window feature. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
+ window can focus on a different newsgroup or folder, with it's own zoom 
+ state and view filters. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ never lose your place as you work in several groups at the same time.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Indent>See <a href="Tabs_for_Open_Windows.htm">Tabs 
+ for Open Windows</a> for details.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-top: 10.5pt;">Nested Folders</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Organize 
+ your <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+		id=a2>Folders Pane</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
- into the hierarchies that fit your requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Drag 
- and drop folders where you want them; find your target folder quickly 
- using auto-complete; move/copy/import/route messages to any folder in 
- the hierarchy. Unread counts in folders &quot;roll up&quot; to the top-level 
- folder when this folder is collapsed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- <a href="Using_Nested_Folders.htm">Using Nested Folders</a> for details.</p></li>
-	
-	<li style="x-condition: WIP;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Restore Window Position</span>: Agent will 
- remember the most recent position and size of each type of window (browser, 
- filters, Task Log, Task Manager, and Composition window), for opening 
- new windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
- you open a new window of a given type, Agent will position the window 
- as the last instance of that window was positioned. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, if you always like your composition windows positioned at a particular 
- spot on the screen, Agent will always place them there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Enable 
- this using the <span style="font-weight: bold;">Remember default windows 
- positions</span> option on the <a href="DLG_CONFIG_MAINWINDOW.htm"
-									style="x-condition: WIP;">Main Window 
- panel of the Options dialog</a>.</p></li>
+ into the hierarchies that fit your requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ an example:</p></li>
 </ul>
 
 <p class=Dialog-Option-Text-Bulleted
-	style="margin-left: 112px; x-condition: WIP;">[See http://www.actsofvolition.com/archives/2005/may/thoughtsontabs 
- for ideas on tabs.]</p>
+	style="margin-left: 112px;"><img src="../image/folders_pane_nested.gif"
+									x-maintain-ratio=TRUE
+									style="width: 212px;
+											height: 318px;
+											float: none;
+											border-left-style: Solid;
+											border-top-style: Solid;
+											border-right-style: Solid;
+											border-bottom-style: Solid;
+											border-left-width: 1px;
+											border-top-width: 1px;
+											border-right-width: 1px;
+											border-bottom-width: 1px;"
+									width=212
+									height=318
+									border=1></p>
 
-<ul style="x-condition: WIP;">
+<ul>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Navigation</span>: In addition to tabbed windows, 
- Agent 5.0 has new features to help you navigate through the user interface:</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Drag 
+ and drop folders where you want them</p></li>
 	
-	<ul>
-		
-		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>As 
- you move among browser windows Agent remembers where you were in each 
- window. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Each 
- time you move to an open window Agent will focus on the message you were 
- viewing when you moved to another window.</p></li>
-		
-		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>When 
- you right-click on a desk, folder or message Agent maintains its current 
- position. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- allows you to perform an operation on another folder (e.g. Get New Headers), 
- or expand or collapse a desk or message thread without disturbing your 
- current position. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
- can open a folder in a new window by right-clicking on a folder or message. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Again, 
- your current position is not disturbed.</p></li>
-	</ul>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Find 
+ your target folder quickly using auto-complete</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Desks</span>: simplification of desk model; 
- shortcuts, etc. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Look 
- at the feedback!); show unread count;</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Move/copy/import/route 
+ messages to any folder in the hierarchy</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">RAR/PAR files</span>: let Agent take the mystery 
- out of RAR and PAR files by automatically extracting the files you want, 
- getting and using PAR files only as needed;</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Browser</span>: cancel Find dialog; add folders 
- at selected point in Folder pane; abort sort operation; hide quoted text; 
- remember folder state; <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->improved 
- joining of files; message pane icon for saved attachment that has been 
- deleted from the message;</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Views and Filters</span>: date filtering in 
- message views; Filter on Usenet message-id header field; </p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Subthreads</span>: add Watch Subthread command; 
- improvements to Ignore Subthread behavior;</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">News Servers</span>: automatically move to 
- next server in access plan when current server is unavailable;</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Task Management</span>: Go Offline command; 
- Retry Now command; status bar shows most current active task</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Unread 
+ counts in folders &quot;roll up&quot; to the top-level folder when this 
+ folder is collapsed.</p></li>
 </ul>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="x-condition: WIP;">Get More Information</p>
+<p class=Dialog-Option-Text-Indent>See <a href="Using_Nested_Folders.htm">Using 
+ Nested Folders</a> for details.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="x-condition: WIP;">There is much more. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- above is just a brief overview of what you can expect from Agent 5.0. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Details 
- are in the following topics:</p>
-
-<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
+<p class=Dialog-Option-Text-Indent>&nbsp;</p>
 
 </body>
 
