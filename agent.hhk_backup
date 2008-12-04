@@ -757,6 +757,10 @@
     <param name="Local" value="agent\Agent_forgets_settings_or_loses_all_its_data.htm">
     <param name="Name" value="Using a Command Line Parameter">
     <param name="Local" value="agent\Using_a_Command_Line_Parameter.htm">
+    <param name="Name" value="How Agent Determines the Data Folder">
+    <param name="Local" value="agent\RHB0ZR.htm">
+    <param name="Name" value="Installing Agent">
+    <param name="Local" value="agent\Installing_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Command Not Available">
@@ -2056,6 +2060,8 @@
     <param name="Name" value="Folders">
     <param name="Name" value="New Folder dialog (Folder Menu)">
     <param name="Local" value="agent\DLG_NEWFOLDER.htm">
+    <param name="Name" value="Using Nested Folders">
+    <param name="Local" value="agent\Using_Nested_Folders.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -2088,6 +2094,8 @@
       <param name="Name" value="Creating">
       <param name="Name" value="New Folder dialog (Folder Menu)">
       <param name="Local" value="agent\DLG_NEWFOLDER.htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Deleting">
@@ -2098,11 +2106,15 @@
       <param name="Name" value="Filing Messages In">
       <param name="Name" value="Filing Messages in Folders">
       <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Name Display">
       <param name="Name" value="How Folder Names Are Displayed">
       <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Removing from Desks">
@@ -2122,6 +2134,8 @@
       <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
       <param name="Name" value="Review Recent Email Command (Tools Menu)">
       <param name="Local" value="agent\Review_Recent_Email_Command.htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Schemes">
@@ -2143,6 +2157,8 @@
       <param name="Name" value="Sorting">
       <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
       <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -3687,6 +3703,11 @@
     <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Nested Folders">
+    <param name="Name" value="Using Nested Folders">
+    <param name="Local" value="agent\Using_Nested_Folders.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Networking connections">
     <param name="Name" value="Connect To dialog box">
     <param name="Local" value="agent\DLG_OPENCONNECTION.htm">
@@ -5140,6 +5161,15 @@
     <param name="Local" value="agent\SSL.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Start-In Directory">
+    <param name="Name" value="Defining a Start-In Directory">
+    <param name="Local" value="Defining_a_Start-In_Directory.htm">
+    <param name="Name" value="Installing Agent">
+    <param name="Local" value="agent\Installing_Agent.htm">
+    <param name="Name" value="How Agent Determines the Data Folder">
+    <param name="Local" value="agent\RHB0ZR.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Startup Guide for Agent Email">
     <param name="Name" value="Agent 4 Email Startup Guide">
     <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
@@ -5861,11 +5891,6 @@
     <param name="Local" value="agent\Using_MIME_Quoted_Printable.htm">
     <param name="Name" value="Word Wrap Command (View Menu)">
     <param name="Local" value="agent\Q3JRIP.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Working directory">
-    <param name="Name" value="Agent forgets settings or loses all its data">
-    <param name="Local" value="agent\Agent_forgets_settings_or_loses_all_its_data.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Working With Desks">

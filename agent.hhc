@@ -28,43 +28,11 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Release Notes">
-      <param name="Local" value="agent\Agent_4.0_Release_Notes.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Viewing HTML Messages in Agent">
-      <param name="Local" value="agent\Viewing_HTML_Messages_in_Agent.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Viewing Images in Agent">
-      <param name="Local" value="agent\Viewing_Images_in_Agent.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Using Folder Property Schemes">
-      <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Task Priorities in Agent">
-      <param name="Local" value="agent\Task_Priorities_in_Agent.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="How Crosspost Management Works">
-      <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Agent 4 Email Startup Guide">
-      <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Introduction to Route by Identity">
-      <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="How to Use the Address Book">
-      <param name="Local" value="agent\How_to_Use_the_Address_Book.htm">
+      <param name="Local" value="agent\Agent_5.0_Release_Notes.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 4">
+    <param name="Name" value="Upgrading to Agent 5">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -72,16 +40,12 @@
       <param name="Local" value="agent\Backup_Your_Data.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="Upgrading to Agent 4 From Previous Versions of Agent">
+      <param name="Name" value="Upgrading to Agent 5 From Previous Versions of Agent">
       <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Upgrading Multiple Instances of Agent">
       <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Address Book Upgrade">
-      <param name="Local" value="agent\Address_Book_Upgrade.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -215,6 +179,10 @@
         <param name="Local" value="agent\Working_With_Desks.htm">
       </object>
       <li><object type="text/sitemap">
+        <param name="Name" value="Nested Folders">
+        <param name="Local" value="agent\Using_Nested_Folders.htm">
+      </object>
+      <li><object type="text/sitemap">
         <param name="Name" value="Selecting Desks and Folders">
         <param name="Local" value="agent\DLG_FOLDERSELECTIONTIP.htm">
       </object>
@@ -289,6 +257,10 @@
     </object>
     <ul>
       <li><object type="text/sitemap">
+        <param name="Name" value="Tabbed Windows">
+        <param name="Local" value="agent\Tabs_for_Open_Windows.htm">
+      </object>
+      <li><object type="text/sitemap">
         <param name="Name" value="Navigating in Agent">
         <param name="Local" value="agent\Navigating_in_Agent.htm">
       </object>
@@ -345,6 +317,10 @@
       <li><object type="text/sitemap">
         <param name="Name" value="Using Folder Property Schemes">
         <param name="Local" value="agent\Using_Folder_Property_Schemes.htm">
+      </object>
+      <li><object type="text/sitemap">
+        <param name="Name" value="Nested Folders">
+        <param name="Local" value="agent\Using_Nested_Folders.htm">
       </object>
       </ul>
     <li><object type="text/sitemap">
@@ -730,6 +706,10 @@
     <li><object type="text/sitemap">
       <param name="Name" value="Navigating in Agent">
       <param name="Local" value="agent\Navigating_in_Agent.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Tabbed Windows">
+      <param name="Local" value="agent\Tabs_for_Open_Windows.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Using Agent's Multi-Panel Dialogs">
