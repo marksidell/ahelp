@@ -15,14 +15,14 @@
 <meta name="template" content="Panel Template.htt">
 <meta http-equiv=content-type content="text/html; charset=windows-1252">
 <meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
-<meta name="build tags" content="agent_5_0">
+<meta name="build tags" content=agent_5_0>
 <meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
 <meta name=generator-major-version content=0.1>
 <meta name=generator-minor-version content=1>
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1271>
+<meta name=layout-height content=1829>
 <meta name=layout-width content=779>
 
 
@@ -259,9 +259,92 @@ kadovFilePopupInit('a2');
 </ul>
 
 <p class=Dialog-Option-Text-Indent>See <a href="Using_Nested_Folders.htm">Using 
- Nested Folders</a> for details.</p>
+ Nested Folders</a> for details. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ <a href="Nested_Folders_and_Desks%2c_Example_1.htm">Nested Folders and 
+ Tabs: Example</a> to see one of many ways to take advantage of these new 
+ features.</p>
 
-<p class=Dialog-Option-Text-Indent>&nbsp;</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Restore the State 
+ of Open Windows When Restarting Agent</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ now gives you the option of restoring all windows which were open when 
+ you last closed Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ the <a href="DLG_CONFIG_MAINWINDOW.htm">Main Window Panel of the Options 
+ Dialog</a> for full details <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ is how Agent restores various window types:</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>All 
+ browser windows re-open in the same tab position and pane layout (organization 
+ of panes and margin positions), positioned on the last selected message.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="javascript:BSSCPopup('Log_Window_1.htm');"
+	id=a7>Task Log</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ window always opens empty. In other words, Agent does not store log entries 
+ when it closes..</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ Active Task pane <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->always 
+ opens empty.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="Email_Filters_Window.htm">Email Filter</a> and <a href="YR8G82.htm">Usenet 
+ Filter</a> windows remember the last selected item.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ <a href="javascript:BSSCPopup('gls_Composition_Window.htm');"
+	id=a8>Composition window</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ is restored only if you saved (as a draft) the message you were composing 
+ previously. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ other words, if you open a brand-new composition window, and do nothing 
+ or choose not to save your edits when you close Agent, the window will 
+ not get restored.</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you don't want this new behavior, check the option <span style="font-weight: bold;">Open 
+ a single browser window</span> in the Main Window panel. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will then behave as in previous releases.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ Main Window panel option <span style="font-weight: bold;">Remember default 
+ window positions </span>tells Agent to remember the most recent position 
+ and size of each type of window (browser, filters, task log, task manager, 
+ and composition window), for opening new windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you open a new window of a given type, Agent will position the window 
+ as the last instance of that window was positioned. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you always like your composition windows positioned at a particular 
+ spot on the screen, Agent will always place them there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ records each window type's position and size whenever you close a window 
+ of that type.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Startup Problems 
+ Fixed</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed several issues that caused Agent to crash when starting. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Not 
+ only will the program now start correctly but in many cases you will receive 
+ a warning letting you know that Agent has identified and will repair the 
+ problem.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+&nbsp; 
+
+<!--begin!kadov{{--><br><!--}}end!kadov--><!--kadov_tag{{<implicit_p>}}-->&nbsp;
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 </body>
 
