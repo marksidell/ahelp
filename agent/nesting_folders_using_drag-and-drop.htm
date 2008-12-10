@@ -19,7 +19,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1104>
+<meta name=layout-height content=1261>
 <meta name=layout-width content=774>
 
 
@@ -95,7 +95,14 @@ kadovFilePopupInit('a1');
  indicating where the folder will end up. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  rule of thumb is this: Wherever you see the red line, the folder you're 
  moving will end up just to the left of the line. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(In 
- fact, there is a small arrowhead on the red line to indicate this.</p></li>
+ fact, there is a small arrowhead at the left edge of the red line to indicate 
+ this.)</p></li>
+</ul>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Within 
+ these guidelines:</p>
+
+<ul>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
  cannot make a folder a child of itself.</p></li>
@@ -104,8 +111,22 @@ kadovFilePopupInit('a1');
  can't move a folder so as to separate other folders from their parent, 
  even if the folder being orphaned is the one you're moving.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Accordingly, 
- it's possible that some moves will have no effect.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ folder (or desk) <span style="font-style: italic;">above</span> the insertion 
+ point determines how far to the right you can drag. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ are allowed to drag one level below that folder, so as to make the folder 
+ being moved a direct sub-folder of the folder above the insertion point.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ folder <span style="font-style: italic;">below</span> the insertion point 
+ determines how far to the left you can drag. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ are allowed to drag left only to the same level as the folder below, so 
+ as to make the folder being moved a sibling of that folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(This 
+ is to prevent a folder from being dropped so as to orphan the folders 
+ below it.)</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>It's 
+ possible that some moves will have no effect.</p></li>
 </ul>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Making A Folder 
@@ -122,10 +143,10 @@ kadovFilePopupInit('a1');
 <!--(Table)=========================================================-->
 <!--begin!kadov{{--><div align=center><!--}}end!kadov-->
 <table x-use-null-cells
-		style="border-spacing: 0px;
-				float: aligncenter;
+		style="float: aligncenter;
 				x-cell-content-align: Top;
 				width: 98.276%;
+				border-spacing: 0px;
 				border-spacing: 0px;"
 		cellspacing=0
 		width=98.276%>
@@ -335,10 +356,10 @@ kadovFilePopupInit('a1');
 <!--(Table)=========================================================-->
 <!--begin!kadov{{--><div align=center><!--}}end!kadov-->
 <table x-use-null-cells
-		style="border-spacing: 0px;
-				float: aligncenter;
+		style="float: aligncenter;
 				x-cell-content-align: Top;
 				width: 98.276%;
+				border-spacing: 0px;
 				border-spacing: 0px;"
 		cellspacing=0
 		width=98.276%>
@@ -532,7 +553,9 @@ kadovFilePopupInit('a1');
 <!--begin!kadov{{--></div><!--}}end!kadov-->
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note 
+ that you can also move the folder left and slightly up, where you will 
+ see the same options. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
