@@ -15,14 +15,14 @@
 <meta name="template" content="Panel Template.htt">
 <meta http-equiv=content-type content="text/html; charset=windows-1252">
 <meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
-<meta name="build tags" content="agent_5_0">
+<meta name="build tags" content=agent_5_0>
 <meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
 <meta name=generator-major-version content=0.1>
 <meta name=generator-minor-version content=1>
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1917>
+<meta name=layout-height content=2072>
 <meta name=layout-width content=779>
 
 
@@ -196,27 +196,70 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov--> 
  into the hierarchies that fit your requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
- an example:</p></li>
+ an example, with a Folders Pane with all folders collapsed (desks are 
+ expanded) on the left, all folders expanded on the right.</p></li>
 </ul>
 
-<p class=Dialog-Option-Text-Bulleted
-	style="margin-left: 112px;"><img src="../image/folders_pane_nested.gif"
-									x-maintain-ratio=TRUE
-									style="width: 212px;
-											height: 318px;
-											float: none;
-											border-left-style: Solid;
-											border-top-style: Solid;
-											border-right-style: Solid;
-											border-bottom-style: Solid;
-											border-left-width: 1px;
-											border-top-width: 1px;
-											border-right-width: 1px;
-											border-bottom-width: 1px;"
-									width=212
-									height=318
-									border=1></p>
+<!--(Table)=========================================================-->
+<!--begin!kadov{{--><div align=center><!--}}end!kadov-->
+<table x-use-null-cells
+		style="x-cell-content-align: top;
+				border-spacing: 0;
+				width: 66.667%;
+				float: aligncenter;"
+		width=66.667%
+		cellspacing=0>
+<col style="width: 50%;">
+<col style="width: 50%;">
 
+<tr valign=top>
+<td style="padding-right: 10px;
+			padding-left: 10px;
+			border-right-style: none;
+			border-left-style: none;
+			border-top-style: none;
+			border-bottom-style: none;"
+	width=50%>
+<p><img src="../image/folders_pane_expanded_partial.gif"
+		x-maintain-ratio=TRUE
+		style="border-left-style: Solid;
+				border-left-width: 1px;
+				border-right-style: Solid;
+				border-right-width: 1px;
+				border-top-style: Solid;
+				border-top-width: 1px;
+				border-bottom-style: Solid;
+				border-bottom-width: 1px;
+				width: 245px;
+				height: 185px;
+				float: none;"
+		width=245
+		height=185
+		border=1></td>
+<td style="padding-right: 10px;
+			padding-left: 10px;
+			border-top-style: none;
+			border-bottom-style: none;
+			border-right-style: none;"
+	width=50%>
+<p><img src="../image/folders_pane_expanded.gif"
+		x-maintain-ratio=TRUE
+		style="border-left-style: Solid;
+				border-left-width: 1px;
+				border-right-style: Solid;
+				border-right-width: 1px;
+				border-top-style: Solid;
+				border-top-width: 1px;
+				border-bottom-style: Solid;
+				border-bottom-width: 1px;
+				width: 247px;
+				height: 380px;
+				float: none;"
+		width=247
+		height=380
+		border=1></td></tr>
+</table>
+<!--begin!kadov{{--></div><!--}}end!kadov-->
 <ul>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Continue 
@@ -224,8 +267,9 @@ kadovFilePopupInit('a2');
  folders <a href="Nested_Folders_and_Desks%2c_Example_1.htm">mesh seamlessly 
  with Agent’s desks</a>.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Drag 
- and drop folders where you want them</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
+ href="Nesting_Folders_Using_Drag-and-Drop.htm">Drag and drop folders</a> 
+ where you want them</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Find 
  your target folder quickly using auto-complete. For example, type in &quot;fa&quot;, 
@@ -235,19 +279,19 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Bulleted
 	style="margin-left: 112px;"><img src="../image/folders_auto_complete.gif"
 									x-maintain-ratio=TRUE
-									style="width: 239px;
-											height: 77px;
-											float: none;
+									style="border-left-style: Solid;
 											border-left-width: 1px;
-											border-left-style: Solid;
-											border-top-width: 1px;
-											border-top-style: Solid;
-											border-right-width: 1px;
 											border-right-style: Solid;
+											border-right-width: 1px;
+											border-top-style: Solid;
+											border-top-width: 1px;
+											border-bottom-style: Solid;
 											border-bottom-width: 1px;
-											border-bottom-style: Solid;"
-									width=239
-									height=77
+											width: 197px;
+											height: 51px;
+											float: none;"
+									width=197
+									height=51
 									border=1></p>
 
 <ul>
@@ -347,6 +391,18 @@ kadovFilePopupInit('a8');
  example, if the contact name was Yogi Bear and the email address was yogi@jellystone.gov 
  then the search string &quot;ry&quot; would match this record (last letter 
  of the name, first letter of the address).</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Newsgroup 
+ folders with a leading &quot;0&quot; (zero) in their names were created 
+ with empty Usenet access plans. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent's 
+ Usenet subject abbreviation feature failed on some &quot;interesting&quot; 
+ subject names, causing Agent to crash.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
