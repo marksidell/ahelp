@@ -22,7 +22,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2372>
+<meta name=layout-height content=2924>
 <meta name=layout-width content=779>
 
 
@@ -384,10 +384,87 @@ kadovFilePopupInit('a8');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Filter Usenet 
+ Message by Message-ID</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
- can now filter Usenet messages by message-id.</p>
+ can now filter Usenet messages by message-id. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can be a great spam-fighting feature. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Some 
+ posters may be clever in how they mix up the subject and author fields 
+ of spam messages, but often the messages they send have a common factor 
+ in each message-id.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
+ can use any or all characters in the message-id for filtering. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you see a a message-id like <span style="font-style: italic;">beff99a9-ad20-4f3c-be66-6b4495a53fa3@v42g2000yqv.googlegroups.com</span> 
+ you can paste this entire id into the filter window, or just parts that 
+ you think can identify a particular poster. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may need to experiment with this, so you may not want to delete messages 
+ by filtering until you are sure your filtering is doing what you want.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Of 
+ course, you can combine message-id's with <a href="Agent_s_Expression_Language.htm">Agent's 
+ expression language</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">Examples:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 104px;">To ignore or watch posts from Google Groups:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 104px;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->message-id: 
+ {google}</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 104px;">To ignore or watch Agent posts:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 104px;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->message-id: 
+ {4ax\.com}</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Take 
+ a look at <a href="DLG_ADDMSGFILTER.htm">Adding Usenet Filters</a> for 
+ additional help.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="x-condition: WIP;">Faster Sample-by-Date</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: WIP;">Today's Usenet service provides offer groups 
+ with literally millions of messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent's 
+ sampling features are designed to let you try the newsgroup without downloading 
+ a large number of headers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
+ previous versions, if you selected to sample by date, i.e. specify how 
+ many days back you want to sample the group, for a large group this could 
+ be a very slow process. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ alternative was to sample by the number of headers, which is much faster. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The problem 
+ with this approach is, you really have no idea how far back you might 
+ go. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may have to try several times to get what you want.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: WIP;">With Agent 5.0, sample by date will in most 
+ cases be much faster (in some cases as much as 90% or more), allowing 
+ you to view a newsgroup back to a specific date without waiting forever 
+ for the process to complete.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: WIP;">This feature is per-server and is optional, 
+ but is turned on for all your news servers. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ for some reason a particular news server has problems with this approach, 
+ you can turn it off for that server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Open 
+ the news server panel for that server (Tools menu, Servers and Accounts 
+ dialog), click the <span style="font-weight: bold;">Advanced Options</span> 
+ button and uncheck ...</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: WIP;">&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
  viewing messages it's easy to hit the wrong key on your keyboard, and 
@@ -404,8 +481,8 @@ kadovFilePopupInit('a8');
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Startup Problems 
  Fixed</p>
 
-<p class=Dialog-Option-Text-Indent>We fixed several issues that caused 
- Agent to crash when starting. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Not 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ fixed several issues that caused Agent to crash when starting. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Not 
  only will the program now start correctly but in many cases you will receive 
  a warning letting you know that Agent has identified and will repair the 
  problem.</p>
