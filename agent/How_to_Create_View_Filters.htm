@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1136>
+<meta name=layout-height content=1208>
 <meta name=layout-width content=774>
 
 
@@ -170,17 +170,30 @@
 
 <p style="margin-left: 18.00pt;
 			margin-top: 6.00pt;
+			text-indent: -17.50pt;
+			margin-bottom: 6pt;"><font style="font-family: Symbol;"
+										face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>[low,high]</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
 			margin-bottom: 12.00pt;
 			text-indent: -17.50pt;"><font style="font-family: Symbol;"
-											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;</span></font>[low,high]</p>
+											face=Symbol>·<span style="font-size: 8pt; font-family='Times: New Roman;">&nbsp;&nbsp;&nbsp;&lt;</span></font>days-ago-first, 
+ days-ago-last&gt;</p>
 
 <p style="margin-top: 6.00pt; margin-bottom: 11.00pt;">The &quot;not&quot;, 
  &quot;and&quot;, and &quot;or&quot; operators correspond to the standard 
  Boolean operations. The &quot;thread&quot; operator specifies that if 
  the condition that follows is true, the complete thread containing the 
- message that matched the condition should be displayed. Also, &quot;[low,high]&quot; 
+ message that matched the condition should be displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&quot;[low,high]&quot; 
  allows you to specify a range of lines in messages (e.g., [50,*] specifies 
- messages that are 50 lines or more).</p>
+ messages that are 50 lines or more). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&lt;days-ago-first, 
+ days-ago-last&gt; allows you to specify a date range to view only message 
+ received in that date range. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, &lt;1, 1&gt; displays messages from yesterday, &lt;0,*&gt; displays 
+ today's messages, &lt;*,10&gt; displays messages from the beginning of 
+ time until 10 days ago, &lt;10,*&gt; displays messages from 10 days ago 
+ up to the present.</p>
 
 <p style="margin-left: 18.00pt;
 			margin-top: 6.00pt;
@@ -197,7 +210,7 @@
 <table x-use-null-cells
 		style="x-cell-content-align: top;
 				width: 100%;
-				border-spacing: 0;
+				border-spacing: 0px;
 				border-spacing: 0px;"
 		cellspacing=0
 		width=100%>
