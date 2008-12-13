@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=58174>
+<meta name=layout-height content=58286>
 <meta name=layout-width content=774>
 
 
@@ -1100,13 +1100,26 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Ini-Text>The maximum size HTML image Agent will download. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  number is in bytes. The default is 2097152 byes (2MB).</p>
 
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>MaxBinSearchCount=256</p>
+
+<p class=Ini-Text>Agent uses a binary search when performing a sample-by-date. 
+ Agent performs this binary search only if the total number of messages 
+ to be checked is at least 256. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is because the binary search itself takes time, making it not worth doing 
+ for a small number of messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ binary search algorithm &quot;declares victory&quot; when it gets within 
+ 256 messages of the correct one. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ parameter specifies the limit Agent will use when doing the search..</p>
+
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p><a name=AZHM0FJ></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>[View]</font></span></p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0; margin-bottom: 0;"><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(</p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>UILanguage=&lt;lng&gt;</font></p>
