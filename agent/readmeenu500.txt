@@ -1,8 +1,12 @@
 Agent 5.0 is the latest version of Forte's newsreader and email client.  This release includes:
 
-   * Tabbed windows for easy access to all open windows.
    * Nested folders
-   * Numerous bug fixes
+   * Tabbed windows for easy access to all open windows.
+   * Retain/restore state of all open windows
+   * Filter Usenet Message by Message-ID
+   * Faster sample by date
+   * Date filtering in message views
+   * Bug fixes
 
 
 After you install Agent, please consult the Release Notes in the online help for more details.  Select menu option Help | Release Notes, or see the Release Notes on our web site at:
