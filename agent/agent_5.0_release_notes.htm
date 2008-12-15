@@ -22,7 +22,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=3436>
+<meta name=layout-height content=3572>
 <meta name=layout-width content=779>
 
 
@@ -485,31 +485,51 @@ kadovFilePopupInit('a3');
  keep, or watch, or ... any combination of various message properties. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 5.0 
  adds the ability to view only messages retrieved in a specified date range. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
- how it works:</p>
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
 <p class=Dialog-Option-Text-Indent>Open the <a href="DLG_MANAGEVIEWS.htm">Manage 
- Views dialog</a> and select the <span style="font-weight: bold;">Advanced 
- View</span> tab.</p>
+ Views dialog</a>, on the <span style="font-weight: bold;">View</span> 
+ menu, <span style="font-weight: bold;">Custom Message View</span> flyout. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(You can 
+ also click the binoculars at the top of the <span style="font-weight: bold;">Message 
+ List</span> pane, then click the <span style="font-weight: bold;">Manage 
+ Views</span> button.)</p>
 
 <p class=Dialog-Option-Text-Indent
-	style="margin-left: 88px;">(To navigate here first click the binoculars 
- icon at the top of the <span style="font-weight: bold;">Message List pane</span>, 
- then click <span style="font-weight: bold;">Manage Views</span>, or select 
- <span style="font-weight: bold;">Custom Message View</span> from the <span 
- style="font-weight: bold;">View menu</span>, then select <span style="font-weight: bold;">Manage 
- Views</span> from the flyout menu. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Notice 
- that on this dialog there are two tabs, <span style="font-weight: bold;">Simple 
- View</span><span> and </span><span style="font-weight: bold;">Advanced 
- View</span><span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Select 
- </span><span style="font-weight: bold;">Advanced View.</span>)</p>
+	style="margin-left: 48px;"><span>You specify an earliest date and a 
+ latest date. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ filter selects those messages that fall within the specified times. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't specify an earliest date then Agent will select all messages 
+ from the very earliest in the folder up to the latest date. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you don't specify a latest date then Agent selects all messages from the 
+ earliest date to the present. <!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->(Of 
+ course if you select neither, Agent selects all messages, subject to other 
+ filters you may have defined.)</span></p>
 
-<p class=Dialog-Option-Text-Indent>A date expression is defined with the 
- form: &lt;days-ago-first,days-ago-last&gt;, i.e. the expression is two 
- numbers enclosed in angle brackets, separated by a comma.</p>
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;"><span style="font-weight: bold;">Simple 
+ View</span>:</p>
 
-<p class=Dialog-Option-Text-Indent>The filter selects those messages with 
- dates that fall within the specified range of days. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;"><span>Check the box in front of the filter 
+ you want to enable, then specify the number of days or weeks prior to 
+ the current day as the value for the filter. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will tell you what the actual date will be so you can verify this is the 
+ value you want.</span></p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;"><span style="font-weight: bold;">Advanced 
+ View</span>:</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;">A date expression is defined with the form: 
+ &lt;days-ago-earliest,days-ago-latest&gt;, i.e. the expression is two 
+ numbers (the number of days) enclosed in angle brackets, separated by 
+ a comma.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;">The filter selects those messages with dates 
+ that fall within the specified range of days. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  example, the expression &lt;1,1&gt; selects messages from yesterday (one 
  day ago). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  wildcard &quot;*&quot; may be used to specify no limit for one of the 
@@ -518,14 +538,17 @@ kadovFilePopupInit('a3');
  through 10 days ago. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->And, 
  &lt;10,*&gt; selects all messages from 10 days ago through the present.</p>
 
-<p class=Dialog-Option-Text-Indent>For new installations we added the pre-defined 
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 60px;">For new installations we added the pre-defined 
  filter &quot;Messages Posted in Last 7 Days&quot;, which has the expression 
  &quot;&lt;7,*&gt;&quot;.</p>
 
-<p class=Dialog-Option-Text-Indent>To create a filter called &quot;Today&quot; 
+<p class=Dialog-Option-Text-Indent
+	style="x-condition: WIP;">To create a filter called &quot;Today&quot; 
  that views only messages received today, in the <span style="font-weight: bold;">Manage 
  Views</span> dialog, click <span style="font-weight: bold;">Add</span>, 
- and in the <a href="DLG_ADDVIEW.htm">Add View dialog</a> type &quot;Today&quot;. 
+ and in the <a href="DLG_ADDVIEW.htm"
+				style="x-condition: WIP;">Add View dialog</a> type &quot;Today&quot;. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Click the 
  Advanced View tab and in the <span style="font-weight: bold;">Boolean 
  Expression</span> box enter &lt;0,*&gt;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Click 
@@ -537,7 +560,11 @@ kadovFilePopupInit('a3');
  <a href="How_to_Create_View_Filters.htm">How to Create View Filters</a> 
  for more information.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Note: 
+ When implementing date filters we also added line filtering to the <span 
+ style="font-weight: bold;">Simple View</span> tab. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Previously 
+ it was available only on the <span style="font-weight: bold;">Advanced 
+ View</span> tab.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Other Features</p>
 
