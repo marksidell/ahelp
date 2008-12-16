@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=58286>
+<meta name=layout-height content=59545>
 <meta name=layout-width content=774>
 
 
@@ -380,6 +380,15 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Ini-Head>JunkUid=&lt;uid&gt;</p>
 
 <p class=Ini-Text>The UID assigned to the junk folder.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>UseForwardSlash=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, use a forward slash when displaying full folder 
+ names. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ false, use a backward slash. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ false)</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
@@ -1113,13 +1122,36 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  256 messages of the correct one. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  parameter specifies the limit Agent will use when doing the search..</p>
 
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>MinBinSearchCount=&lt;n&gt;</p>
+
+<p class=Ini-Text>For the sample headers binary search algorithm, the minimum 
+ size of the next range to be tested at which the program stops and declares 
+ victory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ this point, the desired date is assumed to be somewhere in the final range. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ 256)</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>MaxBinSearchGap=&lt;n&gt;</p>
+
+<p class=Ini-Text>For the sample headers binary search algorithm, how large 
+ a range of article numbers to try to retrieve when the program is unable 
+ to retrieve a particular header. The program retrieves +- n headers around 
+ the missing header. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ 10)</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p><a name=AZHM0FJ></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>[View]</font></span></p>
 
-<p style="margin-top: 0; margin-bottom: 0;"><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(</p>
+<p style="margin-top: 0; margin-bottom: 0;"><!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>UILanguage=&lt;lng&gt;</font></p>
@@ -1197,16 +1229,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>InitialFoldersView=&lt;bZoom&gt;,&lt;uidZoomedDesk&gt;,&lt;uidCollapsed0&gt;,...&lt;uidCollapsedN&gt;</font></p>
+<p style="x-condition: WIP; color: #0000ff;">InitialFoldersView=&lt;bZoom&gt;,&lt;uidZoomedDesk&gt;,&lt;uidCollapsed0&gt;,...&lt;uidCollapsedN&gt;</p>
 
-<p style="margin-left: 14.40pt;">The initial folder pane view.</p>
+<p style="margin-left: 14.40pt; x-condition: WIP;">The initial folder pane 
+ view.</p>
 
-<p style="margin-left: 14.40pt;">When &lt;bZoom&gt; is true, a single desk 
- is displayed; otherwise all desks are displayed. &lt;uidZoomedDesk&gt; 
+<p style="margin-left: 14.40pt; x-condition: WIP;">When &lt;bZoom&gt; is 
+ true, a single desk is displayed; otherwise all desks are displayed. &lt;uidZoomedDesk&gt; 
  is the UID of the zoomed desk to display.</p>
 
-<p style="margin-left: 14.40pt;">&lt;uidCollapsed0&gt;,…&lt;uidCollapsedN&gt; 
+<p style="margin-left: 14.40pt; x-condition: WIP;">&lt;uidCollapsed0&gt;,…&lt;uidCollapsedN&gt; 
  are the UIDs of desks that should be collapsed. All other desks are displayed 
  expanded.</p>
 
@@ -1412,26 +1444,28 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-left: 14.40pt;">When true, Agent remembers the last message 
  that was selected in the previous session and repositions itself on that 
- message when Agent is restarted. Default is true.&nbsp;</p>
+ message when Agent is restarted. Default is true.</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>LastMessageTag=&lt;tag&gt;</font></p>
+<p style="x-condition: WIP; color: #0000ff;">LastMessageTag=&lt;tag&gt;</p>
 
-<p style="margin-left: 14.40pt;">A tag identifying the last message and 
- window state, used when ReturnToMessage is true.</p>
+<p style="margin-left: 14.40pt; x-condition: WIP;">A tag identifying the 
+ last message and window state, used when ReturnToMessage is true.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: WIP;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>LastMonitorView=&lt;bZoomed&gt;,&lt;nFocusPane&gt;</font></p>
+<p style="x-condition: WIP; color: #0000ff;">LastMonitorView=&lt;bZoomed&gt;,&lt;nFocusPane&gt;</p>
 
-<p style="margin-left: 14.40pt;">The saved zoomed state and focus pane 
- for the Task Manager window, used to restore the state when opening the 
- window.</p>
+<p style="margin-left: 14.40pt; x-condition: WIP;">The saved zoomed state 
+ and focus pane for the Task Manager window, used to restore the state 
+ when opening the window.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: WIP;">&nbsp;</p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>BrowserLayoutMode=&lt;n&gt;</font></p>
@@ -1531,15 +1565,64 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
 
-<p style="color: #0000ff;">MomModeCmds=&lt;10195,10163,10165,13439,12341,13773&gt;</p>
+<p class=Ini-Head>ShowTabs=&lt;bool&gt;</p>
 
-<p style="margin-left: 14.40pt;">This option is a list of the decimal IDs 
- for the commands to be ignored. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
- the <span style="font-weight: bold;">Disable view menu accelerators for 
- Mom</span> checkbox on the <a href="DLG_CONFIG_MAINWINDOW.htm">Options 
- dialog, Main Window panel</a>.</p>
+<p class=Ini-Text>When true, display tabs for open windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ true)</p>
 
-<p style="margin-left: 14.40pt;">&nbsp;</p>
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ChooseFolderPosition=&lt;WINDOWPLACEMENT&gt;</p>
+
+<p class=Ini-Text>The size and position of the Choose Folder dialog box, 
+ as WINDOWPLACEMENT values.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>RestoreWindows=&lt;n&gt;</p>
+
+<p style="margin-left: 14.40pt;">How to restore Windows when restarting 
+ the program. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ 1)</p>
+
+<p style="margin-left: 14.40pt;">0 Restore a single browser window</p>
+
+<p style="margin-left: 14.40pt;">1 Restore all windows</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>UseDefaultPositions=&lt;bool&gt;</p>
+
+<p style="margin-left: 14.40pt;">When true, save the positions of all windows 
+ and restore them to the saved positions. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ true)</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>MomMode=&lt;bool&gt;</p>
+
+<p style="margin-left: 14.40pt;">When true, disable the set of keyboard 
+ accelerators defined by INI option MomModeCmds. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ false)</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>MomModeCmds=&lt;id&gt;[,&lt;id&gt;...]</p>
+
+<p style="margin-left: 14.40pt;">A list of menu IDs for the keyboard accelerators 
+ to be ignored, when MomMode is true.</p>
+
+<p style="margin-left: 14.40pt;">(Default: 10195,10163,10165,13439,12341,10156,13773)</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>DisableScrollLock=&lt;bool&gt;</p>
+
+<p style="margin-left: 14.40pt;">When true, disable the Scroll Lock key. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
+ false)</p>
+
+<p>&nbsp;</p>
 
 <p><a name=DV8O_JM></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
@@ -3629,108 +3712,158 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  the color specified by the RGB values. Otherwise, it uses the color specified 
  by the &lt;source&gt; parameter, as follows:</p>
 
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_CUSTOM 0</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_BROWSER_BG 1</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_BROWSER_BGHL 2</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_BROWSER_FG 3</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_BROWSER_FGHL 4</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_BG 5</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_BGHL 6</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_FG 7</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_FGHL 8</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_QUOTED 9</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_TEXT_URL 10</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_WINDOW_BG 11</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_WINDOW_BGHL 12</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_WINDOW_FG 13</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_WINDOW_FGGRAY 14</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_WINDOW_FGHL 15</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_3D_FACE 16</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_3D_SHADOW 17</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_3D_HL 18</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_3D_FG 19</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_CAPTION_ACTIVE 20</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_CAPTION_INACTIVE 21</p>
+
+<p style="margin-left: 59px;">SYSCOLOR_3D_DKSHADOW 22</p>
+
+<p style="margin-left: 59px;">DEFCOLOR_BROWSER_DROP 23</p>
+
 <ol>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor background for 
  caution</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor background for 
  conflicts</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor background when 
  certain</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor memorize foreground</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor table cell background</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor table cell foreground</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Advisor table header 
  background</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">BrowserBG</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">BrowserBGHL</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">BrowserFG</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">BrowserFGHL</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Message body pane advisor 
  background</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">Message body pane advisor 
  text</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextBG</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextBGHL</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextFG</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextFGHL</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextQuoted</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">TextURL</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System window background</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System window background 
  highlighted</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System window text</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System gray text</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System highlighted text</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System 3D face</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System 3D shadow</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System 3D highlight</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System button text</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System active window 
  caption</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System inactive window 
  caption</p></li>
 	
-	<li style="margin-left: 20.40pt;"
+	<li style="margin-left: 20.40pt; x-condition: WIP;"
 		class=kadov-p><p style="margin-bottom: 0;">System 3D dark shadow</p></li>
 </ol>
 
@@ -4176,21 +4309,23 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>View=&quot;559 0&quot;</font></p>
+<p style="x-condition: WIP; color: #0000ff;">View=&quot;559 0&quot;</p>
 
-<p style="margin-left: 14.40pt;">This parameter indicates the folder(s) 
- that you want to view in the Email Filters window. The default value, 
- &quot;559 0&quot;, corresponds to the following two values on the <a href="DLG_MAILFILTERVIEW.htm">Select 
- View</a> dialog (choose Select View from the Filter menu when the Email 
- Filters window is open): <span style="x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ ">Value 
+<p style="margin-left: 14.40pt; x-condition: WIP;">This parameter indicates 
+ the folder(s) that you want to view in the Email Filters window. The default 
+ value, &quot;559 0&quot;, corresponds to the following two values on the 
+ <a href="DLG_MAILFILTERVIEW.htm"
+	style="x-condition: WIP;">Select View</a> dialog (choose Select View 
+ from the Filter menu when the Email Filters window is open): <span style="x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ ">Value 
  1</span> (&quot;Leave on server&quot;): 559 means that this option is 
  enabled, while 1583 means that the option is disabled. <span style="x-text-underline: normal; /*begin!kadov{{*/ text-decoration: underline; /*}}end!kadov*/ ">Value 
  2</span> (&quot;File in folder&quot;): 0=the view &quot;All Folders&quot;, 
  23774=the ID for the first new folder created, 2377 is the ID for the 
  second new folder created, etc.</p>
 
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-top: 0;
+			margin-bottom: 0;
+			x-condition: WIP;">&nbsp;</p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>KillDefaults=&quot;Any-Sender 1 1 0 23773 0 400 0 
@@ -4491,20 +4626,18 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>View=&quot;895 0&quot;</font></p>
+<p style="x-condition: Obsolete; color: #0000ff;">View=&quot;895 0&quot;</p>
 
-<p style="margin-left: 14.40pt;">This parameter contains two numbers. The 
- first number indicates which kill or watch options are selected on the 
- <a href="DLG_SELECTVIEW.htm">Select View dialog</a>. (Access this dialog 
- by opening the Usenet Filters window and choosing &quot;Select View&quot; 
- from the Filters window.) The second number applies to Email filters only. 
- It indicates the ID number of the folder being viewed. The different folder 
- Ids are as follows: 0 is the view &quot;All Folders&quot;, 23774 is the 
- ID for the first new folder created, 2377 is the ID for the second new 
- folder created, etc.</p>
-
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
+<p style="margin-left: 14.40pt; x-condition: Obsolete;">This parameter 
+ contains two numbers. The first number indicates which kill or watch options 
+ are selected on the <a href="DLG_SELECTVIEW.htm"
+						style="x-condition: Obsolete;">Select View dialog</a>. 
+ (Access this dialog by opening the Usenet Filters window and choosing 
+ &quot;Select View&quot; from the Filters window.) The second number applies 
+ to Email filters only. It indicates the ID number of the folder being 
+ viewed. The different folder Ids are as follows: 0 is the view &quot;All 
+ Folders&quot;, 23774 is the ID for the first new folder created, 2377 
+ is the ID for the second new folder created, etc.</p>
 
 <p><font style="color: #0000ff;"
 		color=#0000FF>AuthorPasteMode=&lt;n&gt;</font></p>
@@ -4822,6 +4955,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-left: 14.40pt;">The last action selected on the <a href="DLG_GLOBALSEARCH.htm">Find 
  Global window</a> dialog.</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>SubFolders=&lt;bool&gt;</p>
+
+<p style="margin-left: 14.40pt;">When true, search sub-folders.</p>
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
 
