@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=59545>
+<meta name=layout-height content=59369>
 <meta name=layout-width content=774>
 
 
@@ -1111,7 +1111,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Ini-Text>&nbsp;</p>
 
-<p class=Ini-Head>MaxBinSearchCount=256</p>
+<p class=Ini-Head>MinBinSearchCount=&lt;n&gt;</p>
 
 <p class=Ini-Text>Agent uses a binary search when performing a sample-by-date. 
  Agent performs this binary search only if the total number of messages 
@@ -1119,33 +1119,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  is because the binary search itself takes time, making it not worth doing 
  for a small number of messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  binary search algorithm &quot;declares victory&quot; when it gets within 
- 256 messages of the correct one. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- parameter specifies the limit Agent will use when doing the search..</p>
-
-<p class=Ini-Text>&nbsp;</p>
-
-<p class=Ini-Head>MinBinSearchCount=&lt;n&gt;</p>
-
-<p class=Ini-Text>For the sample headers binary search algorithm, the minimum 
- size of the next range to be tested at which the program stops and declares 
- victory. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
+ 256 messages of the correct one. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->At 
  this point, the desired date is assumed to be somewhere in the final range. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
  256)</p>
 
 <p class=Ini-Head>&nbsp;</p>
-
-<p class=Ini-Head>MaxBinSearchGap=&lt;n&gt;</p>
-
-<p class=Ini-Text>For the sample headers binary search algorithm, how large 
- a range of article numbers to try to retrieve when the program is unable 
- to retrieve a particular header. The program retrieves +- n headers around 
- the missing header. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default: 
- 10)</p>
-
-<p class=Ini-Text>&nbsp;</p>
-
-<p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
 <p><a name=AZHM0FJ></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
