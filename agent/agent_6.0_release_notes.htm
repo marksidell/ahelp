@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1260>
+<meta name=layout-height content=1724>
 <meta name=layout-width content=779>
 
 
@@ -117,30 +117,89 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Improvements 
- to Searching</p>
-
-<ul>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>You 
- can now cancel the <a href="DLG_FIND.htm">Find command</a> (Edit menu, 
- Find command or Ctrl+F) while the search is in process. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Previously 
- there was no way to abort a search once it had started, and in large newsgroups 
- or folder the search could continue for minutes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->While 
- the search is in process, click <span style="font-weight: bold;">Cancel</span> 
- on the dialog or hit the escape key (ESC).</p></li>
-	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
- <a href="DLG_GLOBALSEARCH.htm">Find Global command</a> (Ctrl+G) will no 
- longer attempt to search when no message types are selected.</p></li>
-</ul>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Browser and Open 
  Windows</p>
 
-<ul>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ have added a number of features to make browsing through folders easy 
+ and efficient.</p>
+
+<ol>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>In 
+ previous versions of Agent, each time you moved to a new folder the focus 
+ would be on the first message in the folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Often 
+ the only way to &quot;retrace your steps&quot; when navigating was to 
+ use the Backspace key. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->With 
+ Agent 6.0, Agent remembers the most recent message selected and the current 
+ scroll position (i.e. which message is at the top of the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+															id=a4>Message 
+ List pane</a><!--begin!kadov{{--><script type="text/javascript"
+											language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov-->) 
+ for each folder. . If you leave a folder, then return, Agent will focus 
+ on the previously selected message in that folder and will attempt to 
+ restore the scroll position (see below). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ remembers this information for each open browser window, and for each 
+ item in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+				id=a5>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov-->, 
+ even when the same folder appears in multiple desks.</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="margin-left: 72px;">The following conditions affect whether 
+ Agent is able to restore the scroll position:</p>
+
+<ol>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Even 
+ though Agent remembers the Message List pane scroll position, it will 
+ also always make sure that the selected message is visible when you return 
+ to a folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ if the selected message was scrolled out of view when you left the folder, 
+ when you return to the folder Agent will adjust the scroll position to 
+ make the selected message visible.</p></li>
+	</ul>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ does not remember the thread expand/collapse state for a folder. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ returning to a folder, Agent will expand the thread containing the selected 
+ message, if necessary, but will not expand other threads that had previously 
+ been expanded. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ a previously-expanded thread had affected the distance between the selected 
+ message and the message that was previously at the top of the screen then 
+ it may not be possible to restore the precise scroll position.</p></li>
+	</ul>
+	
+	<ul>
+		
+		<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Changing 
+ the sort of a folder or adding or deleting messages can also affect the 
+ position of the selected message relative to the scroll position, and 
+ can also cause the scroll position not to be restored precisely.</p></li>
+	</ul>
+</ol>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="margin-left: 72px;">To disable this feature (and return to pre-6.0 
+ navigation) uncheck the <span style="font-weight: bold;">Remember message 
+ list position when navigating to other folders</span> checkbox on the 
+ <a href="DLG_CONFIG_MSGLIST.htm">Message List Pane panel of the Options 
+ menu</a>.</p>
+
+<ol start=2
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Agent 
  will now preserve open composition windows even if they have no text. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
  a use case where this can be very helpful. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Suppose 
@@ -151,9 +210,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  you may not finish and want to close, then restart Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Now 
  you can, with all your reply windows reopening where you left them.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Expanding 
- and collapsing desks and folders the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
-										id=a2>Folders pane</a><!--begin!kadov{{--><script 
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Expanding 
+ and collapsing desks and folders in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+											id=a2>Folders pane</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a2');
@@ -184,11 +243,17 @@ kadovFilePopupInit('a2');
 	height=13
 	border=0> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->icons) 
  does not change the focus away from the message your are currently viewing.</p></li>
-</ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>When 
+ you open a new browser window Agent will preserve the scroll position 
+ of Folders pane.</p></li>
+</ol>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>SSL/Vista</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Some 
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Some 
  users found that when using <a href="javascript:BSSCPopup('gls_SSL.htm');"
 								id=a3>SSL</a><!--begin!kadov{{--><script 
  type="text/javascript"
@@ -199,20 +264,19 @@ kadovFilePopupInit('a3');
  would fail on the last step. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Actually 
  it didn't fail, it just took so long to complete that it looked like it 
  failed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- problem has been fixed.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ problem has been fixed.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>In 
  addition we have reworked the SSL implementation on Windows Vista so performance 
- issues experienced by some users have been eliminated.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+ issues experienced by some users have been eliminated.</p></li>
+</ol>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Task Manager 
  Features</p>
 
-<ul>
+<ol>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered><span 
  style="font-weight: bold;">Go Offline Command</span>: Many users have 
  asked that the Task Manager not just stop all tasks, but also close all 
  connections immediately. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
@@ -222,15 +286,33 @@ kadovFilePopupInit('a3');
  is available on the <span style="font-weight: bold;">Action</span> menu 
  (in any browser window and the Task Manager).</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
- style="font-weight: bold;">Retry Now Command</span>: Found on the <a href="Action_Menu_Task_Manager.htm">Task 
- Manager Action menu</a> and on the <a href="DLG_TASKERROR.htm">Task Error 
- dialog</a>, this command will restart all tasks that have failed and are 
- paused waiting to retry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
- command does not apply to tasks that have been paused manually, and it 
- also does not apply to individual tasks, but rather retries <span style="font-style: italic;">all</span> 
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered><span 
+ style="font-weight: bold;">Retry Failed Tasks Now Command</span>: Found 
+ on the <a href="Action_Menu_Task_Manager.htm">Action menu</a> and on the 
+ <a href="DLG_TASKERROR.htm">Task Error dialog</a>, this command will restart 
+ all tasks that have failed and are paused waiting to retry. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ command does not apply to tasks that have been paused manually., It also 
+ does not apply to individual tasks, but rather retries <span style="font-style: italic;">all</span> 
  failed tasks that are waiting to retry.</p></li>
-</ul>
+</ol>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Improvements 
+ to Searching</p>
+
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>You 
+ can now cancel the <a href="DLG_FIND.htm">Find command</a> (Edit menu, 
+ Find command or Ctrl+F) while the search is in process. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Previously 
+ there was no way to abort a search once it had started, and in large newsgroups 
+ or folder the search could continue for minutes. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->While 
+ the search is in process, click <span style="font-weight: bold;">Cancel</span> 
+ on the dialog or hit the escape key (ESC).</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
+ <a href="DLG_GLOBALSEARCH.htm">Find Global command</a> (Ctrl+G) will no 
+ longer attempt to search when no message types are selected.</p></li>
+</ol>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Email</p>
 
@@ -249,35 +331,33 @@ kadovFilePopupInit('a1');
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 6.0 
  updates your address book (contact.xml) to fix this problem.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usability</p>
 
-<ul>
+<ol>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
  &quot;F&quot; key will forward the message you're viewing.</p></li>
-</ul>
+</ol>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Problems Fixed</p>
 
-<ul>
+<ol>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Certain 
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Certain 
  dates were filtered out of the Review Recent Email window.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>The 
  <span style="font-weight: bold;">Check for Updates</span> operation was 
  very slow for many users. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Not 
  so in version 6.0.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Users 
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Users 
  experienced problems routing email to folders whose name had a trailing 
  space. Agent 6.0 now does not allow folders with leading or trailing spaces. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Upgrade 
  users note that any leading or trailing space will be converted to <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&quot;_&quot; 
  (underscore).</p></li>
-</ul>
+</ol>
 
 <p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
 
