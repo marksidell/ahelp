@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1876>
+<meta name=layout-height content=2194>
 <meta name=layout-width content=779>
 
 
@@ -117,15 +117,15 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Header Downloads 
- using New Compressed Format</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Faster Header 
+ Downloads using New Compressed Format</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Many 
- news servers, including Forte's APN, are now offering header using a new, 
- compressed format that enables faster and less expensive header downloads. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 6.0 
- support this new format, and, together with APN provides downloads that 
- are anywhere from 3- to 10-time faster than with previous releases.</p>
+ news servers, including Forte's APN, are now offering message headers 
+ using a new, compressed format that enables faster and less expensive 
+ header downloads. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ 6.0 support this new format, and, together with APN provides downloads 
+ that are anywhere from 3- to 10-times faster than with previous releases.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>By 
  default Agent will attempt to use compressed header downloads on all your 
@@ -175,7 +175,7 @@ kadovFilePopupInit('a5');
 	style="margin-left: 72px;">The following conditions affect whether 
  Agent is able to restore the scroll position:</p>
 
-<ul>
+<ol>
 	
 	<ul>
 		
@@ -207,7 +207,7 @@ kadovFilePopupInit('a5');
  position of the selected message relative to the scroll position, and 
  can also cause the scroll position not to be restored precisely.</p></li>
 	</ul>
-</ul>
+</ol>
 
 <p class=Dialog-Option-Text-Bulleted
 	style="margin-left: 72px;">To disable this feature (and return to pre-6.0 
@@ -217,6 +217,66 @@ kadovFilePopupInit('a5');
  menu</a>.</p>
 
 <ol start=2
+	style="list-style: decimal;"
+	type=1>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Right-clicking 
+ an item will not change the focus from the currently highlighted item. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<span style="margin-left: 64px;"><!--kadov_tag{{</spaces>}}-->As 
+ before, you can use the right mouse to select a single item or multiple 
+ items. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you release the button, you'll get the usual context menu and the menu 
+ operations will apply to the item or items you just selected. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->After 
+ you choose an item from the menu (or cancel the menu) the selection will 
+ be restored to what you had before right-clicking.</span></p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Numbered
+	style="margin-left: 64px;">When you right-click an item in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a6>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ the focus message will not change in the <a href="javascript:BSSCPopup('glsArticlePane.htm');"
+											id=a7>Message List pane</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ or the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+			id=a8>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Text-Numbered
+	style="margin-left: 64px;">In the Message List pane some of the context 
+ menu items have side-effects that may change the selection you had prior 
+ to right-clicking. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ example, if you mark a header for retrieval, Agent moves the focus to 
+ the next unread header. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ retain this behavior Agent changes the &quot;saved&quot; selection and 
+ focus accordingly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ context menu options that have this behavior are: <a href="D2STPD7.htm">Mark 
+ for Body Retrieval</a>; <a href="WU_0YZ.htm">Watch Thread</a>; <a href="MLAONN.htm">Ignore 
+ Thread</a>.</p>
+
+<p class=Dialog-Option-Text-Numbered
+	style="margin-left: 64px;">Also, using the <span style="font-weight: bold;">Index 
+ </span>context menu option to display the <a href="DLG_MSGINDEX.htm">Message 
+ Index dialog</a>, can have the side-effect of adjusting the position of 
+ the message body being viewed. (This can happen if you press the <span 
+ style="font-weight: bold;">Goto</span> button in the dialog.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Accordingly, 
+ this command always changes the focus item to point to the item you right-clicked, 
+ and the current focus is not retained.</p>
+
+<p class=Dialog-Option-Text-Numbered
+	style="margin-left: 64px;">You can enable/disable this feature using 
+ the checkbox <span style="font-weight: bold;">Retain current focus on 
+ mouse right-button clicks</span> on the <a href="DLG_CONFIG_NAVIGATION.htm">Navigation 
+ panel of the Options dialog</a>.</p>
+
+<ol start=3
 	style="list-style: decimal;"
 	type=1>
 	
