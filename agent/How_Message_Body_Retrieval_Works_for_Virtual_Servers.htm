@@ -1,25 +1,239 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>How Message Body Retrieval Works for Virtual Servers</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>How Message Body Retrieval Works for Virtual Servers</H1>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >This topic provides more detail for those users who want to know what Agent is doing &quot;under the hood&quot; when retrieving message bodies.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Server List</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Before retrieving the message body, Agent builds a list of candidate servers:</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The initial list consists of all servers that are enabled for body retrieval on the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel</A> and are also enabled on the <A href="DLG_SERVEROPT_NEWSSERVER.htm">News Server panel</A> (<span style="font-weight:bold; ">Enable server for online operations</span> is checked.)</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >The list is then sorted into the order shown on the message body retrieval panel.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If <span style="font-weight:bold; ">Use only servers known to carry the newsgroup</span> (at the bottom of the <A href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel</A>) is checked, the list is filtered to include only those servers listed in the Newsgroup Directory for the newsgroup.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >If the folder’s newsgroup is not listed in the directory, or if <span style="font-weight:bold; ">Use all servers enabled in the plan</span> is selected, the list is not filtered. </P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 1: Check only servers known to carry the message</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent cycles through the list of servers as detailed above.  For each server, if the message header indicates that the header was found on that server, Agent attempts to retrieve the message body from the server, by <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">article number</A>.  If the header was not found on the server, Agent skips that server.  Agent goes through each server in the list until it finds the message body.  If it doesn’t find the body, it marks the message unavailable.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >When retrieving a body by article number, Agent compares the message-ID of the message with the message-ID stored in the message header.  If the ID’s do not match, Agent assumes that the server has renumbered the group and immediately attempts to retrieve the body using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 2: Check servers known to carry the message first, then all other servers</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent first attempts to retrieve the body from those servers which carried the message header, as described above.  If Agent is unable to find the message body, it cycles through the server list again, trying those servers on which the header was not found, attempting to retrieve the body using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.  If the body was not found, Agent marks the message unavailable.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Option 3: Check all enabled servers in order</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Agent cycles through all servers.  For each server, if the header was found on that server, Agent attempts to retrieve it using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">article number retrieval</A>.  If the header was not found on that server, Agent attempts to retrieve the message using <A href="javascript:BSSCPopup('gls_Message_Retrieval.htm');">message-ID retrieval</A>.</P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>How Message Body Retrieval Works for Virtual Servers</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1217>
+<meta name=layout-width content=774>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>How Message Body Retrieval Works for Virtual Servers</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ topic provides more detail for those users who want to know what Agent 
+ is doing &quot;under the hood&quot; when retrieving message bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Use 
+ the <a href="News_Access_Plan_Panel_Retrieving_Bodies_Tab.htm">Retrieving 
+ Bodies tab of the News Access Plan panel</a> (Properties dialog) to specify 
+ these values.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Server List</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Before 
+ retrieving the message body, Agent builds a list of candidate servers:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ initial list consists of all servers that are enabled for body retrieval 
+ on the <a href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel</a> 
+ and are also enabled on the <a href="DLG_SERVEROPT_NEWSSERVER.htm">News 
+ Server panel</a> (<span style="font-weight: bold;">Enable server for online 
+ operations</span> is checked.)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ list is then sorted into the order shown on the message body retrieval 
+ panel.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ <span style="font-weight: bold;">Use only servers known to carry the newsgroup</span> 
+ (at the bottom of the <a href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access 
+ Plan panel</a>) is checked, the list is filtered to include only those 
+ servers listed in the Newsgroup Directory for the newsgroup.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ the folder’s newsgroup is not listed in the directory, or if <span style="font-weight: bold;">Use 
+ all servers enabled in the plan</span> is selected, the list is not filtered. 
+ </p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Option 1: Check 
+ only servers known to carry the message</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ cycles through the list of servers as detailed above. For each server, 
+ if the message header indicates that the header was found on that server, 
+ Agent attempts to retrieve the message body from the server, by <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+	id=A1>article number</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov-->. 
+ If the header was not found on the server, Agent skips that server. Agent 
+ goes through each server in the list until it finds the message body. 
+ If it doesn’t find the body, it marks the message unavailable.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
+ retrieving a body by article number, Agent compares the message-ID of 
+ the message with the message-ID stored in the message header. If the ID’s 
+ do not match, Agent assumes that the server has renumbered the group and 
+ immediately attempts to retrieve the body using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+													id=A2>message-ID retrieval</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Option 2: Check 
+ servers known to carry the message first, then all other servers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ first attempts to retrieve the body from those servers which carried the 
+ message header, as described above. If Agent is unable to find the message 
+ body, it cycles through the server list again, trying those servers on 
+ which the header was not found, attempting to retrieve the body using 
+ <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+	id=A3>message-ID retrieval</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov-->. 
+ If the body was not found, Agent marks the message unavailable.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Option 3: Check 
+ all enabled servers in order</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ cycles through all servers. For each server, if the header was found on 
+ that server, Agent attempts to retrieve it using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+													id=A4>article number 
+ retrieval</a><!--begin!kadov{{--><script type="text/javascript"
+											language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov-->. 
+ If the header was not found on that server, Agent attempts to retrieve 
+ the message using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+						id=A5>message-ID retrieval</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A5');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>When an error 
+ occurs, failover to the next server in the plan</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ this box is checked then if an error occurs retrieving bodies from the 
+ active server, Agent will pause this server and attempt to retrieve bodes 
+ from the next server in the access plan, as specified above. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will, however, periodically try to use the paused server and if this is 
+ possible will return to using this server for additional body retrieval. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ a simple explanation for how this works:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">Say you have servers A and B enabled in 
+ your access plan. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ start retrieving a message body from server A (as specified in your access 
+ plan), which then, for some reason, fails. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will pause body retrieval from server A and start retrieving body sections 
+ from server B. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ while retrieving bodies from server B Agent will periodically attempt 
+ to resume retrieving bodies from server A, and if successful will switch 
+ back to using server A.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ more detail, here's what happens when this option is selected. </p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">If Agent is unable to connect to a given 
+ server in the access plan, or if an error occurs while retrieving the 
+ body (or section of a body) from a server, Agent will try the next server 
+ in the plan. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this server also fails, Agent will try the following server, until it 
+ has tried all enabled servers.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">The servers that are tried, and the order 
+ in which they are tried, remain those that are specified in the access 
+ plan for retrieving bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->That 
+ is, selecting this new option does not alter your access plan settings. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
+ if the option <span style="font-weight: bold;">Check servers known to 
+ carry the message first, then all other servers</span> is selected, Agent 
+ will first try any servers in the plan that are known to have the body, 
+ and then move on to the other servers.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">When a server fails, it is paused for the 
+ period of time specified for retrying tasks on the <a href="DLG_CONFIG_ONLINE.htm">Task 
+ Settings panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Active 
+ body tasks will continually check the status of paused servers, and once 
+ a paused server becomes available again, these tasks will again attempt 
+ to use it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can lead to some interesting behavior for multi-section bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ server A fails, a multi-section body task may end up using server B until 
+ server A becomes available again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ even while some sections are still being downloaded from server B, the 
+ task may discover that server A works again, and begin downloading additional 
+ sections from it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is exactly what you want to happen. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
+ multi-section task will gradually switch back to the preferred server 
+ as it can.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">When an error occurs on a server, the <a 
+ href="DLG_TASKERROR.htm">Task Error dialog</a> displays the highest-priority 
+ task that was trying to use the server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But, 
+ if this is a multi-section body task, even while the failed server is 
+ paused, the task may be able to continue running with another server. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, while 
+ the dialog is seemingly indicating that the task is paused, it is actually 
+ still running.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">Also, if a server fails repeatedly and Agent 
+ reaches the maximum allowed retry period (specified on the <a href="DLG_CONFIG_ONLINE.htm">Task 
+ Settings panel of the Options dialog</a>, with a default value of one 
+ day), Agent will stop any tasks attempting to use the server, even if 
+ the tasks are still running because they have been able to connect to 
+ a lower-priority server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ avoid this behavior you may want to set the error timeout period to a 
+ large value (i.e. larger than one day), so that it rarely happens.</p>
+
+</body>
+
+</html>

@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2511>
+<meta name=layout-height content=3167>
 <meta name=layout-width content=779>
 
 
@@ -138,6 +138,98 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  headers from server</span> option on the <a href="DLG_NEWSSERVERADVANCED.htm">News 
  Server Panel, Advanced Settings dialog</a>.</p>
 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Server Failover 
+ for Get Body Tasks</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>While 
+ getting Usenet bodies from a newsgroup Agent, as always, will honor the 
+ <a href="javascript:BSSCPopup('gls_Access_Plan.htm');"
+	id=a9>access plan</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a9');
+//--></script><!--}}end!kadov--> 
+ specified for that group. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ 6.0 adds a new access plan option, <span style="font-weight: bold;">When 
+ an error occurs, failover to the next server in the plan</span> to the 
+ <a href="DLG_DEFGROUPPROP_NEWSPLAN.htm">News Access Plan panel of the 
+ Default Properties</a> and <a href="DLG_GROUPPROP_NEWSPLAN.htm">Properties</a> 
+ dialogs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ a simple explanation for how this works:</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">Say you have servers A and B enabled in 
+ your access plan. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ start retrieving a message body from server A (as specified in your access 
+ plan), which then, for some reason, fails. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ will pause body retrieval from server A and start retrieving body sections 
+ from server B. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ while retrieving bodies from server B Agent will periodically attempt 
+ to resume retrieving bodies from server A, and if successful will switch 
+ back to using server A.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>In 
+ more detail, here's what happens when this option is selected. </p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">If Agent is unable to connect to a given 
+ server in the access plan, or if an error occurs while retrieving the 
+ body (or section of a body) from a server, Agent will try the next server 
+ in the plan. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ this server also fails, Agent will try the following server, until it 
+ has tried all enabled servers.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">The servers that are tried, and the order 
+ in which they are tried, remain those that are specified in the access 
+ plan for retrieving bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->That 
+ is, selecting this new option does not alter your access plan settings. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
+ if the option <span style="font-weight: bold;">Check servers known to 
+ carry the message first, then all other servers</span> is selected, Agent 
+ will first try any servers in the plan that are known to have the body, 
+ and then move on to the other servers.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">When a server fails, it is paused for the 
+ period of time specified for retrying tasks on the <a href="DLG_CONFIG_ONLINE.htm">Task 
+ Settings panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Active 
+ body tasks will continually check the status of paused servers, and once 
+ a paused server becomes available again, these tasks will again attempt 
+ to use it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ can lead to some interesting behavior for multi-section bodies. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ server A fails, a multi-section body task may end up using server B until 
+ server A becomes available again. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, 
+ even while some sections are still being downloaded from server B, the 
+ task may discover that server A works again, and begin downloading additional 
+ sections from it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ is exactly what you want to happen. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A 
+ multi-section task will gradually switch back to the preferred server 
+ as it can.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">When an error occurs on a server, the <a 
+ href="DLG_TASKERROR.htm">Task Error dialog</a> displays the highest-priority 
+ task that was trying to use the server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->But, 
+ if this is a multi-section body task, even while the failed server is 
+ paused, the task may be able to continue running with another server. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->So, while 
+ the dialog is seemingly indicating that the task is paused, it is actually 
+ still running.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">Also, if a server fails repeatedly and Agent 
+ reaches the maximum allowed retry period (specified on the <a href="DLG_CONFIG_ONLINE.htm">Task 
+ Settings panel of the Options dialog</a>, with a default value of one 
+ day), Agent will stop any tasks attempting to use the server, even if 
+ the tasks are still running because they have been able to connect to 
+ a lower-priority server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+ avoid this behavior you may want to set the error timeout period to a 
+ large value (i.e. larger than one day), so that it rarely happens.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Navigation</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
@@ -174,7 +266,7 @@ kadovFilePopupInit('a5');
 	style="margin-left: 72px;">The following conditions affect whether 
  Agent is able to restore the scroll position:</p>
 
-<ul>
+<ol>
 	
 	<ul>
 		
@@ -206,7 +298,7 @@ kadovFilePopupInit('a5');
  position of the selected message relative to the scroll position, and 
  can also cause the scroll position not to be restored precisely.</p></li>
 	</ul>
-</ul>
+</ol>
 
 <p class=Dialog-Option-Text-Bulleted
 	style="margin-left: 72px;">To disable this feature (and return to pre-6.0 
@@ -313,6 +405,7 @@ kadovFilePopupInit('a2');
 				width: 13px;
 				height: 13px;
 				float: none;
+				border-style: none;
 				border-style: none;"
 		width=13
 		height=13
@@ -432,6 +525,8 @@ kadovFilePopupInit('a1');
  was related to changes we made on Agent 5.0 to support nested folders. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 6.0 
  updates your address book (contact.xml) to fix this problem.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Usability</p>
 
