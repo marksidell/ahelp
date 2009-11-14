@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=3287>
+<meta name=layout-height content=3253>
 <meta name=layout-width content=779>
 
 
@@ -97,13 +97,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  <a href="Agent_6.0_Release_Notes%2c_Upgrades.htm"
 	style="font-weight: normal;">Upgrading to Agent 6.0</a> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->for 
  details.</p>
-<p class=Topic-Text-Indent>If you are a new user or upgrading from Agent 
- 1.x/2.0 , please see our <a href="CM_HELPGETTINGSTARTED.htm">Getting Started 
- for New Users</a> section.</p>
-<p class=Topic-Text-Indent>If currently a user of Agent 3.x, our <a href="Getting_Started_with_Agent_5.htm">Getting 
- Started for 3.x Users</a> section will help you catch up with what you 
- missed in Agent 4.x.</p>
-<p class=Topic-Text-Indent>If you're currently using Agent 4.x, read on.</p>
+<p class=Topic-Text-Indent>If you're upgrading from a version earlier than 
+ Agent 5.0 you've got some catching up to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may want to visit our <a href="Contents.htm">main contents page</a> to 
+ review what you've missed.</p>
 <p class=Topic-Text-Indent
 	style="margin-top: 0pt;">&nbsp;</td></tr>
 </table>
@@ -124,7 +121,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  news servers, including Forte's APN, are now offering message headers 
  using a new, compressed format that enables faster and less expensive 
  header downloads. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
- 6.0 support this new format, and, together with APN provides downloads 
+ 6.0 support this new format, and together with APN provides downloads 
  that are anywhere from 3- to 10-times faster than with previous releases.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>By 
@@ -192,9 +189,10 @@ kadovFilePopupInit('a9');
  and then move on to the other servers.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;">When a server fails, it is paused for the 
- period of time specified for retrying tasks on the <a href="DLG_CONFIG_ONLINE.htm">Task 
- Settings panel of the Options dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Active 
+	style="margin-left: 64px;">When a server fails with a non-fatal error, 
+ it is paused for the period of time specified for retrying tasks on the 
+ <a href="DLG_CONFIG_ONLINE.htm">Task Settings panel of the Options dialog</a>. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Active 
  body tasks will continually check the status of paused servers, and once 
  a paused server becomes available again, these tasks will again attempt 
  to use it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
@@ -221,14 +219,19 @@ kadovFilePopupInit('a9');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 64px;">Also, if a server fails repeatedly and Agent 
  reaches the maximum allowed retry period (specified on the <a href="DLG_CONFIG_ONLINE.htm">Task 
- Settings panel of the Options dialog</a>, with a default value of one 
- day), Agent will stop any tasks attempting to use the server, even if 
- the tasks are still running because they have been able to connect to 
- a lower-priority server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
- avoid this behavior you may want to set the error timeout period to a 
- large value (i.e. larger than one day), so that it rarely happens.</p>
+ Settings panel of the Options dialog</a>, with a default of one day), 
+ Agent will stop any already-running tasks from attempting to use the server, 
+ even if the tasks have been able to connect to a lower priority server. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To avoid 
+ this behavior you may want to set the error timeout period to a large 
+ value (i.e. larger than one day), so that it rarely happens.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 24px;">Refer also to <a href="How_Message_Body_Retrieval_Works_for_Virtual_Servers.htm">How 
+ Message Body Retrieval Works for Virtual Servers</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">&nbsp;</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Navigation</p>
 
@@ -250,7 +253,7 @@ kadovFilePopupInit('a9');
 											language=JavaScript1.2><!--
 kadovFilePopupInit('a4');
 //--></script><!--}}end!kadov-->) 
- for each folder. . If you leave a folder, then return, Agent will focus 
+ for each folder. .If you leave a folder, then return, Agent will focus 
  on the previously selected message in that folder and will attempt to 
  restore the scroll position (see below). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
  remembers this information for each open browser window, and for each 
@@ -371,9 +374,9 @@ kadovFilePopupInit('a8');
 	style="list-style: decimal;"
 	type=1>
 	
-	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Agent 
- will now preserve open composition windows even if they have no text. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>When 
+ you restart Agent it will now preserve open composition windows even if 
+ they have no text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
  a use case where this can be very helpful. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Suppose 
  you are reading through the headers in a newsgroup and hit &quot;r&quot; 
  for each message to which you might want to reply, creating a new tabbed 
@@ -384,12 +387,20 @@ kadovFilePopupInit('a8');
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>When 
  you open a new browser window Agent will preserve the scroll position 
- of Folders pane.</p></li>
+ of the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+			id=a12>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a12');
+//--></script><!--}}end!kadov-->.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>We've 
  added the new command <span style="font-weight: bold;">Open in New Tab</span> 
- to the Folders pane context menu, allowing you to open a desk or folder 
- in a new tabbed window.</p></li>
+ to the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+			id=a13>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a13');
+//--></script><!--}}end!kadov--> 
+ context menu, allowing you to open a desk or folder in a new tabbed window.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>When 
  dragging a message to a folder in the <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
@@ -418,12 +429,12 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
  you receive a reply to a Usenet or an email message Agent will quote the 
  original text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
- you don't want to see this text enter &quot;Q&quot; or select <span style="font-weight: bold;">Hide 
+ you don't want to see this text press &quot;Q&quot; or select <span style="font-weight: bold;">Hide 
  Quoted Text</span> from the <a href="View_Menu_Commands.htm">View menu</a>. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Only the 
  number of lines of quoted text specified in the <a href="DLG_CONFIG_MSGDISPLAY.htm">Message 
  Body Pane panel of the Options dialog</a> will be displayed, with the 
- text &quot;[QUOTED TEXT]&quot; replacing all text which is being hidden. 
+ line &quot;[QUOTED TEXT]&quot; replacing all text which is being hidden. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->A few things 
  to note:</p>
 
@@ -434,8 +445,8 @@ kadovFilePopupInit('a2');
  When you're composing a reply you'll see all quoted text, allowing you 
  to respond as appropriate.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>HTML 
- text is not hidden.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>This 
+ feature does not work with HTML text.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>As 
  with other View options such as Word Wrap, there are independent settings 
@@ -545,11 +556,14 @@ kadovFilePopupInit('a1');
  was not routing incoming email correctly. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  email might end up in the wrong folder, in a new folder or even seem to 
  disappear. (It didn't disappear. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->It 
- was placed in a new folder that might not be displayed in your Folders 
- pane. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- was related to changes we made on Agent 5.0 to support nested folders. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 6.0 
- updates your address book (contact.xml) to fix this problem.</p>
+ was placed in a new folder that might not be displayed in your <a href="javascript:BSSCPopup('gls_FoldersPane.htm');"
+	id=a14>Folders pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a14');
+//--></script><!--}}end!kadov-->.) 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This was 
+ related to changes we made on Agent 5.0 to support nested folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Agent 
+ 6.0 updates your address book (contact.xml) to fix this problem.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
@@ -579,10 +593,11 @@ kadovFilePopupInit('a1');
  so in version 6.0.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Users 
- experienced problems routing email to folders whose name had a trailing 
- space. Agent 6.0 now does not allow folders with leading or trailing spaces. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Upgrade 
- users note that any leading or trailing space will be converted to <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&quot;_&quot; 
+ experienced problems routing email to folders whose names had a trailing 
+ space. Agent 6.0 now does not allow folder names with leading or trailing 
+ spaces. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->When 
+ you upgrade from previous versions any leading or trailing space will 
+ be converted to <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->&quot;_&quot; 
  (underscore).</p></li>
 </ol>
 

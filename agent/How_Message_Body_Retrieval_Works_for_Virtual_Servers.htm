@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1217>
+<meta name=layout-height content=1345>
 <meta name=layout-width content=774>
 
 
@@ -225,14 +225,37 @@ kadovFilePopupInit('A5');
  still running.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 64px;">Also, if a server fails repeatedly and Agent 
- reaches the maximum allowed retry period (specified on the <a href="DLG_CONFIG_ONLINE.htm">Task 
- Settings panel of the Options dialog</a>, with a default value of one 
- day), Agent will stop any tasks attempting to use the server, even if 
- the tasks are still running because they have been able to connect to 
- a lower-priority server. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
- avoid this behavior you may want to set the error timeout period to a 
- large value (i.e. larger than one day), so that it rarely happens.</p>
+	style="margin-left: 64px;">Servers can have non-fatal and fatal errors. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For example, 
+ if your login credentials are not correct, this is a non-fatal error. 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ when a server reaches the retry timeout limit (specified on the <a href="DLG_CONFIG_ONLINE.htm">Task 
+ Settings panel of the Options dialog</a>, the failure is fatal. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here's 
+ what happens to a &quot;get bodies&quot; task when a fatal server error 
+ occurs.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 84px;">The task removes the server from the list 
+ of servers it is checking for the body. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ the rest of the life of the task, it will not check the server, as if 
+ it has been (temporarily) removed from the news plan for the group.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 84px;">Next, the task will check to see if removing 
+ the server from consideration has permanently stalled the progress of 
+ the task. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
+ task is stalled if there are no other servers to check, either because 
+ there are no other servers in the plan, or because all of the servers 
+ in the plan have already been checked and do not have the body. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ the task is stalled, then Agent fails it. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Otherwise, 
+ the task continues trying the servers still left in the plan.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 84px;">It it turns out that none of the servers 
+ left in the plan have the body, the task will mark the body unavailable.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 64px;">&nbsp;</p>
 
 </body>
 

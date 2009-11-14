@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=59598>
+<meta name=layout-height content=60089>
 <meta name=layout-width content=774>
 
 
@@ -808,6 +808,14 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Ini-Text>When true, display the task error dialog for fatal errors. 
  Default is true.</p>
+
+<p class=Ini-Text>&nbsp;</p>
+
+<p class=Ini-Head>CloseErrorDialogOnRetry=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, close the task error dialog box after the 
+ failed task retries. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is true.</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
@@ -1604,7 +1612,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Ini-Head>&nbsp;</p>
 
-<p class=Ini-Head>MomModeCmds=&lt;id&gt;[,&lt;id&gt;...]</p>
+<p class=Ini-Head>MomModeCmds is obsolete.</p>
+
+<p class=Ini-Head>MomModeCmds2=&lt;id&gt;[,&lt;id&gt;...]</p>
 
 <p style="margin-left: 14.40pt;">A list of menu IDs for the keyboard accelerators 
  to be ignored, when MomMode is true.</p>
@@ -2067,6 +2077,21 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  message subjects. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
  is 23.</p>
 
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>RightButtonSavesSelection=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, Agent restores the selection and focus after 
+ a right-click operation. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is true.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>SaveFolderState=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, remember the focus message in folders. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is true.</p>
+
 <p class=Ini-Text>&nbsp;</p>
 
 <h1><a name=Preview></a>[Preview]</h1>
@@ -2306,8 +2331,45 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 
-<p><font style="color: #0000ff;"
-		color=#0000FF>TabSpacing=&lt;n&gt;</font></p>
+<p class=Ini-Head>HideQuotedText=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, hide quoted text in the article pane, for 
+ non-raw mode.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>HideQuotedTextRaw=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, hide quoted text in the article pane, for 
+ raw mode</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ShowQuotedFirst=&lt;n&gt;</p>
+
+<p class=Ini-Text>The number of lines at the beginning of a quoted section 
+ to display when hide quoted text is turned on. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is 0.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>ShowQuotedLast=&lt;n&gt;</p>
+
+<p class=Ini-Text>The number of lines at the end of a quoted section to 
+ display when hide quoted text is turned on. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is 0.</p>
+
+<p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>HideQuotedMarker=&lt;text&gt;</p>
+
+<p class=Ini-Text>The line of text to display to represent a block of quoted 
+ text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ is &quot;[QUOTED TEXT]&quot;</p>
+
+<p>&nbsp;</p>
+
+<p style="color: #0000ff;">TabSpacing=&lt;n&gt;</p>
 
 <p style="margin-left: 14.40pt;">The tab spacing (in characters) for messages. 
  Default is 8.</p>
@@ -2625,12 +2687,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  which clients to treat this way. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  default is true.</p>
 
-<p class=Ini-Head>&nbsp;</p>
-
-<p class=Ini-Head>HideQuotedMarker=&lt;text&gt;</p>
-
-<p class=Ini-Text>This is the text displayed when you hide quoted text. 
- The default is [QUOTED TEXT].</p>
+<p class=Ini-Text>&nbsp;</p>
 
 <p class=ini-text>&nbsp;</p>
 
