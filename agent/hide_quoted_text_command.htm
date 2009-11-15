@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=495>
+<meta name=layout-height content=531>
 <meta name=layout-width content=774>
 
 
@@ -67,9 +67,17 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <ul>
 	
-	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted><!--kadov_tag{{<spaces>}}-->&nbsp;<span 
- style="color: #010100;"><!--kadov_tag{{</spaces>}}-->Agent will only display 
- the number of lines of quoted text that you specify on the <a href="DLG_CONFIG_MSGDISPLAY.htm">Message 
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ hiding the quoted text displays more lines than the quoted text itself, 
+ Agent displays the quoted text. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->More 
+ specifically, if the total number of lines in a block of quoted text, 
+ excluding leading and trailing blank lines, is less than or equal to the 
+ number of lines that would be displayed when hidden, then Agent omits 
+ the [QUOTED TEXT] marker and displays the entire quote. </p></li>
+	
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted><span 
+ style="color: #010100;">Agent will only display the number of lines of 
+ quoted text that you specify on the <a href="DLG_CONFIG_MSGDISPLAY.htm">Message 
  Pane panel on the Options dialog</a>. replacing other quoted text with 
  a single line which says &quot;[Hide Quoted Text]&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  number of lines you specify refers to non-blank lines, at the top-most 
@@ -89,13 +97,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  example you can hide quoted text when viewing a message in non-raw mode, 
  but display the quoted text when switching to raw mode.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>You 
  can change the color of &quot;[QUOTED TEXT]&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->On 
  the <a href="DLG_CONFIG_COLORS.htm">Colors panel of the Options dialog</a>, 
  use the setting <span style="font-weight: bold;">Body pane hidden quoted 
  text</span>. The default color is the same as the color for quoted text.</p></li>
 	
-	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
  you're ambitious you can change the text displayed (the default is &quot;[QUOTED 
  TEXT]&quot;) by editing the [Article]HideQuotedMarker parameter in the 
  file <a href="javascript:BSSCPopup('QMQ3TK.htm');"
