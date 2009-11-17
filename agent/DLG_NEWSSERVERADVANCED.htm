@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=593>
+<meta name=layout-height content=689>
 <meta name=layout-width content=774>
 
 
@@ -138,6 +138,21 @@ kadovFilePopupInit('a3');
  fashion. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  the box is not checked Agent will not attempt to download headers using 
  the compressed format.</p>
+
+<p class=Dialog-Option-Head-Indent>Use XHDR instead of LISTGROUP when compression 
+ is on</p>
+
+<p class=Dialog-Option-Text-Indent>When this option is checked and <a href="javascript:BSSCPopup('gls_Compressed_Headers.htm');"
+	id=a4>compressed headers</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--> 
+ are enabled (the above checkbox), Agent will use the XHDR command instead 
+ of LISTGROUP when it obtains the complete list of a server's available 
+ messages. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Since 
+ LISTGROUP does not send compressed data, but XHDR does, XHDR should be 
+ significantly faster with compression, even though about twice as much 
+ data is transmitted than with LISTGROUP.</p>
 
 </body>
 

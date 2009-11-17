@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1047>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1154>
+<meta name=layout-width content=774>
 
 
 <!--(Links)=========================================================-->
@@ -238,25 +238,32 @@ kadovFilePopupInit('A18');
 
 <p style="margin-left: 18.00pt;
 			margin-top: 6.00pt;
+			margin-bottom: 8.00pt;
+			color: #010100;">When checked, Agent retrieves a complete list 
+ of available messages whenever it gets new headers. This option is useful 
+ (but not required) when you have selected the &quot;When the message is 
+ no longer available&quot; option in one of the controls above. It does, 
+ however, increase the time required to get new headers. (For a folder 
+ containing 500 messages, it increases the download time for each folder 
+ by about five seconds for a 14.4 kbps modem connection.) Because of the 
+ performance overhead we recommend that you do not enable this option unless 
+ you find that you are missing a large number of headers.</p>
+
+<p style="margin-left: 18.00pt;
+			margin-top: 6.00pt;
 			margin-bottom: 8.00pt;"><font style="color: #010100;"
-											color=#010100>When checked, 
- Agent retrieves a complete list of available messages whenever it gets 
- new headers. This option is useful (but not required) when you have selected 
- the &quot;When the message is no longer available&quot; option in one 
- of the controls above. It does, however, increase the time required to 
- get new headers. </font><font style="color: #010100;"
-								color=#010100>(</font><font style="color: #010100;"
-															color=#010100>For 
- a </font><font style="color: #010100;"
-				color=#010100>folder</font><font style="color: #010100;"
-												color=#010100> containing 
- 500 messages, it increases the download time for each </font><font style="color: #010100;"
-	color=#010100>folder</font><font style="color: #010100;"
-									color=#010100> by about five seconds 
- for a 14.4 kbps modem connection.</font><font style="color: #010100;"
-												color=#010100>) Because 
- of the performance overhead we recommend that you do not enable this option 
- unless you find that you are missing a large number of headers.</font></p>
+											color=#010100>If you </font>have 
+ this option checked and you have also enabled the <span style="font-weight: bold;">Request 
+ compressed headers from server</span> on the <a href="DLG_NEWSSERVERADVANCED.htm">Advanced 
+ News Server Settings dialog</a>, then you may want to check the <span 
+ style="font-weight: bold;">Use XHDR instead of LISTGROUP when compression 
+ is on</span> box on the same dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ will allow you to take advantage of the speed improvements available when 
+ using <a href="javascript:BSSCPopup('gls_Compressed_Headers.htm');"
+			id=a19>compressed headers</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a19');
+//--></script><!--}}end!kadov-->.</p>
 
 <p style="margin-left: 18.00pt;
 			margin-top: 6.00pt;
@@ -284,6 +291,7 @@ kadovFilePopupInit('A18');
 	alt="image\bodya.gif"
 	style="width: 14px;
 			height: 14px;
+			border-style: none;
 			border-style: none;"
 	width=14
 	height=14

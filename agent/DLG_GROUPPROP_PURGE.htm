@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1180>
-<meta name=layout-width content=787>
+<meta name=layout-height content=1252>
+<meta name=layout-width content=774>
 
 
 <!--(Links)=========================================================-->
@@ -266,10 +266,24 @@ kadovFilePopupInit('A18');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><font 
  style="color: #010100;"
-	color=#010100>When unchecked, Agent purges messages with numbers lower 
- than the range of available messages reported by the news server. Since 
- there are often gaps in the available range of messages, this setting 
- may cause Agent to keep messages that are no longer available.</font></p>
+	color=#010100>If you </font>have this option checked and you have also 
+ enabled the <span style="font-weight: bold;">Request compressed headers 
+ from server</span> on the <a href="DLG_NEWSSERVERADVANCED.htm">Advanced 
+ News Server Settings dialog</a>, then you may want to check the <span 
+ style="font-weight: bold;">Use XHDR instead of LISTGROUP when compression 
+ is on</span> box on the same dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ will allow you to take advantage of the speed improvements available when 
+ using <a href="javascript:BSSCPopup('gls_Compressed_Headers.htm');"
+			id=a19>compressed headers</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a19');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">When unchecked, Agent purges messages with 
+ numbers lower than the range of available messages reported by the news 
+ server. Since there are often gaps in the available range of messages, 
+ this setting may cause Agent to keep messages that are no longer available.</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;"><font style="color: #ff0000;"
