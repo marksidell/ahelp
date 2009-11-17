@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=60089>
+<meta name=layout-height content=60185>
 <meta name=layout-width content=774>
 
 
@@ -1103,6 +1103,18 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  default is 443.</p>
 
 <p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>EasynewsWorkaround=&lt;bool&gt;</p>
+
+<p class=Ini-Text>When true, Agent implements a workaround for certain 
+ Easynews private newsgroups that claim to support header compression but 
+ don't. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
+ these newsgroups, Agent checks if the ack to XHDR or XOVER commands contains 
+ the string &quot;[COMPRESS=GZIP]&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ it doesn't, Agent assumes that the data to follow is not compressed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Default 
+ is true).</p>
+
+<p class=ini-text>&nbsp;</p>
 
 <p class=Ini-Head>MaxHttpRedirections=&lt;n&gt;</p>
 
