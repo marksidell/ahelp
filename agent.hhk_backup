@@ -5,6 +5,11 @@
 </object>
 <ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="3-Pane Interface">
+    <param name="Name" value="Agent's Three-Pane User Interface">
+    <param name="Local" value="agent\Agent_s_Three_Pane_User_Interface.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value=".INI file">
     <param name="Name" value="AGENT.INI">
     <param name="Local" value="agent\AGENT_INI.htm">
@@ -1055,8 +1060,6 @@
     <param name="Local" value="agent\How_Crosspost_Management_Works.htm">
     <param name="Name" value="Properties for Selected Folders Dialog, Crosspost Management Panel">
     <param name="Local" value="agent\DLG_GROUPPROP_XPOST.htm">
-    <param name="Name" value="Agent 4.0 Release Notes, Changes, Other Changes">
-    <param name="Local" value="agent\Agent_4.0_Release_Notes,_Changes,_Other_Changes.htm">
     <param name="Name" value="Will crosspost detection always work?">
     <param name="Local" value="agent\How_Crosspost_Works_Popup_1.htm">
   </object>
@@ -1142,6 +1145,11 @@
     <param name="Local" value="agent\Repair_Selected_Folders_Command_File_Menu_.htm">
     <param name="Name" value="Repairing Database Folders">
     <param name="Local" value="agent\Repairing_Database_Folders.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Date Filtering (Message Views)">
+    <param name="Name" value="How to Create View Filters">
+    <param name="Local" value="agent\How_to_Create_View_Filters.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Decoding ROT13 messages">
@@ -1299,6 +1307,13 @@
       <param name="Name" value="Deleting">
       <param name="Name" value="Desks, Delete Desk">
       <param name="Local" value="agent\Desks_Delete_Desk.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Desks and Nested Folders">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
+      <param name="Name" value="Nested Folders and Desks, Example">
+      <param name="Local" value="agent\Nested_Folders_and_Desks,_Example_1.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Renaming">
@@ -1464,6 +1479,8 @@
     <param name="Local" value="agent\Drag_and_Drop_and_Clipboard_Operations.htm">
     <param name="Name" value="Filing Messages in Folders">
     <param name="Local" value="agent\Filing_Messages_in_Folders.htm">
+    <param name="Name" value="Nesting Folders Using Drag-and-Drop">
+    <param name="Local" value="agent\Nesting_Folders_Using_Drag-and-Drop.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Duplicate contact records">
@@ -1938,6 +1955,11 @@
       <param name="Local" value="agent\Junk_and_Routing_Statistics_Dialog.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="By message-id">
+      <param name="Name" value="Filtering By Message-ID">
+      <param name="Local" value="agent\Filtering_By_Message-ID.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Filtering email by account">
       <param name="Name" value="Filtering Email by Account">
       <param name="Local" value="agent\Filtering_Email_by_Account.htm">
@@ -2157,6 +2179,11 @@
       <param name="Name" value="Sorting">
       <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
       <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Nesting">
       <param name="Name" value="Using Nested Folders">
       <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
@@ -2437,6 +2464,13 @@
     <param name="Local" value="agent\Message_Body_Icon_Color_Coding.htm">
     <param name="Name" value="Icons Used in Agent">
     <param name="Local" value="agent\Icons_Used_in_Agent.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="ID">
+    <param name="Name" value="Message ID">
+    <param name="Local" value="agent\H343N4.htm">
+    <param name="Name" value="Filtering By Message-ID">
+    <param name="Local" value="agent\Filtering_By_Message-ID.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Identity">
@@ -2872,8 +2906,6 @@
     <param name="Name" value="Log window">
     <param name="Name" value="Log Window">
     <param name="Local" value="agent\Log_Window.htm">
-    <param name="Name" value="Open Log command (Window menu)">
-    <param name="Local" value="agent\Open_Log_command__Window_menu_.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Losing data">
@@ -3547,6 +3579,13 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Message-ID">
+    <param name="Name" value="Message ID">
+    <param name="Local" value="agent\H343N4.htm">
+    <param name="Name" value="Filtering By Message-ID">
+    <param name="Local" value="agent\Filtering_By_Message-ID.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Microsoft Intellimouse navigation">
     <param name="Name" value="Intellimouse Navigation">
     <param name="Local" value="agent\Intellimouse_Navigation.htm">
@@ -3706,6 +3745,10 @@
     <param name="Name" value="Nested Folders">
     <param name="Name" value="Using Nested Folders">
     <param name="Local" value="agent\Using_Nested_Folders.htm">
+    <param name="Name" value="Nested Folders and Desks, Example">
+    <param name="Local" value="agent\Nested_Folders_and_Desks,_Example_1.htm">
+    <param name="Name" value="Nesting Folders Using Drag-and-Drop">
+    <param name="Local" value="agent\Nesting_Folders_Using_Drag-and-Drop.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Networking connections">
@@ -4509,6 +4552,8 @@
     <param name="Local" value="agent\Agent_4.2_Release_Notes.htm">
     <param name="Name" value="Agent 5.0 Release Notes">
     <param name="Local" value="agent\Agent_5.0_Release_Notes.htm">
+    <param name="Name" value="Agent 6.0 Release Notes">
+    <param name="Local" value="agent\Agent_6.0_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">
@@ -4805,6 +4850,8 @@
     <param name="Name" value="Scroll Lock behavior">
     <param name="Name" value="Scroll Lock Behavior">
     <param name="Local" value="agent\Scroll_Lock_Behavior.htm">
+    <param name="Name" value="Options Dialog, Main Window Panel">
+    <param name="Local" value="agent\DLG_CONFIG_MAINWINDOW.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Search for...">
@@ -5163,7 +5210,7 @@
   <li><object type="text/sitemap">
     <param name="Name" value="Start-In Directory">
     <param name="Name" value="Defining a Start-In Directory">
-    <param name="Local" value="Defining_a_Start-In_Directory.htm">
+    <param name="Local" value="agent\Defining_a_Start-In_Directory.htm">
     <param name="Name" value="Installing Agent">
     <param name="Local" value="agent\Installing_Agent.htm">
     <param name="Name" value="How Agent Determines the Data Folder">
@@ -5497,21 +5544,21 @@
     <param name="Local" value="agent\Checking_for_Updates_to_Agent.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading registration to Agent 4">
+    <param name="Name" value="Upgrading registration to Agent 6">
     <param name="Name" value="Forte Agent Trial Upgrade (Program Startup)">
     <param name="Local" value="agent\DLG_TRIALNAGUPGRADE.htm">
     <param name="Name" value="Forte Free Agent Trial Upgrade (Help Menu)">
     <param name="Local" value="agent\DLG_TRIALFREEHELPUPGRADE.htm">
     <param name="Name" value="Trial Status Upgrade (Help Menu)">
     <param name="Local" value="agent\DLG_TRIALHELPUPGRADE.htm">
-    <param name="Name" value="Upgrading to Agent 3">
+    <param name="Name" value="Upgrading to Agent 6">
     <param name="Local" value="agent\DLG_TRIALINTROUPGRADE.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 4 From Previous Versions of Agent">
-    <param name="Name" value="Upgrading Multiple Instances">
+    <param name="Name" value="Upgrading to Agent 6 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading Multiple Instances from Agent 2.0 or Agent 1.x">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
-    <param name="Name" value="Upgrading to Agent 3 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading to Agent 6 From Previous Versions of Agent">
     <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
   </object>
   <li><object type="text/sitemap">
@@ -5867,6 +5914,11 @@
       <param name="Name" value="Tabs">
       <param name="Name" value="Tabs for Open Windows">
       <param name="Local" value="agent\Tabs_for_Open_Windows.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Restoring">
+      <param name="Name" value="Options Dialog, Main Window Panel">
+      <param name="Local" value="agent\DLG_CONFIG_MAINWINDOW.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">

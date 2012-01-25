@@ -225,7 +225,7 @@ Options Dialog, Display|agent\DLG_CONFIG_DISPLAY.htm
 Options Dialog, URL and MIME Settings|agent\DLG_CONFIG_URLMIME.htm
 Options Dialog|agent\General_Preferences_Dialog.htm
 Downloading Dictionaries|agent\DLG_SPELLDICTQUERY.htm
-Upgrading to Agent 5 | agent\DLG_TRIALINTROUPGRADE.htm
+Upgrading to Agent 7 | agent\DLG_TRIALINTROUPGRADE.htm
 Using Agent's Multi-Panel Dialogs|agent\Using_Multi_Panel_Dialogs.htm
 Header Font dialog|agent\DLG_FONT_HEADERS.htm
 Status Bar Font dialog|agent\DLG_FONT_STATUSBAR.htm
@@ -303,7 +303,7 @@ Changes in Agent 3, Servers|agent\Changes_in_Agent_3_0_Servers.htm
 Changes in Agent 3, Task Management|agent\Changes_in_Agent_3_0_Task_Management.htm
 Changes in Agent 3, Folder Properties|agent\Changes_in_Agent_3_Folder_Properties.htm
 Changes in Agent 3, Composing Messages|agent\Changes_in_Agent_3_Composing_Messages.htm
-Getting Started with Agent 5 (Upgrade from Agent 2) | agent\Getting_Started_with_Agent_3_0_Current_User.htm
+Getting Started with Agent 6 (Upgrade from Agent 2) | agent\Getting_Started_with_Agent_3_0_Current_User.htm
 Known Problems|agent\Known_Problems.htm
 Drafts Folder|agent\Drafts_Folder.htm
 Sent Folder|agent\Sent_Folder.htm
@@ -311,7 +311,7 @@ Inbox Folder|agent\Inbox_Folder.htm
 Outbox Folder|agent\Outbox_Folder.htm
 Posting Properties Not Found Dialog|agent\DLG_MSGPROPSNOTFOUND.htm
 How Agent Sends and Saves Messages|agent\How_Agent_Sends_and_Saves_Messages.htm
-Upgrading to Agent 5 From Previous Versions of Agent | agent\Upgrading_To_Agent_4_From_Previous_Versions.htm
+Upgrading to Agent 7 From Previous Versions of Agent | agent\Upgrading_To_Agent_4_From_Previous_Versions.htm
 Options Dialog, Folders Pane Panel|agent\DLG_CONFIG_CABWIN.htm
 Add Group to Desk dialog|agent\DLG_ADDGROUPSINGLE.htm
 Add Groups to Desk dialog|agent\DLG_ADDGROUPMULTI.htm
@@ -319,8 +319,8 @@ How Agent Determines the Number of Messages to Sample|agent\Number_of_Messages_t
 Unknown Group Dialog|agent\DLG_UNKNOWNGROUP.htm
 Access Plan Selection Dialog|agent\DLG_SINGLESERVERQUERY.htm
 Agent 3 Upgrade Description|agent\DLG_UPGRADE30HELPTOPIC.htm
-Agent 5 Data Upgrade | agent\DLG_UPGRADE30INTRO.htm
-Upgrading a Single Instance of Agent 2.0 to Agent 5 | agent\Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm
+Agent 6 Data Upgrade | agent\DLG_UPGRADE30INTRO.htm
+Upgrading a Single Instance of Agent 2.0 to Agent 7 | agent\Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm
 Upgrading Multiple Instances|agent\Upgrading_Multiple_Instances.htm
 Back Up Your Data | agent\Backup_Your_Data.htm
 Drag Group Help Tip|agent\DLG_ADDGROUPDRAGTIP.htm
@@ -495,9 +495,9 @@ Custom Field Ignored (Persona)|agent\MSG_PERSONACUSTOMFIELDSIGNORED.htm
 Custom Field Ignored (Properties)|agent\MSG_FOLDERCUSTOMFIELDSIGNORED.htm
 Send Now, Send Later, Save as Draft Help Tip|agent\MSG_MSGBUTTONTIP.htm
 Insert File Help Tip|agent\MSG_INSERTFILETIP.htm
-Agent 5 Composition Window Introduction (Upgrade Users) | agent\DLG_COMPWINDOW32INTRO.htm
+Agent 6 Composition Window Introduction (Upgrade Users) | agent\DLG_COMPWINDOW32INTRO.htm
 Composition Window Display Options|agent\Composition_Window_Display_Options.htm
-Agent 5 Composition Window Introduction (New Users) | agent\DLG_COMPWINDOWINTRO.htm
+Agent 6 Composition Window Introduction (New Users) | agent\DLG_COMPWINDOWINTRO.htm
 Agent Update Alert Dialog|agent\DLG_UPDATEAVAILABLE.htm
 Check for Update Command (Help Menu)|agent\DLG_CHECKFORUPDATE.htm
 Manage Automatic Update Alerts Command (Help Menu)|agent\DLG_CONFIGUPDATECHECKS.htm
