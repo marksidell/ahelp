@@ -16,7 +16,7 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Release Notes">
-      <param name="Local" value="agent\Agent_6.0_Release_Notes.htm">
+      <param name="Local" value="agent\Agent_7.0_Release_Notes.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -109,7 +109,7 @@
       </object>
       </ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="Agent 6 Email">
+      <param name="Name" value="Agent 7 Email">
     </object>
     <ul>
       <li><object type="text/sitemap">
@@ -117,7 +117,7 @@
         <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Agent 6 Email Startup Guide">
+        <param name="Name" value="Agent 7 Email Startup Guide">
         <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
       </object>
       <li><object type="text/sitemap">
