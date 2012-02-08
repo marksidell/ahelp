@@ -17,4 +17,4 @@ strings.h .ALWAYS :
 
 
 put.release .MAKE .ALWAYS :
-	scp release/agent.chm $(DevServer):/release/help/agent.chm
+        scp release/agent.chm $(DevServer):/release/help/agent.chm
