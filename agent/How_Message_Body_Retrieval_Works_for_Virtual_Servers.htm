@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1345>
-<meta name=layout-width content=774>
+<meta name=layout-height content=1401>
+<meta name=layout-width content=808>
 
 
 <!--(Links)=========================================================-->
@@ -98,21 +98,29 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
  cycles through the list of servers as detailed above. For each server, 
  if the message header indicates that the header was found on that server, 
- Agent attempts to retrieve the message body from the server, by <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
-	id=A1>article number</a><!--begin!kadov{{--><script type="text/javascript"
-														language=JavaScript1.2><!--
-kadovFilePopupInit('A1');
-//--></script><!--}}end!kadov-->. 
- If the header was not found on the server, Agent skips that server. Agent 
- goes through each server in the list until it finds the message body. 
- If it doesn’t find the body, it marks the message unavailable.</p>
+ Agent attempts to retrieve the message body from the server, using the 
+ <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+	id=a6>message retrieval method</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ specified for that server. If the header was not found on the server, 
+ Agent skips that server. Agent goes through each server in the list until 
+ it finds the message body. If it doesn't find the body, it marks the message 
+ unavailable.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>When 
- retrieving a body by article number, Agent compares the message-ID of 
- the message with the message-ID stored in the message header. If the ID’s 
- do not match, Agent assumes that the server has renumbered the group and 
- immediately attempts to retrieve the body using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
-													id=A2>message-ID retrieval</a><!--begin!kadov{{--><script 
+ retrieving a body by <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+						id=a7>article number</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov--> 
+ Agent compares the message-ID of the message with the message-ID stored 
+ in the message header. If the ID’s do not match, Agent assumes that the 
+ server has renumbered the group and immediately attempts to retrieve the 
+ body using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+				id=A2>message-ID retrieval</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('A2');
@@ -133,24 +141,37 @@ kadovFilePopupInit('A3');
 //--></script><!--}}end!kadov-->. 
  If the body was not found, Agent marks the message unavailable.</p>
 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>On 
+ the servers known to carry the article, Agent will use the the <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+	id=a1>message retrieval method</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ specified by that server (article number or message-id). If Agent attempts 
+ to retrieve the message by article number on a given server, and fails, 
+ it will try by message-id on that server before trying the next server. 
+ On the servers not known to carry the message, Agent only attempts to 
+ retrieve it by message-id, since only servers known to carry a message 
+ will have sent the article number to Agent previously.</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Option 3: Check 
  all enabled servers in order</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- cycles through all servers. For each server, if the header was found on 
- that server, Agent attempts to retrieve it using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
-													id=A4>article number 
- retrieval</a><!--begin!kadov{{--><script type="text/javascript"
-											language=JavaScript1.2><!--
-kadovFilePopupInit('A4');
-//--></script><!--}}end!kadov-->. 
- If the header was not found on that server, Agent attempts to retrieve 
- the message using <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
-						id=A5>message-ID retrieval</a><!--begin!kadov{{--><script 
+ cycles through all servers. On the servers known to carry the article, 
+ Agent will use the the <a href="javascript:BSSCPopup('gls_Message_Retrieval.htm');"
+							id=a4>message retrieval method</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
-kadovFilePopupInit('A5');
-//--></script><!--}}end!kadov-->.</p>
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--> 
+ specified by that server (article number or message-id). If Agent attempts 
+ to retrieve the message by article number on a given server, and fails, 
+ it will try by message-id on that server before trying the next server. 
+ On the servers not known to carry the message, Agent only attempts to 
+ retrieve it by message-id, since only servers known to carry a message 
+ will have sent the article number to Agent previously. If the body was 
+ not found, Agent marks the message unavailable.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>When an error 
  occurs, failover to the next server in the plan</p>

@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1117>
+<meta name=layout-height content=1133>
 <meta name=layout-width content=813>
 
 
@@ -174,7 +174,7 @@ kadovFilePopupInit('a3');
  saving an attachment, remove it from the message</span> is checked and 
  the error action is <span style="font-weight: bold;">Save and leave in 
  message</span>, Agent automatically changes the error action to <span 
- style="font-style: italic;">Save and remove from message</span>.</p>
+ style="font-weight: bold;">Save and remove from message</span>.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Improved Connectivity with SMTP (Outbound 
@@ -223,18 +223,21 @@ kadovFilePopupInit('a4');
  settings if the user subsequently changes the login method, as it does 
  for the wizard dialogs.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
-
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Problems Fixed</p>
 
 <p class=Dialog-Option-Text-Bulleted>Some posting programs don't follow 
  the yEnc specification precisely, causing Agent to report encoding errors 
  in the message when in fact the data was just fine. </p>
+
+<p class=Dialog-Option-Text-Bulleted>Agent no longer does any charset conversion 
+ of inbound our outbound attachments. In some cases doing such a conversion 
+ corrupted the attachment.</p>
+
+<p class=Dialog-Option-Text-Bulleted>We fixed a number of fatal errors 
+ using crash-dump input from users.</p>
+
+<p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
 
 <p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
 
