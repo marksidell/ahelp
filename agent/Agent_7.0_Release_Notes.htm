@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1133>
+<meta name=layout-height content=957>
 <meta name=layout-width content=813>
 
 
@@ -192,36 +192,12 @@ kadovFilePopupInit('a4');
  and Accounts, Outbound Email Server</a> panel and updated the help file 
  for that panel to describe the options and suggest which one is appropriate 
  for your use. When you edit this panel Agent automatically sets values 
- that make your selections consistent.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="x-condition: WIP;">In the Setup Wizard, which first-time users 
- see, and the New Server Wizard, Agent will now default to the connection 
- option <span style="font-weight: bold;">Connect with TLS on SMTP port, 
- if available</span>. Also, if the user chooses the <span style="font-weight: bold;">Username 
- and password</span> or <span style="font-weight: bold;">Secure Password 
- Authentication</span> login methods, the dialog will automatically change 
- the connection option to <span style="font-weight: bold;">Connect securely 
- on standard mail submission port</span>, but only if the connection method 
- was either the default setting or &quot;do not use a secure connection&quot;. 
- IOW, the dialog will leave the connection method alone if the user chooses 
- some other method. The dialog will also switch back to the default option 
- if the user chooses one of the other login methods that do not require 
- credentials.</p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="x-condition: WIP;">In the outbound mail server settings dialog, 
- Agent assumes that the current settings are working, and so doesn't automatically 
- change the connection method if the user changes the login method. Instead, 
- if the user changes the login method from one that does not require a 
- login to one that does, and if the current connection method is &quot;none&quot; 
- or &quot;connect with tls on smtp port, if available&quot;, Agent will 
- display a query box asking if the user wants to change the connection 
- method to &quot;connect securely on standard mail submission port&quot;. 
- If the user chooses Yes, Agent will make the change, and from that point 
- on in the current invocation of the dialog, will toggle between connection 
- settings if the user subsequently changes the login method, as it does 
- for the wizard dialogs.</p>
+ that make your selections consistent. Full details are <a href="javascript:BSSCPopup('SMTP_Port_Selection.htm');"
+															id=a5>here</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov-->.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Problems Fixed</p>
@@ -230,9 +206,16 @@ kadovFilePopupInit('a4');
  the yEnc specification precisely, causing Agent to report encoding errors 
  in the message when in fact the data was just fine. </p>
 
-<p class=Dialog-Option-Text-Bulleted>Agent no longer does any charset conversion 
- of inbound our outbound attachments. In some cases doing such a conversion 
- corrupted the attachment.</p>
+<p class=Dialog-Option-Text-Bulleted>In some cases Agent was corrupting 
+ .pdf <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->file 
+ attachments.</p>
+
+<p class=Dialog-Option-Text-Bulleted>Agent no longer does any character 
+ set conversion of inbound our outbound attachments. In some cases doing 
+ such a conversion corrupted the attachment.</p>
+
+<p class=Dialog-Option-Text-Bulleted>Entire lines were missing in some 
+ message using multi-byte characters.</p>
 
 <p class=Dialog-Option-Text-Bulleted>We fixed a number of fatal errors 
  using crash-dump input from users.</p>

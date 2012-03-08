@@ -1,0 +1,73 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>SMTP Port Selection</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=528>
+<meta name=layout-width content=808>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>SMTP Port Selection</h1>
+
+<p class=Topic-Text-Indent>In the Setup Wizard, which first-time users 
+ see, and the New Server Wizard, Agent will now default to the connection 
+ option <span style="font-weight: bold;">Connect with TLS on SMTP port, 
+ if available</span>. Also, if the user chooses the <span style="font-weight: bold;">Username 
+ and password</span> or <span style="font-weight: bold;">Secure Password 
+ Authentication</span> login methods, the dialog will automatically change 
+ the connection option to <span style="font-weight: bold;">Connect securely 
+ on standard mail submission port</span>, but only if the connection method 
+ was either the default setting or <span style="font-weight: bold;">Do 
+ not use a secure connection</span>. In other words, the dialog will leave 
+ the connection method alone if the user chooses some other method. The 
+ dialog will also switch back to the default option if the user chooses 
+ one of the other login methods that do not require credentials.</p>
+
+<p class=Topic-Text-Indent>In the outbound mail server settings dialog, 
+ Agent assumes that the current settings are working, and so doesn't automatically 
+ change the connection method if the user changes the login method. Instead, 
+ if the user changes the login method from one that does not require a 
+ login to one that does, and if the current connection method is <span 
+ style="font-weight: bold;">Do not user a secure connection</span> or <span 
+ style="font-weight: bold;">Connect with TLS on SMTP port, if available</span>, 
+ Agent will display a query box asking if the user wants to change the 
+ connection method to <span style="font-weight: bold;">Connect securely 
+ on standard mail submission port</span>. If the user chooses Yes, Agent 
+ will make the change, and from that point on in the current invocation 
+ of the dialog, will toggle between connection settings if the user subsequently 
+ changes the login method (just as it does for the wizard dialogs).</p>
+
+</body>
+
+</html>
