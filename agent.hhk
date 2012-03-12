@@ -4549,6 +4549,8 @@
     <param name="Local" value="agent\Agent_5.0_Release_Notes.htm">
     <param name="Name" value="Agent 6.0 Release Notes">
     <param name="Local" value="agent\Agent_6.0_Release_Notes.htm">
+    <param name="Name" value="Agent 7.0 Release Notes">
+    <param name="Local" value="agent\Agent_7.0_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">

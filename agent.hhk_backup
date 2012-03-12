@@ -679,11 +679,6 @@
     <param name="Local" value="agent\Catch_Up_With_Select_Folders_command__Online_menu_.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Changes In Agent 3">
-    <param name="Name" value="Changes In Agent 3">
-    <param name="Local" value="agent\Changes_In_Agent_3_0.htm">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value="Character sets">
     <param name="Name" value="Choosing an Alternative Charset">
     <param name="Local" value="agent\DLG_MIMECHARSETQUERY.htm">
