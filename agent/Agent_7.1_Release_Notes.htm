@@ -1,0 +1,337 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent 7.1 Release Notes</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=1734>
+<meta name=layout-width content=813>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Agent 7.1 Release Notes</h1>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Getting Started</p>
+
+<!--(Table)=========================================================-->
+<!--begin!kadov{{--><div align=left><!--}}end!kadov-->
+<table x-use-null-cells
+		style="margin-left: 6.5px;
+				x-cell-content-align: Center;
+				float: alignleft;
+				border-spacing: 0px;
+				border-spacing: 0px;"
+		cellspacing=0>
+<col>
+
+<tr style="x-cell-content-align: center;"
+	valign=middle>
+<td style="padding-right: 10px;
+			padding-left: 10px;
+			border-left-style: Solid;
+			border-left-color: #000000;
+			border-top-color: #000000;
+			border-top-style: Solid;
+			border-right-style: Solid;
+			border-right-color: #000000;
+			border-bottom-color: #000000;
+			border-bottom-style: Solid;
+			border-left-width: 1px;
+			border-top-width: 1px;
+			border-bottom-width: 1px;
+			border-right-width: 1px;
+			background-color: #ebebeb;"
+	bgcolor=#EBEBEB>
+<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important: </span>Agent 
+ 7.1 is NOT compatible with earlier versions of Agent, including Agent 
+ 7.0. Please make sure that you <a href="Backup_Your_Data.htm"
+									style="font-weight: normal;">back up 
+ your data</a> before proceeding.</p>
+<p class=Topic-Text-Indent>If you're upgrading from a version earlier than 
+ Agent 7.0 you've got some catching up to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ may want to visit our <a href="Contents.htm">main contents page</a> to 
+ review what you've missed.</p>
+<p class=Topic-Text-Indent
+	style="margin-top: 0pt;">&nbsp;</td></tr>
+</table>
+<!--begin!kadov{{--></div><!--}}end!kadov-->
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter
+	style="color: #000000; font-weight: normal;">Here's what is new in 
+ Agent 7.1:</span></p>
+
+<p class=dialog-option-head-char-char-char-char-char-char>New Installation 
+ Program</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ have rewritten the installation program to be compatible with all new 
+ versions of Windows. The installation program now has the file extension 
+ &quot;.msi&quot;.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Larger Folder 
+ Size</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Folders 
+ size can now be as high as 128 GigaBytes. Note, however, that the maximum 
+ number of messages is still 15 million and the maximum size of a single 
+ message is still 4 GigaBytes.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ considered increasing the maximum <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->number 
+ of messages, but found that there were too many problems, especially with 
+ RAM limitations.. Also, performance degrades in various ways when a folder 
+ contains millions of messages.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ increased the folder size limit in two ways:</p>
+
+<ol>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>For 
+ new folders, and for existing folders that are empty, we increased the 
+ DAT file block size from 512 bytes to 2048 bytes. This change should improve 
+ performance in general. However, it will waste more disk space when you 
+ download headers for text-only groups, where the header size is typically 
+ around 200 bytes. But we figured disk space is cheap these days.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>For 
+ non-empty existing folders, we found a way to allow the master region 
+ allocation table to expand when necessary, thereby allowing for the total 
+ number of blocks to increase to 2^28.</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Of 
+ course, with the new DAT file design, Agent 7.1 is not backward compatible 
+ with previous versions.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ you really don't like the new folder size schemes, you can use the following 
+ <a href="AGENT_INI.htm">AGENT.INI</a> parameters to turn them off:</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileLargeBlocks=&lt;n&gt;</span> 
+ controls whether Agent will create DAT files with the larger, 2408-byte, 
+ blocks. Set this option to 0 to force Agent to create files with only 
+ 512-byte blocks.</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileExtendSmallBlocks=&lt;n&gt;</span> 
+ controls whether Agent will extend the master allocation table for 512-byte 
+ block files. Set this option to 0 to limit the size of old-format DAT 
+ files to 8 GB.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt;">Problems Fixed</p>
+
+<p class=Dialog-Option-Text-Indent>We fixed a bug that caused Agent to 
+ fail to properly display HTML &amp;escape characters when they were not 
+ ASCII characters, even if they were in the selected codepage. Characters 
+ Agent failed to display correctly included &amp;ldquo; and &amp;rdquo;.</p>
+
+<p class=Dialog-Option-Text-Indent>In Windows 7 and later, the Agent icon 
+ displayed on the Windows taskbar will now change to indicate when you 
+ have new email. Note that this only works when you have large taskbar 
+ icons selected.</p>
+
+<p class=Dialog-Option-Text-Indent>One of our customers ran across a rogue 
+ news server that failed to include whitespace after the message-id token 
+ in the ARTICLE response line. Agent will now work with that server.</p>
+
+<p class=Dialog-Option-Text-Indent>We fixed a bug that caused Agent to 
+ crash when retrieving HTML images with really long URLs.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 12px;">Click <a href="Agent_7.0_Release_Notes.htm">here</a> 
+ for Agent 7.0 Release Notes.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 12px; x-condition: Obsolete;">&nbsp;</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt; x-condition: Obsolete;">Bigger Article Numbers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">The number of messages available on 
+ Usenet has grown rapidly over the past few years. Some news services now 
+ offer newsgroups with article numbers larger than the 32-bit values Agent 
+ could handle. Agent now stores 64-bit article numbers, which should keep 
+ everyone happy until the sun explodes.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">This change will eliminate problems 
+ such as missing message bodies, incorrect sampling values and other unpredictable 
+ behavior when getting headers and bodies.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt; x-condition: Obsolete;">Retrieval by Message-ID</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">A message body can be retrieved using 
+ its <a href="javascript:BSSCPopup('Article_Number.htm');"
+		id=a6
+		style="x-condition: Obsolete;">article number</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ or its <a href="javascript:BSSCPopup('H343N4.htm');"
+			id=a7
+			style="x-condition: Obsolete;">Message-ID</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov-->.. 
+ Prior to version 7.0 the default for Agent was to retrieve by article 
+ number, and revert to using the Message-ID if that failed. With this release 
+ we have changed the default to always retrieve by Message-ID. We made 
+ this change because retrieval by Message-ID is now generally faster and 
+ more reliable.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">We also added the <span style="font-weight: bold;">Request 
+ message bodies by Message-ID</span> option to the <a href="DLG_NEWSSERVERADVANCED.htm"
+														style="x-condition: Obsolete;">Advanced 
+ News Server Settings dialog</a>, which you can uncheck if you want to 
+ revert to the old behavior.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt; x-condition: Obsolete;">Improved Saving 
+ of Attachments</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Previously, when Agent detected an error 
+ in a binary attachment, its default action was to save the attachment 
+ but also keep a copy of the file in the message stored in Agent's folder. 
+ This behavior had two problems. First, it could cause a folder to fill 
+ up if it contained a large number of messages with damaged attachments. 
+ Second, in anticipation of possibly having to retain the attachment data, 
+ Agent would simultaneously stream the attachment to both a file and to 
+ the folder. This made saving attachments slower, and it caused undue disk 
+ fragmentation.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Because of these problems, we have changed 
+ the default to <span style="font-weight: bold;">Save and remove from message</span>. 
+ This, together with the default option <span style="font-weight: bold;">After 
+ saving an attachment, remove it from the message</span> should improve 
+ performance and help prevent Agent's folders from filling up.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">We also found that Agent was being too 
+ aggressive in flagging errors in certain yEnc-encoded attachments. This, 
+ together with the behavior described above, could cause Agent to save 
+ large numbers of attachments in its folders even when the attachments 
+ were not damaged.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">To upgrade users to the new functionality, 
+ if for any folder property (Default, Scheme, or Per-Folder) the attachment 
+ setting <span style="font-weight: bold;">After saving an attachment, remove 
+ it from the message</span> is checked and the error action is <span style="font-weight: bold;">Save 
+ and leave in message</span>, Agent automatically changes the error action 
+ to Save and remove from message.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt; x-condition: Obsolete;">Improved Connectivity 
+ with SMTP (Outbound Email) Servers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Port 587 is the standard port for authenticated 
+ login by client email programs and many <a href="javascript:BSSCPopup('A191C1U.htm');"
+											id=a1
+											style="x-condition: Obsolete;">SMTP</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
+//--></script><!--}}end!kadov--> 
+ servers now refuse authenticated login on the standard port 25. We've 
+ heard from users whose SMTP connections simply stopped working because 
+ of this. In version 7.0 we have changed the options available on the <a 
+ href="DLG_CONFIG_SMTPSERVER.htm"
+	style="x-condition: Obsolete;">Servers and Accounts, Outbound Email 
+ Server</a> panel and updated the help file for that panel to describe 
+ the options and suggest which one is appropriate for your use. When you 
+ edit this panel Agent automatically sets values that make your selections 
+ correct and consistent. Full details are <a href="javascript:BSSCPopup('SMTP_Port_Selection.htm');"
+											id=a2
+											style="x-condition: Obsolete;">here</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a2');
+//--></script><!--}}end!kadov-->.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-top: 10.5pt; x-condition: Obsolete;">Problems Fixed</p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="x-condition: Obsolete;">In some cases Agent was corrupting text 
+ file attachments, such as PDF files. The happened because Agent tried 
+ to perform character set conversions on the files. Now, Agent performs 
+ no character set conversion of inbound or outbound attachments.</p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="x-condition: Obsolete;">Entire lines were missing in some messages 
+ that use multi-byte characters.</p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="x-condition: Obsolete;">Using crash dump data provided by our 
+ users, we fixed a number of errors that caused Agent to terminate abnormally.</p>
+
+<p class=Dialog-Option-Text-Bulleted
+	style="x-condition: Obsolete;">&nbsp;</p>
+
+<p class=dialog-option-text-bulleted
+	style="x-condition: Obsolete;">&nbsp;</p>
+
+<!--kadov_tag{{<placeholder id="footer">}}-->
+</body>
+
+</html>
