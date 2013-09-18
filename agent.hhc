@@ -16,7 +16,7 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Release Notes">
-      <param name="Local" value="agent\Agent_7.0_Release_Notes.htm">
+      <param name="Local" value="agent\Agent_7.2_Release_Notes.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
@@ -519,7 +519,7 @@
     </object>
     <ul>
       <li><object type="text/sitemap">
-        <param name="Name" value="Can I upgrade more than one instance of Agent 2.0 to Agent 3.2?">
+        <param name="Name" value="Can I upgrade more than one instance of Agent 2.0 to Agent 7?">
         <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
       </object>
       <li><object type="text/sitemap">

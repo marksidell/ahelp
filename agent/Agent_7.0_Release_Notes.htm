@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=957>
+<meta name=layout-height content=1021>
 <meta name=layout-width content=813>
 
 
@@ -90,15 +90,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 			background-color: #ebebeb;"
 	bgcolor=#EBEBEB>
 <p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important:</span> 
- Agent 7.0 is compatible with previous versions of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Even 
- so, please make sure that you <a href="Backup_Your_Data.htm"
-									style="font-weight: normal;">back up 
- your data</a> before proceeding. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
+ Agent 7.0 is <span style="font-weight: bold;">NOT</span> compatible with 
+ previous versions of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Please 
+ make sure that you <a href="Backup_Your_Data.htm"
+						style="font-weight: normal;">back up your data</a> 
+ before proceeding. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See 
  <a href="Agent_7.0_Release_Notes%2c_Upgrades.htm"
 	style="font-weight: normal;">Upgrading to Agent 7.0</a> <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->for 
  details.</p>
 <p class=Topic-Text-Indent>If you're upgrading from a version earlier than 
- Agent 5.0 you've got some catching up to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
+ Agent 6.0 you've got some catching up to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  may want to visit our <a href="Contents.htm">main contents page</a> to 
  review what you've missed.</p>
 <p class=Topic-Text-Indent
@@ -113,114 +114,119 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Agent 7.0:</span></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
-	style="margin-top: 10.5pt;">Way Bigger Article Numbers</p>
+	style="margin-top: 10.5pt;">Bigger Article Numbers</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
- amount of data available on Usenet has grown rapidly over the past few 
- years. Some news services now offer data with article numbers larger than 
- Agent could handle. We have done a rewrite of some of the fundamental 
- structures within Agent and can now accommodate article numbers of such 
- size that we're not likely to hit a limit anytime in the next millennium.</p>
+ number of messages available on Usenet has grown rapidly over the past 
+ few years. Some news services now offer newsgroups with article numbers 
+ larger than the 32-bit values Agent could handle. Agent now stores 64-bit 
+ article numbers, which should keep everyone happy until the sun explodes.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
- upgrade will eliminate problems such as missing message bodies, incorrect 
- sampling values and other bizarre and unpredictable features when getting 
- headers and bodies.</p>
+ change will eliminate problems such as missing message bodies, incorrect 
+ sampling values and other unpredictable behavior when getting headers 
+ and bodies.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Retrieval by Message-ID</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>A 
  message body can be retrieved using its <a href="javascript:BSSCPopup('Article_Number.htm');"
-											id=a1>article number</a><!--begin!kadov{{--><script 
+											id=a6>article number</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
+kadovFilePopupInit('a6');
 //--></script><!--}}end!kadov--> 
- or the <a href="javascript:BSSCPopup('H343N4.htm');"
-			id=a2>message-ID</a><!--begin!kadov{{--><script type="text/javascript"
+ or its <a href="javascript:BSSCPopup('H343N4.htm');"
+			id=a7>Message-ID</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
-kadovFilePopupInit('a2');
-//--></script><!--}}end!kadov-->. 
- Prior to version 7.0 the default for Agent was retrieval using the article 
- number. With this release the default has been changed and messages are 
- retrieved by message-ID. The <span style="font-weight: bold;">Request 
- message bodies by Message-ID</span> option has been added to the <a href="DLG_NEWSSERVERADVANCED.htm">Advanced 
- News Server Settings dialog</a> and is checked by default. Uncheck it 
- if you want Agent to retrieve by article number.</p>
+kadovFilePopupInit('a7');
+//--></script><!--}}end!kadov-->.. 
+ Prior to version 7.0 the default for Agent was to retrieve by article 
+ number, and revert to using the Message-ID if that failed. With this release 
+ we have changed the default to always retrieve by Message-ID. We made 
+ this change because retrieval by Message-ID is now generally faster and 
+ more reliable.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ also added the <span style="font-weight: bold;">Request message bodies 
+ by Message-ID</span> option to the <a href="DLG_NEWSSERVERADVANCED.htm">Advanced 
+ News Server Settings dialog</a>, which you can uncheck if you want to 
+ revert to the old behavior.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Improved Saving of Attachments</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Previously, 
- the default error action for saving attachments for the Binary and <a 
- href="javascript:BSSCPopup('glossary_NZB_File.htm');"
-	id=a3>NZB</a><!--begin!kadov{{--><script type="text/javascript"
-											language=JavaScript1.2><!--
-kadovFilePopupInit('a3');
-//--></script><!--}}end!kadov--> 
- property schemes was <span style="font-weight: bold;">Save and leave in 
- message</span>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->We 
- have changed the default to <span style="font-weight: bold;">Save and 
- remove from message</span>. This, together with the default option <span 
- style="font-weight: bold;">After saving an attachment, remove it from 
- the message</span><span style="font-style: italic;">,</span> will cause 
- Agent not to save attachment data simultaneously to the message and to 
- a file when downloading message bodies.</p>
+ when Agent detected an error in a binary attachment, its default action 
+ was to save the attachment but also keep a copy of the file in the message 
+ stored in Agent's folder. This behavior had two problems. First, it could 
+ cause a folder to fill up if it contained a large number of messages with 
+ damaged attachments. Second, in anticipation of possibly having to retain 
+ the attachment data, Agent would simultaneously stream the attachment 
+ to both a file and to the folder. This made saving attachments slower, 
+ and it caused undue disk fragmentation.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Because 
+ of these problems, we have changed the default to <span style="font-weight: bold;">Save 
+ and remove from message</span>. This, together with the default option 
+ <span style="font-weight: bold;">After saving an attachment, remove it 
+ from the message</span> should improve performance and help prevent Agent's 
+ folders from filling up.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ also found that Agent was being too aggressive in flagging errors in certain 
+ yEnc-encoded attachments. This, together with the behavior described above, 
+ could cause Agent to save large numbers of attachments in its folders 
+ even when the attachments were not damaged.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>To 
  upgrade users to the new functionality, if for any folder property (Default, 
  Scheme, or Per-Folder) the attachment setting <span style="font-weight: bold;">After 
  saving an attachment, remove it from the message</span> is checked and 
  the error action is <span style="font-weight: bold;">Save and leave in 
- message</span>, Agent automatically changes the error action to <span 
- style="font-weight: bold;">Save and remove from message</span>.</p>
+ message</span>, Agent automatically changes the error action to Save and 
+ remove from message.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Improved Connectivity with SMTP (Outbound 
  Email) Servers</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Port 
- 587 is the standard port for authenticated login, and many <a href="javascript:BSSCPopup('A191C1U.htm');"
-	id=a4>SMTP</a><!--begin!kadov{{--><script type="text/javascript"
-												language=JavaScript1.2><!--
-kadovFilePopupInit('a4');
+ 587 is the standard port for authenticated login by client email programs 
+ and many <a href="javascript:BSSCPopup('A191C1U.htm');"
+			id=a1>SMTP</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
  servers now refuse authenticated login on the standard port 25. We've 
- heard from users whose SMTP connections simply stopped working. In version 
- 7.0 we have changed the options available on the <a href="DLG_CONFIG_SMTPSERVER.htm">Servers 
- and Accounts, Outbound Email Server</a> panel and updated the help file 
- for that panel to describe the options and suggest which one is appropriate 
- for your use. When you edit this panel Agent automatically sets values 
- that make your selections consistent. Full details are <a href="javascript:BSSCPopup('SMTP_Port_Selection.htm');"
-															id=a5>here</a><!--begin!kadov{{--><script 
+ heard from users whose SMTP connections simply stopped working because 
+ of this. In version 7.0 we have changed the options available on the <a 
+ href="DLG_CONFIG_SMTPSERVER.htm">Servers and Accounts, Outbound Email 
+ Server</a> panel and updated the help file for that panel to describe 
+ the options and suggest which one is appropriate for your use. When you 
+ edit this panel Agent automatically sets values that make your selections 
+ correct and consistent. Full details are <a href="javascript:BSSCPopup('SMTP_Port_Selection.htm');"
+											id=a2>here</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
-kadovFilePopupInit('a5');
+kadovFilePopupInit('a2');
 //--></script><!--}}end!kadov-->.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Problems Fixed</p>
 
-<p class=Dialog-Option-Text-Bulleted>Some posting programs don't follow 
- the yEnc specification precisely, causing Agent to report encoding errors 
- in the message when in fact the data was just fine. </p>
-
 <p class=Dialog-Option-Text-Bulleted>In some cases Agent was corrupting 
- .pdf <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->file 
- attachments.</p>
-
-<p class=Dialog-Option-Text-Bulleted>Agent no longer does any character 
- set conversion of inbound or outbound attachments. In some cases doing 
- such a conversion corrupted the attachment.</p>
+ text file attachments, such as PDF files. The happened because Agent tried 
+ to perform character set conversions on the files. Now, Agent performs 
+ no character set conversion of inbound or outbound attachments.</p>
 
 <p class=Dialog-Option-Text-Bulleted>Entire lines were missing in some 
- message using multi-byte characters.</p>
+ messages that use multi-byte characters.</p>
 
-<p class=Dialog-Option-Text-Bulleted>We fixed a number of fatal errors 
- using crash-dump input from users.</p>
-
-<p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
+<p class=Dialog-Option-Text-Bulleted>Using crash dump data provided by 
+ our users, we fixed a number of errors that caused Agent to terminate 
+ abnormally.</p>
 
 <p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
 

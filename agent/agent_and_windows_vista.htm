@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=595>
-<meta name=layout-width content=774>
+<meta name=layout-height content=601>
+<meta name=layout-width content=808>
 
 
 <!--(Links)=========================================================-->
@@ -57,18 +57,19 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Agent and Windows Vista</h1>
+<h1>Agent and Windows 7 / Windows 8 / Windows Vista</h1>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
- conforms to all Windows Vista requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
+ conforms to all Windows Vista, Windows 7and Windows 8 requirements. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Here 
  are some details:</p>
 
 <ul>
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>In 
- Windows Vista the Program Files directory is considered read-only, and 
- can only be updated by sanctioned installation programs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- means that regular applications (like Agent) are no longer supposed to 
+ Windows Vista, Windows 7 and Windows 8 (WV78) the Program Files directory 
+ is considered read-only, and can only be updated by sanctioned installation 
+ programs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+ means that regular applications (like Agent) are no longer allowed to 
  store their data directories there. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->As 
  a result, Agent will now store its <a href="Agent_s_Directories_and_Files.htm">Data 
  directory</a> in a user-specific location. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
@@ -77,12 +78,11 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  data directory per user. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p></li>
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>To 
- allow programs that have not yet been converted to Vista and which still 
- store read/write data in the Program Files directory, Vista &quot;virtualizes&quot; 
+ allow programs that have not yet been converted to WV78 and which still 
+ store read/write data in the Program Files directory, WV78 &quot;virtualizes&quot; 
  the program data directory and relocates it to a user-specific location. 
  <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This means 
- that it is actually possible to run older versions of Agent in Vista. 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
+ that it is actually possible to run older versions of Agent in WV78. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->However, 
  Microsoft claims that at some point in the future Windows will stop allowing 
  for this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
  new installations this will be taken care of automatically. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
@@ -90,8 +90,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  let Agent set itself up so you don't have to worry about this. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  particular, if you have Agent installed in the Program Files folder in 
  Windows, Agent will offer to move your data directory to a new location 
- that is compatible with Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then, 
- if you ever upgrade to Vista Agent will already be configured correctly</p></li>
+ that is compatible with WV78. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Then, 
+ if you ever upgrade to WV78 Agent will already be configured correctly</p></li>
 	
 	<li class=kadov-p-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>Most 
  regions of the Windows registry may only be updated by installation programs. 
@@ -112,7 +112,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  Windows XP introduced the concept of a &quot;default email program&quot;; 
  which appears at the top of the Windows Start Menu, and is the program 
  that handles mailto: URLs. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
- has been carried forward into Windows Vista. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Accordingly, 
+ has been carried forward into WV78. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Accordingly, 
  we have reworded the text on <a href="DLG_SETUPPANEL_MAILTOURLS.htm">Agent's 
  setup dialog</a> and Options dialogs (see the next bullet) to reflect 
  this change.</p></li>
@@ -138,6 +138,7 @@ kadovFilePopupInit('a14');
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><!--kadov_tag{{<spaces>}}-->&nbsp;<a 
  href="Installing_Agent.htm"><!--kadov_tag{{</spaces>}}-->Installing Agent</a></p>
 
+<!--kadov_tag{{<placeholder id="footer">}}-->
 </body>
 
 </html>

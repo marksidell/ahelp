@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=60185>
-<meta name=layout-width content=774>
+<meta name=layout-height content=59795>
+<meta name=layout-width content=808>
 
 
 <!--(Links)=========================================================-->
@@ -1163,6 +1163,16 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  (Default: 10)</p>
 
 <p class=Ini-Head>&nbsp;</p>
+
+<p class=Ini-Head>DefaultMaxConnections=&lt;n&gt;</p>
+
+<p class=ini-text>The value used for <span style="font-style: italic;">Maximum 
+ Allowed Connections </span>when creating a new news server<span style="font-style: italic;"> 
+ </span>on the<span style="font-style: italic;"> News Server panel </span>in 
+ the<span style="font-style: italic;"> Servers and Accounts dialog. </span>Default 
+ is 30.</p>
+
+<p class=ini-text>&nbsp;</p>
 
 <p><a name=AZHM0FJ></a><span style="font-size: 12pt; font-weight: bold;"><font 
  style="color: #0000ff;"
@@ -6767,7 +6777,7 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
 <p class=Ini-Head>DoMoveDataQuery=&lt;bool&gt;</p>
 
 <p class=Ini-Text>When true, offer to move Agent's data directory to its 
- new default location (for non-Vista versions of Windows). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
+ new default location (for pre-vista versions of Windows). <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Default 
  is true.</p>
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
@@ -6779,6 +6789,20 @@ The names of DDE servers to which Agent should send DDE WWW_RegisterProtocol
  is true.</p>
 
 <p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>DATFileLargeBlocks=&lt;n&gt;</p>
+
+<p style="margin-left: 14.40pt;">When true (1),Agent will create DAT files 
+ with the larger, 2408-byte, blocks. Set this option to 0 to force Agent 
+ to create files with only 512-byte blocks. The default is true (1).</p>
+
+<p style="margin-left: 14.40pt;">&nbsp;</p>
+
+<p class=Ini-Head>DATFileExtendSmallBlocks=&lt;n&gt;</p>
+
+<p class=Ini-Text>When true (1) Agent will extend the master allocation 
+ table for 512-byte block files. Set this option to 0 to limit the size 
+ of old-format DAT files to 8 GB. The default is true (1).</p>
 
 <p style="margin-top: 0; margin-bottom: 0;">&nbsp;</p>
 

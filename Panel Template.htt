@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=498>
-<meta name=layout-width content=774>
+<meta name=layout-height content=462>
+<meta name=layout-width content=808>
 
 
 <!--(Links)=========================================================-->
@@ -53,6 +53,11 @@
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="margin-left: 36.00pt;">Topic intro text</span></p>
 
+<div placeholder
+	id=footer
+	style="width: 100%; position: relative;">
+ <p>&nbsp;</p>
+</div>
 </body>
 
 </html>

@@ -20,8 +20,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=594>
-<meta name=layout-width content=870>
+<meta name=layout-height content=710>
+<meta name=layout-width content=808>
 
 
 <!--(Links)=========================================================-->
@@ -44,40 +44,105 @@
 
 <h1>How to Uninstall Agent</h1>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="color: #010100;">If you have used the Install program to install 
- Agent and wish to uninstall it, use the procedure below for your particular 
- operating system.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="color: #010100;">There may be times when you want to completely 
+ remove Agent from your computer. For example you may want to do a clean, 
+ fresh of the latest version of Agent without carrying along your older 
+ data.</span></p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Agent 
+ uses two directories when running and you need to remove both of these. 
+ See <a href="Agent_s_Directories_and_Files.htm">Agent's Directories and 
+ Files</a> for more information. Also read the entire topic before starting. 
+ You'll see that you may want to run Agent to find the data directory and 
+ you can't do that if you uninstall the program immediately.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>The Program Directory</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
+ is where agent.exe and some relatively minor files reside. To remove <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->this 
+ directory uninstall Agent using the Windows uninstall facility. Then <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->check 
+ that the directory c:\program files\agent is gone. Uninstalling should 
+ have taken care of this but if not then delete the directory.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>The Data Directory</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100;">This directory contains all Agent folder, filter, 
+ contact and configuration data. If you're not sure how to find the data 
+ directory do this before uninstalling the program directory.</p>
 
 <ol>
 	
 	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+		class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered
+														style="color: #010100;">Run 
+ Agent. Right-click any folder and select Folder Properties from the menu.</p></li>
+	
+	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+		class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered
+														style="color: #010100;">In 
+ the Folder Properties dialog select the Name and Scheme option.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>At 
+ the bottom of the panel you'll see the full path name to the data directory.</p></li>
+</ol>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="color: #010100;"><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->You'll 
+ know you have found the directory if you see the file agent.ini and many 
+ files with names like &lt;000005D3.&lt;idx,dat&gt;. Delete this directory, 
+ removing all it's contents.</span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->That 
+ should do it. However sometimes users can have more than one data<span 
+ style="color: #010100;"> directory (one active, one old). Search Windows 
+ for the file agent.ini. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
+ you find it then you may also want to remove the directory or at the <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->very 
+ least all Agent-related files.</span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete; color: #010100;">&nbsp;</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="color: #010100; x-condition: Obsolete;">If you have used the 
+ Install program to install Agent and wish to uninstall it, use the procedure 
+ below for your particular operating system.</p>
+
+<ol>
+	
+	<li style="x-condition: Obsolete; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
 		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
 												style="color: #010100;">From 
  Windows Start menu select <span style="font-weight: bold;">Settings | 
  Control Panel</span></p></li>
 	
-	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+	<li style="x-condition: Obsolete; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
 		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
 												style="color: #010100;">Double-click 
  the <span style="font-weight: bold;">Add/Remove Programs</span> icon.</p></li>
 	
-	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+	<li style="x-condition: Obsolete; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
 		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
 												style="color: #010100;">Click 
  the <span style="font-weight: bold;">Change or Remove Programs icon</span>.</p></li>
 	
-	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
-		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered><font 
- style="color: #010100;"
-	color=#010100>Select Forte Agent from the list of applications.</font></p></li>
+	<li style="x-condition: Obsolete; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
+												style="color: #010100;">Select 
+ Forte Agent from the list of applications.</p></li>
 	
-	<li style="/*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
+	<li style="x-condition: Obsolete; /*begin!kadov{{*/ color: #010100; /*}}end!kadov*/ "
 		class=kadov-p-CTopic-Text-Numbered><p class=Topic-Text-Numbered
 												style="color: #010100;">Press 
  the <span style="font-weight: bold;">Remove</span> button to activate 
  the uninstall program and follow the directions that are given.</p></li>
 </ol>
+
+<p class=Topic-Text-Numbered
+	style="color: #010100;">&nbsp;</p>
+
+<p class=topic-text-numbered>&nbsp;</p>
 
 </body>
 

@@ -21,7 +21,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1734>
+<meta name=layout-height content=1886>
 <meta name=layout-width content=813>
 
 
@@ -90,11 +90,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 			border-right-width: 1px;
 			background-color: #ebebeb;"
 	bgcolor=#EBEBEB>
-<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important: </span>Agent 
- 7.1 is NOT compatible with earlier versions of Agent, including Agent 
- 7.0. Please make sure that you <a href="Backup_Your_Data.htm"
-									style="font-weight: normal;">back up 
- your data</a> before proceeding.</p>
+<p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important: </span>Once 
+ you have made use of Agent 7.1's increased folder size capability, Agent 
+ 7.1 will no longer be <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->compatible 
+ with earlier versions of Agent, including Agent 7.0. If you prefer to 
+ maintain backward compatibility, see the<a href="About_Large_Folders.htm"> 
+ instructions for editing AGENT.INI</a>.</p>
 <p class=Topic-Text-Indent>If you're upgrading from a version earlier than 
  Agent 7.0 you've got some catching up to do. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  may want to visit our <a href="Contents.htm">main contents page</a> to 
@@ -108,65 +109,73 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter
 	style="color: #000000; font-weight: normal;">Here's what is new in 
- Agent 7.1:</span></p>
+ Agent 7.1. </span>Click <a href="Agent_7.0_Release_Notes.htm">here</a> 
+ for the Agent 7.0 Release Notes.</p>
 
 <p class=dialog-option-head-char-char-char-char-char-char>New Installation 
  Program</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
  have rewritten the installation program to be compatible with all new 
- versions of Windows. The installation program now has the file extension 
- &quot;.msi&quot;.</p>
+ versions of Windows. The installation program now uses the standard Windows 
+ installer and <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->has 
+ the file extension &quot;.msi&quot;. <!--kadov_tag{{<spaces>}}-->&nbsp;&nbsp;<!--kadov_tag{{</spaces>}}-->(NOTE: 
+ It is no longer possible to use the installation program to install multiple 
+ copies of the Agent program on a computer. For more information, see <a 
+ href="Can_I_run_multiple_copies_of_Agent_.htm">Running Multliple Copies 
+ of Agent.</a>)</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Larger Folder 
  Size</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Folders 
- size can now be as high as 128 GigaBytes. Note, however, that the maximum 
- number of messages is still 15 million and the maximum size of a single 
- message is still 4 GigaBytes.</p>
-
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- considered increasing the maximum <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->number 
- of messages, but found that there were too many problems, especially with 
- RAM limitations.. Also, performance degrades in various ways when a folder 
- contains millions of messages.</p>
+ increased the maximum size of an individual folder from 8 gigabytes to 
+ 128 gigabytes. Note, however, that the maximum number of messages per 
+ folder is still 16 million and the maximum size of a single message is 
+ still 4 gigabytes. Because of various performance and RAM limitations, 
+ we recommend that you keep the number of messages in a folder below 1 
+ million. See <a href="About_Large_Folders.htm">About Large Folders</a> 
+ for more information.</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
- increased the folder size limit in two ways:</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">We increased the folder size limit in 
+ two ways:</p>
 
-<ol>
+<ol style="x-condition: Obsolete;">
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>For 
  new folders, and for existing folders that are empty, we increased the 
- DAT file block size from 512 bytes to 2048 bytes. This change should improve 
- performance in general. However, it will waste more disk space when you 
- download headers for text-only groups, where the header size is typically 
- around 200 bytes. But we figured disk space is cheap these days.</p></li>
+ DAT file block size from 512 bytes to 2048 bytes. This change also should 
+ improve performance in general.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>For 
- non-empty existing folders, we found a way to allow the master region 
- allocation table to expand when necessary, thereby allowing for the total 
- number of blocks to increase to 2^28.</p></li>
+ non-empty existing folders with 512-byte blocks, an extension to the structure 
+ of the DAT file allows for the total number of blocks to be greater, thereby 
+ allowing the files to be as large as 128 gigabytes.</p></li>
 </ol>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Of 
- course, with the new DAT file design, Agent 7.1 is not backward compatible 
- with previous versions.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="x-condition: Obsolete;">Of course, with the new DAT file design, 
+ Agent 7.1 is not backward compatible with previous versions, including 
+ Agent 7.0. If you wish to maintain backward compatibility you can do so 
+ by changing the following AGENT.INI parameters, using Notepad or other 
+ text editor. You should edit the parameters before allowing any folder 
+ to grow larger than 8 gigabytes. You can change the parameters at any 
+ time, but once a folder has been updated to the new format, it will stay 
+ that way until you empty it of all messages. Always close Agent before 
+ editing AGENT.INI. </p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
- you really don't like the new folder size schemes, you can use the following 
- <a href="AGENT_INI.htm">AGENT.INI</a> parameters to turn them off:</p>
-
-<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileLargeBlocks=&lt;n&gt;</span> 
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="x-condition: Obsolete;"><span style="font-weight: bold;">[Misc]DATFileLargeBlocks=&lt;n&gt;</span> 
  controls whether Agent will create DAT files with the larger, 2408-byte, 
  blocks. Set this option to 0 to force Agent to create files with only 
- 512-byte blocks.</p>
+ 512-byte blocks. The default value is 1.</p>
 
-<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileExtendSmallBlocks=&lt;n&gt;</span> 
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="x-condition: Obsolete;"><span style="font-weight: bold;">[Misc]DATFileExtendSmallBlocks=&lt;n&gt;</span> 
  controls whether Agent will extend the master allocation table for 512-byte 
  block files. Set this option to 0 to limit the size of old-format DAT 
- files to 8 GB.</p>
+ files to 8 GB. The default value is 1.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-top: 10.5pt;">Problems Fixed</p>
@@ -174,11 +183,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Indent>We fixed a bug that caused Agent to 
  fail to properly display HTML &amp;escape characters when they were not 
  ASCII characters, even if they were in the selected codepage. Characters 
- Agent failed to display correctly included &amp;ldquo; and &amp;rdquo;.</p>
+ Agent failed to display correctly included &amp;ldquo; (left double quote) 
+ and &amp;rdquo; (right double quote).</p>
 
 <p class=Dialog-Option-Text-Indent>In Windows 7 and later, the Agent icon 
  displayed on the Windows taskbar will now change to indicate when you 
- have new email. Note that this only works when you have large taskbar 
+ have new email. (A small image of an envelope appears in the lower right 
+ corner of the icon.) Note that this only works when you have large taskbar 
  icons selected.</p>
 
 <p class=Dialog-Option-Text-Indent>One of our customers ran across a rogue 
@@ -188,9 +199,18 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Indent>We fixed a bug that caused Agent to 
  crash when retrieving HTML images with really long URLs.</p>
 
+<p class=Dialog-Option-Text-Indent>Some users were confused by the status 
+ bar message Agent first displayed when you sampled headers by date. The 
+ message showed the total number of messages available in the group, suggesting 
+ that Agent might actually try to retrieve that many headers. So we changed 
+ the initial message to read &quot;Searching for headers posted since &lt;date&gt; 
+ for &lt;group&gt;.&quot; Once Agent finds the first header on the desired 
+ date, it updates the message to indicate the number of headers it really 
+ will retrieve.</p>
+
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 12px;">Click <a href="Agent_7.0_Release_Notes.htm">here</a> 
- for Agent 7.0 Release Notes.</p>
+ for the Agent 7.0 Release Notes.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 12px; x-condition: Obsolete;">&nbsp;</p>

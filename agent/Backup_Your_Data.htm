@@ -20,7 +20,7 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=953>
+<meta name=layout-height content=1036>
 <meta name=layout-width content=808>
 
 
@@ -63,7 +63,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>You 
  want to periodically back up any files which contain data unique to your 
- use of Agent. In general you will find these files in the <a href="Agent_s_Directories_and_Files.htm">Data 
+ use of Agent. In general you will find these files in the <a href="Agent_s_Directories_and_Files.htm">data 
  directory</a>. Types of files include: </p>
 
 <ul>
@@ -92,9 +92,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  style="font-weight: bold;"><font style="color: #0000ff;"
 									color=#0000FF>Note</font></span>: Agent 
- 7 is backwards compatible with Agent 6.0 and Agent 5.0, but not with earlier 
- version of Agent. Please back up your data before installing and running 
- Agent 7.</p>
+ 7 is <span style="font-weight: bold;">NOT</span> backwards compatible 
+ with Agent 6.0 and earlier versions of Agent. Please back up your data 
+ before installing and running Agent 7.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Backing up all 
  data</p>
@@ -112,7 +112,15 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	
 	<li style="font-size: 10pt;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Locate 
- the data directory. (e.g. C:\Program Files\Agent\Data)</p></li>
+ the data directory. For versions prior to Agent 4.2 you'll most likely 
+ find it in C:\Program Files\Agent\Data. As of version 4.2, Agent will 
+ by default place its data files in the Windows default location for program 
+ data. In Windows XP, this is <tt>&quot;C:\Documents and Settings\&lt;user&gt;\Application 
+ Data\Forte\Agent&quot;</tt> and in Windows 7, Windows 8 and Vista this 
+ is <tt>&quot;C:\Users\&lt;user&gt;\AppData\Roaming\Forte\Agent&quot;</tt> 
+ or <tt>&quot;C:\Users\&lt;user&gt;\AppData\Local\Forte\Agent&quot;</tt> 
+ (NOTE: If your system was originally XP and upgraded to Windows 7, Windows 
+ 8 or Vista, it's probably the XP path.)</p></li>
 	
 	<li style="font-size: 10pt;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Optional: 
@@ -123,7 +131,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Copy 
  the Data directory (or the zipped copy of the Data directory) to the backup 
  location (another directory on your computer, a networked computer, or 
- external media such as a CD).</p></li>
+ external media such as a CD or flash drive).</p></li>
 </ul>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Backing up specific 

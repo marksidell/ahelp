@@ -37,6 +37,11 @@
     <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Display_Options_Panel.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="About Large Folders">
+    <param name="Name" value="About Large Folders">
+    <param name="Local" value="agent\About_Large_Folders.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Accelerators">
     <param name="Name" value="Keyboard Shortcuts">
     <param name="Local" value="agent\Keyboard_Shortcuts.htm">
@@ -750,17 +755,6 @@
     <param name="Name" value="Colors displayed">
     <param name="Name" value="Options Dialog, Colors Panel">
     <param name="Local" value="agent\DLG_CONFIG_COLORS.htm">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Command line">
-    <param name="Name" value="Agent forgets settings or loses all its data">
-    <param name="Local" value="agent\Agent_forgets_settings_or_loses_all_its_data.htm">
-    <param name="Name" value="Using a Command Line Parameter">
-    <param name="Local" value="agent\Using_a_Command_Line_Parameter.htm">
-    <param name="Name" value="How Agent Determines the Data Folder">
-    <param name="Local" value="agent\RHB0ZR.htm">
-    <param name="Name" value="Installing Agent">
-    <param name="Local" value="agent\Installing_Agent.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Command Not Available">
@@ -2087,6 +2081,11 @@
       <param name="Local" value="agent\How_Are_Folder_Names_Displayed.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="About Large Folders">
+      <param name="Name" value="About Large Folders">
+      <param name="Local" value="agent\About_Large_Folders.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Assigning to Contacts">
       <param name="Name" value="Folder Helper Dialog">
       <param name="Local" value="agent\Folder_Helper_Dialog.htm">
@@ -2134,6 +2133,11 @@
       <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
     <li><object type="text/sitemap">
+      <param name="Name" value="Nesting">
+      <param name="Name" value="Using Nested Folders">
+      <param name="Local" value="agent\Using_Nested_Folders.htm">
+    </object>
+    <li><object type="text/sitemap">
       <param name="Name" value="Removing from Desks">
       <param name="Name" value="Remove Folder From Desk">
       <param name="Local" value="agent\Desks_Remove_Folder.htm">
@@ -2174,11 +2178,6 @@
       <param name="Name" value="Sorting">
       <param name="Name" value="Sort Folders by Name Command (Folder Menu)">
       <param name="Local" value="agent\Sort_Folders_by_Name_Command_(Folder_Menu).htm">
-      <param name="Name" value="Using Nested Folders">
-      <param name="Local" value="agent\Using_Nested_Folders.htm">
-    </object>
-    <li><object type="text/sitemap">
-      <param name="Name" value="Nesting">
       <param name="Name" value="Using Nested Folders">
       <param name="Local" value="agent\Using_Nested_Folders.htm">
     </object>
@@ -2604,13 +2603,6 @@
     <param name="Local" value="agent\DLG_INSERTFILE.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Installing Agent">
-    <param name="Name" value="Installing Agent">
-    <param name="Local" value="agent\Installing_Agent.htm">
-    <param name="Name" value="How to Uninstall Agent">
-    <param name="Local" value="agent\How_to_Uninstall_Agent.htm">
-  </object>
-  <li><object type="text/sitemap">
     <param name="Name" value="Instance">
     <param name="Name" value="Agent Configuration Options">
     <param name="Local" value="agent\Agent_Configuration_Options.htm">
@@ -2827,6 +2819,11 @@
     <param name="Local" value="agent\DLG_GROUPPROP_LOCALE.htm">
     <param name="Name" value="Rename dialog box, Languages tab">
     <param name="Local" value="agent\DLG_RENAMELOCALE.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Large Folders">
+    <param name="Name" value="About Large Folders">
+    <param name="Local" value="agent\About_Large_Folders.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Launching an attachment">
@@ -3705,6 +3702,9 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Multiple Instance Upgrade to Agent 3">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Multiple Instance Upgrade to Agent 7">
     <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
   </object>
@@ -4549,6 +4549,10 @@
     <param name="Local" value="agent\Agent_5.0_Release_Notes.htm">
     <param name="Name" value="Agent 6.0 Release Notes">
     <param name="Local" value="agent\Agent_6.0_Release_Notes.htm">
+    <param name="Name" value="Agent 7.0 Release Notes">
+    <param name="Local" value="agent\Agent_7.0_Release_Notes.htm">
+    <param name="Name" value="Agent 7.1 Release Notes">
+    <param name="Local" value="agent\Agent_7.1_Release_Notes.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Remove Folder From Desk">
@@ -5539,21 +5543,21 @@
     <param name="Local" value="agent\Checking_for_Updates_to_Agent.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading registration to Agent 6">
+    <param name="Name" value="Upgrading registration to Agent 7">
+    <param name="Name" value="Upgrading to Agent 7">
+    <param name="Local" value="agent\DLG_TRIALINTROUPGRADE.htm">
     <param name="Name" value="Forte Agent Trial Upgrade (Program Startup)">
     <param name="Local" value="agent\DLG_TRIALNAGUPGRADE.htm">
     <param name="Name" value="Forte Free Agent Trial Upgrade (Help Menu)">
     <param name="Local" value="agent\DLG_TRIALFREEHELPUPGRADE.htm">
     <param name="Name" value="Trial Status Upgrade (Help Menu)">
     <param name="Local" value="agent\DLG_TRIALHELPUPGRADE.htm">
-    <param name="Name" value="Upgrading to Agent 6">
-    <param name="Local" value="agent\DLG_TRIALINTROUPGRADE.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 6 From Previous Versions of Agent">
-    <param name="Name" value="Upgrading Multiple Instances from Agent 2.0 or Agent 1.x">
+    <param name="Name" value="Upgrading to Agent 7 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
-    <param name="Name" value="Upgrading to Agent 6 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading to Agent 7 From Previous Versions of Agent">
     <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
   </object>
   <li><object type="text/sitemap">
