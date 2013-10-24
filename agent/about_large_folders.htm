@@ -1,0 +1,127 @@
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>About Large Folders</title>
+
+<!--(Meta)==========================================================-->
+
+<meta name="template" content="Panel Template.htt">
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=742>
+<meta name=layout-width content=808>
+
+
+<!--(Links)=========================================================-->
+
+<link rel="StyleSheet" href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<h1>About Large Folders</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Starting 
+ with Agent version 7.1 the maximum size of an individual folder has increased 
+ from 8 gigabytes to 128 gigabytes. Note, however, that the maximum number 
+ of messages per folder is still 16 million and the maximum size of a single 
+ message is still 4 gigabytes. Because of various performance and RAM limitations, 
+ we recommend that you keep the number of messages in a folder below 1 
+ million.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>We 
+ increased the folder size limit in two ways:</p>
+
+<ol>
+	
+	<li class=kadov-P-CTopic-Text-Numbered><p class=Topic-Text-Numbered>For 
+ new folders, and for existing folders that are empty, we increased the 
+ DAT file block size from 512 bytes to 2048 bytes. This change also should 
+ improve performance in general.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Numbered><p class=Topic-Text-Numbered>For 
+ non-empty existing folders with 512-byte blocks, an extension to the structure 
+ of the DAT file allows for the total number of blocks to be greater, thereby 
+ allowing the files to be as large as 128 gigabytes.</p></li>
+</ol>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How to Limit 
+ Folder Size to 8 Gigabytes</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Of 
+ course, with the new DAT file design, Agent 7.1 is not backward compatible 
+ with previous versions, including Agent 7.0. If you wish to maintain backward 
+ compatibility you can do so by changing the following <a href="AGENT_INI.htm">AGENT.INI</a> 
+ parameters, using Notepad or other text editor. You should edit the parameters 
+ before allowing any folder to grow larger than 8 gigabytes. You can change 
+ the parameters at any time, but once a folder has been updated to the 
+ new format, it will stay that way until you empty it of all messages. 
+ Always close Agent before editing AGENT.INI. </p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileLargeBlocks=&lt;n&gt;</span> 
+ controls whether Agent will create DAT files with the larger, 2408-byte, 
+ blocks. Set this option to 0 to force Agent to create files with only 
+ 512-byte blocks. The default value is 1.</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char><span style="font-weight: bold;">[Misc]DATFileExtendSmallBlocks=&lt;n&gt;</span> 
+ controls whether Agent will extend the master allocation table for 512-byte 
+ block files. Set this option to 0 to limit the size of old-format DAT 
+ files to 8 GB. The default value is 1.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>When does Agent 
+ establish the block size of a folder?</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>As 
+ explained above, a folder can have either 512-byte or 2048-byte blocks. 
+ Agent establishes a folder's block size at the moment when the first message 
+ (or header) is added to an empty folder. The AGENT.INI parameter DATFileLargeBlocks 
+ determines the folder's block size. Once a folder's block size has been 
+ set, it never changes as long as it contains any messages. This is true 
+ even when you compact a folder.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How can I change 
+ the block size of an existing folder?</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-bottom: 0pt;">Use the following procedure to change the 
+ block size of an existing folder:</p>
+
+<ol>
+	
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>In 
+ Agent create a temporary folder and move all of the messages from the 
+ folder you want to change to the temporary folder, leaving the original 
+ folder empty.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Confirm 
+ that the DATFile&lt;x&gt; parameters in AGENT.INI, as described above, 
+ are set to the desired values. If necessary, close Agent and edit AGENT.INI.</p></li>
+	
+	<li class=kadov-P-CDialog-Option-Text-Numbered><p class=Dialog-Option-Text-Numbered>Copy 
+ all of the messages from the temporary folder back to the original folder 
+ and remove the temporary folder.</p></li>
+</ol>
+
+<!--kadov_tag{{<placeholder id="footer">}}-->
+</body>
+
+</html>
