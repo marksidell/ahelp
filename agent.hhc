@@ -15,12 +15,12 @@
   </object>
   <ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="Release Notes">
-      <param name="Local" value="agent\Agent_7.2_Release_Notes.htm">
+      <param name="Name" value="Agent 8.0 Release Notes">
+      <param name="Local" value="agent\Agent_8.0_Release_Notes.htm">
     </object>
     </ul>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 7">
+    <param name="Name" value="Upgrading to Agent 8">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -28,7 +28,7 @@
       <param name="Local" value="agent\Backup_Your_Data.htm">
     </object>
     <li><object type="text/sitemap">
-      <param name="Name" value="Upgrading to Agent 7 From Previous Versions of Agent">
+      <param name="Name" value="Upgrading to Agent 8 From Previous Versions of Agent">
       <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
     </object>
     <li><object type="text/sitemap">
@@ -109,7 +109,7 @@
       </object>
       </ul>
     <li><object type="text/sitemap">
-      <param name="Name" value="Agent 7 Email">
+      <param name="Name" value="Agent 8 Email">
     </object>
     <ul>
       <li><object type="text/sitemap">
@@ -117,7 +117,7 @@
         <param name="Local" value="agent\Introduction_to_Route_by_Identity.htm">
       </object>
       <li><object type="text/sitemap">
-        <param name="Name" value="Agent 7 Email Startup Guide">
+        <param name="Name" value="Agent 8 Email Startup Guide">
         <param name="Local" value="agent\Agent_4.0_Startup_Guide.htm">
       </object>
       <li><object type="text/sitemap">
@@ -519,7 +519,7 @@
     </object>
     <ul>
       <li><object type="text/sitemap">
-        <param name="Name" value="Can I upgrade more than one instance of Agent 2.0 to Agent 7?">
+        <param name="Name" value="Can I upgrade more than one instance of Agent 2.0 to Agent 8?">
         <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
       </object>
       <li><object type="text/sitemap">
@@ -677,6 +677,10 @@
     <li><object type="text/sitemap">
       <param name="Name" value="Glossary of Common Terms">
       <param name="Local" value="agent\Glossary_of_Common_Terms.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Icons Used in Agent">
+      <param name="Local" value="agent\Icons_Used_in_Agent.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Common Internet Acronyms">

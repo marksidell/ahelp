@@ -3701,10 +3701,7 @@
     <param name="Local" value="agent\Agent_Configuration_Options.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Multiple Instance Upgrade to Agent 3">
-  </object>
-  <li><object type="text/sitemap">
-    <param name="Name" value="Multiple Instance Upgrade to Agent 7">
+    <param name="Name" value="Multiple Instance Upgrade">
     <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
   </object>
@@ -4554,7 +4551,7 @@
     <param name="Name" value="Agent 7.1 Release Notes">
     <param name="Local" value="agent\Agent_7.1_Release_Notes.htm">
     <param name="Name" value="Agent 7.2 Release Notes">
-    <param name="Local" value="agent\Agent_7.2_Release_Notes.htm">
+    <param name="Local" value="agent\Agent_8.8_Release_Notes.htm">
     <param name="Name" value="Agent 8.0 Release Notes">
     <param name="Local" value="agent\Agent_8.0_Release_Notes.htm">
   </object>
@@ -5547,8 +5544,8 @@
     <param name="Local" value="agent\Checking_for_Updates_to_Agent.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading registration to Agent 7">
-    <param name="Name" value="Upgrading to Agent 7">
+    <param name="Name" value="Upgrading registration to Agent 8">
+    <param name="Name" value="Upgrading to Agent 8">
     <param name="Local" value="agent\DLG_TRIALINTROUPGRADE.htm">
     <param name="Name" value="Forte Agent Trial Upgrade (Program Startup)">
     <param name="Local" value="agent\DLG_TRIALNAGUPGRADE.htm">
@@ -5558,10 +5555,10 @@
     <param name="Local" value="agent\DLG_TRIALHELPUPGRADE.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="Upgrading to Agent 7 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading to Agent 8 From Previous Versions of Agent">
     <param name="Name" value="Upgrading Multiple Instances">
     <param name="Local" value="agent\Upgrading_Multiple_Instances.htm">
-    <param name="Name" value="Upgrading to Agent 7 From Previous Versions of Agent">
+    <param name="Name" value="Upgrading to Agent 8 From Previous Versions of Agent">
     <param name="Local" value="agent\Upgrading_To_Agent_4_From_Previous_Versions.htm">
   </object>
   <li><object type="text/sitemap">

@@ -8,7 +8,7 @@
 
 <head>
 
-<title>Upgrading Multiple Instances</title>
+<title>Upgrading Multiple Instances from Agent 1.x or 2.0</title>
 
 <!--(Meta)==========================================================-->
 
@@ -20,13 +20,13 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=974>
-<meta name=layout-width content=774>
+<meta name=layout-height content=990>
+<meta name=layout-width content=777>
 
 
 <!--(Links)=========================================================-->
 
-<link rel="StyleSheet" href="..\agent.css">
+<link rel=StyleSheet href="..\agent.css">
 
 
 
@@ -62,15 +62,14 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  you have been using more than one instance of Agent 2.0 or Agent 1.x, 
  you have two choices when upgrading:</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>1. Upgrade each 
- instance but continue to run multiple instances</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>1. Continue to 
+ run multiple instances</p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
- you want to maintain your current configuration, <a href="Backup_Your_Data.htm">back 
- up your data</a>, then <a href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run 
- the Agent 7 installation program</a> on each instance. The first time 
- you run each copy of Agent your data will be upgraded and you’re ready 
- to start using this copy.</p>
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Please 
+ see the topic <a href="Can_I_run_multiple_copies_of_Agent_.htm">Running 
+ Multiple Copies of Agent</a>. Agent 8 allows only a single installation 
+ of agent.exe. So after you install Agent 8 you will need to create separate 
+ shortcuts for each instance of Agent, as explained in the linked topic.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>2. Merge two 
  or more instances into a single instance</p>
@@ -83,17 +82,25 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	style="margin-left: 18.00pt;">Convert a primary instance</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;">Decide which will be your primary instance, 
- that is, the copy of Agent into which you will merge other copies. <a 
- href="Backup_Your_Data.htm">Back up your data</a>, then <a href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run 
- the installation program</a> on your primary instance, then run Agent 
- 5 to upgrade your data. You may run Agent and begin to use this instance.</p>
+	style="margin-left: 36.00pt;">As described above you may have only 
+ a single copy of agent.exe installed. The key is to identify the data 
+ directory you will use as your primary instance, the one into which you 
+ will merge other instances.. Update the Agent shortcut so it points to 
+ the correct data directory. Details are explained in the topic <a href="Can_I_run_multiple_copies_of_Agent_.htm">Running 
+ Multiple Copies of Agent</a>.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 36.00pt;"><a href="Backup_Your_Data.htm">Back up 
+ your data</a>, then <a href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run 
+ the installation program</a> to install Agent 8. Using the correct shortcut, 
+ run Agent 8 to upgrade your data. You may run Agent and begin to use this 
+ instance.</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 36.00pt;"><span style="font-weight: bold;"><font 
  style="color: #0000ff;"
 	color=#0000FF>Note</font></span>: We recommend that you use this primary 
- instance of Agent to familiarize yourself with Agent 7 before merging 
+ instance of Agent to familiarize yourself with Agent 8 before merging 
  other instances. Also, if you will be adding another news server, you 
  should first run a Get New Headers operation on all the groups in your 
  primary instance using the current news server. This will assure you are 
@@ -104,27 +111,21 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 36.00pt;"><a href="Backup_Your_Data.htm">Back up 
- your data</a>, then</p>
+ your data</a>, then </p>
 
 <ul>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
- your secondary instance is a separate installation (i.e. it uses its own 
- copy of agent.exe), <a href="Upgrading_a_Single_Instance_of_Agent_2_0_to_Agent_3_0.htm">run 
- the installation program</a> on this secondary instance of Agent.</p></li>
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Create 
+ a new desktop shortcut for this instance. Have it use the same link to 
+ agent.exe but use the path name to the data directory of the secondary 
+ instance..</p></li>
 	
 	<li style="font-size: 10pt;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
- your secondary instance uses the same agent.exe file as your primary instance, 
- but uses a different data directory (or a different agent.ini file), you 
- do not need to re-run the installation program.</p></li>
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Using 
+ this shortcut, run Agent, then close Agent without performing other operations. 
+ This will convert your data, making it ready for the next step..</p></li>
 </ul>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="margin-left: 36.00pt;"><span style="font-style: italic;">Now 
- run Agent 7 to upgrade your data, then close Agent without performing 
- other operations</span> (this is an important step!).</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
 	style="margin-left: 18.00pt;">Copy data files</p>
@@ -133,7 +134,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	style="margin-left: 36.00pt;">Agent stores its database files in the 
  data directory (e.g. c:\program files\agent\data) with the file names 
  0xxxxxxx.idx and 0xxxxxxx.dat, e.g. 000011A7.dat. Be sure that you primary 
- copy of Agent is closed, then move these files into its data directory.</p>
+ copy of Agent is closed, then move these files from the secondary instance 
+ into the data directory of the primary instance..</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 36.00pt;"><span style="font-weight: bold;"><font 

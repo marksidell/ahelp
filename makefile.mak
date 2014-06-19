@@ -10,6 +10,7 @@
 #
 
 MODULE	= ahelp
+DevServer = dev.forteinc.com
 
 
 strings.h .ALWAYS :

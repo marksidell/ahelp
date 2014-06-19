@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=2158>
-<meta name=layout-width content=870>
+<meta name=layout-height content=2332>
+<meta name=layout-width content=838>
 
 
 <!--(Links)=========================================================-->
@@ -68,7 +68,9 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 			border-top-width: 1px;
 			border-right-width: 1px;
 			border-bottom-width: 1px;
-			background-color: #ebebeb;">See <a href="http://www.forteinc.com/agent/binaries.php">Agent's 
+			background-color: #ebebeb;
+			x-condition: Obsolete;">See <a href="http://www.forteinc.com/agent/binaries.php"
+											style="x-condition: Obsolete;">Agent's 
  Guide to Binaries</a> on the Forte web site for additional information, 
  links to third-party applications and links to other sites which explain 
  how to post and retrieve binary information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Note: 
@@ -98,14 +100,13 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
  text data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->You 
  identify newsgroups of interest, get headers, retrieve bodies of interest 
  and &quot;read&quot; the information (e.g. read text or view pictures). 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(See <a 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->See <a 
  href="Getting_Started_Config_and_Text_Groups.htm">Lesson 1</a> and <a 
  href="Lesson_2_Using_a_Binary_Newsgroup.htm">Lesson 2</a> of the <a href="CM_HELPGETTINGSTARTED.htm">Getting 
  Started section</a> for examples of retrieving text and simple binary 
- data.) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
- practice, however, because of the size and types of files involved, downloading 
- multimedia binary data requires additional steps and may require additional 
- software.</p>
+ data. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->With 
+ Agent 8.0 no matter the size and types of files involved, downloading 
+ multimedia binary data uses the same simple steps.</p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>How is binary 
  data posted to Usenet?</p>
@@ -163,7 +164,9 @@ kadovFilePopupInit('a7');
 			border-right-width: 1px;
 			border-right-style: Solid;
 			border-bottom-width: 1px;
-			border-bottom-style: Solid;">Also, see <a href="http://www.forteinc.com/agent/binaries.php">Agent's 
+			border-bottom-style: Solid;
+			x-condition: Obsolete;">Also, see <a href="http://www.forteinc.com/agent/binaries.php"
+												style="x-condition: Obsolete;">Agent's 
  Guide to Binaries</a> on the Forte web site for additional information, 
  links to third-party applications and links to other sites which explain 
  how to post and retrieve binary information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Note: 
@@ -262,8 +265,9 @@ kadovFilePopupInit('a2');
 <ul>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>For 
- users on dialup connections you can identify all messages whose bodies 
- you want to download, then initiate a single connection to get the bodies.</p></li>
+ users on dialup connections (pretty rare these days) you can identify 
+ all messages whose bodies you want to download, then initiate a single 
+ connection to get the bodies.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Marking 
  messages for retrieval lets Agent preserve your selection list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
@@ -308,8 +312,8 @@ kadovFilePopupInit('a3');
  Agent automatically assigns the Binary Newsgroups property scheme when 
  the folder is created.</p>
 
-<p class=Dialog-Option-Text-Indent>If you want to customize where Agent 
- saves binary attachments, use the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
+<p class=Dialog-Option-Text-Indent>If you want to specify where Agent saves 
+ binary attachments, use the <a href="DLG_GROUPPROP_ATTACHDIR.htm">Attachment 
  Folders panel of the Properties for Selected Folders dialog</a>. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Some 
  files can be quite large so you may want to manage where attachments from 
  various folders are saved.</p>
@@ -326,18 +330,49 @@ kadovFilePopupInit('a4');
  can also launch the attachment from Windows. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->In 
  either case the application appropriate for the type of file will run 
  and display the information. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, if you have downloaded a video file (e.g. a .avi file) then an 
- application like Windows Medial Player will be launched to play the video.</p>
+ example, if you have downloaded a video file (e.g. an .avi file) then 
+ an application like Windows Medial Player will be launched to play the 
+ video.</p>
 
-<p class=Dialog-Option-Text-Indent>Some files require further processing 
- before you can access the desired binary information:</p>
+<p class=Dialog-Option-Text-Indent>Large binary attachments are posted 
+ using specific file types, notably <a href="javascript:BSSCPopup('glossary_RAR_Files.htm');"
+										id=a8>RAR files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a8');
+//--></script><!--}}end!kadov--> 
+ and <a href="javascript:BSSCPopup('Split_Files.htm');"
+		id=a9>Split files</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a9');
+//--></script><!--}}end!kadov-->. 
+ Because there are so many of these files comprising so much data it is 
+ possible that there are errors in transmitting these files. To remedy 
+ this <a href="javascript:BSSCPopup('glossary_PAR%2c_PAR2_Files.htm');"
+		id=a10>PAR files</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('a10');
+//--></script><!--}}end!kadov--> 
+ are included which can identify and repair these errors. In previous versions 
+ of Agent dealing with these files required special software and several 
+ steps. Starting with version 8.0, Agent handles all the details for you. 
+ Agent downloads and assembles all these files into a single message. When 
+ you launch the attachments Agent puts all the pieces together, repairs 
+ any errors and saves or launches the attachment. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}--></p>
 
-<ul>
+<p class=Dialog-Option-Text-Indent
+	style="x-condition: Obsolete;">&nbsp;</p>
+
+<ul style="x-condition: Obsolete;">
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Many 
+	<li style="/*begin!kadov{{*/ x-condition: Obsolete; /*}}end!kadov*/ "
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="x-condition: Obsolete;">Many 
  binary files are split into manageable-sized pieces called <a href="javascript:BSSCPopup('glossary_RAR_Files.htm');"
-	id=a5>RAR files</a><!--begin!kadov{{--><script type="text/javascript"
-													language=JavaScript1.2><!--
+	id=a5
+	style="x-condition: Obsolete;">RAR files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a5');
 //--></script><!--}}end!kadov--> 
  and you will need an application called WinRAR to join these pieces and 
@@ -350,12 +385,16 @@ kadovFilePopupInit('a5');
  can save this file to Windows or launch it directly from WinRAR.</p></li>
 </ul>
 
-<ul>
+<ul style="x-condition: Obsolete;">
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
+	<li style="/*begin!kadov{{*/ x-condition: Obsolete; /*}}end!kadov*/ "
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="x-condition: Obsolete;">If 
  any of the RAR files were damaged in transmission you can use <a href="javascript:BSSCPopup('glossary_PAR%2c_PAR2_Files.htm');"
-	id=a6>PAR or PAR2 files</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
+	id=a6
+	style="x-condition: Obsolete;">PAR or PAR2 files</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a6');
 //--></script><!--}}end!kadov--> 
  and an application called QuickPar to repair them. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Make 
@@ -384,13 +423,15 @@ kadovFilePopupInit('a6');
 			border-right-style: Solid;
 			border-bottom-width: 1px;
 			border-bottom-style: Solid;
-			background-color: #ebebeb;"><span style="background-color: #ebebeb;">See 
- <a href="http://www.forteinc.com/agent/binaries.php">Agent's Guide to 
- Binaries</a> on the Forte web site for additional information on how to 
- use RAR and PAR files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Note: 
- Clicking on this link will take you to the Forte web site.)</span></p>
+			background-color: #ebebeb;
+			x-condition: Obsolete;">See <a href="http://www.forteinc.com/agent/binaries.php"
+											style="x-condition: Obsolete;">Agent's 
+ Guide to Binaries</a> on the Forte web site for additional information 
+ on how to use RAR and PAR files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(Note: 
+ Clicking on this link will take you to the Forte web site.)</p>
 
-<p class=topic-intro-char-char-char-char-char-char-char-char-char-char-char-char>&nbsp;</p>
+<p class=topic-intro-char-char-char-char-char-char-char-char-char-char-char-char
+	style="x-condition: Obsolete;">&nbsp;</p>
 
 <p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
  class=SeeAlsoCharacter>See Also</span>:</p>
