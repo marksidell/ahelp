@@ -590,6 +590,8 @@
     <param name="Local" value="agent\Binaries_in_Agent.htm">
     <param name="Name" value="How is Binary Data Posted to Usenet?">
     <param name="Local" value="agent\How_is_Binary_Data_Posted_to_Usenet_.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Body">
