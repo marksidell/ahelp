@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1910>
-<meta name=layout-width content=870>
+<meta name=layout-height content=1417>
+<meta name=layout-width content=1199>
 
 
 <!--(Links)=========================================================-->
@@ -57,19 +57,12 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(==============================================================)-->
 
 
-<h1>Import NZB Files Options Dialog</h1>
+<!--(Resources)=====================================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
- this dialog to review the headers that Agent will import from an NZB file, 
- to specify where Agent will import headers specified in an NZB file and 
- to define how and when Agent will retrieve message bodies.</p>
-
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- class=SeeAlsoCharacter>Note</span>: You can resize this dialog. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->For 
- example, to see more message headers, make the dialog taller.</p>
-
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Headers</p>
-
+<div class=x-popup-text id=POPUP248178436 style='display: none; position: absolute' >
+<!--kadov-resources-begin{{-->
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
  box displays a list of the message headers that will be imported. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
  list is sorted in the order the headers appeared in the NZB files.</p>
@@ -123,6 +116,57 @@ kadovFilePopupInit('a2');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Both 
  the body-action and folder columns update dynamically to reflect changes 
  you make to the various dialog options below.</p>
+<!--}}kadov-resources-end-->
+</div>
+
+<!--(End Resources)=================================================-->
+
+
+<h1>Import NZB Files Options Dialog</h1>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ this dialog to review the headers that Agent will import from an NZB file, 
+ to specify where Agent will import headers specified in an NZB file and 
+ to define how and when Agent will retrieve message bodies. </p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ class=SeeAlsoCharacter>Update: </span><span class=SeeAlsoCharacter
+											style="font-weight: normal;">If 
+ you used Agent prior to version 8 then you'll notice one big change with 
+ this dialog. Beginning with version 8, Agent uses <a href="javascript:BSSCPopup('Glossary%2c_MegaJoining.htm');"
+														id=a4>MegaJoining</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a4');
+//--></script><!--}}end!kadov--> 
+ to join the headers in an NZB file into a single header. This allows NZB 
+ files to take advantage of all the features of version 8 with no changes 
+ on your part.</span></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Headers</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span class=SeeAlsoCharacter>Update: 
+ </span><span class=SeeAlsoCharacter
+				style="font-weight: normal;">Beginning with version 8 this 
+ box displays a single <a href="javascript:BSSCPopup('AEZYNRK.htm');"
+							id=a5>archive</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a5');
+//--></script><!--}}end!kadov--> 
+ entry for each NZB file. All the elements of this archive are included 
+ in the single line display.</span></p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ class=dropspot
+	x-use-popup=#POPUP248178436
+	x-popup-type=pulldown
+	href="javascript:kadovTextPopup(this)"
+	id=a6>Click to see how it used to work, or how it will work if you 
+ have MegaJoining disabled.</a><!--begin!kadov{{--><script type="text/javascript"
+															language=JavaScript1.2><!--
+kadovTextPopupInit('a6');
+//--></script><!--}}end!kadov--></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where to Import 
  Headers</p>

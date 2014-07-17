@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1743>
-<meta name=layout-width content=1074>
+<meta name=layout-height content=1850>
+<meta name=layout-width content=1199>
 
 
 <!--(Links)=========================================================-->
@@ -68,14 +68,21 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 		style="margin-left: 6.5px;
 				x-cell-content-align: Center;
 				float: alignleft;
+				left: 0px;
+				top: 51px;
+				width: 1035px;
+				height: 95px;
 				border-spacing: 0px;
 				border-spacing: 0px;"
-		cellspacing=0>
-<col>
+		cellspacing=0
+		height=95
+		width=1035>
+<col style="width: 1015px;">
 
 <tr style="x-cell-content-align: center;"
 	valign=middle>
-<td style="padding-right: 10px;
+<td style="width: 1015px;
+			padding-right: 10px;
 			padding-left: 10px;
 			border-left-style: Solid;
 			border-left-color: #000000;
@@ -90,7 +97,8 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 			border-bottom-width: 1px;
 			border-right-width: 1px;
 			background-color: #ebebeb;"
-	bgcolor=#EBEBEB>
+	bgcolor=#EBEBEB
+	width=1015px>
 <p class=Topic-Text-Indent><span class=SeeAlsoCharacter>Important:</span> 
  Agent 8.0 is <span style="font-weight: bold;">NOT</span> compatible with 
  previous versions of Agent. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Please 
@@ -107,10 +115,10 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 	style="margin-top: 0pt;">&nbsp;</td></tr>
 </table>
 <!--begin!kadov{{--></div><!--}}end!kadov-->
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Automatic Joining 
- of RAR/Split/PAR Sections</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>MegaJoining - 
+ Automatic Joining of RAR/Split/PAR Sections</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;"><span class=SeeAlsoCharacter>Important Note</span>: 
@@ -156,7 +164,20 @@ kadovFilePopupInit('a2');
 kadovFilePopupInit('a3');
 //--></script><!--}}end!kadov--> 
  to provide error correction if one or more of the RAR files or Split files 
- was lost or damaged in transit.</p>
+ was lost or damaged in transit. These new series of messages - <a href="javascript:BSSCPopup('AEZYNRK.htm');"
+	id=a11>archives</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('a11');
+//--></script><!--}}end!kadov--> 
+ - were a major step forward but came at the cost of increasing complexity. 
+ With version 8.0 Agent removes the complexity, joining all the elements 
+ of an archive into a single message that can be downloaded and launched 
+ in a single command. This joining is new and powerful, requiring a new 
+ name - <a href="javascript:BSSCPopup('Glossary%2c_MegaJoining.htm');"
+			id=a12>MegaJoining</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a12');
+//--></script><!--}}end!kadov-->!</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px; font-weight: bold;">What's Different with 
@@ -164,8 +185,8 @@ kadovFilePopupInit('a3');
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
 	style="margin-left: 24px;">Prior to version 8.0 getting binary data 
- was a multi-step process. Agent 8.0 is a two-step process:Here's how they 
- compare.</p>
+ was a multi-step process. With MegaJoining Agent 8.0 is a two-step process:Here's 
+ how they compare.</p>
 
 <!--(Table)=========================================================-->
 <table x-use-null-cells
@@ -271,11 +292,10 @@ kadovFilePopupInit('a7');
  type="text/javascript"
 	language=JavaScript1.2><!--
 kadovFilePopupInit('a8');
-//--></script><!--}}end!kadov-->. 
- Details for all the parts are displayed in the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
-													id=a9>Message pane</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
+//--></script><!--}}end!kadov--> 
+ (MegaJoining!). Details for all the parts are displayed in the <a href="javascript:BSSCPopup('glsBodyPane.htm');"
+	id=a9>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
 kadovFilePopupInit('a9');
 //--></script><!--}}end!kadov-->. 
  Here's the same example in version 8.0.</p>
@@ -456,10 +476,10 @@ kadovFilePopupInit('a9');
 	width=50%>
 <p class=Dialog-Option-Text-Numbered>Double-click on the single header 
  and Agent will get bodies for this posting, then extract the file into 
- your <a href="DLG_GROUPPROP_ATTACHDIR.htm">default attachments folder</a> 
- in Windows. Need repairs? Agent figures out how many PAR files are required, 
- gets them and does the repair automatically. This is how the Message pane 
- will end up:</p>
+ your <a href="Properties_for_Selected_Folders_Dialog%2c_Usenet_Archives_Panel.htm">archive 
+ folder</a> in Windows. Need repairs? Agent figures out how many PAR files 
+ are required, gets them and does the repair automatically. Here's how 
+ the Message pane will end up:</p>
 <p class=Dialog-Option-Text-Numbered><img src="../image/basketball_v_8_msgpane_2.jpg"
 											x-maintain-ratio=TRUE
 											style="border: none;
@@ -477,7 +497,7 @@ kadovFilePopupInit('a9');
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>&nbsp;</p>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
-	style="font-weight: bold;">The implementation is feature-rich.</p>
+	style="font-weight: bold;">Powerful new features</p>
 
 <ul>
 	
@@ -489,47 +509,41 @@ kadovFilePopupInit('a9');
 kadovFilePopupInit('a10');
 //--></script><!--}}end!kadov--> 
  are grouped together within one header. No more hunting around for all 
- the pieces. Except ...</p></li>
+ the pieces.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Preview 
+ a media file before you download all the elements in the archive. Make 
+ sure this is the archive you want.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>If 
  a series has a sample included then the sample files have their own header. 
- View the sample without getting any additional files.</p></li>
+ This is another way to make sure this is the archive you want..</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Combining 
- archives into a single header makes it easy to navigate through a group. 
- And you can now store many more messages in a group. often as many as 
- a hundred times more headers.</p></li>
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>MegaJoining 
+ archive elements into a single message header makes it easy to navigate 
+ through a group. In many cases you can now store as much as a hundred 
+ times more headers.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
  detects if an archive is password protected and warns you at the beginning 
- of the download, so you can avoid downloading files you can't access.</p></li>
+ of the download. allowing you to avoid downloading files you can't open.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
  computes how many PAR files are required to repair an archive, then downloads 
- and uses only those files. Again, no unnecessary downloads.</p></li>
-	
-	<li style="x-condition: Obsolete;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
- allows you to preview a RAR media file before you download all the files 
- in the archive. Again, this saves download time and expense.</p></li>
-	
-	<li style="x-condition: Obsolete;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>With 
- a single click you can post a binary media file as a Split file with associated 
- PAR files without requiring you to use other programs.</p></li>
+ and uses only those files. Again, no unnecessary downloads, no third-party 
+ software, no trouble.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Need 
  to interrupt your download? Agent restarts where you left off, saving 
  time and disk space.</p></li>
 	
-	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><a 
- href="javascript:BSSCPopup('glossary_NZB_File.htm');"
-	id=a4>NZB</a><!--begin!kadov{{--><script type="text/javascript"
-											language=JavaScript1.2><!--
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>MegaJoining 
+ works seamlessly with <a href="javascript:BSSCPopup('glossary_NZB_File.htm');"
+							id=a4>NZB</a><!--begin!kadov{{--><script type="text/javascript"
+	language=JavaScript1.2><!--
 kadovFilePopupInit('a4');
 //--></script><!--}}end!kadov--> 
- files behave just like any series of messages, providing all the above 
- features.</p></li>
+ files. Just import the NZB file. Agent does the rest.</p></li>
 </ul>
 
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
@@ -539,10 +553,20 @@ kadovFilePopupInit('a4');
 	
 	<li style="font-style: normal;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
+ command<a href="Preview_Archives.htm"> Preview Archives</a> has been added 
+ to the File menu.</p></li>
+	
+	<li style="font-style: normal;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>There 
+ is a new folder property, <a href="Properties_for_Selected_Folders_Dialog%2c_Usenet_Archives_Panel.htm">Usenet 
+ Archives</a>, which allows you to customize how MegaJoin works for you.</p></li>
+	
+	<li style="font-style: normal;"
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  <a href="javascript:BSSCPopup('glsArticlePane.htm');"
-	id=a5>Message List pane</a><!--begin!kadov{{--><script type="text/javascript"
+	id=a13>Message List pane</a><!--begin!kadov{{--><script type="text/javascript"
 															language=JavaScript1.2><!--
-kadovFilePopupInit('a5');
+kadovFilePopupInit('a13');
 //--></script><!--}}end!kadov--> 
  will be much less cluttered, as large multi-part postings (which could 
  be hundreds of lines long and scattered among other postings) now show 
@@ -551,9 +575,9 @@ kadovFilePopupInit('a5');
 	<li style="font-style: normal;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
  <a href="javascript:BSSCPopup('glsBodyPane.htm');"
-	id=a6>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
+	id=a14>Message pane</a><!--begin!kadov{{--><script type="text/javascript"
 														language=JavaScript1.2><!--
-kadovFilePopupInit('a6');
+kadovFilePopupInit('a14');
 //--></script><!--}}end!kadov--> 
  shows what pieces have been joined and displays details on the success 
  or failure of the joining process.</p></li>
@@ -561,19 +585,18 @@ kadovFilePopupInit('a6');
 	<li style="font-style: normal;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Within 
  the Message pane you can retrieve individual files, useful for browsing 
- or using small files like NFOs and NZBs.</p></li>
+ or using small files like NFOs and SFVs.</p></li>
 	
 	<li style="font-style: normal;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The<a 
  href="DLG_MSGINDEX.htm"> Message Index <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(CTRL+I)</a> 
  shows all details of the series, all the way down to each individual section, 
- allowing you to download specific articles.</p></li>
+ allowing you to download specific elements or sections.</p></li>
 	
 	<li style="font-style: normal;"
-		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>The 
- folder for saving attachments creates a separate sub-folder for each archive 
- downloaded. You can track the progress of the download, see if Agent has 
- to make any PAR repairs, </p></li>
+		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Agent 
+ creates a separate sub-folder for each archive downloaded. You can track 
+ the progress of the download and see if Agent needs to make any PAR repairs.</p></li>
 	
 	<li style="font-style: normal;"
 		class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted>Previously 
@@ -581,6 +604,15 @@ kadovFilePopupInit('a6');
  it like a marked message. Now just double-click the header and Agent will 
  get all the pieces that are available.</p></li>
 </ul>
+
+<p class=Dialog-Option-Text-Bulleted>See <a href="Binaries_in_Agent_-_Version_8.htm">Binaries 
+ in Agent - Version 8</a> for details.</p>
+
+<p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
+
+<p class=dialog-option-text-bulleted>&nbsp;</p>
+
+<p class=Dialog-Option-Text-Bulleted>&nbsp;</p>
 
 <!--kadov_tag{{<placeholder id="footer">}}-->
 </body>

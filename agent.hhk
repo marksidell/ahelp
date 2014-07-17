@@ -418,6 +418,17 @@
     </object>
     </ul>
   <li><object type="text/sitemap">
+    <param name="Name" value="Archives">
+    <param name="Name" value="glossary, archives">
+    <param name="Local" value="agent\AEZYNRK.htm">
+    <param name="Name" value="Preview Archives">
+    <param name="Local" value="agent\Preview_Archives.htm">
+    <param name="Name" value="Properties for Selected Folders Dialog, Usenet Archives Panel">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Usenet_Archives_Panel.htm">
+    <param name="Name" value="Default Properties for All Folders Dialog, Usenet Archives Panel">
+    <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Usenet_Archives_Panel.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Attachments">
     <param name="Name" value="Insert Text File dialog box">
     <param name="Local" value="agent\DLG_INSERTFILE.htm">
@@ -2570,7 +2581,9 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Index">
-    <param name="Name" value="Message Index dialog box (Message menu)">
+    <param name="Name" value="Message Index Dialog - Archives">
+    <param name="Local" value="agent\Message_Index_Dialog_-_Archives.htm">
+    <param name="Name" value="Message Index Dialog box - Non-Archives">
     <param name="Local" value="agent\DLG_MSGINDEX.htm">
   </object>
   <ul>
@@ -3080,6 +3093,13 @@
     <param name="Local" value="agent\DLG_GROUPPROP_MARKREAD.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="MegaJoining">
+    <param name="Name" value="Megajoining">
+    <param name="Local" value="agent\Glossary,_MegaJoining.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
+  </object>
+  <li><object type="text/sitemap">
     <param name="Name" value="Memorization">
     <param name="Name" value="Memorize Contact Confirmation Dialog">
     <param name="Local" value="agent\Memorize_Contact_Confirmation_Dialog.htm">
@@ -3221,6 +3241,13 @@
       <param name="Local" value="agent\DLG_GROUPPROP_NAMEICON.htm">
     </object>
     </ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Message Index">
+    <param name="Name" value="Message Index Dialog - Archives">
+    <param name="Local" value="agent\Message_Index_Dialog_-_Archives.htm">
+    <param name="Name" value="Message Index dialog box - Non-Archives">
+    <param name="Local" value="agent\DLG_MSGINDEX.htm">
+  </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Message List pane">
     <param name="Name" value="Message List pane">

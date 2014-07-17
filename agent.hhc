@@ -18,6 +18,10 @@
       <param name="Name" value="Agent 8.0 Release Notes">
       <param name="Local" value="agent\Agent_8.0_Release_Notes.htm">
     </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Binaries in Agent - Version 8">
+      <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
+    </object>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Upgrading to Agent 8">
