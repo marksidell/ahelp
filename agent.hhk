@@ -597,7 +597,7 @@
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Binaries in Agent">
-    <param name="Name" value="Binaries in Agent">
+    <param name="Name" value="Binaries in Agent - Prior to Version 8">
     <param name="Local" value="agent\Binaries_in_Agent.htm">
     <param name="Name" value="How is Binary Data Posted to Usenet?">
     <param name="Local" value="agent\How_is_Binary_Data_Posted_to_Usenet_.htm">
@@ -702,6 +702,8 @@
     <param name="Local" value="agent\DLG_MIMECHARSETQUERY.htm">
     <param name="Name" value="Code (COD) Files">
     <param name="Local" value="agent\Code__COD__Files.htm">
+    <param name="Name" value="MegaJoin Metacharacters">
+    <param name="Local" value="agent\MegaJoin_Metacharacters.htm">
   </object>
   <ul>
     <li><object type="text/sitemap">
@@ -3098,6 +3100,8 @@
     <param name="Local" value="agent\Glossary,_MegaJoining.htm">
     <param name="Name" value="Binaries in Agent - Version 8">
     <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
+    <param name="Name" value="MegaJoin Metacharacters">
+    <param name="Local" value="agent\MegaJoin_Metacharacters.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Memorization">
@@ -4276,6 +4280,15 @@
     <param name="Local" value="agent\DLG_CONFIG_SPELLING.htm">
     <param name="Name" value="Using Agent's Multi-Panel Dialogs">
     <param name="Local" value="agent\Using_Multi_Panel_Dialogs.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Preview Archives">
+    <param name="Name" value="Preview Archives Command">
+    <param name="Local" value="agent\Preview_Archives_Command.htm">
+    <param name="Name" value="Preview Archives Dialog">
+    <param name="Local" value="agent\Preview_Archives.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Previous version of Agent">
