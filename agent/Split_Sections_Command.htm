@@ -21,7 +21,7 @@
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
 <meta name=layout-height content=617>
-<meta name=layout-width content=1199>
+<meta name=layout-width content=1240>
 
 
 <!--(Links)=========================================================-->
@@ -58,23 +58,35 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 
 <h1>Split Sections command (Message menu)</h1>
 
-<p style="margin-top: 6.00pt;
-			margin-bottom: 6.00pt;
-			color: #010100;">For all selected messages that are multipart 
- messages, use this command to split the message back into their individual 
- sections, with a separate message for each section. If the multipart message 
- already has a body, Agent leaves the original message unchanged. Otherwise, 
- Agent deletes it. The new sections that are created don't have bodies.</p>
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ all selected messages that are multipart messages, use this command to 
+ split the message back into their individual sections, with a separate 
+ message for each section. If the multipart message already has a body, 
+ Agent leaves the original message unchanged. Otherwise, Agent deletes 
+ it. The new sections that are created don't have bodies.</p>
 
-<p style="margin-top: 6.00pt; margin-bottom: 6.00pt;"><font style="color: #010100;"
-															color=#010100>This 
- command does not work for <a href="javascript:BSSCPopup('Glossary%2c_MegaJoining.htm');"
-								id=a1>MegaJoined</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>For 
+ <a href="javascript:BSSCPopup('AEZYNRK.htm');"
+	id=a1>archive</a><!--begin!kadov{{--><script type="text/javascript"
+												language=JavaScript1.2><!--
 kadovFilePopupInit('a1');
 //--></script><!--}}end!kadov--> 
- messages.</font></p>
+ messages, Split works a little differently:</p>
+
+<ul>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ you split an archive, Agent produces a set of multiparts, one for each 
+ element of the archive.</p></li>
+	
+	<li class=kadov-P-CTopic-Text-Bulleted><p class=Topic-Text-Bulleted>If 
+ you split a multipart, Agent works as before, producing a message for 
+ each section of the multipart.</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Thus, 
+ to split an archive into the raw section messages, you have to do it in 
+ two steps.</p>
 
 </body>
 

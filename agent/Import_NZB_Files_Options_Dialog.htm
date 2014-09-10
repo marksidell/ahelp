@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1417>
-<meta name=layout-width content=1199>
+<meta name=layout-height content=1481>
+<meta name=layout-width content=1240>
 
 
 <!--(Links)=========================================================-->
@@ -61,7 +61,7 @@ if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function()
 <!--(Generated Code)================================================-->
 <!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
 
-<div class=x-popup-text id=POPUP248178436 style='display: none; position: absolute' >
+<div class=x-popup-text id=POPUP251305719  style='display: none; position: absolute' >
 <!--kadov-resources-begin{{-->
 <p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>This 
  box displays a list of the message headers that will be imported. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->The 
@@ -129,9 +129,10 @@ kadovFilePopupInit('a2');
  to specify where Agent will import headers specified in an NZB file and 
  to define how and when Agent will retrieve message bodies. </p>
 
-<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- class=SeeAlsoCharacter>Update: </span><span class=SeeAlsoCharacter
-											style="font-weight: normal;">If 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Headers</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>The 
+ contents of one or more NZB files are displayed. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->If 
  you used Agent prior to version 8 then you'll notice one big change with 
  this dialog. Beginning with version 8, Agent uses <a href="javascript:BSSCPopup('Glossary%2c_MegaJoining.htm');"
 														id=a4>MegaJoining</a><!--begin!kadov{{--><script 
@@ -141,31 +142,25 @@ kadovFilePopupInit('a4');
 //--></script><!--}}end!kadov--> 
  to join the headers in an NZB file into a single header. This allows NZB 
  files to take advantage of all the features of version 8 with no changes 
- on your part.</span></p>
+ on your part.</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Message Headers</p>
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>MegaJoin archives</p>
 
-<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char><span class=SeeAlsoCharacter>Update: 
- </span><span class=SeeAlsoCharacter
-				style="font-weight: normal;">Beginning with version 8 this 
- box displays a single <a href="javascript:BSSCPopup('AEZYNRK.htm');"
-							id=a5>archive</a><!--begin!kadov{{--><script 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box and Agent will MegaJoin elements of this NZB file into a single 
+ archive.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>If 
+ this box is not checked then the NZB will be imported as in Agent versions 
+ prior to 8.0. <a class=dropspot
+					x-use-popup=#POPUP251305719
+					x-popup-type=pulldown
+					href="javascript:kadovTextPopup(this)"
+					id=a5>Click to see how it used to work, or how it will 
+ work if you have MegaJoining disabled.</a><!--begin!kadov{{--><script 
  type="text/javascript"
 	language=JavaScript1.2><!--
-kadovFilePopupInit('a5');
-//--></script><!--}}end!kadov--> 
- entry for each NZB file. All the elements of this archive are included 
- in the single line display.</span></p>
-
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
- class=dropspot
-	x-use-popup=#POPUP248178436
-	x-popup-type=pulldown
-	href="javascript:kadovTextPopup(this)"
-	id=a6>Click to see how it used to work, or how it will work if you 
- have MegaJoining disabled.</a><!--begin!kadov{{--><script type="text/javascript"
-															language=JavaScript1.2><!--
-kadovTextPopupInit('a6');
+kadovTextPopupInit('a5');
 //--></script><!--}}end!kadov--></p>
 
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Where to Import 
@@ -338,28 +333,45 @@ kadovFilePopupInit('a1');
  extensions</p>
 
 <p class=Dialog-Option-Text-Indent
-	style="margin-left: 48px;">When you select this option Agent will mark 
- or download only files that do not have the extensions specified in the 
- <span style="font-weight: bold;">Extensions</span> box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
+	style="margin-left: 48px;"><span class=SeeAlsoCharacter>Note for version 
+ 8 and greater</span>: This option was originally designed to allow the 
+ user to control whether or not to download <a href="javascript:BSSCPopup('glossary_PAR%2c_PAR2_Files.htm');"
+												id=a6>PARs</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('a6');
+//--></script><!--}}end!kadov--> 
+ and ancillary files. The behavior of the option now depends on the value 
+ of the checkbox <span style="font-weight: bold;">MegaJoin Archives</span> 
+ above.</p>
+
+<p class=Dialog-Option-Text-Indent
+	style="margin-left: 48px;">If the box is checked <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(MegaJoining 
+ is ON) then this option is disabled. Which elements of the archive get 
+ downloaded is determined by the settings in the <a href="Default_Properties_for_All_Folders_Dialog%2c_Usenet_Archives_Panel.htm">Usenet 
+ Archives property for All Folders</a> or <a href="Properties_for_Selected_Folders_Dialog%2c_Usenet_Archives_Panel.htm">Selected 
+ Folders</a>, as it is when you download any archive.</p>
+
+<p class=Normal-Indent>If the box is not checked (MegaJoining is OFF) then 
+ Agent will mark or download only files that do not have the extensions 
+ specified in the <span style="font-weight: bold;">Extensions</span> box. 
+ When you select this option Agent will mark or download only files that 
+ do not have the extensions specified in the Extensions box. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  allows you to download, for example, content files only, without downloading 
  descriptive files. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
  default, files with these extensions will not be downloaded: par, par2, 
- nzb, and vob. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->(<span 
- class=SeeAlsoCharacter>Note</span>: Agent will download the master index 
- par2 file, but not the actual par2 volumes.)</p>
+ nzb, and vob. (Note: Agent will download the master index par2 file, but 
+ not the actual par2 volumes.)</p>
 
-<p class=Dialog-Option-Text-Indent
-	style="margin-left: 48px;">To determine whether a given header has 
- a filename with one of the listed extensions, Agent must search for the 
- list of extensions in the header's subject field. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
+<p class=Normal-Indent>To determine whether a given header has a filename 
+ with one of the listed extensions, Agent must search for the list of extensions 
+ in the header's subject field. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->To 
  perform the search, Agent takes each extension pattern in the list and 
  composes a regular expression of the form:</p>
 
-<p class=Dialog-Option-Text-Indent
-	style="margin-left: 48px;">[^ \t]\.(&lt;extension&gt;)([ \t\&quot;']|$)</p>
+<p class=Normal-Indent>[^ \t]\.(&lt;extension&gt;)([ \t\&quot;']|$)</p>
 
-<p class=Dialog-Option-Text-Indent
-	style="margin-left: 48px;">In the text above, the &quot;&lt;extension&gt;&quot; 
+<p class=Normal-Indent>In the text above, the &quot;&lt;extension&gt;&quot; 
  stands for one of the patterns from the list. <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->This 
  regular expression means &quot;search for a string consisting of a non-space 
  character, followed by a dot, followed by the extension pattern, followed 
