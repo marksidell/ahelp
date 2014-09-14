@@ -11,6 +11,27 @@
     <param name="Local" value="agent\Contents.htm">
   </object>
   <li><object type="text/sitemap">
+    <param name="Name" value="Getting Started">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Getting Started  - New Users">
+      <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Getting Started - Users of Older Versions">
+      <param name="Local" value="agent\Getting_Started_with_Agent_5.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="How to Use Agent">
+      <param name="Local" value="agent\CM_HELPHOWTO.htm">
+    </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Agent 8.0 Release Notes">
+      <param name="Local" value="agent\Agent_8.0_Release_Notes.htm">
+    </object>
+    </ul>
+  <li><object type="text/sitemap">
     <param name="Name" value="What's New">
   </object>
   <ul>
