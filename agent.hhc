@@ -16,7 +16,7 @@
   <ul>
     <li><object type="text/sitemap">
       <param name="Name" value="Getting Started  - New Users">
-      <param name="Local" value="agent\CM_HELPGETTINGSTARTED.htm">
+      <param name="Local" value="agent\Getting_Started.htm">
     </object>
     <li><object type="text/sitemap">
       <param name="Name" value="Getting Started - Users of Older Versions">
