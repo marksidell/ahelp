@@ -282,6 +282,8 @@
     <param name="Name" value="Agent features">
     <param name="Name" value="Agent Features">
     <param name="Local" value="agent\Agent_Features.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Agent Support on the Web">
@@ -345,6 +347,17 @@
     <param name="Name" value="Apply ROT13 command">
     <param name="Name" value="ROT13 Encoding and Decoding">
     <param name="Local" value="agent\ROT13_Encoding_and_Decoding.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Archive">
+    <param name="Name" value="Glossary, Archive">
+    <param name="Local" value="agent\AEZYNRK.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
+    <param name="Name" value="Agent 8.0 Release Notes">
+    <param name="Local" value="agent\Agent_8.0_Release_Notes.htm">
+    <param name="Name" value="Glossary, FILES Folder">
+    <param name="Local" value="agent\Glossary,_FILES_Folder.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Attaching files to messages">
@@ -1868,6 +1881,8 @@
     <param name="Name" value="FAQ">
     <param name="Name" value="Frequently Asked Questions">
     <param name="Local" value="agent\Frequently_Asked_Questions.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Favorites folder">
@@ -3265,6 +3280,13 @@
     <param name="Local" value="agent\glsArticlePane.htm">
     <param name="Name" value="Options Dialog, Message List Pane Panel">
     <param name="Local" value="agent\DLG_CONFIG_MSGLIST.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Message pane">
+    <param name="Name" value="Message pane">
+    <param name="Local" value="agent\glsBodyPane.htm">
+    <param name="Name" value="Binaries in Agent - Version 8">
+    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Message sections">

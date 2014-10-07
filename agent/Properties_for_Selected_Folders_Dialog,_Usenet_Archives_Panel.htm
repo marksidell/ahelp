@@ -21,8 +21,8 @@
 <meta name=filetype content=kadov>
 <meta name=filetype-version content=1>
 <meta name=page-count content=1>
-<meta name=layout-height content=1419>
-<meta name=layout-width content=1240>
+<meta name=layout-height content=1801>
+<meta name=layout-width content=1097>
 
 
 <!--(Links)=========================================================-->
@@ -97,6 +97,12 @@ kadovFilePopupInit('a4');
  defined in this dialog override the settings in the <a href="Default_Properties_for_All_Folders_Dialog%2c_Usenet_Archives_Panel.htm">Usenet 
  Archives panel of the Default Properties for All Folders dialog</a>.</p>
 
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Override Default 
+ Settings</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box to tell Agent to use the values specified by this dialog.</p>
+
 <p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Join archives 
  when retrieving headers</p>
 
@@ -111,22 +117,20 @@ kadovFilePopupInit('a4');
  style="color: #010100;"
 	color=#010100>Decode RAR and SPLIT archives</font></span></p>
 
-<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
- style="margin-left: 10.25pt; margin-top: 6.00pt;">If you uncheck this 
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 10.25pt; margin-top: 6.00pt;">If you uncheck this 
  option, Agent will download archive elements and do PAR repairs, but will 
  not decode the archive, i.e. Agent will not extract the files enclosed 
- in a RAR archive or paste split archives back together.</span></p>
+ in a RAR archive or paste split archives back together.</p>
 
 <p class=Dialog-Option-Head-Indent><span style="font-weight: bold;"><font 
  style="color: #010100;"
-	color=#010100><span style="font-weight: bold;"><font style="color: #010100;"
-														color=#010100>I</font></span>f 
- an archive is password-protected:</font></span></p>
+	color=#010100>If an archive is password-protected:</font></span></p>
 
 <p class=Dialog-Option-Text-Indent-Char-Char>Some RAR archives cannot be 
  decoded without a password. Agent checks the first RAR element to see 
- if a password is required, then proceeds in one of these three ways, depending 
- on your selection.</p>
+ if a password is required and, if so, proceeds in one of these three ways, 
+ depending on your selection.</p>
 
 <ul>
 	
@@ -136,28 +140,66 @@ kadovFilePopupInit('a4');
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Prompt for the Password</span>: Agent will 
- download all RAR sections, perform any repairs necessary, then ask for 
- the password. If the correct password is given then Agent will open the 
- archive. If the password is not correct then Agent will ask again. If 
- you then decide to cancel the password request Agent will mark the archive 
- as incomplete.</p></li>
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->ask for 
+ the password and if the correct password is given then Agent will retrieve 
+ the remaining elements and then open the archive. If the password is not 
+ correct then Agent will ask again. If you then decide to cancel the password 
+ request Agent will mark the archive as incomplete.</p></li>
 	
 	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
  style="font-weight: bold;">Download for offline decoding</span>: Agent 
- will download all elements, repairing them in the process. You may then 
- at any time complete the <a href="javascript:BSSCPopup('GJ3FG5.htm');"
-							id=a1>decoding</a><!--begin!kadov{{--><script 
- type="text/javascript"
-	language=JavaScript1.2><!--
-kadovFilePopupInit('a1');
-//--></script><!--}}end!kadov--> 
- process from <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Windows. 
- If all of the elements of an archive have been downloaded and the archive 
- requires a password, when you &quot;download&quot; (e.g. double-click) 
- <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->the archive 
- again, Agent will prompt you for the password to decode the archive, no 
- matter which of these three password property settings is selected.</p></li>
+ will download all elements but not attempt to repair or open the archive. 
+ You may then at any time complete the process from <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Windows. 
+ Moreover, if you choose this option, you can use Agent later to decode 
+ the archive offline. It works this way: If all of the elements of an archive 
+ have been downloaded and the archive requires a password, when you &quot;download&quot; 
+ (e.g. double-click) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->the 
+ archive again, Agent will prompt you for the password to decode the archive, 
+ no matter which of these three property settings is selected.</p></li>
 </ul>
+
+<p class=Dialog-Option-Head-Indent>If an archive contains suspicious files:</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char>Some RAR archives contain 
+ <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->content 
+ which looks harmless but may designed to infect your computer with a virus 
+ or other harmful material. Agent checks the first RAR element to try to 
+ detect suspicious material. If it finds possible trouble Agent then proceeds 
+ in one of these three ways, depending on your selection.</p>
+
+<ul>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Cancel the download</span>: No further archive 
+ elements will be downloaded. The archive will be marked as incomplete.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted><span 
+ style="font-weight: bold;">Prompt for action</span>: Agent will display 
+ a dialog where you can specify how to proceed.</p></li>
+	
+	<li class=kadov-p-CDialog-Option-Text-Bulleted><p class=Dialog-Option-Text-Bulleted
+														style="margin-bottom: 0pt;"><span 
+ style="font-weight: bold;">Download for offline decoding</span>: Agent 
+ will download all elements but not attempt to repair or open the archive. 
+ You may then at any time complete the process from <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->Windows. 
+ Moreover, if you choose this option, you can use Agent later to decode 
+ the archive offline. It works this way: If all of the elements of an archive 
+ have been downloaded and the archive has suspicious material, <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->when 
+ you &quot;download&quot; (e.g. double-click) <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->the 
+ archive again, Agent will display these three choices again, no matter 
+ which of these three property settings is selected.</p></li>
+</ul>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 72px; margin-top: 0pt;">File name filters:</p>
+
+<p class=Dialog-Option-Text-Indent-Char-Char
+	style="margin-left: 88px;">Suspicious files are often marked by certain 
+ key words in the file name .Agent uses the <a href="Regular_Expressions_Reference.htm">regular 
+ expression</a> here to find these matches <!--kadov_tag{{<spaces>}}-->&nbsp;<!--kadov_tag{{</spaces>}}-->By 
+ default it checks the first RAR element for any nested RAR files, &quot;\codec&quot; 
+ and &quot;\setup.exe&quot;. You may add your own items to customize how 
+ you want identify suspicious files.</p>
 
 <p class=Dialog-Option-Head-Indent>Keep original timestamps of extracted 
  files</p>
