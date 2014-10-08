@@ -1881,8 +1881,8 @@
     <param name="Name" value="FAQ">
     <param name="Name" value="Frequently Asked Questions">
     <param name="Local" value="agent\Frequently_Asked_Questions.htm">
-    <param name="Name" value="Binaries in Agent - Version 8">
-    <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
+    <param name="Name" value="MegaJoin FAQ">
+    <param name="Local" value="agent\MegaJoin_FAQ.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Favorites folder">
@@ -3117,13 +3117,15 @@
     <param name="Local" value="agent\DLG_GROUPPROP_MARKREAD.htm">
   </object>
   <li><object type="text/sitemap">
-    <param name="Name" value="MegaJoining">
+    <param name="Name" value="MegaJoin">
     <param name="Name" value="Megajoining">
     <param name="Local" value="agent\Glossary,_MegaJoining.htm">
     <param name="Name" value="Binaries in Agent - Version 8">
     <param name="Local" value="agent\Binaries_in_Agent_-_Version_8.htm">
     <param name="Name" value="MegaJoin Metacharacters">
     <param name="Local" value="agent\MegaJoin_Metacharacters.htm">
+    <param name="Name" value="MegaJoin FAQ">
+    <param name="Local" value="agent\MegaJoin_FAQ.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Memorization">
@@ -3944,7 +3946,7 @@
     <param name="Name" value="Default Properties for All Folders Dialog, Importing NZB Files Panel">
     <param name="Local" value="agent\Default_Properties_for_All_Folders_Dialog,_Importing_NZB_Files_Panel.htm">
     <param name="Name" value="Properties for Selected Folder Dialog, Importing NZB Files Panel">
-    <param name="Local" value="agent\Properties_for_Selected_Folder_Dialog,_Importing_NZB_Files_Panel.htm">
+    <param name="Local" value="agent\Properties_for_Selected_Folders_Dialog,_Importing_NZB_Files_Panel.htm">
     <param name="Name" value="Importing NZB Files">
     <param name="Local" value="agent\Importing_NZB_Files.htm">
     <param name="Name" value="Export NZB File Dialog">
