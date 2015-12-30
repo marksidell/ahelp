@@ -1,39 +1,189 @@
-<HTML>
-<HEAD><!-- $MVD$:fontset("Courier New","Courier New") -->
- <LINK rel="StyleSheet" href="..\agent.css">
- <TITLE>Agent Setup Wizard, Inbound Email Server Setup Panel</TITLE>
- <META NAME="generator" CONTENT="RoboHelp by eHelp Corporation www.ehelp.com">
- <meta name="copyright" value="Copyright ¸ 1995-2004 Forte Internet Software Inc."><SCRIPT LANGUAGE="JavaScript" TITLE="BSSC Special Effects" SRC="..\ehlpdhtm.js"></SCRIPT>
-</HEAD>
-<BODY>
- <H1>Agent Setup Wizard</H1>
- <P class="Panel-Name" >Configure Inbound Email Account Panel</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Use this panel to tell Agent how to communicate with your email (POP) service provider.  This may be your ISP, or you may be using another service.  If you’re not sure where to get this information, please contact your email service provider.</P>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" >You’re going to need the following information:</P>
- <UL>
-  <LI style="font-size:10pt; ">
-  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">The <A href="javascript:BSSCPopup('GLSURL.htm');">URL</A> or IP address of your email (POP) server</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Your login username</P></LI>
-  <LI style="font-size:10pt; ">
-  <P class="Topic-Text-Bulleted-Char-Char" style="margin-left:12.45pt;">Your login password</P></LI>
- </UL>
- <P class="Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><A href="javascript:BSSCPopup('Inbound_Email_Server_vs_Inbound_Email_Account.htm');">What’s the difference between an inbound email server and an inbound email account?</A></P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Mail Server</P>
- <P style="margin-top:6.00pt;">Enter the URL of your email server (which may also be called a <A href="javascript:BSSCPopup('I6LO2H.htm');">POP or POP3 mail server</A>).  This will typically be something like pop.west.provider.net (a URL), but could also be something like 188.22.25.3 (an IP address).  </P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Login Method</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Simple Username and password</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Select this method if you require both a username and password to log in to your server, and you have no other requirements (APOP or SPA) for authentication.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">APOP Username and password</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this method to require Agent to use <A href="javascript:BSSCPopup('AGUVTTA.htm');">APOP</A> when logging in to the server.  APOP encrypts your password so that it can't be seen as it travels from Agent to the server.  Your ISP will tell you whether you should use APOP.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" style="margin-left:18.00pt;">Secure Password Authentication</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" style="margin-left:30.25pt;">Select this option if the Secure Password Authentication protocol (SPA) is required to log in to the server.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >The server requires a secure connection (SSL)</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Check this box if your server requires that you use <A href="javascript:BSSCPopup('gls_SSL.htm');">SSL</A> when connecting .</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Username</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the username specified by your inbound email service provider.  This is your account name.</P>
- <P class="Dialog-Option-Head-Char-Char-Char-Char-Char-Char" >Password</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" >Enter the password specified by your inbound email service provider.</P>
- <P class="Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char" ><span style="font-weight:bold; "><font  color='blue'>Note:</font></span> You do not have to enter your password at this time.  If you do enter it, then Agent will remember it and use it automatically whenever you log in to your email server.  If you choose not to enter it at this time, then whenever you log in to your email server, Agent will prompt you for your password</P>
-</BODY>
-</HTML>
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+
+<html>
+
+<!--(==============================================================)-->
+<!--(Document created with RoboEditor. )============================-->
+<!--(==============================================================)-->
+
+<head>
+
+<title>Agent Setup Wizard, Inbound Email Server Setup Panel</title>
+
+<!--(Meta)==========================================================-->
+
+<meta http-equiv=content-type content="text/html; charset=windows-1252">
+<meta name=copyright value="Copyright ¸ 1995-2004 Forte Internet Software Inc.">
+<meta name=generator content="RoboHELP by eHelp Corporation - www.ehelp.com">
+<meta name=generator-major-version content=0.1>
+<meta name=generator-minor-version content=1>
+<meta name=filetype content=kadov>
+<meta name=filetype-version content=1>
+<meta name=page-count content=1>
+<meta name=layout-height content=782>
+<meta name=layout-width content=948>
+
+
+<!--(Links)=========================================================-->
+
+<link rel=StyleSheet href="..\agent.css">
+
+
+
+</head>
+
+<!--(Body)==========================================================-->
+
+
+<body>
+
+<!--(Generated Script Links)========================================-->
+<!--(Generated Code)================================================-->
+<!--(WARNING: DO NOT EDIT OR DELETE THIS SECTION!)==================-->
+<!--begin!kadov{{===================================================-->
+<script type="text/javascript"
+		language=JavaScript1.2
+		src="../ehlpdhtm.js"
+		x-save-method=compute-relative></script>
+<script type="text/javascript"
+		language=JavaScript1.2>
+<!-- 
+if( typeof( kadovInitEffects ) != 'function' ) kadovInitEffects = new Function();if( typeof( kadovInitTrigger ) != 'function' ) kadovInitTrigger = new Function();if( typeof( kadovFilePopupInit ) != 'function' ) kadovFilePopupInit = new Function();if( typeof( kadovTextPopupInit ) != 'function' ) kadovTextPopupInit = new Function();
+ //-->
+</script>
+
+<!--}}end!kadov=====================================================-->
+<!--(==============================================================)-->
+
+
+<h1>Agent Setup Wizard</h1>
+
+<p class=Panel-Name>Configure Inbound Email Account Panel</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>Use 
+ this panel to tell Agent how to communicate with your email (POP) service 
+ provider. This may be your ISP, or you may be using another service. If 
+ you’re not sure where to get this information, please contact your email 
+ service provider.</p>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char>You’re 
+ going to need the following information:</p>
+
+<ul>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+														style="margin-left: 12.45pt;">The 
+ <a href="javascript:BSSCPopup('GLSURL.htm');"
+	id=A1>URL</a><!--begin!kadov{{--><script type="text/javascript"
+											language=JavaScript1.2><!--
+kadovFilePopupInit('A1');
+//--></script><!--}}end!kadov--> 
+ or IP address of your email (POP) server</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+														style="margin-left: 12.45pt;">Your 
+ login username</p></li>
+	
+	<li style="font-size: 10pt;"
+		class=kadov-P-CTopic-Text-Bulleted-Char-Char><p class=Topic-Text-Bulleted-Char-Char
+														style="margin-left: 12.45pt;">Your 
+ login password</p></li>
+</ul>
+
+<p class=Topic-Intro-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char-Char><a 
+ href="javascript:BSSCPopup('Inbound_Email_Server_vs_Inbound_Email_Account.htm');"
+	id=A2>What’s the difference between an inbound email server and an 
+ inbound email account?</a><!--begin!kadov{{--><script type="text/javascript"
+														language=JavaScript1.2><!--
+kadovFilePopupInit('A2');
+//--></script><!--}}end!kadov--></p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Mail Server</p>
+
+<p style="margin-top: 6.00pt;">Enter the URL of your email server (which 
+ may also be called a <a href="javascript:BSSCPopup('I6LO2H.htm');"
+						id=A3>POP or POP3 mail server</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A3');
+//--></script><!--}}end!kadov-->). 
+ This will typically be something like pop.west.provider.net (a URL), but 
+ could also be something like 188.22.25.3 (an IP address). </p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Login Method</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Simple Username and password</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Select 
+ this method if you require both a username and password to log in to your 
+ server, and you have no other requirements (APOP or SPA) for authentication.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">APOP Username and password</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select this method to require Agent to 
+ use <a href="javascript:BSSCPopup('AGUVTTA.htm');"
+		id=A4>APOP</a><!--begin!kadov{{--><script type="text/javascript"
+													language=JavaScript1.2><!--
+kadovFilePopupInit('A4');
+//--></script><!--}}end!kadov--> 
+ when logging in to the server. APOP encrypts your password so that it 
+ can't be seen as it travels from Agent to the server. Your ISP will tell 
+ you whether you should use APOP.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char
+	style="margin-left: 18.00pt;">Secure Password Authentication</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 30.25pt;">Select this option if the Secure Password 
+ Authentication protocol (SPA) is required to log in to the server.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>The server requires 
+ a secure connection (SSL)</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Check 
+ this box if your server requires that you use <a href="javascript:BSSCPopup('gls_SSL.htm');"
+													id=A5>SSL</a><!--begin!kadov{{--><script 
+ type="text/javascript"
+	language=JavaScript1.2><!--
+kadovFilePopupInit('A5');
+//--></script><!--}}end!kadov--> 
+ when connecting .</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Username</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
+ the username specified by your inbound email service provider. This is 
+ your account name.</p>
+
+<p class=Dialog-Option-Head-Char-Char-Char-Char-Char-Char>Password</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char>Enter 
+ the password specified by your inbound email service provider.</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char><span 
+ style="font-weight: bold;"><font style="color: #0000ff;"
+									color=#0000FF>Note:</font></span> You 
+ do not have to enter your password at this time. If you do enter it, then 
+ Agent will remember it and use it automatically whenever you log in to 
+ your email server. If you choose not to enter it at this time, then whenever 
+ you log in to your email server, Agent will prompt you for your password.</p>
+
+<p class=Dialog-Option-Head-Indent
+	style="margin-left: 12px;">Test Connection</p>
+
+<p class=Dialog-Option-Text-Char-Char-Char-Char-Char-Char-Char-Char-Char
+	style="margin-left: 24px;">Press this button to have Agent verify that 
+ your login information is correct. In only a few seconds Agent will report 
+ success or failure, and if there is a problem will report the error so 
+ that you can fix it before proceeding.</p>
+
+<p class=dialog-option-text-char-char-char-char-char-char-char-char-char>&nbsp;</p>
+
+</body>
+
+</html>

@@ -890,6 +890,15 @@
       <param name="Name" value="Tasks in Agent">
       <param name="Local" value="agent\Tasks_in_Agent.htm">
     </object>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Testing Connections">
+      <param name="Name" value="Servers and Accounts Dialog, Inbound Email Account Panel">
+      <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
+      <param name="Name" value="Servers and Accounts Dialog, News Server Panel">
+      <param name="Local" value="agent\DLG_SERVEROPT_NEWSSERVER.htm">
+      <param name="Name" value="Servers and Accounts Dialog, Outbound Email Server Panel">
+      <param name="Local" value="agent\DLG_CONFIG_SMTPSERVER.htm">
+    </object>
     </ul>
   <li><object type="text/sitemap">
     <param name="Name" value="Contact">
@@ -5455,6 +5464,15 @@
     <param name="Name" value="Technical support">
     <param name="Name" value="How to Receive Technical Support">
     <param name="Local" value="agent\How_to_Receive_Technical_Support.htm">
+  </object>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Test Connections">
+    <param name="Name" value="Servers and Accounts Dialog, Inbound Email Account Panel">
+    <param name="Local" value="agent\DLG_CONFIG_POPSERVER.htm">
+    <param name="Name" value="Servers and Accounts Dialog, News Server Panel">
+    <param name="Local" value="agent\DLG_SERVEROPT_NEWSSERVER.htm">
+    <param name="Name" value="Servers and Accounts Dialog, Outbound Email Server Panel">
+    <param name="Local" value="agent\DLG_CONFIG_SMTPSERVER.htm">
   </object>
   <li><object type="text/sitemap">
     <param name="Name" value="Text Attachments">
